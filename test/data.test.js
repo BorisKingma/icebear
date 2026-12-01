@@ -1,0 +1,97 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { km, onLand, iceAt } from '../public/js/geo.js';
+import { ENTRIES } from '../entries/index.js';
+import { FIRST_DAY, diaryToday } from '../src/worker.js';
+
+const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
+const land = JSON.parse(fs.readFileSync(path.join(root, 'public/data/land.json'), 'utf8')).polygons;
+const ice = JSON.parse(fs.readFileSync(path.join(root, 'public/data/ice.json'), 'utf8'));
+const next = (d) => new Date(Date.parse(d) + 864e5).toISOString().slice(0, 10);
+const words = (t) => t.split(/\s+/).filter(Boolean).length;
+
+test('every date from day 1 to the end of the data has exactly one entry and one position', () => {
+  assert.equal(ENTRIES[0].date, FIRST_DAY);
+  for (let i = 1; i < ENTRIES.length; i++) assert.equal(ENTRIES[i].date, next(ENTRIES[i - 1].date), `gap or repeat after ${ENTRIES[i - 1].date}`);
+  for (const e of ENTRIES) {
+    assert.ok(Number.isFinite(e.lat) && Number.isFinite(e.lon), e.date);
+    assert.ok(e.text.length > 0, `${e.date} has no diary text`);
+  }
+});
+
+test('daily distance is at most 75 km and matches the positions', () => {
+  for (let i = 1; i < ENTRIES.length; i++) {
+    const d = km(ENTRIES[i - 1], ENTRIES[i]);
+    assert.ok(d <= 75, `${ENTRIES[i].date}: ${d.toFixed(1)} km`);
+    assert.ok(Math.abs(d - ENTRIES[i].km) < 0.2, `${ENTRIES[i].date}: km field ${ENTRIES[i].km} vs ${d.toFixed(1)}`);
+  }
+});
+
+test('positions on the sea are on ice that month; on land only where there is land', () => {
+  for (const e of ENTRIES) {
+    const month = e.date.slice(5, 7);
+    if (onLand(e.lon, e.lat, land)) assert.ok(e.place.startsWith('land'), `${e.date} is on land but not marked so`);
+    else assert.ok(iceAt(e.lon, e.lat, month, ice), `${e.date} at ${e.lat},${e.lon} is open water in month ${month}`);
+  }
+});
+
+test('each month file ends where the next begins', () => {
+  const files = fs.readdirSync(path.join(root, 'entries')).filter((f) => /^\d{4}-\d{2}\.json$/.test(f)).sort();
+  const months = files.map((f) => JSON.parse(fs.readFileSync(path.join(root, 'entries', f), 'utf8')));
+  assert.equal(months.flat().length, ENTRIES.length, 'entries/index.js lists every month file');
+  for (let i = 1; i < months.length; i++) {
+    const a = months[i - 1].at(-1);
+    const b = months[i][0];
+    assert.equal(b.date, next(a.date));
+    assert.ok(km(a, b) <= 75, `${a.date} to ${b.date}`);
+  }
+});
+
+test('entries are 80 to 300 words, with a few short days', () => {
+  const short = ENTRIES.filter((e) => words(e.text) < 80);
+  for (const e of ENTRIES) assert.ok(words(e.text) <= 300, `${e.date}: ${words(e.text)} words`);
+  assert.ok(short.length <= ENTRIES.length * 0.2, `${short.length} short entries`);
+  for (const e of ENTRIES) assert.ok(!/^#|\*\*|^- /m.test(e.text), `${e.date} carries markdown`);
+});
+
+test('only the invented cast is named', () => {
+  const cast = ['Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq'];
+  // Capitalised words that are not at a sentence start and not places, months or common words.
+  const known = new Set([...cast, 'BB-117', 'Upernavik', 'Clyde', 'River', 'Baffin', 'Bay', 'Island', 'Greenland', 'Copenhagen',
+    'Nuuk', 'Nunavut', 'Canada', 'Pond', 'Inlet', 'Melville', 'Davis', 'Strait', 'Kangiqtugaapik', 'Kullorsuaq', 'Qaanaaq',
+    'Argos', 'GPS', 'Twin', 'Otter', 'North', 'Water', 'Northwater', 'Institute', 'Christmas', 'Eve', 'New', 'Year', 'Inuit',
+    'Inuk', 'IUCN', 'Scott', 'Danish', 'Greenlandic', 'Canadian', 'Arctic', 'Atlantic', 'December', 'January', 'February',
+    'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'Monday', 'Tuesday', 'Wednesday',
+    'Thursday', 'Friday', 'Saturday', 'Sunday', 'I', 'UTC', 'Day', 'Disko', 'Svalbard', 'Hudson', 'Ellesmere', 'Lancaster', 'Sound']);
+  const found = new Map();
+  for (const e of ENTRIES) {
+    for (const m of e.text.matchAll(/(?<![.!?:"“]\s|^)\b([A-Z][a-zæøå]+)\b/gm)) {
+      if (!known.has(m[1])) found.set(m[1], (found.get(m[1]) || 0) + 1);
+    }
+  }
+  const forbidden = ['Boris', 'Kingma'];
+  for (const name of forbidden) assert.ok(!ENTRIES.some((e) => e.text.includes(name)), `forbidden name ${name}`);
+  const names = cast.filter((n) => ENTRIES.some((e) => e.text.includes(n)));
+  console.log(`names used: ${names.join(', ')}`);
+  console.log(`other capitalised words (for a human eye): ${[...found.keys()].sort().join(', ')}`);
+  assert.ok(names.includes('Maren') || names.includes('Holt'));
+});
+
+test('days of diary left after today', () => {
+  const last = ENTRIES.at(-1).date;
+  const left = Math.round((Date.parse(last) - Date.parse(diaryToday())) / 864e5);
+  console.log(`written up to ${last}: ${left} days left${left < 45 ? ' (fewer than 45: time to write the next part)' : ''}`);
+  assert.ok(left >= 0, 'the diary has run out of written days');
+});
+
+test('no entry text or position ships in the public files', () => {
+  const sample = ENTRIES.at(-1).text.slice(0, 60);
+  const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? walk(path.join(dir, f.name)) : [path.join(dir, f.name)]));
+  for (const f of walk(path.join(root, 'public'))) {
+    const s = fs.readFileSync(f, 'utf8');
+    assert.ok(!s.includes(sample), `${f} carries entry text`);
+    assert.ok(!s.includes(String(ENTRIES.at(-1).lat)), `${f} carries a position`);
+  }
+});

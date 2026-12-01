@@ -2,7 +2,7 @@
   "name": "icebear",
   "private": true,
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "type": "module"
 }
