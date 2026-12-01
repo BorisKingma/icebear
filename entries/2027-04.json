@@ -1,0 +1,340 @@
+[
+ {
+  "date": "2027-04-01",
+  "place": "sea ice west of Upernavik, 73.1° N 56.9° W",
+  "lat": 73.082,
+  "lon": -56.913,
+  "km": 30.5,
+  "tempC": -21,
+  "weather": "sunny, light wind",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-02",
+  "place": "sea ice west of Upernavik, 73.1° N 56.9° W",
+  "lat": 73.078,
+  "lon": -56.855,
+  "km": 2,
+  "tempC": -19,
+  "weather": "overcast, light snow",
+  "kind": "kill",
+  "text": ""
+ },
+ {
+  "date": "2027-04-03",
+  "place": "sea ice west of Upernavik, 73.0° N 56.9° W",
+  "lat": 72.994,
+  "lon": -56.876,
+  "km": 9.3,
+  "tempC": -17,
+  "weather": "clear, low drifting snow",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-04",
+  "place": "sea ice west of Upernavik, 73.1° N 56.2° W",
+  "lat": 73.125,
+  "lon": -56.239,
+  "km": 25.2,
+  "tempC": -11,
+  "weather": "clear, calm, bright",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-05",
+  "place": "sea ice west of Upernavik, 73.1° N 56.3° W",
+  "lat": 73.123,
+  "lon": -56.276,
+  "km": 1.2,
+  "tempC": -14,
+  "weather": "sunny, light wind",
+  "kind": "kill",
+  "text": ""
+ },
+ {
+  "date": "2027-04-06",
+  "place": "sea ice west of Upernavik, 73.1° N 56.4° W",
+  "lat": 73.112,
+  "lon": -56.446,
+  "km": 5.6,
+  "tempC": -15,
+  "weather": "sunny, light wind",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-04-07",
+  "place": "sea ice west of Upernavik, 73.0° N 56.8° W",
+  "lat": 72.971,
+  "lon": -56.809,
+  "km": 19.7,
+  "tempC": -15,
+  "weather": "clear, low drifting snow",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-08",
+  "place": "sea ice west of Upernavik, 72.8° N 57.1° W",
+  "lat": 72.786,
+  "lon": -57.12,
+  "km": 22.9,
+  "tempC": -13,
+  "weather": "haze, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-09",
+  "place": "sea ice west of Upernavik, 72.8° N 57.1° W",
+  "lat": 72.808,
+  "lon": -57.128,
+  "km": 2.5,
+  "tempC": -8,
+  "weather": "storm from the north, drifting snow, 20 m/s",
+  "kind": "storm",
+  "text": ""
+ },
+ {
+  "date": "2027-04-10",
+  "place": "sea ice west of Upernavik, 73.0° N 57.1° W",
+  "lat": 72.96,
+  "lon": -57.107,
+  "km": 16.9,
+  "tempC": -8,
+  "weather": "clear, calm, bright",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-11",
+  "place": "sea ice west of Upernavik, 73.1° N 56.9° W",
+  "lat": 73.107,
+  "lon": -56.919,
+  "km": 17.4,
+  "tempC": -13,
+  "weather": "haze, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-12",
+  "place": "sea ice west of Upernavik, 73.1° N 56.9° W",
+  "lat": 73.114,
+  "lon": -56.93,
+  "km": 0.9,
+  "tempC": -15,
+  "weather": "sunny, light wind",
+  "kind": "kill",
+  "cubs": {
+   "count": 2,
+   "how": "both yearlings at a dug-out lair, seen from the sledge with Aqqaluk"
+  },
+  "text": ""
+ },
+ {
+  "date": "2027-04-13",
+  "place": "sea ice west of Upernavik, 73.3° N 56.8° W",
+  "lat": 73.289,
+  "lon": -56.786,
+  "km": 19.9,
+  "tempC": -13,
+  "weather": "clear, calm, bright",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-14",
+  "place": "sea ice west of Upernavik, 73.5° N 57.3° W",
+  "lat": 73.521,
+  "lon": -57.334,
+  "km": 31.1,
+  "tempC": -14,
+  "weather": "bright, thin cloud",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-15",
+  "place": "sea ice, 73.7° N 57.0° W",
+  "lat": 73.7,
+  "lon": -56.963,
+  "km": 23,
+  "tempC": -14,
+  "weather": "clear, low drifting snow",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-16",
+  "place": "sea ice, 73.7° N 56.9° W",
+  "lat": 73.701,
+  "lon": -56.918,
+  "km": 1.4,
+  "tempC": -15,
+  "weather": "sunny, light wind",
+  "kind": "kill",
+  "text": ""
+ },
+ {
+  "date": "2027-04-17",
+  "place": "sea ice, 73.7° N 57.1° W",
+  "lat": 73.687,
+  "lon": -57.099,
+  "km": 5.9,
+  "tempC": -15,
+  "weather": "haze, calm",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-04-18",
+  "place": "sea ice, 73.7° N 56.3° W",
+  "lat": 73.703,
+  "lon": -56.284,
+  "km": 25.5,
+  "tempC": -15,
+  "weather": "sunny, light wind",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-19",
+  "place": "sea ice, 73.7° N 57.0° W",
+  "lat": 73.715,
+  "lon": -57.038,
+  "km": 23.6,
+  "tempC": -14,
+  "weather": "clear, calm, bright",
+  "kind": "normal",
+  "cubs": {
+   "count": 2,
+   "how": "from the survey flight: the bigger yearling digging at a lair of its own"
+  },
+  "text": ""
+ },
+ {
+  "date": "2027-04-20",
+  "place": "sea ice, 73.8° N 57.6° W",
+  "lat": 73.83,
+  "lon": -57.615,
+  "km": 22,
+  "tempC": -10,
+  "weather": "bright, thin cloud",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-21",
+  "place": "sea ice, 73.8° N 57.6° W",
+  "lat": 73.819,
+  "lon": -57.608,
+  "km": 1.3,
+  "tempC": -13,
+  "weather": "sunny, light wind",
+  "kind": "kill",
+  "text": ""
+ },
+ {
+  "date": "2027-04-22",
+  "place": "sea ice, 73.7° N 57.7° W",
+  "lat": 73.725,
+  "lon": -57.675,
+  "km": 10.7,
+  "tempC": -10,
+  "weather": "sunny, light wind",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-23",
+  "place": "sea ice, 73.6° N 57.8° W",
+  "lat": 73.602,
+  "lon": -57.762,
+  "km": 13.9,
+  "tempC": -11,
+  "weather": "overcast, light snow",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-24",
+  "place": "sea ice, 73.6° N 57.7° W",
+  "lat": 73.612,
+  "lon": -57.723,
+  "km": 1.6,
+  "tempC": -9,
+  "weather": "storm, wet snow, wind 18 m/s",
+  "kind": "storm",
+  "text": ""
+ },
+ {
+  "date": "2027-04-25",
+  "place": "sea ice, 73.6° N 57.4° W",
+  "lat": 73.649,
+  "lon": -57.406,
+  "km": 10.8,
+  "tempC": -9,
+  "weather": "clear, low drifting snow",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-26",
+  "place": "sea ice, 73.9° N 57.0° W",
+  "lat": 73.9,
+  "lon": -57.027,
+  "km": 30.3,
+  "tempC": -11,
+  "weather": "overcast, light snow",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-27",
+  "place": "sea ice, 73.9° N 57.0° W",
+  "lat": 73.909,
+  "lon": -57.04,
+  "km": 1.1,
+  "tempC": -14,
+  "weather": "overcast, light snow",
+  "kind": "kill",
+  "text": ""
+ },
+ {
+  "date": "2027-04-28",
+  "place": "sea ice off Kullorsuaq, 74.1° N 57.0° W",
+  "lat": 74.125,
+  "lon": -57.014,
+  "km": 24,
+  "tempC": -11,
+  "weather": "overcast, light snow",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-04-29",
+  "place": "sea ice off Kullorsuaq, 74.5° N 58.5° W",
+  "lat": 74.473,
+  "lon": -58.523,
+  "km": 59.6,
+  "tempC": -14,
+  "weather": "clear, calm, bright",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-04-30",
+  "place": "sea ice off Kullorsuaq, 74.3° N 58.3° W",
+  "lat": 74.284,
+  "lon": -58.312,
+  "km": 22,
+  "tempC": -11,
+  "weather": "clear, calm, bright",
+  "kind": "normal",
+  "text": ""
+ }
+]

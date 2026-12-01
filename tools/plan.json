@@ -8,7 +8,18 @@
     { "until": "2027-02-18", "lat": 73.0, "lon": -62.8 },
     { "until": "2027-02-28", "lat": 73.4, "lon": -60.2 },
     { "until": "2027-03-15", "lat": 73.5, "lon": -58.8 },
-    { "until": "2027-03-31", "lat": 73.25, "lon": -57.4 }
+    { "until": "2027-03-31", "lat": 73.25, "lon": -57.4 },
+    { "until": "2027-04-11", "lat": 73.05, "lon": -57.0 },
+    { "until": "2027-04-26", "lat": 73.75, "lon": -57.4 },
+    { "until": "2027-05-06", "lat": 74.35, "lon": -58.3 },
+    { "until": "2027-05-18", "lat": 74.8, "lon": -59.6 },
+    { "until": "2027-06-02", "lat": 74.95, "lon": -60.9 },
+    { "until": "2027-06-14", "lat": 74.2, "lon": -62.6 },
+    { "until": "2027-06-30", "lat": 72.9, "lon": -64.6 },
+    { "until": "2027-07-12", "lat": 72.25, "lon": -67.6 },
+    { "until": "2027-07-24", "lat": 72.05, "lon": -72.9 },
+    { "until": "2027-07-27", "lat": 71.85, "lon": -74.7, "land": true },
+    { "until": "2027-07-31", "lat": 71.55, "lon": -75.2, "land": true }
   ],
   "days": {
     "2026-12-05": "storm", "2026-12-06": "rest", "2026-12-09": "kill", "2026-12-10": "rest",
@@ -18,13 +29,29 @@
     "2027-02-07": "storm", "2027-02-08": "storm", "2027-02-11": "long", "2027-02-14": "kill",
     "2027-02-15": "rest", "2027-02-26": "long",
     "2027-03-03": "storm", "2027-03-06": "kill", "2027-03-10": "long", "2027-03-18": "kill",
-    "2027-03-24": "rest", "2027-03-25": "rest", "2027-03-29": "kill"
+    "2027-03-24": "rest", "2027-03-25": "rest", "2027-03-29": "kill",
+    "2027-04-02": "kill", "2027-04-05": "kill", "2027-04-06": "rest", "2027-04-09": "storm", "2027-04-12": "kill",
+    "2027-04-16": "kill", "2027-04-17": "rest", "2027-04-21": "kill", "2027-04-24": "storm", "2027-04-27": "kill",
+    "2027-04-29": "long",
+    "2027-05-03": "kill", "2027-05-06": "rest", "2027-05-09": "long", "2027-05-10": "long", "2027-05-14": "kill",
+    "2027-05-19": "storm", "2027-05-22": "kill", "2027-05-26": "long", "2027-05-30": "rest",
+    "2027-06-02": "kill", "2027-06-05": "long", "2027-06-08": "storm", "2027-06-11": "long", "2027-06-15": "kill",
+    "2027-06-18": "rest", "2027-06-22": "long", "2027-06-25": "long", "2027-06-28": "rest",
+    "2027-07-03": "rest", "2027-07-06": "long", "2027-07-09": "storm", "2027-07-12": "rest", "2027-07-15": "long",
+    "2027-07-18": "rest", "2027-07-21": "long", "2027-07-23": "long", "2027-07-25": "long", "2027-07-26": "rest", "2027-07-29": "rest"
   },
   "sightings": {
     "2026-12-03": { "count": 2, "how": "tracks of a female and two yearlings, seen by hunters from Clyde River" },
     "2027-02-23": { "count": 2, "how": "seen from the survey aircraft" },
     "2027-03-24": { "count": 2, "how": "both yearlings at the capture" },
-    "2027-03-28": { "count": 2, "how": "tracks and a dug-out lair, seen from the sledge" }
+    "2027-03-28": { "count": 2, "how": "tracks and a dug-out lair, seen from the sledge" },
+    "2027-04-12": { "count": 2, "how": "both yearlings at a dug-out lair, seen from the sledge with Aqqaluk" },
+    "2027-04-19": { "count": 2, "how": "from the survey flight: the bigger yearling digging at a lair of its own" },
+    "2027-05-07": { "count": 2, "how": "hunters from Kullorsuaq: a female and two yearlings, a large male's tracks behind them" },
+    "2027-05-21": { "count": 2, "how": "from the helicopter: both yearlings, the smaller one limping" },
+    "2027-06-09": { "count": 2, "how": "from the survey aircraft: both yearlings on a floe beside her" },
+    "2027-07-08": { "count": 2, "how": "from the ice-patrol flight out of Pond Inlet: three bears on one floe" },
+    "2027-07-27": { "count": 2, "how": "from the boat: both yearlings ashore with her" }
   },
   "weather": {
     "2026-12-05": "storm, north wind 25 m/s, no visibility",
@@ -36,18 +63,33 @@
     "2027-02-08": "storm, wind 18 m/s",
     "2027-03-03": "storm from the south-east, wet snow",
     "2027-03-24": "clear, calm, bright sun",
-    "2027-03-28": "clear, light wind from the north"
+    "2027-03-28": "clear, light wind from the north",
+    "2027-04-09": "storm from the north, drifting snow, 20 m/s",
+    "2027-04-24": "storm, wet snow, wind 18 m/s",
+    "2027-05-19": "storm from the south, sleet",
+    "2027-06-08": "gale and fog, rain on the ice",
+    "2027-07-09": "gale from the north-west, rain",
+    "2027-07-24": "fog, calm water between the floes",
+    "2027-07-27": "bright, calm, midnight sun",
+    "2027-07-29": "fog along the coast",
+    "2027-07-30": "low cloud on the hills, drizzle"
   },
   "months": {
     "12": { "temp": -26, "weather": ["dark, clear, calm", "dark, overcast", "dark, light snow", "clear, aurora", "ice fog", "overcast, wind 10 m/s", "clear, calm, blue noon"] },
     "01": { "temp": -29, "weather": ["dark, clear, calm", "clear, aurora", "overcast, light snow", "ice fog", "clear, wind 8 m/s", "overcast, calm", "frost smoke over the leads"] },
     "02": { "temp": -28, "weather": ["clear, calm", "clear, low sun", "overcast, light snow", "ice fog", "clear, wind 10 m/s", "haze, calm", "frost smoke over the leads"] },
-    "03": { "temp": -22, "weather": ["clear, calm, bright", "clear, low drifting snow", "overcast, light snow", "sunny, wind 6 m/s", "haze, calm", "bright, thin cloud"] }
+    "03": { "temp": -22, "weather": ["clear, calm, bright", "clear, low drifting snow", "overcast, light snow", "sunny, wind 6 m/s", "haze, calm", "bright, thin cloud"] },
+    "04": { "temp": -15, "weather": ["clear, calm, bright", "sunny, light wind", "overcast, light snow", "haze, calm", "bright, thin cloud", "clear, low drifting snow"] },
+    "05": { "temp": -6, "weather": ["sunny, calm", "overcast, light snow", "fog in the morning, then sun", "clear, wind 6 m/s", "grey, calm", "bright, midnight sun"] },
+    "06": { "temp": 0, "weather": ["fog, calm", "overcast, drizzle", "sunny, melt ponds", "grey, wind 8 m/s", "bright, midnight sun", "low cloud, wet snow"] },
+    "07": { "temp": 3, "weather": ["fog over the floes", "sunny, calm", "overcast, light rain", "bright, midnight sun", "grey, wind 7 m/s", "fog banks, calm"] }
   },
   "places": [
     { "name": "Clyde River", "prefix": "fast ice off", "lat": 70.47, "lon": -68.59, "radius": 55 },
     { "name": "Scott Inlet", "prefix": "sea ice off", "lat": 71.2, "lon": -70.5, "radius": 45 },
     { "name": "Upernavik", "prefix": "sea ice west of", "lat": 72.79, "lon": -56.15, "radius": 95 },
-    { "name": "Kullorsuaq", "prefix": "sea ice off", "lat": 74.58, "lon": -57.22, "radius": 60 }
+    { "name": "Kullorsuaq", "prefix": "sea ice off", "lat": 74.58, "lon": -57.22, "radius": 60 },
+    { "name": "Melville Bay", "prefix": "sea ice in", "lat": 75.2, "lon": -61.0, "radius": 80 },
+    { "name": "Buchan Gulf", "prefix": "land, Baffin Island near", "lat": 71.8, "lon": -74.6, "radius": 90, "land": true }
   ]
 }

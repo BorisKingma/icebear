@@ -70,7 +70,7 @@ for (const wp of plan.waypoints) {
         const b = aim + gauss() * spread * 0.5;
         const d = Math.min(want * (1 - tries / 250), 72);
         const q = step(pos, d, b);
-        if (okOnIce(q, month)) found = q;
+        if (wp.land ? onLand(q.lon, q.lat, land) : okOnIce(q, month)) found = q;
       }
       if (!found) throw new Error(`no step on ${date} from ${pos.lat},${pos.lon}`);
       next = found;
@@ -94,7 +94,9 @@ function pick(list) { return list[Math.floor(rand() * list.length)]; }
 
 function placeName(p) {
   let best = null;
+  const ashore = onLand(p.lon, p.lat, land);
   for (const n of plan.places) {
+    if (Boolean(n.land) !== ashore) continue;
     const d = km(p, n);
     if (d <= n.radius && (!best || d < best.d)) best = { d, n };
   }

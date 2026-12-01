@@ -1,0 +1,351 @@
+[
+ {
+  "date": "2027-05-01",
+  "place": "sea ice off Kullorsuaq, 74.2° N 57.5° W",
+  "lat": 74.208,
+  "lon": -57.537,
+  "km": 24.9,
+  "tempC": -7,
+  "weather": "bright, midnight sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-02",
+  "place": "sea ice off Kullorsuaq, 74.4° N 57.9° W",
+  "lat": 74.356,
+  "lon": -57.89,
+  "km": 19.6,
+  "tempC": -8,
+  "weather": "sunny, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-03",
+  "place": "sea ice off Kullorsuaq, 74.4° N 58.0° W",
+  "lat": 74.356,
+  "lon": -57.952,
+  "km": 1.9,
+  "tempC": -8,
+  "weather": "clear, wind 6 m/s",
+  "kind": "kill",
+  "text": ""
+ },
+ {
+  "date": "2027-05-04",
+  "place": "sea ice off Kullorsuaq, 74.3° N 58.4° W",
+  "lat": 74.269,
+  "lon": -58.398,
+  "km": 16.6,
+  "tempC": -8,
+  "weather": "clear, wind 6 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-05",
+  "place": "sea ice, 74.1° N 58.3° W",
+  "lat": 74.082,
+  "lon": -58.323,
+  "km": 20.9,
+  "tempC": -8,
+  "weather": "clear, wind 6 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-06",
+  "place": "sea ice, 74.1° N 58.3° W",
+  "lat": 74.108,
+  "lon": -58.329,
+  "km": 2.9,
+  "tempC": -10,
+  "weather": "overcast, light snow",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-05-07",
+  "place": "sea ice off Kullorsuaq, 74.2° N 58.8° W",
+  "lat": 74.242,
+  "lon": -58.764,
+  "km": 19.9,
+  "tempC": -10,
+  "weather": "overcast, light snow",
+  "kind": "normal",
+  "cubs": {
+   "count": 2,
+   "how": "hunters from Kullorsuaq: a female and two yearlings, a large male's tracks behind them"
+  },
+  "text": ""
+ },
+ {
+  "date": "2027-05-08",
+  "place": "sea ice off Kullorsuaq, 74.4° N 59.0° W",
+  "lat": 74.371,
+  "lon": -58.971,
+  "km": 15.7,
+  "tempC": -9,
+  "weather": "overcast, light snow",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-09",
+  "place": "sea ice in Melville Bay, 74.5° N 60.7° W",
+  "lat": 74.515,
+  "lon": -60.702,
+  "km": 54,
+  "tempC": -6,
+  "weather": "sunny, calm",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-05-10",
+  "place": "sea ice in Melville Bay, 74.9° N 59.7° W",
+  "lat": 74.882,
+  "lon": -59.74,
+  "km": 49.6,
+  "tempC": -2,
+  "weather": "grey, calm",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-05-11",
+  "place": "sea ice off Kullorsuaq, 74.7° N 59.1° W",
+  "lat": 74.65,
+  "lon": -59.109,
+  "km": 31.7,
+  "tempC": -2,
+  "weather": "grey, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-12",
+  "place": "sea ice in Melville Bay, 74.8° N 59.5° W",
+  "lat": 74.786,
+  "lon": -59.54,
+  "km": 19.8,
+  "tempC": -3,
+  "weather": "bright, midnight sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-13",
+  "place": "sea ice in Melville Bay, 74.9° N 59.6° W",
+  "lat": 74.946,
+  "lon": -59.583,
+  "km": 17.7,
+  "tempC": -5,
+  "weather": "bright, midnight sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-14",
+  "place": "sea ice in Melville Bay, 74.9° N 59.6° W",
+  "lat": 74.927,
+  "lon": -59.617,
+  "km": 2.3,
+  "tempC": -8,
+  "weather": "fog in the morning, then sun",
+  "kind": "kill",
+  "text": ""
+ },
+ {
+  "date": "2027-05-15",
+  "place": "sea ice in Melville Bay, 74.8° N 59.4° W",
+  "lat": 74.835,
+  "lon": -59.406,
+  "km": 12,
+  "tempC": -5,
+  "weather": "bright, midnight sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-16",
+  "place": "sea ice in Melville Bay, 74.9° N 59.7° W",
+  "lat": 74.879,
+  "lon": -59.692,
+  "km": 9.6,
+  "tempC": -4,
+  "weather": "fog in the morning, then sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-17",
+  "place": "sea ice in Melville Bay, 74.8° N 59.5° W",
+  "lat": 74.774,
+  "lon": -59.508,
+  "km": 12.8,
+  "tempC": 0,
+  "weather": "grey, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-18",
+  "place": "sea ice off Kullorsuaq, 74.6° N 58.8° W",
+  "lat": 74.612,
+  "lon": -58.772,
+  "km": 28.2,
+  "tempC": -3,
+  "weather": "clear, wind 6 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-19",
+  "place": "sea ice off Kullorsuaq, 74.6° N 58.8° W",
+  "lat": 74.622,
+  "lon": -58.827,
+  "km": 2,
+  "tempC": -2,
+  "weather": "storm from the south, sleet",
+  "kind": "storm",
+  "text": ""
+ },
+ {
+  "date": "2027-05-20",
+  "place": "sea ice, 74.6° N 59.2° W",
+  "lat": 74.636,
+  "lon": -59.245,
+  "km": 12.4,
+  "tempC": -5,
+  "weather": "fog in the morning, then sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-21",
+  "place": "sea ice in Melville Bay, 74.7° N 59.8° W",
+  "lat": 74.677,
+  "lon": -59.808,
+  "km": 17.1,
+  "tempC": -3,
+  "weather": "sunny, calm",
+  "kind": "normal",
+  "cubs": {
+   "count": 2,
+   "how": "from the helicopter: both yearlings, the smaller one limping"
+  },
+  "text": ""
+ },
+ {
+  "date": "2027-05-22",
+  "place": "sea ice in Melville Bay, 74.7° N 59.9° W",
+  "lat": 74.676,
+  "lon": -59.877,
+  "km": 2,
+  "tempC": -1,
+  "weather": "overcast, light snow",
+  "kind": "kill",
+  "text": ""
+ },
+ {
+  "date": "2027-05-23",
+  "place": "sea ice in Melville Bay, 74.9° N 60.5° W",
+  "lat": 74.881,
+  "lon": -60.477,
+  "km": 28.8,
+  "tempC": -1,
+  "weather": "clear, wind 6 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-24",
+  "place": "sea ice in Melville Bay, 75.1° N 60.6° W",
+  "lat": 75.079,
+  "lon": -60.605,
+  "km": 22.3,
+  "tempC": -2,
+  "weather": "sunny, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-25",
+  "place": "sea ice in Melville Bay, 75.0° N 60.7° W",
+  "lat": 75.004,
+  "lon": -60.748,
+  "km": 9.3,
+  "tempC": -3,
+  "weather": "bright, midnight sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-26",
+  "place": "sea ice in Melville Bay, 74.7° N 62.1° W",
+  "lat": 74.697,
+  "lon": -62.131,
+  "km": 52.8,
+  "tempC": -6,
+  "weather": "overcast, light snow",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-05-27",
+  "place": "sea ice in Melville Bay, 74.8° N 61.8° W",
+  "lat": 74.841,
+  "lon": -61.765,
+  "km": 19.2,
+  "tempC": -5,
+  "weather": "fog in the morning, then sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-28",
+  "place": "sea ice in Melville Bay, 74.8° N 60.9° W",
+  "lat": 74.838,
+  "lon": -60.909,
+  "km": 24.9,
+  "tempC": -8,
+  "weather": "clear, wind 6 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-29",
+  "place": "sea ice in Melville Bay, 75.1° N 60.3° W",
+  "lat": 75.056,
+  "lon": -60.347,
+  "km": 29.2,
+  "tempC": -11,
+  "weather": "bright, midnight sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-05-30",
+  "place": "sea ice in Melville Bay, 75.0° N 60.4° W",
+  "lat": 75.032,
+  "lon": -60.438,
+  "km": 3.7,
+  "tempC": -10,
+  "weather": "fog in the morning, then sun",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-05-31",
+  "place": "sea ice in Melville Bay, 74.8° N 61.0° W",
+  "lat": 74.814,
+  "lon": -60.984,
+  "km": 28.9,
+  "tempC": -12,
+  "weather": "sunny, calm",
+  "kind": "normal",
+  "text": ""
+ }
+]

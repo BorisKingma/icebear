@@ -1,0 +1,351 @@
+[
+ {
+  "date": "2027-07-01",
+  "place": "sea ice, 72.9° N 65.6° W",
+  "lat": 72.878,
+  "lon": -65.62,
+  "km": 22.9,
+  "tempC": 3,
+  "weather": "grey, wind 7 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-02",
+  "place": "sea ice, 72.8° N 65.6° W",
+  "lat": 72.752,
+  "lon": -65.552,
+  "km": 14.2,
+  "tempC": -1,
+  "weather": "grey, wind 7 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-03",
+  "place": "sea ice, 72.7° N 65.7° W",
+  "lat": 72.725,
+  "lon": -65.674,
+  "km": 5,
+  "tempC": -1,
+  "weather": "fog over the floes",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-07-04",
+  "place": "sea ice, 72.6° N 65.7° W",
+  "lat": 72.625,
+  "lon": -65.711,
+  "km": 11.2,
+  "tempC": -1,
+  "weather": "grey, wind 7 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-05",
+  "place": "sea ice, 72.6° N 66.1° W",
+  "lat": 72.555,
+  "lon": -66.082,
+  "km": 14.6,
+  "tempC": 0,
+  "weather": "overcast, light rain",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-06",
+  "place": "sea ice, 72.4° N 67.9° W",
+  "lat": 72.358,
+  "lon": -67.911,
+  "km": 65.1,
+  "tempC": -1,
+  "weather": "fog over the floes",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-07-07",
+  "place": "sea ice, 72.3° N 67.9° W",
+  "lat": 72.268,
+  "lon": -67.895,
+  "km": 10,
+  "tempC": 1,
+  "weather": "fog banks, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-08",
+  "place": "sea ice, 72.1° N 67.3° W",
+  "lat": 72.146,
+  "lon": -67.331,
+  "km": 23.5,
+  "tempC": 1,
+  "weather": "bright, midnight sun",
+  "kind": "normal",
+  "cubs": {
+   "count": 2,
+   "how": "from the ice-patrol flight out of Pond Inlet: three bears on one floe"
+  },
+  "text": ""
+ },
+ {
+  "date": "2027-07-09",
+  "place": "sea ice, 72.1° N 67.4° W",
+  "lat": 72.149,
+  "lon": -67.365,
+  "km": 1.2,
+  "tempC": 2,
+  "weather": "gale from the north-west, rain",
+  "kind": "storm",
+  "text": ""
+ },
+ {
+  "date": "2027-07-10",
+  "place": "sea ice, 71.9° N 67.8° W",
+  "lat": 71.942,
+  "lon": -67.802,
+  "km": 27.5,
+  "tempC": -1,
+  "weather": "bright, midnight sun",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-11",
+  "place": "sea ice, 72.2° N 67.5° W",
+  "lat": 72.172,
+  "lon": -67.492,
+  "km": 27.8,
+  "tempC": 5,
+  "weather": "fog over the floes",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-12",
+  "place": "sea ice, 72.2° N 67.5° W",
+  "lat": 72.188,
+  "lon": -67.483,
+  "km": 1.8,
+  "tempC": 6,
+  "weather": "fog banks, calm",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-07-13",
+  "place": "sea ice, 72.2° N 68.3° W",
+  "lat": 72.242,
+  "lon": -68.281,
+  "km": 27.8,
+  "tempC": 5,
+  "weather": "grey, wind 7 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-14",
+  "place": "sea ice, 72.2° N 68.5° W",
+  "lat": 72.238,
+  "lon": -68.541,
+  "km": 8.8,
+  "tempC": 5,
+  "weather": "sunny, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-15",
+  "place": "sea ice, 72.4° N 69.8° W",
+  "lat": 72.444,
+  "lon": -69.804,
+  "km": 48.4,
+  "tempC": 3,
+  "weather": "fog over the floes",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-07-16",
+  "place": "sea ice, 72.3° N 70.6° W",
+  "lat": 72.271,
+  "lon": -70.564,
+  "km": 32,
+  "tempC": 5,
+  "weather": "grey, wind 7 m/s",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-17",
+  "place": "sea ice, 72.2° N 70.8° W",
+  "lat": 72.209,
+  "lon": -70.781,
+  "km": 10.1,
+  "tempC": 3,
+  "weather": "sunny, calm",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-18",
+  "place": "sea ice, 72.2° N 70.8° W",
+  "lat": 72.197,
+  "lon": -70.831,
+  "km": 2.1,
+  "tempC": 1,
+  "weather": "bright, midnight sun",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-07-19",
+  "place": "sea ice, 72.0° N 71.3° W",
+  "lat": 72.02,
+  "lon": -71.306,
+  "km": 25.5,
+  "tempC": 1,
+  "weather": "overcast, light rain",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-20",
+  "place": "sea ice, 72.1° N 71.8° W",
+  "lat": 72.079,
+  "lon": -71.755,
+  "km": 16.7,
+  "tempC": 5,
+  "weather": "fog over the floes",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-21",
+  "place": "sea ice, 71.9° N 73.2° W",
+  "lat": 71.916,
+  "lon": -73.245,
+  "km": 54.3,
+  "tempC": 5,
+  "weather": "sunny, calm",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-07-22",
+  "place": "sea ice, 72.1° N 72.8° W",
+  "lat": 72.067,
+  "lon": -72.786,
+  "km": 23,
+  "tempC": 3,
+  "weather": "overcast, light rain",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-23",
+  "place": "sea ice, 71.8° N 74.3° W",
+  "lat": 71.803,
+  "lon": -74.302,
+  "km": 59.9,
+  "tempC": -2,
+  "weather": "sunny, calm",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-07-24",
+  "place": "sea ice, 71.9° N 73.6° W",
+  "lat": 71.856,
+  "lon": -73.649,
+  "km": 23.4,
+  "tempC": -2,
+  "weather": "fog, calm water between the floes",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-25",
+  "place": "land, Baffin Island near Buchan Gulf, 71.7° N 75.1° W",
+  "lat": 71.654,
+  "lon": -75.148,
+  "km": 56.8,
+  "tempC": 5,
+  "weather": "fog banks, calm",
+  "kind": "long",
+  "text": ""
+ },
+ {
+  "date": "2027-07-26",
+  "place": "land, Baffin Island near Buchan Gulf, 71.7° N 75.1° W",
+  "lat": 71.677,
+  "lon": -75.069,
+  "km": 3.8,
+  "tempC": 3,
+  "weather": "grey, wind 7 m/s",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-07-27",
+  "place": "land, Baffin Island near Buchan Gulf, 71.8° N 74.9° W",
+  "lat": 71.77,
+  "lon": -74.918,
+  "km": 11.5,
+  "tempC": 1,
+  "weather": "bright, calm, midnight sun",
+  "kind": "normal",
+  "cubs": {
+   "count": 2,
+   "how": "from the boat: both yearlings ashore with her"
+  },
+  "text": ""
+ },
+ {
+  "date": "2027-07-28",
+  "place": "land, Baffin Island near Buchan Gulf, 71.6° N 75.0° W",
+  "lat": 71.632,
+  "lon": -74.95,
+  "km": 15.3,
+  "tempC": 2,
+  "weather": "overcast, light rain",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-29",
+  "place": "land, Baffin Island near Buchan Gulf, 71.6° N 75.0° W",
+  "lat": 71.618,
+  "lon": -74.963,
+  "km": 1.6,
+  "tempC": 3,
+  "weather": "fog along the coast",
+  "kind": "rest",
+  "text": ""
+ },
+ {
+  "date": "2027-07-30",
+  "place": "land, Baffin Island near Buchan Gulf, 71.6° N 75.3° W",
+  "lat": 71.611,
+  "lon": -75.296,
+  "km": 11.7,
+  "tempC": 1,
+  "weather": "low cloud on the hills, drizzle",
+  "kind": "normal",
+  "text": ""
+ },
+ {
+  "date": "2027-07-31",
+  "place": "land, Baffin Island near Buchan Gulf, 71.6° N 75.6° W",
+  "lat": 71.6,
+  "lon": -75.592,
+  "km": 10.5,
+  "tempC": 6,
+  "weather": "grey, wind 7 m/s",
+  "kind": "normal",
+  "text": ""
+ }
+]
