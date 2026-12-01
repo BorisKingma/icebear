@@ -1,0 +1,139 @@
+// Browser proof at 390 and 360 px: today's entry, the map with its track, a tapped dot opens that day,
+// earlier/later, and the WWF button. Chromium over the DevTools protocol; its profile is removed in a finally.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { spawn, execFileSync } from 'node:child_process';
+import { serve } from '../tools/serve.js';
+import { WWF_ADOPT_URL } from '../public/js/config.js';
+
+const CHROME = ['chromium', 'chromium-browser', 'google-chrome'].find((c) => {
+  try { execFileSync('which', [c], { stdio: 'ignore' }); return true; } catch { return false; }
+});
+const NOW = '2027-01-10T07:00:00Z'; // day 41
+
+async function cdp(wsUrl) {
+  const ws = new WebSocket(wsUrl);
+  await new Promise((ok, no) => { ws.onopen = ok; ws.onerror = no; });
+  let id = 0;
+  const waiting = new Map();
+  ws.onmessage = (m) => {
+    const msg = JSON.parse(m.data);
+    if (msg.id && waiting.has(msg.id)) { waiting.get(msg.id)(msg); waiting.delete(msg.id); }
+  };
+  const send = (method, params = {}) => new Promise((ok, no) => {
+    const n = ++id;
+    waiting.set(n, (msg) => (msg.error ? no(new Error(msg.error.message)) : ok(msg.result)));
+    ws.send(JSON.stringify({ id: n, method, params }));
+  });
+  const evaluate = async (expr) => {
+    const r = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true });
+    if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || 'evaluate failed');
+    return r.result.value;
+  };
+  return { send, evaluate, close: () => ws.close() };
+}
+// ICEBEAR_SHOTS=<folder> also saves pictures of what the proof sees.
+async function shot(c, name) {
+  if (!process.env.ICEBEAR_SHOTS) return;
+  const { data } = await c.send('Page.captureScreenshot', { format: 'png' });
+  fs.writeFileSync(path.join(process.env.ICEBEAR_SHOTS, `${name}.png`), Buffer.from(data, 'base64'));
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function until(fn, what, ms = 8000) {
+  const t0 = Date.now();
+  for (;;) {
+    const v = await fn();
+    if (v) return v;
+    if (Date.now() - t0 > ms) throw new Error(`timed out waiting for ${what}`);
+    await sleep(100);
+  }
+}
+
+test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'no chromium' }, async () => {
+  const server = await serve(0, NOW);
+  const port = server.address().port;
+  const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'icebear-proof-'));
+  let chrome;
+  try {
+    chrome = spawn(CHROME, ['--headless=new', '--no-sandbox', '--disable-gpu', '--remote-debugging-port=0',
+      `--user-data-dir=${profile}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+    let err = '';
+    chrome.stderr.on('data', (d) => { err += d; });
+    const wsBrowser = await until(() => (err.match(/ws:\/\/\S+/) || [])[0], 'chromium to start', 20000);
+    const base = wsBrowser.replace(/^ws:\/\/([^/]+).*/, 'http://$1');
+    const targets = await (await fetch(`${base}/json/list`)).json();
+    const page = targets.find((t) => t.type === 'page');
+    const c = await cdp(page.webSocketDebuggerUrl);
+    try {
+      await c.send('Runtime.enable');
+      for (const width of [390, 360]) {
+        await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
+        await c.send('Emulation.setTouchEmulationEnabled', { enabled: true });
+        await c.send('Page.navigate', { url: `http://127.0.0.1:${port}/` });
+        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('10 January 2027')`), "today's entry");
+        const s = await c.evaluate(`({
+          day: document.getElementById('e-day').textContent,
+          words: document.getElementById('e-text').innerText.split(/\\s+/).length,
+          track: document.querySelector('.m-track').getAttribute('d').split('L').length,
+          dots: document.querySelectorAll('.m-dot').length,
+          land: document.querySelector('.m-land').getAttribute('d').length,
+          mapH: document.getElementById('map').getBoundingClientRect().height,
+          scrollW: document.documentElement.scrollWidth,
+          next: document.getElementById('next').disabled,
+          adopt: [...document.querySelectorAll('a[data-adopt]')].map((a) => [a.href, a.target, a.rel]),
+          note: document.querySelector('.entry .adopt p').textContent,
+        })`);
+        await shot(c, `today-${width}`);
+        assert.match(s.day, /Day 41/);
+        assert.ok(s.words > 5);
+        assert.equal(s.track, 41, 'track has one point a day');
+        assert.equal(s.dots, 41);
+        assert.ok(s.land > 1000, 'coastline drawn');
+        assert.ok(s.mapH >= 290 && s.mapH <= 380, `map height ${s.mapH}`);
+        assert.ok(s.scrollW <= width, `no sideways scroll at ${width}: ${s.scrollW}`);
+        assert.equal(s.next, true, 'today has no later day');
+        assert.ok(s.adopt.length >= 2);
+        for (const [href, target, rel] of s.adopt) { assert.equal(href, WWF_ADOPT_URL); assert.equal(target, '_blank'); assert.equal(rel, 'noopener'); }
+        assert.equal(s.note, "This takes you to WWF's own site. icebear is not part of WWF.");
+
+        // Tap the dot of day 20 (2026-12-20).
+        const at = await c.evaluate(`(() => { const r = document.querySelectorAll('.m-dot')[19].getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`);
+        await c.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: at[0], y: at[1] }] });
+        await c.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '20 December 2026'`), 'the tapped day');
+        assert.equal(await c.evaluate(`location.hash`), '#2026-12-20');
+
+        await c.evaluate(`document.getElementById('prev').click()`);
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '19 December 2026'`), 'earlier');
+        await c.evaluate(`document.getElementById('next').click()`);
+        await c.evaluate(`document.getElementById('next').click()`);
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '21 December 2026'`), 'later');
+        assert.match(await c.evaluate(`document.getElementById('e-day').textContent`), /Day 21/);
+        if (process.env.ICEBEAR_SHOTS) {
+          await c.evaluate(`document.getElementById('reset').click()`);
+          await sleep(400);
+          await shot(c, `day21-${width}`);
+          await c.evaluate(`scrollTo(0, document.querySelector('.daynav').offsetTop - 200)`);
+          await shot(c, `daynav-${width}`);
+          await c.evaluate(`location.hash = '#2026-12-25'`);
+          await until(() => c.evaluate(`document.getElementById('e-date').textContent.includes('25 December')`), 'christmas');
+          await c.evaluate(`scrollTo(0, 0)`);
+          await shot(c, `christmas-${width}`);
+          await c.send('Page.navigate', { url: `http://127.0.0.1:${port}/about` });
+          await sleep(800);
+          await shot(c, `about-${width}`);
+        }
+        await c.evaluate(`history.replaceState(null, '', '/')`);
+      }
+    } finally {
+      c.close();
+    }
+  } finally {
+    if (chrome) { chrome.kill('SIGKILL'); await new Promise((r) => (chrome.exitCode !== null ? r() : chrome.once('exit', r))); }
+    fs.rmSync(profile, { recursive: true, force: true });
+    server.close();
+  }
+});

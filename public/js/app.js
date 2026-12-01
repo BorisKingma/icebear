@@ -66,7 +66,7 @@ function drawBase(land) {
     const t = el('text', { x, y, class: `m-label ${cls}`, 'text-anchor': 'middle', 'data-size': size }, layers.labels);
     t.textContent = text;
   };
-  label('Baffin Island', -72.5, 69.2, '', 11);
+  label('Baffin Island', -74.5, 71.2, '', 11);
   label('Greenland', -47, 73.5, '', 11);
   label('Baffin Bay', -63, 73.9, 'sea', 15);
   label('Davis Strait', -58, 67.2, 'sea', 12);
@@ -204,8 +204,16 @@ function wireMap() {
     ptrs.delete(e.pointerId);
     if (ptrs.size < 2) pinch = null;
     if (p && moved < 6 && e.type === 'pointerup') {
-      const hit = document.elementFromPoint(e.clientX, e.clientY);
-      if (hit && hit.dataset && hit.dataset.i) select(Number(hit.dataset.i));
+      // The nearest day's dot within a finger's reach.
+      const rect = svg.getBoundingClientRect();
+      let best = -1, bestD = 18;
+      days.forEach((d, i) => {
+        const [x, y] = P(d.lon, d.lat);
+        const sx = rect.left + ((x - view.x) / view.w) * rect.width, sy = rect.top + ((y - view.y) / view.h) * rect.height;
+        const dist = Math.hypot(sx - e.clientX, sy - e.clientY);
+        if (dist < bestD) { bestD = dist; best = i; }
+      });
+      if (best >= 0) select(best);
     }
   };
   svg.addEventListener('pointerup', end);
