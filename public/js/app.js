@@ -112,7 +112,7 @@ function drawTrack() {
   days.forEach((d, i) => {
     const [x, y] = pts[i];
     el('circle', { cx: x, cy: y, class: 'm-dot', 'data-r': 2.2 }, layers.dots);
-    const hit = el('circle', { cx: x, cy: y, class: 'm-hit', 'data-r': 9, 'data-i': i, tabindex: -1 }, layers.hits);
+    const hit = el('circle', { cx: x, cy: y, class: 'm-hit', 'data-r': 9, 'data-i': i }, layers.hits);
     el('title', {}, hit).textContent = `${fmtDate(d.date)}, day ${d.day}`;
     if (d.cubs) {
       const g = el('g', { class: 'm-cub', 'data-cx': x, 'data-cy': y }, layers.cubs);

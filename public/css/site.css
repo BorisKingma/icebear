@@ -60,7 +60,7 @@ a:hover { text-decoration-thickness: 2px; }
 .m-ice { fill: var(--ice); opacity: .85; }
 .m-track { fill: none; stroke: var(--route); stroke-width: 1.4; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
 .m-dot { fill: var(--route); }
-.m-hit { fill: transparent; cursor: pointer; }
+.m-hit { fill: transparent; cursor: pointer; outline: none; }
 .m-sel { fill: none; stroke: var(--today); stroke-width: 2; vector-effect: non-scaling-stroke; }
 .m-today { fill: var(--today); stroke: var(--paper); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 .m-pulse { fill: none; stroke: var(--today); stroke-width: 2; vector-effect: non-scaling-stroke; transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }

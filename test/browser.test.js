@@ -16,7 +16,7 @@ const NOW = '2027-01-10T07:00:00Z'; // day 41
 
 async function cdp(wsUrl) {
   const ws = new WebSocket(wsUrl);
-  await new Promise((ok, no) => { ws.onopen = ok; ws.onerror = no; });
+  await new Promise((ok, no) => { ws.onopen = ok; ws.onerror = no; setTimeout(() => no(new Error('DevTools did not answer')), 15000); });
   let id = 0;
   const waiting = new Map();
   ws.onmessage = (m) => {
@@ -52,7 +52,7 @@ async function until(fn, what, ms = 8000) {
   }
 }
 
-test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'no chromium' }, async () => {
+test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'no chromium', timeout: 150000 }, async () => {
   const server = await serve(0, NOW);
   const port = server.address().port;
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'icebear-proof-'));
