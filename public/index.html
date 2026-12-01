@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>icebear: a field diary from Baffin Bay</title>
+<meta name="description" content="A daily field diary, fiction true to the science: an ecologist follows polar bear BB-117 and her two yearlings across Baffin Bay, with the map of her track.">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>
+  // The season's light, from the diary's date (before the page paints).
+  (function () {
+    var m = (location.hash.match(/^#(\d{4})-(\d{2})-\d{2}$/) || [])[2] || new Date(Date.now() - 216e5).toISOString().slice(5, 7);
+    if (m === '11' || m === '12' || m === '01') document.documentElement.dataset.season = 'night';
+  })();
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><b>icebear</b><span class="eyebrow">Field diary</span></a>
+    <nav aria-label="Pages"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/disclaimer">Disclaimer</a></nav>
+  </header>
+
+  <div class="map-wrap">
+    <div class="map" id="map">
+      <svg id="mapsvg" role="img" aria-label="Map of Baffin Bay with BB-117's track"></svg>
+      <div class="chip where eyebrow">Baffin Bay</div>
+      <div class="chip key" aria-label="Map key">
+        <span><i class="k-track"></i>track, <i class="k-day"></i>one dot a day</span>
+        <span><i class="k-cub">×</i>yearlings seen <i class="k-ice"></i>sea ice, approximate</span>
+      </div>
+      <button class="reset" id="reset" type="button">Whole track</button>
+    </div>
+  </div>
+
+  <main id="main">
+    <article class="entry" id="entry" aria-live="polite">
+      <div class="eyebrow">Field note</div>
+      <h1 id="e-date" class="num">&nbsp;</h1>
+      <div class="dayno num"><span id="e-day"></span><span class="new-tag" id="e-new" hidden>New</span></div>
+      <div class="meta num">
+        <div><b>Place</b><span id="e-place"></span></div>
+        <div><b>Weather</b><span id="e-weather"></span><br><span id="e-km"></span></div>
+      </div>
+      <div class="prose" id="e-text"><p class="loading">Opening the notebook…</p></div>
+
+      <nav class="daynav" aria-label="Diary days">
+        <button type="button" id="prev">‹ Earlier</button>
+        <span class="at num" id="at"></span>
+        <button type="button" id="next">Later ›</button>
+      </nav>
+      <div class="strip" id="strip" role="list" aria-label="All days so far"></div>
+
+      <div class="adopt">
+        <a data-adopt href="#">Adopt a polar bear with WWF <span aria-hidden="true">↗</span></a>
+        <p>This takes you to WWF's own site. icebear is not part of WWF.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="foot">
+    <div class="cols">
+      <div class="adopt">
+        <a data-adopt href="#">Adopt a polar bear with WWF <span aria-hidden="true">↗</span></a>
+        <p class="note">This takes you to WWF's own site. icebear is not part of WWF.</p>
+      </div>
+      <nav aria-label="About this site"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/disclaimer">Disclaimer</a></nav>
+    </div>
+    <p class="fict">A fictional field diary. BB-117 and Dr. Maren Holt are invented; the ice, the seals and the science are real.</p>
+  </footer>
+</div>
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

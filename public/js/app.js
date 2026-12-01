@@ -1,0 +1,328 @@
+import { project, BOX, CELL } from './geo.js';
+import { READ_KEY, wireAdopt } from './config.js';
+
+const NS = 'http://www.w3.org/2000/svg';
+const $ = (id) => document.getElementById(id);
+const svg = $('mapsvg');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const SHORT = MONTHS.map((m) => m.slice(0, 3));
+
+let days = [];
+let index = -1;
+let ice = null;
+let view = null;
+let home = null;
+const cache = new Map();
+
+function el(name, attrs = {}, parent) {
+  const e = document.createElementNS(NS, name);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+const P = (lon, lat) => project(lon, lat);
+const fmtDate = (d) => { const [y, m, dd] = d.split('-'); return `${Number(dd)} ${MONTHS[m - 1]} ${y}`; };
+
+function readSet() {
+  try { return new Set(JSON.parse(localStorage.getItem(READ_KEY) || '[]')); } catch { return new Set(); }
+}
+function markRead(date) {
+  const s = readSet();
+  if (s.has(date)) return;
+  s.add(date);
+  try { localStorage.setItem(READ_KEY, JSON.stringify([...s])); } catch { /* private mode: nothing remembered */ }
+}
+
+/* ---------- map ---------- */
+const layers = {};
+function ringPath(ring) {
+  let d = '';
+  ring.forEach(([lon, lat], i) => { const [x, y] = P(lon, lat); d += `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`; });
+  return d + 'Z';
+}
+function drawBase(land) {
+  const defs = el('defs', {}, svg);
+  const blur = el('filter', { id: 'soft', x: '-10%', y: '-10%', width: '120%', height: '120%' }, defs);
+  el('feGaussianBlur', { stdDeviation: '14' }, blur);
+  const [x0, y0] = P(BOX.west, BOX.south);
+  layers.sea = el('rect', { x: -3000, y: -3000, width: 6000, height: 6000, fill: 'var(--sea)' }, svg);
+  layers.ice = el('g', { class: 'm-ice', filter: 'url(#soft)' }, svg);
+  layers.grat = el('g', {}, svg);
+  for (let lat = 60; lat <= 80; lat += 5) {
+    let d = '';
+    for (let lon = BOX.west; lon <= BOX.east; lon += 2) { const [x, y] = P(lon, lat); d += `${lon === BOX.west ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`; }
+    el('path', { d, class: 'm-grat' }, layers.grat);
+  }
+  for (let lon = -90; lon <= -40; lon += 10) {
+    let d = '';
+    for (let lat = BOX.south; lat <= BOX.north; lat += 1) { const [x, y] = P(lon, lat); d += `${lat === BOX.south ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`; }
+    el('path', { d, class: 'm-grat' }, layers.grat);
+  }
+  layers.land = el('path', { class: 'm-land', d: land.polygons.map((rings) => rings.map(ringPath).join('')).join(''), 'fill-rule': 'evenodd' }, svg);
+  layers.labels = el('g', {}, svg);
+  const label = (text, lon, lat, cls, size) => {
+    const [x, y] = P(lon, lat);
+    const t = el('text', { x, y, class: `m-label ${cls}`, 'text-anchor': 'middle', 'data-size': size }, layers.labels);
+    t.textContent = text;
+  };
+  label('Baffin Island', -72.5, 69.2, '', 11);
+  label('Greenland', -47, 73.5, '', 11);
+  label('Baffin Bay', -63, 73.9, 'sea', 15);
+  label('Davis Strait', -58, 67.2, 'sea', 12);
+  for (const [name, lon, lat, dx] of [['Upernavik', -56.15, 72.79, 1], ['Clyde River', -68.59, 70.47, -1], ['Pond Inlet', -77.96, 72.7, -1], ['Qaanaaq', -69.23, 77.47, 1]]) {
+    const [x, y] = P(lon, lat);
+    el('circle', { cx: x, cy: y, r: 2, class: 'm-town', 'data-r': 2 }, layers.labels);
+    const t = el('text', { x, y, class: 'm-label town', 'text-anchor': dx > 0 ? 'start' : 'end', 'data-size': 11, 'data-dx': dx * 6, 'data-dy': 4 }, layers.labels);
+    t.textContent = name;
+  }
+  layers.iceword = el('text', { class: 'm-iceword', 'text-anchor': 'middle', 'data-size': 11 }, svg);
+  layers.iceword.textContent = 'sea ice (approximate)';
+  layers.track = el('path', { class: 'm-track' }, svg);
+  layers.cubs = el('g', {}, svg);
+  layers.dots = el('g', {}, svg);
+  layers.sel = el('circle', { class: 'm-sel', 'data-r': 7 }, svg);
+  layers.today = el('g', {}, svg);
+  layers.hits = el('g', {}, svg);
+  void x0; void y0;
+}
+
+function drawIce(month) {
+  layers.ice.replaceChildren();
+  const rows = ice.months[month];
+  if (!rows) return;
+  let sx = 0, sy = 0, n = 0;
+  rows.forEach((row, r) => {
+    for (let c = 0; c < row.length; c++) {
+      if (row[c] !== '1') continue;
+      const n0 = BOX.north - r * CELL.dLat, s0 = n0 - CELL.dLat, w0 = BOX.west + c * CELL.dLon, e0 = w0 + CELL.dLon;
+      const pts = [P(w0, n0), P(e0, n0), P(e0, s0), P(w0, s0)];
+      el('path', { d: `M${pts.map((p) => p.map((v) => v.toFixed(1)).join(' ')).join('L')}Z` }, layers.ice);
+      if (w0 > -70 && w0 < -57 && n0 > 69 && n0 < 76) { const [x, y] = P(w0 + .5, s0 + .25); sx += x; sy += y; n++; }
+    }
+  });
+  if (n) { layers.iceword.setAttribute('x', sx / n); layers.iceword.setAttribute('y', sy / n + 60); layers.iceword.removeAttribute('display'); }
+  else layers.iceword.setAttribute('display', 'none');
+}
+
+function drawTrack() {
+  const pts = days.map((d) => P(d.lon, d.lat));
+  layers.track.setAttribute('d', pts.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join(''));
+  layers.dots.replaceChildren(); layers.hits.replaceChildren(); layers.cubs.replaceChildren(); layers.today.replaceChildren();
+  days.forEach((d, i) => {
+    const [x, y] = pts[i];
+    el('circle', { cx: x, cy: y, class: 'm-dot', 'data-r': 2.2 }, layers.dots);
+    const hit = el('circle', { cx: x, cy: y, class: 'm-hit', 'data-r': 9, 'data-i': i, tabindex: -1 }, layers.hits);
+    el('title', {}, hit).textContent = `${fmtDate(d.date)}, day ${d.day}`;
+    if (d.cubs) {
+      const g = el('g', { class: 'm-cub', 'data-cx': x, 'data-cy': y }, layers.cubs);
+      el('path', {}, g);
+      el('title', {}, g).textContent = `Yearlings seen: ${d.cubs.how}`;
+    }
+  });
+  const last = pts[pts.length - 1];
+  el('circle', { cx: last[0], cy: last[1], class: 'm-pulse', 'data-r': 5 }, layers.today);
+  el('circle', { cx: last[0], cy: last[1], class: 'm-today', 'data-r': 5 }, layers.today);
+}
+
+function frame() {
+  const pts = days.map((d) => P(d.lon, d.lat)).concat([P(-69, 70), P(-55.5, 74.5)]);
+  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  let x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const padX = (x1 - x0) * 0.15 + 30, padY = (y1 - y0) * 0.2 + 40;
+  x0 -= padX; x1 += padX; y0 -= padY; y1 += padY * 1.2;
+  const r = svg.clientWidth / Math.max(1, svg.clientHeight);
+  let w = x1 - x0, h = y1 - y0;
+  if (w / h < r) { const nw = h * r; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / r; y0 -= (nh - h) / 2; h = nh; }
+  return { x: x0, y: y0, w, h };
+}
+
+function applyView() {
+  svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
+  const k = view.w / Math.max(1, svg.clientWidth); // km per screen pixel
+  for (const c of svg.querySelectorAll('[data-r]')) c.setAttribute('r', c.dataset.r * k);
+  for (const t of svg.querySelectorAll('[data-size]')) {
+    t.setAttribute('font-size', t.dataset.size * k);
+    if (t.dataset.dx) { t.setAttribute('dx', t.dataset.dx * k); t.setAttribute('dy', t.dataset.dy * k); }
+  }
+  for (const g of layers.cubs.children) {
+    const x = +g.dataset.cx, y = +g.dataset.cy - 12 * k, s = 4 * k;
+    g.firstChild.setAttribute('d', `M${x - s} ${y - s}L${x + s} ${y + s}M${x + s} ${y - s}L${x - s} ${y + s}`);
+  }
+}
+
+function animateTo(target) {
+  if (reduced) { view = target; applyView(); return; }
+  const from = { ...view }, t0 = performance.now();
+  const tick = (t) => {
+    const p = Math.min(1, (t - t0) / 220), e = 1 - (1 - p) ** 3;
+    view = { x: from.x + (target.x - from.x) * e, y: from.y + (target.y - from.y) * e, w: from.w + (target.w - from.w) * e, h: from.h + (target.h - from.h) * e };
+    applyView();
+    if (p < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+function zoomAt(px, py, f) {
+  const rect = svg.getBoundingClientRect();
+  const mx = view.x + (px / rect.width) * view.w, my = view.y + (py / rect.height) * view.h;
+  const w = Math.min(Math.max(view.w * f, 60), 4000), s = w / view.w;
+  view = { x: mx - (mx - view.x) * s, y: my - (my - view.y) * s, w, h: view.h * s };
+  applyView();
+}
+
+function wireMap() {
+  const ptrs = new Map();
+  let moved = 0, pinch = null;
+  svg.addEventListener('pointerdown', (e) => {
+    svg.setPointerCapture(e.pointerId);
+    ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY, target: e.target });
+    moved = 0;
+    if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = Math.hypot(a.x - b.x, a.y - b.y); }
+  });
+  svg.addEventListener('pointermove', (e) => {
+    const p = ptrs.get(e.pointerId);
+    if (!p) return;
+    const rect = svg.getBoundingClientRect();
+    if (ptrs.size === 1) {
+      const dx = e.clientX - p.x, dy = e.clientY - p.y;
+      moved += Math.abs(dx) + Math.abs(dy);
+      view.x -= (dx / rect.width) * view.w; view.y -= (dy / rect.height) * view.h;
+      applyView();
+    } else if (ptrs.size === 2) {
+      p.x = e.clientX; p.y = e.clientY;
+      const [a, b] = [...ptrs.values()];
+      const d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (pinch) zoomAt((a.x + b.x) / 2 - rect.left, (a.y + b.y) / 2 - rect.top, pinch / d);
+      pinch = d; moved = 99;
+      return;
+    }
+    p.x = e.clientX; p.y = e.clientY;
+  });
+  const end = (e) => {
+    const p = ptrs.get(e.pointerId);
+    ptrs.delete(e.pointerId);
+    if (ptrs.size < 2) pinch = null;
+    if (p && moved < 6 && e.type === 'pointerup') {
+      const hit = document.elementFromPoint(e.clientX, e.clientY);
+      if (hit && hit.dataset && hit.dataset.i) select(Number(hit.dataset.i));
+    }
+  };
+  svg.addEventListener('pointerup', end);
+  svg.addEventListener('pointercancel', end);
+  svg.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    const rect = svg.getBoundingClientRect();
+    zoomAt(e.clientX - rect.left, e.clientY - rect.top, Math.exp(e.deltaY * 0.0015));
+  }, { passive: false });
+  $('reset').addEventListener('click', () => animateTo(frame()));
+  let lastW = svg.clientWidth;
+  new ResizeObserver(() => {
+    if (!view || svg.clientWidth === lastW) return;
+    lastW = svg.clientWidth; home = frame(); view = { ...home }; applyView();
+  }).observe(svg);
+}
+
+/* ---------- entries ---------- */
+async function entry(date) {
+  if (!cache.has(date)) {
+    cache.set(date, fetch(`/api/day/${date}`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+  }
+  return cache.get(date);
+}
+
+function renderStrip() {
+  const read = readSet();
+  const strip = $('strip');
+  strip.replaceChildren();
+  days.forEach((d, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('role', 'listitem');
+    const [, m, dd] = d.date.split('-');
+    b.innerHTML = `<b class="num">${Number(dd)}</b>${SHORT[m - 1]}${read.has(d.date) ? '' : '<span class="nw">new</span>'}`;
+    b.setAttribute('aria-label', `${fmtDate(d.date)}, day ${d.day}${read.has(d.date) ? '' : ', new'}`);
+    if (i === index) b.setAttribute('aria-current', 'true');
+    b.addEventListener('click', () => select(i));
+    strip.appendChild(b);
+  });
+  const cur = strip.children[index];
+  if (cur) strip.scrollLeft = cur.offsetLeft - strip.clientWidth / 2 + cur.clientWidth / 2;
+}
+
+async function select(i, { push = true } = {}) {
+  if (i < 0 || i >= days.length) return;
+  const d = days[i];
+  const wasNew = !readSet().has(d.date);
+  index = i;
+  const month = d.date.slice(5, 7);
+  document.documentElement.dataset.season = ['11', '12', '01'].includes(month) ? 'night' : 'day';
+  drawIce(month);
+  const [x, y] = P(d.lon, d.lat);
+  layers.sel.setAttribute('cx', x); layers.sel.setAttribute('cy', y);
+  if (push) history.replaceState(null, '', i === days.length - 1 ? location.pathname : `#${d.date}`);
+  $('prev').disabled = i === 0;
+  $('next').disabled = i === days.length - 1;
+  $('at').textContent = `Day ${d.day} of ${days[days.length - 1].day}`;
+  const prose = $('e-text');
+  if (!reduced) prose.classList.add('fade');
+  try {
+    const e = await entry(d.date);
+    if (index !== i) return;
+    $('e-date').textContent = fmtDate(e.date);
+    $('e-day').textContent = `Day ${e.day}${i === days.length - 1 ? ' · today' : ''}`;
+    $('e-new').hidden = !wasNew;
+    $('e-place').textContent = e.place;
+    $('e-weather').textContent = `${e.tempC < 0 ? '−' : ''}${Math.abs(e.tempC)} °C, ${e.weather}`;
+    $('e-km').textContent = e.day === 1 ? 'first fix of the diary' : `${e.km.toLocaleString('en', { maximumFractionDigits: 1 })} km since yesterday`;
+    prose.replaceChildren(...e.text.split(/\n\s*\n/).map((t) => { const p = document.createElement('p'); p.textContent = t.trim(); return p; }));
+    document.title = `${fmtDate(e.date)}, day ${e.day} · icebear`;
+  } catch {
+    prose.innerHTML = '<p class="loading">This page of the notebook did not load. Try again in a moment.</p>';
+  }
+  prose.classList.remove('fade');
+  markRead(d.date);
+  renderStrip();
+}
+
+function wireDays() {
+  $('prev').addEventListener('click', () => select(index - 1));
+  $('next').addEventListener('click', () => select(index + 1));
+  document.addEventListener('keydown', (e) => {
+    if (e.target.closest && e.target.closest('input, textarea')) return;
+    if (e.key === 'ArrowLeft') select(index - 1);
+    if (e.key === 'ArrowRight') select(index + 1);
+  });
+  let sx = null, sy = 0;
+  const art = $('entry');
+  art.addEventListener('touchstart', (e) => { if (e.touches.length === 1 && !e.target.closest('#strip')) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; } }, { passive: true });
+  art.addEventListener('touchend', (e) => {
+    if (sx === null) return;
+    const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    sx = null;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) select(index + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+  addEventListener('hashchange', () => {
+    const i = days.findIndex((d) => `#${d.date}` === location.hash);
+    if (i >= 0 && i !== index) select(i, { push: false });
+  });
+}
+
+async function main() {
+  wireAdopt();
+  const [land, iceData, list] = await Promise.all([
+    fetch('/data/land.json').then((r) => r.json()),
+    fetch('/data/ice.json').then((r) => r.json()),
+    fetch('/api/days').then((r) => r.json()),
+  ]);
+  ice = iceData;
+  days = list.days;
+  drawBase(land);
+  if (!days.length) { $('e-text').innerHTML = '<p>The diary begins soon.</p>'; return; }
+  drawTrack();
+  home = frame(); view = { ...home }; applyView();
+  wireMap(); wireDays();
+  const fromHash = days.findIndex((d) => `#${d.date}` === location.hash);
+  await select(fromHash >= 0 ? fromHash : days.length - 1, { push: false });
+}
+main().catch(() => { $('e-text').innerHTML = '<p class="loading">The notebook did not open. Try again in a moment.</p>'; });
