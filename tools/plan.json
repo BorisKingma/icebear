@@ -1,0 +1,53 @@
+{
+  "start": { "date": "2026-12-01", "lat": 70.75, "lon": -67.6 },
+  "waypoints": [
+    { "until": "2026-12-12", "lat": 71.3, "lon": -66.3 },
+    { "until": "2026-12-31", "lat": 72.2, "lon": -65.6 },
+    { "until": "2027-01-15", "lat": 72.9, "lon": -66.5 },
+    { "until": "2027-01-31", "lat": 73.3, "lon": -64.3 },
+    { "until": "2027-02-18", "lat": 73.0, "lon": -62.8 },
+    { "until": "2027-02-28", "lat": 73.4, "lon": -60.2 },
+    { "until": "2027-03-15", "lat": 73.5, "lon": -58.8 },
+    { "until": "2027-03-31", "lat": 73.25, "lon": -57.4 }
+  ],
+  "days": {
+    "2026-12-05": "storm", "2026-12-06": "rest", "2026-12-09": "kill", "2026-12-10": "rest",
+    "2026-12-14": "long", "2026-12-17": "rest", "2026-12-22": "storm", "2026-12-28": "kill",
+    "2027-01-04": "storm", "2027-01-05": "storm", "2027-01-09": "kill", "2027-01-12": "long",
+    "2027-01-22": "rest", "2027-01-26": "kill", "2027-01-27": "rest", "2027-01-30": "storm",
+    "2027-02-07": "storm", "2027-02-08": "storm", "2027-02-11": "long", "2027-02-14": "kill",
+    "2027-02-15": "rest", "2027-02-26": "long",
+    "2027-03-03": "storm", "2027-03-06": "kill", "2027-03-10": "long", "2027-03-18": "kill",
+    "2027-03-24": "rest", "2027-03-25": "rest", "2027-03-29": "kill"
+  },
+  "sightings": {
+    "2026-12-03": { "count": 2, "how": "tracks of a female and two yearlings, seen by hunters from Clyde River" },
+    "2027-02-23": { "count": 2, "how": "seen from the survey aircraft" },
+    "2027-03-24": { "count": 2, "how": "both yearlings at the capture" },
+    "2027-03-28": { "count": 2, "how": "tracks and a dug-out lair, seen from the sledge" }
+  },
+  "weather": {
+    "2026-12-05": "storm, north wind 25 m/s, no visibility",
+    "2026-12-22": "storm, drifting snow, wind 20 m/s",
+    "2027-01-04": "storm from the north, 28 m/s",
+    "2027-01-05": "storm easing, drifting snow",
+    "2027-01-30": "gale, blowing snow",
+    "2027-02-07": "storm, wind 24 m/s, whiteout",
+    "2027-02-08": "storm, wind 18 m/s",
+    "2027-03-03": "storm from the south-east, wet snow",
+    "2027-03-24": "clear, calm, bright sun",
+    "2027-03-28": "clear, light wind from the north"
+  },
+  "months": {
+    "12": { "temp": -26, "weather": ["dark, clear, calm", "dark, overcast", "dark, light snow", "clear, aurora", "ice fog", "overcast, wind 10 m/s", "clear, calm, blue noon"] },
+    "01": { "temp": -29, "weather": ["dark, clear, calm", "clear, aurora", "overcast, light snow", "ice fog", "clear, wind 8 m/s", "overcast, calm", "frost smoke over the leads"] },
+    "02": { "temp": -28, "weather": ["clear, calm", "clear, low sun", "overcast, light snow", "ice fog", "clear, wind 10 m/s", "haze, calm", "frost smoke over the leads"] },
+    "03": { "temp": -22, "weather": ["clear, calm, bright", "clear, low drifting snow", "overcast, light snow", "sunny, wind 6 m/s", "haze, calm", "bright, thin cloud"] }
+  },
+  "places": [
+    { "name": "Clyde River", "prefix": "fast ice off", "lat": 70.47, "lon": -68.59, "radius": 55 },
+    { "name": "Scott Inlet", "prefix": "sea ice off", "lat": 71.2, "lon": -70.5, "radius": 45 },
+    { "name": "Upernavik", "prefix": "sea ice west of", "lat": 72.79, "lon": -56.15, "radius": 95 },
+    { "name": "Kullorsuaq", "prefix": "sea ice off", "lat": 74.58, "lon": -57.22, "radius": 60 }
+  ]
+}

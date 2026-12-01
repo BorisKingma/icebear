@@ -1,0 +1,135 @@
+// Builds entries/<yyyy-mm>.json: one entry a day with BB-117's daily fix, the weather and the diary text
+// from diary/<yyyy-mm>.md ("## yyyy-mm-dd" headings). The track is a seeded walk between waypoints,
+// with short days for storms, kills and rest, checked against the land and the month's ice.
+// Usage: node tools/build-track.js
+import fs from 'node:fs';
+import path from 'node:path';
+import { km, onLand, iceAt } from '../public/js/geo.js';
+
+const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
+const land = JSON.parse(fs.readFileSync(path.join(root, 'public/data/land.json'), 'utf8')).polygons;
+const ice = JSON.parse(fs.readFileSync(path.join(root, 'public/data/ice.json'), 'utf8'));
+const plan = JSON.parse(fs.readFileSync(path.join(root, 'tools/plan.json'), 'utf8'));
+
+function rng(seed) {
+  return () => {
+    seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const rand = rng(117);
+const gauss = () => { let s = 0; for (let i = 0; i < 6; i++) s += rand(); return (s - 3) / Math.sqrt(0.5); };
+
+const addDays = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
+const deg = Math.PI / 180;
+function step(p, distKm, bearingDeg) {
+  const d = distKm / 6371.0088;
+  const b = bearingDeg * deg;
+  const la = p.lat * deg;
+  const lo = p.lon * deg;
+  const la2 = Math.asin(Math.sin(la) * Math.cos(d) + Math.cos(la) * Math.sin(d) * Math.cos(b));
+  const lo2 = lo + Math.atan2(Math.sin(b) * Math.sin(d) * Math.cos(la), Math.cos(d) - Math.sin(la) * Math.sin(la2));
+  return { lat: la2 / deg, lon: lo2 / deg };
+}
+function bearing(a, b) {
+  const y = Math.sin((b.lon - a.lon) * deg) * Math.cos(b.lat * deg);
+  const x = Math.cos(a.lat * deg) * Math.sin(b.lat * deg) - Math.sin(a.lat * deg) * Math.cos(b.lat * deg) * Math.cos((b.lon - a.lon) * deg);
+  return Math.atan2(y, x) / deg;
+}
+const okOnIce = (p, month) => !onLand(p.lon, p.lat, land) && iceAt(p.lon, p.lat, month, ice);
+
+// Daily distance by the kind of day (km).
+function dayKm(kind) {
+  switch (kind) {
+    case 'storm': return 0.3 + rand() * 2.5;
+    case 'kill': return 0.5 + rand() * 3;
+    case 'rest': return 1 + rand() * 5;
+    case 'long': return 48 + rand() * 18;
+    default: return 8 + rand() * 24;
+  }
+}
+
+const days = [];
+let pos = { lat: plan.start.lat, lon: plan.start.lon };
+let date = plan.start.date;
+let temp = plan.months[date.slice(5, 7)].temp;
+for (const wp of plan.waypoints) {
+  while (date <= wp.until) {
+    const month = date.slice(5, 7);
+    const kind = plan.days[date] || 'normal';
+    let next = pos;
+    if (days.length) {
+      const want = dayKm(kind);
+      const toward = km(pos, wp);
+      const aim = bearing(pos, wp);
+      let found = null;
+      for (let tries = 0; tries < 200 && !found; tries++) {
+        const spread = toward < 15 ? 180 : 55 + tries;
+        const b = aim + gauss() * spread * 0.5;
+        const d = Math.min(want * (1 - tries / 250), 72);
+        const q = step(pos, d, b);
+        if (okOnIce(q, month)) found = q;
+      }
+      if (!found) throw new Error(`no step on ${date} from ${pos.lat},${pos.lon}`);
+      next = found;
+    }
+    const m = plan.months[month];
+    temp = temp + (m.temp - temp) * 0.3 + gauss() * 2.2 + (kind === 'storm' ? 4 : 0);
+    days.push({
+      date,
+      lat: Math.round(next.lat * 1000) / 1000,
+      lon: Math.round(next.lon * 1000) / 1000,
+      km: days.length ? Math.round(km(pos, next) * 10) / 10 : 0,
+      kind,
+      tempC: Math.round(temp),
+      weather: plan.weather[date] || pick(m.weather),
+    });
+    pos = next;
+    date = addDays(date, 1);
+  }
+}
+function pick(list) { return list[Math.floor(rand() * list.length)]; }
+
+function placeName(p) {
+  let best = null;
+  for (const n of plan.places) {
+    const d = km(p, n);
+    if (d <= n.radius && (!best || d < best.d)) best = { d, n };
+  }
+  const coords = `${Math.abs(p.lat).toFixed(1)}° N ${Math.abs(p.lon).toFixed(1)}° W`;
+  return best ? `${best.n.prefix} ${best.n.name}, ${coords}` : `sea ice, ${coords}`;
+}
+
+function readDiary(month) {
+  const file = path.join(root, 'diary', `${month}.md`);
+  const out = {};
+  if (!fs.existsSync(file)) return out;
+  const parts = fs.readFileSync(file, 'utf8').split(/^## (\d{4}-\d{2}-\d{2})[^\n]*\n/m);
+  for (let i = 1; i < parts.length; i += 2) out[parts[i]] = parts[i + 1].trim();
+  return out;
+}
+
+const byMonth = {};
+for (const d of days) (byMonth[d.date.slice(0, 7)] ||= []).push(d);
+fs.mkdirSync(path.join(root, 'entries'), { recursive: true });
+for (const [month, list] of Object.entries(byMonth)) {
+  const text = readDiary(month);
+  const extra = plan.sightings || {};
+  const out = list.map((d) => ({
+    date: d.date,
+    place: placeName(d),
+    lat: d.lat,
+    lon: d.lon,
+    km: d.km,
+    tempC: d.tempC,
+    weather: d.weather,
+    kind: d.kind,
+    ...(extra[d.date] ? { cubs: extra[d.date] } : {}),
+    text: text[d.date] || '',
+  }));
+  fs.writeFileSync(path.join(root, 'entries', `${month}.json`), JSON.stringify(out, null, 1) + '\n');
+  const missing = out.filter((e) => !e.text).length;
+  console.log(`${month}: ${out.length} days, ${missing} without text, ${Math.round(out.reduce((s, e) => s + e.km, 0))} km`);
+}
