@@ -8,6 +8,10 @@
   "tempC": -21,
   "weather": "sunny, light wind",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "07:30 Day 122. The second quarter starts today. New page in the notebook, new tab in the spreadsheet.\n\n08:00 Up the hill behind the station with the camera before breakfast. Upernavik at eight in the morning: the houses in their colours, the church, long blue shadows, and the sea ice flat and white all the way to the horizon. One picture, for the record. As of today the ice still reaches the edge of the world.\n\n10:20 Night batch in. 30.5 km south-east since yesterday. Sunny, light wind, -21 °C. She came in towards us: 41 km north-west of the station now. Yesterday it was 72.\n\n11:45 Jens on the morning flight south. Handshake at the door, \"see you in May\". The corner of the hangar where the helicopter stood is empty. From now on: dogs, a Twin Otter if I can book one, and Aqqaluk's eyes.\n\n16:00 Bjarne asked whether the bear knows it is April. Better than we do, probably.\n\n21:50 Still light outside. Bed.",
   "photos": [
    {
@@ -25,6 +29,10 @@
   "tempC": -19,
   "weather": "overcast, light snow",
   "kind": "kill",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:50 Batch in. Five fixes inside a few hundred metres, 2 km all day. Kill, most likely. A pup in a lair, if the season is doing what it should.\n\n09:00 Overcast, light snow, -19 °C. The kind of grey where the islands disappear.\n\n11:30 Pipaluk on the phone with the lab, door half closed. Came out pretending she had not been asking about her samples. She had.\n\n14:00 Went through the kill clusters again. Three in March (6th, 18th, 29th), now one on the 2nd of April. If the lairs are full, the gaps between clusters should shorten from here. Watching for that. Writing it down now so that I can be wrong in public.\n\n17:40 Bjarne: seal stew. Nobody remarked on it.\n\n22:15 Snow still falling. Quiet.",
   "event": {
    "kind": "event",
@@ -40,6 +48,10 @@
   "tempC": -17,
   "weather": "clear, low drifting snow",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "07:10 9.3 km south. Clear, low drifting snow, -17 °C. 33 km north-west of the station, the closest she has been this spring.\n\n10:40 Pipaluk's first fatty-acid results, from the fat biopsy of 24 March. The lab ran it ahead of the queue as a favour.\n\nMostly ringed seal. Some bearded seal. Nothing odd. Exactly what a winter on the Baffin Bay pack should look like, and I am still pleased, which says something about field work.\n\n11:00 Pipaluk is more than pleased. She printed the bar chart and stuck it on the fridge, next to Bjarne's shopping list.\n\nCaveats, for the record: the fat reflects what she ate over weeks to months, so this is her winter, not her March. One sample, one bear. Pipaluk knows this better than I do and said so first.\n\n15:30 Walked to the shop. Snow squeaking underfoot. A child's sledge outside every second house.\n\n21:30 Two batches today, all fixes good.",
   "event": {
    "kind": "update",
@@ -55,6 +67,10 @@
   "tempC": -11,
   "weather": "clear, calm, bright",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:30 25.2 km north-east overnight and through the morning. Clear, calm, bright, -11 °C. Warmest day in weeks. She is 38 km due north of the station, in among the outer islands.\n\n09:00 Aqqaluk at the door. The ice among the islands is good, he says, the snow packed hard by yesterday's drift. Tomorrow, early, if I want. I want.\n\n11:00 Packed: rifle, thermos, camera and the long lens, sample bags, the handset for the fixes. Pipaluk stays to deal with the lab. She negotiated a flight seat later in the month and I wrote it on the calendar in ink so that she believes me.\n\n14:20 Pipaluk ran the fatty-acid profile through a second model. Same answer. Mostly ringed seal.\n\n20:00 Bjarne made sandwiches for tomorrow without being asked. Two each. An apple each. Morale.\n\n22:00 Light at ten in the evening now. Bed early."
  },
  {
@@ -66,6 +82,10 @@
   "tempC": -14,
   "weather": "sunny, light wind",
   "kind": "kill",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "05:30 Out with Aqqaluk and the dogs. Sunny, light wind, -14 °C.\n\n08:40 Handset: her last fixes all within a few hundred metres, 1.2 km since yesterday. Kill. She is several kilometres north of where we are going, and Aqqaluk does not want the dogs near a bear on a kill. Neither do I.\n\n10:15 Among the islands. A drift along a low pressure ridge, broken open from above. The hollow underneath, the breathing hole at the bottom already skinned with new grey ice. A little blood. Big paw prints all round.\n\n10:30 Aqqaluk walked around it twice before he said anything. One adult. No small tracks anywhere. The edges of the prints rounded, drift in them from the 3rd: two days old at least. Not hers, then. Another bear, alone.\n\n10:45 Photo. Notebook. GPS position of the lair.\n\nHe says the seals make their lairs in the drifts on the lee side of the ridges, where the snow lies deep enough, and the bears know it and walk the ridges with their noses down. The seals know where the drifts will be before we do.\n\n18:30 Home. About 80 km on the runners. Sunburnt on one cheek.",
   "photos": [
    {
@@ -83,6 +103,10 @@
   "tempC": -15,
   "weather": "sunny, light wind",
   "kind": "rest",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "07:00 Rest day for her. 5.6 km, small moves near the kill site. Sunny, light wind, -15 °C.\n\nRest day for me too, mostly. Thighs, shoulders, and the hands from holding on.\n\n10:00 Entered yesterday's lair: position, drift depth, ridge height, the hole. Aqqaluk's reading of the tracks in his own words, in quotes, with his name. He laughed when I told him he is now a data source.\n\n13:30 Pipaluk asked whether one lair dug open by another bear means anything for ours. Probably not. It means more than one bear is eating well out there, which is good news in a general way.\n\n19:00 Bjarne's bread. Ate too much of it."
  },
  {
@@ -94,6 +118,10 @@
   "tempC": -15,
   "weather": "clear, low drifting snow",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:45 19.7 km south-west. Clear, low drifting snow, -15 °C. 30 km west-north-west of the station.\n\n09:00 Two weeks since the capture. Life update, the numbers on one page, for myself.\n\nAputsiaq (BB-117) on 24 March: length 192 cm along the back, about 190 kg from girth, fat score 3 of 5. Middling, for a mother at the end of winter with two big yearlings still nursing.\n\nThe yearlings: Lisa about 90 kg, Koen about 75. Both ear-tagged. Fifteen months old, give or take.\n\nCondition, as far as I can tell: at least three kills since then by the clusters (29 March, 2 April, 5 April). If the lairs keep giving, she can put on a lot before June. I'd like her at score 4 by then. I won't be close enough to know.\n\n11:30 Pipaluk asked what the yearlings get. Milk, still, now and then. Scraps. She eats the blubber first and often leaves the meat; they have the meat, and some of the blubber if they are quick.\n\n15:00 Long walk round the island. Ravens at the dump.\n\n21:40 Sky pink in the west. Bed.",
   "notes": [
    {
@@ -115,6 +143,10 @@
   "tempC": -13,
   "weather": "haze, calm",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:20 22.9 km south-south-west. Haze, calm, -13 °C. 32 km due west of the station. Closer to town than she has walked all spring.\n\n08:00 Haze lying flat over the ice. The islands float on it.\n\n10:00 Forecast: a northerly storm tomorrow, 20 m/s, drifting snow. Told Aqqaluk. He already knew. High thin streaks of cloud in the north last night, he says, moving fast while it was calm down here.\n\n13:00 Lashed the mast of the weather station, brought in the fuel cans, filled the water tank. Bjarne bought extra flour.\n\n16:00 Pipaluk is planning a hydrophone session at a crack near town once the weather settles. She wants bearded seals. It is the season.\n\n21:00 Still no wind. Waiting."
  },
  {
@@ -126,6 +158,10 @@
   "tempC": -8,
   "weather": "storm from the north, drifting snow, 20 m/s",
   "kind": "storm",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "Storm from the north. 20 m/s, drifting snow, -8 °C.\n\n09:00 Two fixes since midnight, then nothing. 2.5 km between them. She is lying down somewhere out there with the yearlings in her lee, I hope. Koen too, if he has any sense.\n\nPhoto of the view from my desk. It was the view all day.\n\nCoffee. Data entry. Coffee.",
   "notes": [
    {
@@ -149,6 +185,10 @@
   "tempC": -8,
   "weather": "clear, calm, bright",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:00 Calm. Clear, bright, -8 °C. The storm left a hard crust and drifts against every door in town.\n\n07:30 Batch in, with the backlog. 16.9 km north since yesterday. Moving well. Whatever she did in the storm, she came through it.\n\n10:00 Dug out the station door properly. Bjarne and I, two shovels, one opinion about the wind.\n\n12:30 Aqqaluk came by. If the weather holds he wants to go out on the 12th. She is coming north along the islands, 37 km out, within a day of us. After a north storm, he says, the bears go along the ridges again, the seals still under the old snow.\n\n15:00 Called Ida. Her chart shows the fast ice west of the islands unchanged. \"Good,\" she says. I write \"good\".\n\n22:00 Still light at ten. Bed."
  },
  {
@@ -160,6 +200,10 @@
   "tempC": -13,
   "weather": "haze, calm",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:40 17.4 km north-north-east. Haze, calm, -13 °C. 44 km north-west of the station.\n\n09:00 Getting ready for tomorrow. Camera batteries warming in my inside pocket. Long lens cleaned. Handset charged twice.\n\n11:00 Pipaluk asked to come. Same answer as in March: the sledge carries two, the dog food and the rifle. I promised her the survey flight. I am running up a debt.\n\n14:00 Aqqaluk fed the dogs early and lightly. \"Hungry they run better. Near a bear hungry they behave worse. Both.\" So we stop far off.\n\nRules for tomorrow, his and mine: no closer than he says. If she comes towards us, we leave. The dogs stay on the line.\n\n21:15 Last batch: still north-north-east, slowing. Good."
  },
  {
@@ -174,6 +218,10 @@
   "cubs": {
    "count": 2,
    "how": "both yearlings at a dug-out lair, seen from the sledge with Aqqaluk"
+  },
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
   },
   "text": "05:15 Out with Aqqaluk. Sunny, light wind, -15 °C.\n\n07:40 Handset: her fixes since 04:00 stacked within a few hundred metres. 0.9 km in the last day. A kill.\n\n09:50 Tracks. Three sets, fresh. Aqqaluk stopped the dogs in the lee of a ridge, walked ahead a few steps and waved me up.\n\n10:05 There. About 400 m, by the rangefinder. Her at a dug-out lair, the collar dark on her neck. Both yearlings with her.\n\nShe stood up and looked at us. A long look. Then she put her head down and went back to the seal.\n\n10:20 The yearlings eating too, side by side at the hole. Lisa pulled a piece away and lay down with it, facing us. Koen stayed at her flank.\n\n10:30 A gust came over the ridge and lifted the loose snow in a low sheet, knee-high to a bear. Koen stood up on his hind legs into it, nose high, like a weather vane. Photo. The gust sat him down. He got up. No point, I rule.\n\n10:35 A strip of seal skin, lifted by the next gust, flapping on the snow. Koen went for it. Missed once. Then both forepaws on it, flat, held down until the wind gave up. Aqqaluk laughed out loud.\n\nThe dogs lay in a fan, Aqqaluk's hand on the lead dog's harness, and pretended they had not noticed anything. They had. Photographed that too.\n\n10:45 We left before she finished. Aqqaluk turned the team wide and slow.\n\nLife event, for the record: all three seen together, alive, eating, 19 days after the capture. The first time I have seen her with my own eyes since 24 March.\n\n19:30 Home. Hands shaking a little at the desk. The cold, I tell myself.",
   "notes": [
@@ -221,6 +269,10 @@
   "tempC": -13,
   "weather": "clear, calm, bright",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:30 19.9 km north-north-east. Clear, calm, bright, -13 °C. 60 km out.\n\n09:00 Went through yesterday's pictures at full size. Life update, the three of them:\n\nLisa: square in the head already, heavy in the shoulders. The one that took its piece away and ate alone.\n\nKoen: narrower, longer in the face, close to her the whole time, except when the wind called him. Not small in any worrying way. Just second.\n\nHer: from the side, a rounder back than at the capture. Fat score 3 still, perhaps 3 and a bit. I would not swear to it from 400 m.\n\n11:00 Aqqaluk came for coffee and the photos. He tapped Koen. \"That one watches. Watching is learning.\" Even the wind, I asked. Especially the wind.\n\n16:00 Backs of my thighs, again. Two sledge days in a week is my limit now. It wasn't ten years ago.\n\n22:10 Pale light outside. Bed.",
   "event": {
    "kind": "update",
@@ -236,6 +288,10 @@
   "tempC": -14,
   "weather": "bright, thin cloud",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:20 31.1 km north-west. Bright, thin cloud, -14 °C. 90 km from the station now.\n\nA real move. The longest day of the month so far.\n\n09:30 Pipaluk asked why. Honest answer: I don't know. Better drifts elsewhere. Another bear. A smell on the wind. The collar gives positions, not reasons.\n\n12:00 Booked the Twin Otter for a survey flight on the 19th, weather permitting. Three hours. Paid from the budget line I privately call \"luck\".\n\n15:30 Bjarne made cinnamon buns. The station smells like a home.\n\n18:00 Told Pipaluk she has the left window on the 19th. Debt partly paid.\n\n21:00 Batch: still north-west, a fix every four hours, steady."
  },
  {
@@ -247,6 +303,10 @@
   "tempC": -14,
   "weather": "clear, low drifting snow",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:30 23 km north-north-east. Clear, low drifting snow, -14 °C. 105 km out.\n\nShe is past where my place names say \"west of Upernavik\". On the screen the line now just says \"sea ice\". Feels like a change of address.\n\n10:00 Pipaluk and I on the phone with Ida for the weekly chart. The fast ice along the coast intact. The pack beyond it loose in places, as usual for April. Nothing alarming. Ida is careful to say \"as usual\" only when she means it, and I am careful to hear it.\n\n14:30 Wrote the monthly half page for the institute. Kept the word Aputsiaq out of it.\n\n20:00 Naja came over with Aqqaluk to borrow paper from the big printer. Would not say what for. \"Secret,\" Aqqaluk mouthed over her head.\n\n22:15 Bed."
  },
  {
@@ -258,6 +318,10 @@
   "tempC": -15,
   "weather": "sunny, light wind",
   "kind": "kill",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:45 Kill. Six fixes within about 400 m, 1.4 km since yesterday. Sunny, light wind, -15 °C.\n\nKill number four for April: the 2nd, 5th, 12th, today. Gaps of three, seven and four days. The lairs are giving.\n\n10:00 Pipaluk asked what a ringed seal pup weighs now. A few kilos at birth, then fattening fast on the mother's milk; by now mostly fat and milk. Some days a bear gets the mother too.\n\n13:00 A pair of ravens over the station, loud about something.\n\n17:00 Answered email. Ate the last cinnamon bun, which Bjarne noticed.\n\n21:30 Light still in the sky. Bed."
  },
  {
@@ -269,6 +333,10 @@
   "tempC": -15,
   "weather": "haze, calm",
   "kind": "rest",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "07:00 Rest day. 5.9 km, sleeping it off near yesterday's kill, most likely. Haze, calm, -15 °C.\n\n15:30 Naja's secret: she has drawn Aputsiaq. Big printer paper, crayon and pencil. Aputsiaq standing, the collar on, drawn carefully with a little box for the battery. Two yearlings behind her, Lisa bigger and Koen smaller. Koen has his head turned to look at his mother.\n\nI didn't tell her how right she had it. Aqqaluk must have shown her the photos from the 12th.\n\nThere is a seal in the drawing too, in a hole, looking unhappy.\n\n16:00 She asked where it would go. On the wall above my desk, I said. No, she said: in the hall, so everybody sees it. In the hall it is.\n\n21:00 Batch: still resting. So am I.",
   "notes": [
    {
@@ -286,6 +354,10 @@
   "tempC": -15,
   "weather": "sunny, light wind",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:30 25.5 km east. Sunny, light wind, -15 °C. 102 km due north of the station.\n\n10:00 Twin Otter confirmed for tomorrow, 09:00. Forecast clear and calm. The pilot wants the latest fix by 08:00. Alarm set for 06:00 to catch the night batch.\n\n12:00 Pipaluk coming as second observer. She has been excited about it all afternoon, which repays a good part of my debt.\n\n14:00 Survey rules: one pass at about 150 m, no circling over her, photographs from the side windows, then away. If she runs, we leave.\n\n20:00 Bjarne packed the thermos. Coffee and sweet tea, as in March. Apples.\n\n22:00 Bed. Won't sleep much."
  },
  {
@@ -300,6 +372,10 @@
   "cubs": {
    "count": 2,
    "how": "from the survey flight: Lisa at a lair of her own, a pup caught"
+  },
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
   },
   "text": "06:00 Night batch: 23.6 km west since yesterday. Clear, calm, bright, -14 °C.\n\n09:05 Up in the Twin Otter. Pipaluk at the left window, me at the right.\n\n10:20 Tracks first, then her. Lying on a drift by a ridge, Koen lying beside her.\n\nLisa 200 m away along the same ridge, alone, digging. A lair of her own. Forelegs down, then the head in, then out and digging again. Her mother did not help. Didn't even look round.\n\n10:22 Photo. One pass at 150 m, and as we turned away Pipaluk shouted. Lisa's head came up out of the drift with something small and grey in her jaws. A ringed seal pup. Her own.\n\nLife event: Lisa's first seal on her own. The first time anyone has seen her hunt alone, and she did not come back empty.\n\nThe first lairs a young bear digs alone are usually empty, or the pup has gone down the hole long before the roof breaks. Yearlings do catch pups in lairs now and then. Today was then.\n\n13:00 Landed. Pipaluk went through the pictures twice on the laptop, then a third time. The pup is three pixels. They are good pixels.\n\n21:00 Evening batch: they moved on. Fifteen months old, her first exam, passed. Koen, I like to think, supervised.",
   "notes": [
@@ -329,6 +405,10 @@
   "tempC": -10,
   "weather": "bright, thin cloud",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:15 22 km north-west. Bright, thin cloud, -10 °C. 125 km from the station, the farthest this month.\n\n09:00 Logged yesterday's flight properly: positions, times, the drift and the ridge, the 200 m, the pup. Pipaluk wrote the observer notes in her own hand and signed them. I like that.\n\n11:00 Called Ida. Told her about Lisa. Quiet a moment, then: \"Good for her.\" Then the chart: no change along the coast.\n\n14:00 Aqqaluk looked at the photo of Lisa for a long time. Says she went in from the thin end of the drift; a mother goes in where the snow is deep over the hollow, where the seal will be. Wrong end, and she got it anyway. Then he shrugged. \"Next time the right end. Then she eats every week.\"\n\n19:00 Supper. Bjarne asked what the bear is doing tonight. Walking, probably. Or sleeping. The midnight fix will reach me some time tomorrow."
  },
  {
@@ -340,6 +420,10 @@
   "tempC": -13,
   "weather": "sunny, light wind",
   "kind": "kill",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "07:00 Kill. 1.3 km, the fixes in a tight bunch since late yesterday. Sunny, light wind, -13 °C.\n\nNumber five for April: 2nd, 5th, 12th, 16th, 21st.\n\n10:30 Pipaluk set out the hydrophone on the long table: cable, recorder, headphones, spare batteries in a sock. Tomorrow, the crack near town, if Aqqaluk says it is safe. He came over and said it is safe if we walk where he walks.\n\n15:00 Condition, as far as I can tell: five kills in three weeks, plus whatever I can't see in the fixes. A ringed seal pup in April is mostly fat. She should be gaining. The yearlings too. I have no scale out there, only arithmetic and hope.\n\n21:30 Sun low over the sea at half past nine. Bed.",
   "event": {
    "kind": "update",
@@ -355,6 +439,10 @@
   "tempC": -10,
   "weather": "sunny, light wind",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:40 10.7 km south. Sunny, light wind, -10 °C.\n\n11:00 With Pipaluk and Aqqaluk to the crack near town. Twenty minutes on foot over the fast ice, his steps, ours in them.\n\n11:30 Hydrophone down through the crack, ten metres of cable.\n\n11:40 Nothing at first. Ice creaking. Water noise.\n\n11:52 Then a long descending trill. Another, overlapping it. A bearded seal male, singing under the ice. Then a second one, further off.\n\nPipaluk took the headphones off and handed them to me without a word, and I listened for ten minutes. Long falling spirals of sound. It goes on and on.\n\nAqqaluk listened with his head tilted. He has heard them through the hull of a boat on calm days, he says. The males sing for the females and to keep the other males off. Spring.\n\n13:30 Home. Recordings backed up twice.\n\n20:00 Played them again at the desk. Strange to hear the inside of the sea in a kitchen."
  },
  {
@@ -366,6 +454,10 @@
   "tempC": -11,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:30 13.9 km south again. Overcast, light snow, -11 °C. 104 km out.\n\nTwo days south, after the kill of the 21st. Nothing alarming.\n\n10:00 Pipaluk spent the morning making spectrograms of yesterday. The trills show as long falling curves. She printed one for Naja.\n\n14:00 Forecast for tomorrow: a storm, wet snow, 18 m/s, around -9. Wet snow in April, at 73° N. Aqqaluk doesn't like it. \"Wet snow, then frost. The crust cuts the dogs' feet.\"\n\n17:00 Brought the hydrophone kit in from the porch, dried it, packed it.\n\n19:30 Bjarne's fish soup. Second helping.\n\n21:00 Bed."
  },
  {
@@ -377,6 +469,10 @@
   "tempC": -9,
   "weather": "storm, wet snow, wind 18 m/s",
   "kind": "storm",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "Storm. Wet snow, wind 18 m/s, -9 °C. Wet snow in April. Odd.\n\n08:00 Three fixes in the night batch, 1.6 km between them. Then nothing.\n\nSnow sticking to the windows and sliding off in sheets. Bjarne: soup again.\n\n15:00 Pipaluk read a paper to me out loud. I fell asleep at the desk.",
   "notes": [
    {
@@ -394,6 +490,10 @@
   "tempC": -9,
   "weather": "clear, low drifting snow",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:20 10.8 km east-north-east. Clear, low drifting snow, -9 °C.\n\n09:00 A crust on everything after the wet snow, and new drift on top of the crust. Aqqaluk was right: no dogs today.\n\n11:30 Life update, from the fixes only. She moves less on the days after kills and more between them, the usual pattern. Rest days the 6th and 17th. Longest day so far 31.1 km, the 14th. Nothing tells me Lisa and Koen are still with her except that she behaves like a bear with yearlings: steady, not ranging. Last sighting of all three: the 19th.\n\n14:00 The station roof dripping, then freezing, then dripping.\n\n20:00 Ida called ahead of tomorrow's chart. \"There's something on it you'll want to see.\" Not very Ida, to announce.\n\n22:30 Light still. Bed.",
   "event": {
    "kind": "update",
@@ -409,6 +509,10 @@
   "tempC": -11,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:30 30.3 km north-north-east. Overcast, light snow, -11 °C. 127 km from the station.\n\n09:15 Ida's chart on my screen. The first leads opening along the coast, north of here, thin dark lines in the fast ice. About a week early, she says. She says \"early\"; I write \"early\".\n\n09:40 One chart is weather, not climate. She said that before I could.\n\n10:00 What it means for her: nothing yet. The fast ice is solid where she is, and the lairs are in it. Leads bring seals up to breathe and bears to the edges. Some bears like a lead.\n\nWhat it means in six weeks: I'll watch.\n\n14:00 Photo of the chart on the screen, for the file.\n\n19:00 Supper at Aqqaluk's. He had heard already. Hunters up north saw the water a few days ago. \"The current works under the ice there first,\" he said. \"Every year it starts there. This year sooner.\"\n\nNaja asked if Aputsiaq can swim. Yes. Very well.",
   "photos": [
    {
@@ -426,6 +530,10 @@
   "tempC": -14,
   "weather": "overcast, light snow",
   "kind": "kill",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "07:00 Kill. 1.1 km, the fixes in a knot since yesterday afternoon. Overcast, light snow, -14 °C.\n\nSix for April: 2nd, 5th, 12th, 16th, 21st, 27th.\n\n10:00 She is 128 km north of the station, getting near the Kullorsuaq ice. Aqqaluk knows a hunter there. He'll call him on the radio tomorrow and ask what they see.\n\n13:30 Pipaluk drafted the methods paragraph for the fatty acids. I added two commas and took out one \"interestingly\".\n\n17:00 Small dry snow all day. Bjarne made pizza and said nothing about the weather, which is how he complains about it.\n\n21:40 Bed."
  },
  {
@@ -437,6 +545,10 @@
   "tempC": -11,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:30 24 km north. Overcast, light snow, -11 °C. Off Kullorsuaq now, about 50 km south of the village on the sea ice. 151 km from the station.\n\n12:10 Aqqaluk radioed a hunter in Kullorsuaq from the station. Long conversation in Greenlandic; I caught \"nanoq\" and the numbers.\n\n12:40 What the hunter says, through Aqqaluk: ice good south of the village, plenty of seals. A bear's tracks last week, a single bear, big. No female with yearlings seen. They'll keep an eye out.\n\nAqqaluk read him the last fixes. They will pass them on to whoever goes out that way. Nobody goes near her; Aqqaluk said that twice.\n\n16:00 Pipaluk asked if the big single bear is a male. Can't tell from \"big\". April is mating season. But a female with yearlings is still nursing and not in oestrus, and she avoids males. Writing that down so that I don't overthink it.\n\n22:00 Bed."
  },
  {
@@ -448,6 +560,10 @@
   "tempC": -14,
   "weather": "clear, calm, bright",
   "kind": "long",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:10 Night batch. Read it twice.\n\n59.6 km north-west in one day. Clear, calm, bright, -14 °C. Now 74.5° N 58.5° W, still off Kullorsuaq but out at the southern edge of Melville Bay, about 200 km from the station.\n\nThe longest day of the month, by almost double. A straight line between fixes, so the real walk was longer.\n\n09:00 Why? Nothing on the chart: no new lead out there, no storm. No kill before it. No sighting. Pipaluk suggested the hunter's big bear. Possible. Just as possible: a smell, better drifts, nothing at all. I don't know.\n\n11:00 Called Ida. On her chart the ice where she is now looks the same as where she was.\n\n14:00 Aqqaluk, when I showed him: \"She knows where she is going. You don't.\" Then coffee.\n\n20:00 60 km with yearlings sixteen months old. They can do it. I'd still like to see them.",
   "notes": [
    {
@@ -469,6 +585,10 @@
   "tempC": -11,
   "weather": "clear, calm, bright",
   "kind": "normal",
+  "chapter": {
+   "n": 3,
+   "title": "The Feast"
+  },
   "text": "06:30 22 km south-south-east. Clear, calm, bright, -11 °C. 180 km out. A step back from yesterday.\n\nApril in numbers:\n\n482 km fix to fix. Net about 110 km north-north-west.\n\n6 kills in the fixes (2nd, 5th, 12th, 16th, 21st, 27th). One of them seen.\n\n2 storm days. 2 rest days. Longest day 59.6 km, the 29th.\n\n2 sightings, both with both yearlings: the 12th from the sledge, the 19th from the air.\n\n1 seal of Lisa's own. 1 point for Koen against the wind, and 2 more for the wind.\n\n1 lair I stood beside. Not hers.\n\n22:30 Sun just down. Still light enough to read by.",
   "notes": [
    {
