@@ -116,15 +116,27 @@ function readDiary(month) {
 
 // A margin note is a one-line paragraph starting with "> ": it is kept apart from the text, with the number of the
 // paragraph it comments on (counted from 0), so the page can write it in the margin beside that paragraph.
+// The first paragraph, "Previously: ...", is one sentence on where the family is, for a reader who opens any day.
 function splitNotes(raw) {
   const body = [];
   const notes = [];
+  let previously = '';
   for (const para of raw.split(/\n\s*\n/)) {
     const t = para.trim();
-    if (t.startsWith('> ')) notes.push({ after: Math.max(body.length - 1, 0), text: t.slice(2).trim() });
+    if (!body.length && !notes.length && !previously && t.startsWith('Previously: ')) previously = t.slice(12).trim();
+    else if (t.startsWith('> ')) notes.push({ after: Math.max(body.length - 1, 0), text: t.slice(2).trim() });
     else if (t) body.push(t);
   }
-  return { text: body.join('\n\n'), notes };
+  return { previously, text: body.join('\n\n'), notes };
+}
+
+// The chapters of the family's year (tools/chapters.json): each day carries its chapter's number and title, and the
+// first day of a chapter says so, so the page can open the chapter there.
+const chapters = JSON.parse(fs.readFileSync(path.join(root, 'tools/chapters.json'), 'utf8')).chapters;
+function chapterOf(date) {
+  const i = chapters.findLastIndex((c) => c.from <= date);
+  if (i < 0) return {};
+  return { chapter: { n: i + 1, title: chapters[i].title, ...(chapters[i].from === date ? { opens: true } : {}) } };
 }
 
 // A day's photographs (tools/photos.json), those whose file is in public/photos as <date>-<n>-<key>.webp
@@ -165,6 +177,8 @@ for (const [month, list] of Object.entries(byMonth)) {
     weather: d.weather,
     kind: d.kind,
     ...(extra[d.date] ? { cubs: extra[d.date] } : {}),
+    ...chapterOf(d.date),
+    ...(text[d.date]?.previously ? { previously: text[d.date].previously } : {}),
     text: text[d.date]?.text || '',
     ...(text[d.date]?.notes.length ? { notes: text[d.date].notes } : {}),
     ...photosOf(d.date),
