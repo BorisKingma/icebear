@@ -52,7 +52,10 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   Tagak's boat; the fast on land begins. Capture numbers (24 Mar): 192 cm, about 190 kg, fat score 3; yearlings
   about 90 and 75 kg. Naja's drawing of Aputsiaq hangs in the Pond Inlet room.
 - Photos: tools/photos.json lists each picture's caption and prompt; the images are made with autodev's designer
-  and converted with tools/convert-photos.py into public/photos/<date>-<n>.webp. Dec to Mar have none yet.
+  and converted with tools/convert-photos.py into public/photos/<date>-<n>.webp, then tools/key-photos.js renames
+  each to <date>-<n>-<key>.webp (a hash of the file). Only the day's entry names the file, which keeps a later
+  day's photo hidden; the Worker does not gate photos by date, because the deploy checks that every new file in
+  public/ answers 200. Dec to Mar have none yet.
 - Tools for the next writer: `node tools/skeleton.js <yyyy-mm>` prints the month's facts; `node tools/check-diary.js
   <yyyy-mm>` checks the words and the format. Land days: a waypoint with `"land": true` keeps her ashore, and the
   place reads "land, ...".

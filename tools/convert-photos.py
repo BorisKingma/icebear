@@ -1,5 +1,6 @@
 # Converts the designer's images (<date>-<n>.png or .jpg) into the diary's photos: public/photos/<date>-<n>.webp,
-# 1200 px wide, under about 250 KB. Usage: python3 -I tools/convert-photos.py <folder with the images>
+# 1200 px wide, under about 250 KB; then node tools/key-photos.js names each one <date>-<n>-<key>.webp.
+# Usage: python3 -I tools/convert-photos.py <folder with the images>
 import os
 import re
 import sys

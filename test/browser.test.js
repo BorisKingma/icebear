@@ -150,8 +150,10 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.equal(p.caps.length, 2);
         for (const cap of p.caps) assert.match(cap, /image: generated$/);
         assert.ok(p.scrollW <= width, `no sideways scroll at ${width}: ${p.scrollW}`);
+        // A later photo cannot be found: its plain name answers 404 and only its day's entry (404 today) names the file.
         assert.equal(await c.evaluate(`fetch('/photos/2027-07-30-1.webp').then((r) => r.status)`), 404, 'a later photo is not served');
-        assert.equal(await c.evaluate(`fetch('/photos/2027-04-12-1.webp').then((r) => r.status)`), 200);
+        assert.equal(await c.evaluate(`fetch('/api/day/2027-07-30').then((r) => r.status)`), 404, 'a later day is not served');
+        assert.equal(await c.evaluate(`fetch('/api/day/2027-04-12').then((r) => r.json()).then((d) => fetch(d.photos[1].src)).then((r) => r.status)`), 200);
         await c.evaluate(`document.querySelector('#e-photos')?.scrollIntoView()`);
         await shot(c, `july-photos-${width}`);
         await c.evaluate(`document.querySelector('#e-photos button').click()`);

@@ -50,21 +50,14 @@ export function handleApi(url, now = Date.now(), entries = ENTRIES) {
   return json({ error: 'Not found.' }, 404);
 }
 
-// A diary photo (/photos/<date>-<n>.webp) is served only once its day has come.
-export function photoAllowed(pathname, now = Date.now()) {
-  const m = /^\/photos\/(\d{4}-\d{2}-\d{2})-\d+\.webp$/.exec(pathname);
-  return Boolean(m) && m[1] >= FIRST_DAY && m[1] <= diaryToday(now);
-}
-
+// A diary photo is public/photos/<date>-<n>-<key>.webp, the key a hash of the file: its name is given out only
+// in its day's entry, so a later day's photo cannot be found on the site before its day.
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname.startsWith('/api/')) {
       if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'GET only.' }, 405);
       return handleApi(url);
-    }
-    if (url.pathname.startsWith('/photos/') && !photoAllowed(url.pathname)) {
-      return new Response('Not found.', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
     }
     return env.ASSETS.fetch(request);
   },

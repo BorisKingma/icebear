@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { km, onLand, iceAt } from '../public/js/geo.js';
 import { ENTRIES } from '../entries/index.js';
 import { FIRST_DAY, diaryToday } from '../src/worker.js';
@@ -86,14 +87,18 @@ test('days of diary left after today', () => {
   assert.ok(left >= 0, 'the diary has run out of written days');
 });
 
-test('photos: each listed photo exists, is a small webp, and sits on its own day', () => {
+test('photos: each listed photo exists, is a small webp, sits on its own day and carries its key', () => {
   const dir = path.join(root, 'public/photos');
   const files = fs.readdirSync(dir);
   const listed = ENTRIES.flatMap((e) => (e.photos || []).map((p) => [e.date, p]));
   assert.ok(listed.length >= 25, `${listed.length} photos`);
   for (const [date, p] of listed) {
-    assert.match(p.src, new RegExp(`^/photos/${date}-\\d\\.webp$`));
-    const size = fs.statSync(path.join(root, 'public', p.src)).size;
+    // The key (a hash of the file) keeps a later day's photo from being guessed: only its entry names it.
+    const m = new RegExp(`^/photos/${date}-\\d-([0-9a-f]{16})\\.webp$`).exec(p.src);
+    assert.ok(m, `${p.src} is <date>-<n>-<key>.webp`);
+    const bytes = fs.readFileSync(path.join(root, 'public', p.src));
+    assert.equal(crypto.createHash('sha256').update(bytes).digest('hex').slice(0, 16), m[1], `${p.src}: key`);
+    const size = bytes.length;
     assert.ok(size <= 260_000, `${p.src}: ${size} bytes`);
     assert.ok(p.caption.length > 10, `${p.src} has a caption`);
   }
@@ -116,5 +121,6 @@ test('no entry text or position ships in the public files', () => {
     const s = fs.readFileSync(f, 'utf8');
     assert.ok(!s.includes(sample), `${f} carries entry text`);
     assert.ok(!s.includes(`"lat":${lat}`) && !s.includes(`${lon},${lat}`), `${f} carries a position`);
+    assert.doesNotMatch(s, /\d{4}-\d{2}-\d{2}-\d+-[0-9a-f]{16}\.webp/, `${f} names a photo`);
   }
 });

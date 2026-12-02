@@ -3,7 +3,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { handleApi, photoAllowed } from '../src/worker.js';
+import { handleApi } from '../src/worker.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'public');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp' };
@@ -16,9 +16,6 @@ export function serve(port = 8788, now = null) {
       res.writeHead(r.status, Object.fromEntries(r.headers));
       res.end(await r.text());
       return;
-    }
-    if (url.pathname.startsWith('/photos/') && !photoAllowed(url.pathname, now ? Date.parse(now) : Date.now())) {
-      res.writeHead(404); res.end('not found'); return;
     }
     let p = path.normalize(decodeURIComponent(url.pathname)).replace(/^(\.\.[/\\])+/, '');
     if (p.endsWith('/')) p += 'index.html';

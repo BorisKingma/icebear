@@ -113,12 +113,17 @@ function readDiary(month) {
   return out;
 }
 
-// A day's photographs (tools/photos.json), those whose file is in public/photos.
+// A day's photographs (tools/photos.json), those whose file is in public/photos as <date>-<n>-<key>.webp
+// (tools/key-photos.js): only the entry names the file, and the Worker gives the entry out only on its day.
 const photoList = JSON.parse(fs.readFileSync(path.join(root, 'tools/photos.json'), 'utf8')).photos;
+const photoFiles = fs.existsSync(path.join(root, 'public/photos')) ? fs.readdirSync(path.join(root, 'public/photos')) : [];
 function photosOf(date) {
   const list = (photoList[date] || [])
-    .map((p, i) => ({ src: `/photos/${date}-${i + 1}.webp`, caption: p.caption }))
-    .filter((p) => fs.existsSync(path.join(root, 'public', p.src)));
+    .map((p, i) => {
+      const file = photoFiles.find((f) => new RegExp(`^${date}-${i + 1}-[0-9a-f]{16}\\.webp$`).test(f));
+      return { src: file && `/photos/${file}`, caption: p.caption };
+    })
+    .filter((p) => p.src);
   return list.length ? { photos: list } : {};
 }
 

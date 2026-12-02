@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import worker, { handleApi, diaryToday, dayNumber, photoAllowed } from '../src/worker.js';
+import worker, { handleApi, diaryToday, dayNumber } from '../src/worker.js';
 
 const at = (iso) => Date.parse(iso);
 const get = async (p, now) => {
@@ -48,24 +48,17 @@ test('only GET reaches the API; everything else goes to the assets', async () =>
   assert.equal(await page.text(), 'asset');
 });
 
-test('a photo is served only once its day has come', async () => {
-  assert.equal(photoAllowed('/photos/2027-04-12-1.webp', at('2027-04-12T06:00:00Z')), true);
-  assert.equal(photoAllowed('/photos/2027-04-12-1.webp', at('2027-04-12T05:59:00Z')), false);
-  assert.equal(photoAllowed('/photos/2026-11-30-1.webp', at('2027-04-12T07:00:00Z')), false);
-  assert.equal(photoAllowed('/photos/../index.html', at('2027-04-12T07:00:00Z')), false);
-  const env = { ASSETS: { fetch: async () => new Response('photo') } };
-  const later = await worker.fetch(new Request('https://icebear.glyx.one/photos/2099-01-01-1.webp'), env);
-  assert.equal(later.status, 404);
-});
-
-test('the Wrangler configuration sends photo requests to the Worker first', () => {
-  const conf = fs.readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8');
-  assert.deepEqual(JSON.parse(conf).assets.run_worker_first, ['/photos/*']);
-});
-
-test('a day carries its photos only once the day has come', async () => {
+test('a day names its photos only once the day has come', async () => {
   assert.equal((await get('/api/day/2027-04-12', at('2027-04-11T07:00:00Z'))).status, 404);
   const after = await get('/api/day/2027-04-12', at('2027-04-12T07:00:00Z'));
   assert.equal(after.body.photos.length, 2);
-  assert.equal(after.body.photos[0].src, '/photos/2027-04-12-1.webp');
+  assert.match(after.body.photos[0].src, /^\/photos\/2027-04-12-1-[0-9a-f]{16}\.webp$/);
+  // No other answer names a photo: the list of days carries none.
+  const days = await get('/api/days', at('2027-07-31T07:00:00Z'));
+  assert.doesNotMatch(JSON.stringify(days.body), /photos\//);
+});
+
+test('every file in public/ is served as it is, photos too (the deploy checks each new one for a 200)', () => {
+  const conf = JSON.parse(fs.readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'));
+  assert.equal(conf.assets.run_worker_first, undefined);
 });
