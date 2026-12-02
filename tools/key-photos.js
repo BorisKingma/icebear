@@ -4,7 +4,8 @@
 // Before keying, each photo gets an XMP note in the file itself that it is a generated image (same pixels, new
 // bytes: Cloudflare stores assets by their content, and content first uploaded by a deploy that was rolled back
 // came back 404 for two of the photos; fresh bytes are uploaded fresh).
-// Usage: node tools/key-photos.js (after tools/convert-photos.py; a photo already noted and keyed is left alone)
+// Usage: node tools/key-photos.js (after tools/convert-photos.py; a photo already noted and keyed is left alone),
+// or node tools/key-photos.js --fresh <date>-<n> (see refresh below).
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -39,8 +40,38 @@ export function noteGenerated(bytes) {
   return Buffer.concat([riff, body]);
 }
 
+// Fresh bytes for a photo already noted: the XMP packet gets one more line of padding (allowed by XMP, ignored
+// by every reader). For a photo whose upload came back 404 at the deploy: its content is known to Cloudflare by
+// then, so the same bytes would not be uploaded again.
+export function refresh(bytes) {
+  const out = [bytes.subarray(8, 12)];
+  for (let at = 12; at < bytes.length; ) {
+    const size = bytes.readUInt32LE(at + 4);
+    const fourcc = bytes.toString('ascii', at, at + 4);
+    const data = bytes.subarray(at + 8, at + 8 + size);
+    out.push(fourcc === 'XMP ' ? chunk(fourcc, Buffer.from(data.toString().replace('<?xpacket end', `${' '.repeat(99)}\n<?xpacket end`))) : bytes.subarray(at, at + 8 + size + (size % 2)));
+    at += 8 + size + (size % 2);
+  }
+  const body = Buffer.concat(out);
+  const riff = Buffer.alloc(8);
+  riff.write('RIFF', 0, 'ascii');
+  riff.writeUInt32LE(body.length, 4);
+  return Buffer.concat([riff, body]);
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
+  // node tools/key-photos.js --fresh 2027-03-28-3: that photo gets fresh bytes and so a new key.
+  const fresh = process.argv[2] === '--fresh' ? process.argv[3] : null;
   for (const name of fs.readdirSync(dir).sort()) {
+    if (fresh && !name.startsWith(`${fresh}-`)) continue;
+    if (fresh) {
+      const bytes = refresh(fs.readFileSync(path.join(dir, name)));
+      const next = `${fresh}-${photoKey(bytes)}.webp`;
+      fs.writeFileSync(path.join(dir, next), bytes);
+      fs.unlinkSync(path.join(dir, name));
+      console.log(`${name} -> ${next}`);
+      continue;
+    }
     const m = /^(\d{4}-\d{2}-\d{2}-\d+)(-[0-9a-f]{16})?\.webp$/.exec(name);
     if (!m) continue;
     const bytes = noteGenerated(fs.readFileSync(path.join(dir, name)));
