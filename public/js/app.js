@@ -149,6 +149,29 @@ function applyView() {
     const x = +g.dataset.cx, y = +g.dataset.cy - 12 * k, s = 4 * k;
     g.firstChild.setAttribute('d', `M${x - s} ${y - s}L${x + s} ${y + s}M${x + s} ${y - s}L${x - s} ${y + s}`);
   }
+  fitLabels(k);
+}
+
+// A name the map's edge would cut moves inside it: a town's to the other side of its dot, then any name slides in
+// along the edge. A name whose place is off the map is hidden.
+function fitLabels(k) {
+  const pad = 4 * k, x0 = view.x + pad, x1 = view.x + view.w - pad, y0 = view.y + pad, y1 = view.y + view.h - pad;
+  for (const t of layers.labels.querySelectorAll('text')) {
+    const x = +t.getAttribute('x'), y = +t.getAttribute('y'), side = +t.dataset.dx || 0;
+    t.removeAttribute('transform');
+    if (side) { t.setAttribute('text-anchor', side > 0 ? 'start' : 'end'); t.setAttribute('dx', side * k); }
+    const off = x < view.x || x > view.x + view.w || y < view.y || y > view.y + view.h;
+    if (off) { t.setAttribute('display', 'none'); continue; }
+    t.removeAttribute('display');
+    let b = t.getBBox();
+    if (side && (b.x < x0 || b.x + b.width > x1)) {
+      t.setAttribute('text-anchor', side > 0 ? 'end' : 'start'); t.setAttribute('dx', -side * k);
+      b = t.getBBox();
+    }
+    const sx = Math.max(0, x0 - b.x) - Math.max(0, b.x + b.width - x1);
+    const sy = Math.max(0, y0 - b.y) - Math.max(0, b.y + b.height - y1);
+    if (sx || sy) t.setAttribute('transform', `translate(${sx} ${sy})`);
+  }
 }
 
 function animateTo(target) {

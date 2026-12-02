@@ -1,5 +1,6 @@
 // Browser proof at 390 and 360 px: today's entry, the map with its track, a tapped dot opens that day,
-// earlier/later, and the WWF button. Chromium over the DevTools protocol; its profile is removed in a finally.
+// earlier/later, and the WWF button; a July day and a November day with their photos, and no map label cut at the
+// edge. Chromium over the DevTools protocol; its profile is removed in a finally.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -14,6 +15,16 @@ const CHROME = ['chromium', 'chromium-browser', 'google-chrome'].find((c) => {
 });
 const NOW = '2027-01-10T07:00:00Z'; // day 41
 const LATER = '2027-07-27T07:00:00Z'; // day 239
+const NOVEMBER = '2027-11-19T07:00:00Z'; // day 354: back on the ice, her first seal, one yearling
+
+// The whole-track view keeps every map label it shows wholly inside the map, none cut at an edge.
+const CLIPPED_LABELS = `(() => {
+  const m = document.getElementById('map').getBoundingClientRect();
+  return [...document.querySelectorAll('.m-label')].map((t) => [t.textContent, t.getBoundingClientRect()])
+    .filter(([, r]) => r.right > m.left && r.left < m.right && r.bottom > m.top && r.top < m.bottom)
+    .filter(([, r]) => r.left < m.left - .5 || r.right > m.right + .5 || r.top < m.top - .5 || r.bottom > m.bottom + .5)
+    .map(([name]) => name);
+})()`;
 
 async function cdp(wsUrl) {
   const ws = new WebSocket(wsUrl);
@@ -58,6 +69,8 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
   const port = server.address().port;
   const server2 = await serve(0, LATER);
   const port2 = server2.address().port;
+  const server3 = await serve(0, NOVEMBER);
+  const port3 = server3.address().port;
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'icebear-proof-'));
   let chrome;
   try {
@@ -166,6 +179,44 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           await c.evaluate(`scrollTo(0, 0)`);
           await shot(c, `july-top-${width}`);
         }
+        assert.deepEqual(await c.evaluate(CLIPPED_LABELS), [], `labels cut at the map's edge at ${width}`);
+      }
+
+      // November: 19 November, back on the fast ice, one yearling seen with her at her first seal, one photo.
+      for (const width of [390, 360]) {
+        await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
+        await c.send('Page.navigate', { url: `http://127.0.0.1:${port3}/` });
+        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('19 November 2027')`), 'the November day');
+        await until(() => c.evaluate(`[...document.querySelectorAll('#e-photos img')].length === 1
+          && document.querySelector('#e-photos img').complete && document.querySelector('#e-photos img').naturalWidth === 1200`), 'the November photo to load', 10000);
+        const n = await c.evaluate(`({
+          day: document.getElementById('e-day').textContent,
+          place: document.getElementById('e-place').textContent,
+          dots: document.querySelectorAll('.m-dot').length,
+          cubs: [...document.querySelectorAll('.m-cub title')].map((t) => t.textContent),
+          cap: document.querySelector('#e-photos figcaption').textContent,
+          next: document.getElementById('next').disabled,
+          scrollW: document.documentElement.scrollWidth,
+        })`);
+        await shot(c, `november-${width}`);
+        assert.match(n.day, /Day 354/);
+        assert.match(n.place, /^(sea ice|fast ice)/);
+        assert.equal(n.dots, 354);
+        assert.match(n.cubs.at(-1), /one yearling/, "the 19th's sighting is of one yearling");
+        assert.match(n.cap, /first seal.*image: generated$/);
+        assert.equal(n.next, true, 'the 19th has no later day');
+        assert.ok(n.scrollW <= width, `no sideways scroll at ${width}: ${n.scrollW}`);
+        assert.deepEqual(await c.evaluate(CLIPPED_LABELS), [], `labels cut at the map's edge at ${width}`);
+        assert.equal(await c.evaluate(`fetch('/api/day/2027-11-20').then((r) => r.status)`), 404, 'the 20th is not served yet');
+        if (process.env.ICEBEAR_SHOTS) {
+          await c.evaluate(`document.querySelector('#e-photos').scrollIntoView()`);
+          await shot(c, `november-photo-${width}`);
+        }
+        // Earlier from the 19th is the 18th, still on the ice.
+        await c.evaluate(`document.getElementById('prev').click()`);
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '18 November 2027'`), 'the 18th');
+        assert.match(await c.evaluate(`document.getElementById('e-place').textContent`), /^(sea ice|fast ice)/);
+        await c.evaluate(`history.replaceState(null, '', '/')`);
       }
     } finally {
       c.close();
@@ -175,5 +226,6 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
     fs.rmSync(profile, { recursive: true, force: true });
     server.close();
     server2.close();
+    server3.close();
   }
 });
