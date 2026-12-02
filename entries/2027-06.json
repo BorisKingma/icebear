@@ -36,7 +36,7 @@
   "tempC": -2,
   "weather": "bright, midnight sun",
   "kind": "normal",
-  "text": "06:45 Batch in, six fixes. 17.7 km, south-west then west. 74.8° N 61.0° W, minus 2, bright.\n\nMoving off after a kill the way she does: not far, not fast, the meal settling.\n\n10:00 Entered yesterday's seal count in the institute's file, with a note that it was not a survey. 23 seals, four hours, one sledge, no method.\n\nCondition, as far as I can tell: nobody has seen her since 21 May. Two kills I'm fairly sure of since then (the 22nd and yesterday) and the movement of a bear in no hurry. The smaller one's leg I can't know about from here. I keep writing that sentence in different words.\n\n14:30 Naja after school with a question for her class: does Aputsiaq know it's June? I said she knows the seals are lying on top of the ice now, which for a bear is the same thing. Naja wrote that down.\n\n22:00 Bright. Blinds down. Bed.",
+  "text": "06:45 Batch in, six fixes. 17.7 km, south-west then west. 74.8° N 61.0° W, minus 2, bright.\n\nMoving off after a kill the way she does: not far, not fast, the meal settling.\n\n10:00 Entered yesterday's seal count in the institute's file, with a note that it was not a survey. 23 seals, four hours, one sledge, no method.\n\nCondition, as far as I can tell: nobody has seen her since 21 May. Two kills I'm fairly sure of since then (the 22nd and yesterday) and the movement of a bear in no hurry. Koen's leg I can't know about from here. I keep writing that sentence in different words.\n\n14:30 Naja after school with a question for her class: does Aputsiaq know it's June? I said she knows the seals are lying on top of the ice now, which for a bear is the same thing. Naja wrote that down.\n\n22:00 Bright. Blinds down. Bed.",
   "event": {
    "kind": "update",
    "title": "Condition: two kills since 21 May, in no hurry"
@@ -105,7 +105,13 @@
   "tempC": 0,
   "weather": "gale and fog, rain on the ice",
   "kind": "storm",
-  "text": "07:00 Two fixes of six. Gale and fog out there, rain on the ice. 2.3 km between them, 74.2° N 62.5° W, 0 °C.\n\nRain on sea ice in June. I don't like that sentence.\n\n10:00 Gale here too. Tomorrow's flight uncertain.\n\nCoffee. Data entry. More coffee."
+  "text": "07:00 Two fixes of six. Gale and fog out there, rain on the ice. 2.3 km between them, 74.2° N 62.5° W, 0 °C.\n\nRain on sea ice in June. I don't like that sentence.\n\n10:00 Gale here too. Tomorrow's flight uncertain.\n\nCoffee. Data entry. More coffee.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Gale out there. Koen vs. wind: 1–19, I assume."
+   }
+  ]
  },
  {
   "date": "2027-06-09",
@@ -120,16 +126,27 @@
    "count": 2,
    "how": "from the survey aircraft: both yearlings on a floe beside her"
   },
-  "text": "05:30 Batch in. 31.1 km north-west overnight. 74.5° N 63.1° W. Plus 6, sunny, melt ponds.\n\n07:15 Wind down. Flight on.\n\n09:40 Over the bay. More water than ice in the east, then broken floes, then bigger ones.\n\n10:55 The pilot banked at her fix and the man in the right-hand seat saw them first: three bears on one floe, dark water all round. She was walking. Both yearlings behind her, then one ahead.\n\nThe smaller one walking normally. I watched it for the whole circle, both circles. Weight on all four feet, no hitch in the left foreleg. Whatever it was in May, it has mended.\n\nCounted twice. Photos, several.\n\n11:30 Couldn't write anything on the way back, so I'm writing it now.\n\nFor the file: 9 June 2027, BB-117 with both yearlings, the smaller one no longer limping, seen from the survey aircraft. On 23 May Aqqaluk said: watch whether it keeps pace with her. It does.\n\n15:00 Rang Aqqaluk. He said \"good\", then nothing for a while, then \"good\" again.",
+  "text": "05:30 Batch in. 31.1 km north-west overnight. 74.5° N 63.1° W. Plus 6, sunny, melt ponds.\n\n07:15 Wind down. Flight on.\n\n09:40 Over the bay. More water than ice in the east, then broken floes, then bigger ones.\n\n10:55 The pilot banked at her fix and the man in the right-hand seat saw them first: three bears on one floe, dark water all round. She was walking. Both yearlings behind her, then one ahead.\n\nOn the second circle Lisa was at the floe's edge, square on, facing a young male on the next floe across a strip of black water. She did not move. He looked, and looked away, and slid in and swam off the other way. Only then did she turn back to her mother.\n\nKoen walking normally. I watched it for the whole circle, both circles. Weight on all four feet, no hitch in the left foreleg. Whatever it was in May, it has mended. He stood up once at the far end of the floe, nose high into the wind.\n\nCounted twice. Photos, several.\n\n11:30 Couldn't write anything on the way back, so I'm writing it now.\n\nFor the file: 9 June 2027, BB-117 with both yearlings, the smaller one no longer limping, seen from the survey aircraft. On 23 May Aqqaluk said: watch whether it keeps pace with her. It does.\n\n15:00 Rang Aqqaluk. He said \"good\", then nothing for a while, then \"good\" again.",
+  "notes": [
+   {
+    "after": 4,
+    "text": "Lisa promoted: Colonel. The young male did not stay to argue."
+   },
+   {
+    "after": 5,
+    "text": "Koen back on four good legs. The wind has been warned."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-06-09-1-a5275617c8a9550c.webp",
-    "caption": "Three bears on a floe in the middle of the bay. Both yearlings, both walking well. I counted twice."
+    "caption": "Three bears on a floe in the middle of the bay. Lisa at the edge, Koen walking well. I counted twice."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Both yearlings on a floe; the limp has mended"
+   "title": "Lisa faces down a young male; Koen's limp mended",
+   "rank": "Colonel"
   }
  },
  {
@@ -141,10 +158,10 @@
   "tempC": 8,
   "weather": "grey, wind 8 m/s",
   "kind": "normal",
-  "text": "06:30 Six fixes. 13.7 km, a short loop south-east. 74.4° N 62.7° W. Plus 8, grey, wind 8 m/s. Warmest fix of the year.\n\n09:00 Went through yesterday's photos on the big screen. The floe was about 300 m across. Her: wide across the rump, belly swinging. The yearlings: long and lean, the bigger one's head nearly level with her shoulder.\n\n12:00 Sent the sighting note to the institute and to Ida. Ida wrote back one line: \"Good. Now the floe has to hold.\"\n\n15:00 She's right. They're on floes now, not on fast ice. Every floe is drifting somewhere.\n\n17:30 Naja came to see the photos and asked which one is the smaller one. I showed her. She said, \"But they're the same.\" Not quite. From the air, almost.",
+  "text": "06:30 Six fixes. 13.7 km, a short loop south-east. 74.4° N 62.7° W. Plus 8, grey, wind 8 m/s. Warmest fix of the year.\n\n09:00 Went through yesterday's photos on the big screen. The floe was about 300 m across. Her: wide across the rump, belly swinging. The yearlings: long and lean, Lisa's head nearly level with her shoulder, Koen a hand lower.\n\n12:00 Sent the sighting note to the institute and to Ida. Ida wrote back one line: \"Good. Now the floe has to hold.\"\n\n15:00 She's right. They're on floes now, not on fast ice. Every floe is drifting somewhere.\n\n17:30 Naja came to see the photos and asked which one is Koen. I showed her. She said, \"But they're the same.\" Not quite. From the air, almost.",
   "event": {
    "kind": "update",
-   "title": "Photos: she wide in the rump, the yearlings long and lean"
+   "title": "Photos: she wide in the rump, Lisa and Koen long and lean"
   }
  },
  {
@@ -179,6 +196,12 @@
   "weather": "sunny, melt ponds",
   "kind": "normal",
   "text": "06:30 Batch, six of six. 14.7 km north-west. 74.0° N 62.4° W. Plus 1, sunny, melt ponds.\n\n10:00 Sun on the station for the first time in three days. Opened every window.\n\n13:00 Snow buntings feeding young in the wall of the old store. In and out every couple of minutes with insects. A month ago they came in with the snow.\n\nLife update, short: two quiet days of 15 and 17 km since the long one, no kill cluster since the 2nd, which is eleven days. Not alarming. Basking seals are hard to catch (Aqqaluk's two in a dozen). She has had the best of the spring already and is living partly on it. I would like another cluster soon.\n\n20:00 Naja and two friends on the hill with a kite. No wind. They ran.",
+  "notes": [
+   {
+    "after": 4,
+    "text": "Koen would have found them a wind. He always finds one."
+   }
+  ],
   "event": {
    "kind": "update",
    "title": "No kill for eleven days; living on the spring"
@@ -247,7 +270,13 @@
   "tempC": 0,
   "weather": "fog, calm",
   "kind": "rest",
-  "text": "06:40 Six fixes inside 2 km. Rest. 73.9° N 63.7° W. 0 °C, fog, calm.\n\nDay 200.\n\n10:00 Life update, a proper one, from the 9 June photos and three weeks of fixes.\n\nCondition, as far as I can tell: she looks fat. From the air, perhaps a 4; wide behind, a belly that sways when she walks. At the capture she was a 3. If she is a 4, the spring did what it should. How many kilograms that is I won't write down; nobody has weighed her, and from 300 m nobody can.\n\nThe yearlings: nearly at her shoulder now. When they stood together the bigger one's head was level with her back. About seventeen and a half months old. Both walking, both keeping pace.\n\nThe male: nothing. No sighting, no report, no long run in the fixes since 9 and 10 May. The Kullorsuaq hunter's tracks went north and came back alone. I'm treating that chapter as closed. In pencil.\n\n15:00 Fog. Coffee. Two hundred days in this notebook.",
+  "text": "06:40 Six fixes inside 2 km. Rest. 73.9° N 63.7° W. 0 °C, fog, calm.\n\nDay 200.\n\n10:00 Life update, a proper one, from the 9 June photos and three weeks of fixes.\n\nCondition, as far as I can tell: she looks fat. From the air, perhaps a 4; wide behind, a belly that sways when she walks. At the capture she was a 3. If she is a 4, the spring did what it should. How many kilograms that is I won't write down; nobody has weighed her, and from 300 m nobody can.\n\nThe yearlings: nearly at her shoulder now. When they stood together Lisa's head was level with her back. About seventeen and a half months old. Both walking, both keeping pace. Lisa a step ahead of her mother, as usual; Koen a step behind, sniffing the air.\n\nThe male: nothing. No sighting, no report, no long run in the fixes since 9 and 10 May. The Kullorsuaq hunter's tracks went north and came back alone. I'm treating that chapter as closed. In pencil.\n\n15:00 Fog. Coffee. Two hundred days in this notebook.",
+  "notes": [
+   {
+    "after": 6,
+    "text": "Day 200. Present: one mother, one Colonel, one meteorologist."
+   }
+  ],
   "event": {
    "kind": "update",
    "title": "Condition: fat score 4 from the air, perhaps"
@@ -338,7 +367,13 @@
   "tempC": 5,
   "weather": "grey, wind 8 m/s",
   "kind": "long",
-  "text": "06:30 Batch in. 48.8 km since yesterday, south. 72.6° N 64.5° W. Plus 5, grey, wind 8 m/s.\n\nThe second long day this week. North wind out there, Ida says, the floes going south in front of it, and her on them, going the same way.\n\n10:00 This is the part of the year I wrote about at the end of March: the ice changing, and me watching the charts more than I'd like. Here it is.\n\n12:00 Aqqaluk on the radio from his boat: wind from the north here too, cold for June, fish biting.\n\n15:00 Packing, half-heartedly. The boxes are on the floor. The things are not in them.\n\nFour days in Upernavik left."
+  "text": "06:30 Batch in. 48.8 km since yesterday, south. 72.6° N 64.5° W. Plus 5, grey, wind 8 m/s.\n\nThe second long day this week. North wind out there, Ida says, the floes going south in front of it, and her on them, going the same way.\n\n10:00 This is the part of the year I wrote about at the end of March: the ice changing, and me watching the charts more than I'd like. Here it is.\n\n12:00 Aqqaluk on the radio from his boat: wind from the north here too, cold for June, fish biting.\n\n15:00 Packing, half-heartedly. The boxes are on the floor. The things are not in them.\n\nFour days in Upernavik left.",
+  "notes": [
+   {
+    "after": 1,
+    "text": "North wind on the floes. Koen vs. wind: 1–20, I assume."
+   }
+  ]
  },
  {
   "date": "2027-06-26",
@@ -360,7 +395,7 @@
   "tempC": 1,
   "weather": "bright, midnight sun",
   "kind": "normal",
-  "text": "06:30 Batch in. 17.4 km north. 73.1° N 64.8° W. Plus 1, bright, midnight sun.\n\n09:00 Packed. Everything I own here fits in three boxes and a rifle case. Photo, for the insurance and for me.\n\n17:00 Naja at the door with the folder. Inside: Aputsiaq in crayon, on a floe, with two yearlings, both walking on four legs (I checked). A blue sea all round and a yellow sun with a face. On the back, in pencil, in her careful hand: For Pond Inlet. So she knows where to go.\n\nI said I'd put it on the wall there, above the desk, where Ida's chart goes. She said not under the chart. Beside it.\n\n22:30 Bright. The drawing is in the rifle case, flat, the one dry safe place I have.",
+  "text": "06:30 Batch in. 17.4 km north. 73.1° N 64.8° W. Plus 1, bright, midnight sun.\n\n09:00 Packed. Everything I own here fits in three boxes and a rifle case. Photo, for the insurance and for me.\n\n17:00 Naja at the door with the folder. Inside: Aputsiaq in crayon, on a floe, with Lisa and Koen, both walking on four legs (I checked). A blue sea all round and a yellow sun with a face. On the back, in pencil, in her careful hand: For Pond Inlet. So she knows where to go.\n\nI said I'd put it on the wall there, above the desk, where Ida's chart goes. She said not under the chart. Beside it.\n\n22:30 Bright. The drawing is in the rifle case, flat, the one dry safe place I have.",
   "photos": [
    {
     "src": "/photos/2027-06-27-1-3459f780a2681da4.webp",
@@ -377,7 +412,13 @@
   "tempC": 3,
   "weather": "grey, wind 8 m/s",
   "kind": "rest",
-  "text": "06:40 Six fixes within 5.4 km. Rest. 73.0° N 64.8° W. Plus 3, grey, wind 8 m/s.\n\n19:00 Up the hill with Aqqaluk, the last evening. Wind from the north, the bay grey and white below us, the floes on the move.\n\nI asked him what the ice will do. He took his time. The ice on our side is finished, he said. What's out there goes west and south, it always does, and breaks up as it goes, smaller and smaller. She'll stay on it as long as it's big enough to hunt from, and then a bit longer, because a mother is careful. Then she swims. Where the wind puts the last ice, that's where she goes ashore. Watch the wind, not the chart. The chart is yesterday.\n\nThen: \"The small one is all right now. You saw.\" Yes.\n\nWe shook hands. He'll see me in the autumn, he said, and I'm to greet the man with the boat in Pond Inlet from him.\n\n22:30 Last night in the station."
+  "text": "06:40 Six fixes within 5.4 km. Rest. 73.0° N 64.8° W. Plus 3, grey, wind 8 m/s.\n\n19:00 Up the hill with Aqqaluk, the last evening. Wind from the north, the bay grey and white below us, the floes on the move.\n\nI asked him what the ice will do. He took his time. The ice on our side is finished, he said. What's out there goes west and south, it always does, and breaks up as it goes, smaller and smaller. She'll stay on it as long as it's big enough to hunt from, and then a bit longer, because a mother is careful. Then she swims. Where the wind puts the last ice, that's where she goes ashore. Watch the wind, not the chart. The chart is yesterday.\n\nThen: \"The small one is all right now. You saw.\" Yes.\n\nWe shook hands. He'll see me in the autumn, he said, and I'm to greet the man with the boat in Pond Inlet from him.\n\n22:30 Last night in the station.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Watch the wind: Koen's line of work. Koen vs. wind: 1–21."
+   }
+  ]
  },
  {
   "date": "2027-06-29",

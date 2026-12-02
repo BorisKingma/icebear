@@ -9,6 +9,12 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "text": "07:10 Night batch in. Six fixes, all good. 29.2 km south-east. Sea ice, 73.4° N 60.1° W. Overcast, light snow, -23 °C. About 145 km west-north-west of this desk.\n\n07:30 Day 91. Three months in this notebook. First morning with daylight on the page. Sun up for about nine hours now, low and orange over the islands. The frost inside the office window is retreating.\n\n09:00 Ida's chart from Friday: the bay closed coast to coast, the pack between her and Greenland compact, a few leads refrozen into grey lines. Nothing between her and us but ice.\n\nLife update. Condition: unknown. Last kill I could identify: 14 February. Whether the yearlings are with her: the collar does not say. Last certain sighting from the aircraft on 23 February, all three. The photograph is pinned above the screen. Evidence, partly. Company, partly.\n\n15:00 Pipaluk due on Wednesday's flight. The forecast says Wednesday will not happen. Made up the spare room anyway. Bought a second mug.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Pinned above the screen: Lisa, Lieutenant. Koen vs. wind: 0–10."
+   }
+  ],
   "event": {
    "kind": "update",
    "title": "Condition unknown; three of them last seen 23 February"
@@ -34,7 +40,13 @@
   "tempC": -24,
   "weather": "storm from the south-east, wet snow",
   "kind": "storm",
-  "text": "07:00 Storm from the south-east. Two fixes out of six, 1.8 km apart. The rest failed: her lying curled, probably, collar in the snow. The model says wet snow at -24 °C. Doubt it.\n\n10:00 No plane. No Pipaluk.\n\nCoffee. Snow against the window all day."
+  "text": "07:00 Storm from the south-east. Two fixes out of six, 1.8 km apart. The rest failed: her lying curled, probably, collar in the snow. The model says wet snow at -24 °C. Doubt it.\n\n10:00 No plane. No Pipaluk.\n\nCoffee. Snow against the window all day.",
+  "notes": [
+   {
+    "after": 0,
+    "text": "Storm all day out there. Koen vs. wind: 0–11, I assume."
+   }
+  ]
  },
  {
   "date": "2027-03-04",
@@ -99,7 +111,13 @@
   "tempC": -29,
   "weather": "clear, low drifting snow",
   "kind": "normal",
-  "text": "06:45 31.3 km south-west. Clear, low drifting snow, -29 °C. Coldest day of the month so far. She almost undid yesterday.\n\n09:00 The last week plotted: a child's scribble pushed slowly east. Not heading anywhere. Searching. A search has no straight line in it.\n\n11:00 Drifting snow out there means drifts, and drifts are what the seals need now. A ringed seal female needs snow deep enough over her breathing hole to hollow a lair. Snow piles up only where the wind has something to pile against: pressure ridges, rafted floes, rough ice. Flat young ice with thin snow gives her nothing.\n\nThinking about that more than I would like.\n\n15:00 Pipaluk's voltage graph, on time. A straight line going down. She drew a dotted line on to where it crosses the cut-off, and then rubbed it out."
+  "text": "06:45 31.3 km south-west. Clear, low drifting snow, -29 °C. Coldest day of the month so far. She almost undid yesterday.\n\n09:00 The last week plotted: a child's scribble pushed slowly east. Not heading anywhere. Searching. A search has no straight line in it.\n\n11:00 Drifting snow out there means drifts, and drifts are what the seals need now. A ringed seal female needs snow deep enough over her breathing hole to hollow a lair. Snow piles up only where the wind has something to pile against: pressure ridges, rafted floes, rough ice. Flat young ice with thin snow gives her nothing.\n\nThinking about that more than I would like.\n\n15:00 Pipaluk's voltage graph, on time. A straight line going down. She drew a dotted line on to where it crosses the cut-off, and then rubbed it out.",
+  "notes": [
+   {
+    "after": 0,
+    "text": "Snow blowing at yearling height. Koen vs. wind: 0–12, I assume."
+   }
+  ]
  },
  {
   "date": "2027-03-09",
@@ -110,7 +128,7 @@
   "tempC": -25,
   "weather": "overcast, light snow",
   "kind": "normal",
-  "text": "06:50 20.9 km east-north-east. Overcast, light snow, -25 °C. 121 km out.\n\n10:00 Aqqaluk for coffee. Stayed for three. Showed him the scribble on the screen.\n\nThis time of year the bears come in towards the fast ice, he says, because that is where the seals will be. The hunters see fewer seals up at the holes now: the females are going under the snow. He says it the way I would say February has twenty-eight days.\n\n11:30 A question from Naja, sent with him: are the two small ones still with her? I said I believed so, and would know for certain in two weeks. He said that was a scientist's answer. He would give her his instead: yes."
+  "text": "06:50 20.9 km east-north-east. Overcast, light snow, -25 °C. 121 km out.\n\n10:00 Aqqaluk for coffee. Stayed for three. Showed him the scribble on the screen.\n\nThis time of year the bears come in towards the fast ice, he says, because that is where the seals will be. The hunters see fewer seals up at the holes now: the females are going under the snow. He says it the way I would say February has twenty-eight days.\n\n11:30 A question from Naja, sent with him: are Lisa and Koen still with her? I said I believed so, and would know for certain in two weeks. He said that was a scientist's answer. He would give her his instead: yes."
  },
  {
   "date": "2027-03-10",
@@ -121,7 +139,7 @@
   "tempC": -21,
   "weather": "sunny, wind 6 m/s",
   "kind": "long",
-  "text": "06:40 Batch in. Long day. 63.6 km south-west. Sunny, wind 6 m/s, -21 °C. Six fixes about 11 km apart, almost on a ruler, 73.6° N 58.7° W out to 73.2° N 60.2° W. 139 km from Upernavik again, after a week of closing in.\n\n08:00 Ice drift? The pack does go south here. Not sixty kilometres a day, and not in a line that matches every fix. This is her legs.\n\n10:30 Something on the wind, then. A female with young keeps away from adult males; males kill yearlings. A straight steady walk away from where she was fits a scent she disliked. Aqqaluk on the phone, same thing, fewer words.\n\nNo evidence of a male at all. I have a straight line.\n\nIf the yearlings are with her, they walked it too. Sixty-four kilometres, fourteen months old.",
+  "text": "06:40 Batch in. Long day. 63.6 km south-west. Sunny, wind 6 m/s, -21 °C. Six fixes about 11 km apart, almost on a ruler, 73.6° N 58.7° W out to 73.2° N 60.2° W. 139 km from Upernavik again, after a week of closing in.\n\n08:00 Ice drift? The pack does go south here. Not sixty kilometres a day, and not in a line that matches every fix. This is her legs.\n\n10:30 Something on the wind, then. A female with young keeps away from adult males; males kill yearlings. A straight steady walk away from where she was fits a scent she disliked. Aqqaluk on the phone, same thing, fewer words.\n\nNo evidence of a male at all. I have a straight line.\n\nIf Lisa and Koen are with her, they walked it too. Sixty-four kilometres, fourteen months old.",
   "event": {
    "kind": "event",
    "title": "64 km in a straight line, away from something"
@@ -136,7 +154,7 @@
   "tempC": -19,
   "weather": "clear, low drifting snow",
   "kind": "normal",
-  "text": "06:50 Back east. 17.8 km. Clear, low drifting snow, -19 °C. Whatever moved her yesterday, she has turned around.\n\nLife update. The pattern since 1 March: short days, two groups of fixes, one kill (the 6th), then the run on the 10th and back. Hunting, not travelling, except for that one day. Weight: I won't guess yet, not from dots. Yearlings: no word since 23 February. I assume three.\n\n15:00 Ida on the phone with this week's chart. Fast ice off the archipelago about where it should be for March. Pack outside it compact. A lead along the edge opened in last week's south-easterly, frozen again.\n\n\"Normal,\" she said. Then: \"I've started to dislike that word.\"\n\nCopenhagen: +6 °C and rain.",
+  "text": "06:50 Back east. 17.8 km. Clear, low drifting snow, -19 °C. Whatever moved her yesterday, she has turned around.\n\nLife update. The pattern since 1 March: short days, two groups of fixes, one kill (the 6th), then the run on the 10th and back. Hunting, not travelling, except for that one day. Weight: I won't guess yet, not from dots. Lisa and Koen: no word since 23 February. I assume three.\n\n15:00 Ida on the phone with this week's chart. Fast ice off the archipelago about where it should be for March. Pack outside it compact. A lead along the edge opened in last week's south-easterly, frozen again.\n\n\"Normal,\" she said. Then: \"I've started to dislike that word.\"\n\nCopenhagen: +6 °C and rain.",
   "event": {
    "kind": "update",
    "title": "Hunting, not travelling, apart from one day"
@@ -202,6 +220,12 @@
   "weather": "clear, low drifting snow",
   "kind": "normal",
   "text": "06:40 18.9 km south. Clear, low drifting snow, -21 °C. Sea ice west of Upernavik, 89 km west-north-west of the station.\n\n09:30 Notes on lairs, for Pipaluk and for me. A ringed seal female keeps her hole open all winter with her fore-claws. Where snow drifts deep over it she hollows a chamber, and there, from about now into April, has one pup in a white woolly coat, the lanugo. The pup stays in the lair while she comes and goes through the hole. A roof of snow between them and every bear on the ice.\n\nThe bear smells them through the snow, rises, comes down on the roof with her forelegs. Often she fails. When she doesn't: a pup, mostly fat once it has nursed a while, sometimes the mother too. For two months, the best eating of her year.\n\nLife update. Her days are getting shorter and more tangled: 9 to 27 km, lots of turning. Looking, I think. Condition still unknown; eight days to the scale.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Low drift on the pack again. Koen vs. wind: 0–13, I assume."
+   }
+  ],
   "event": {
    "kind": "update",
    "title": "Shorter, tangled days: looking for lairs"
@@ -317,7 +341,13 @@
    "count": 2,
    "how": "both yearlings at the capture"
   },
-  "text": "06:30 Clear, calm, bright sun, -17 °C. Night batch: she has barely moved, 1.4 km. 77 km out.\n\n08:15 Off.\n\n09:05 Jens saw the tracks first: three sets in fresh snow. Then her, sitting up on a drift, the yearlings beside her.\n\n09:20 One approach. Dart in her rump from about eight metres. She ran a short way, down within minutes. The yearlings would not leave her. A small dart each. All three down by 09:40.\n\n09:45 Photo. Breathing steady. Ointment, cloth over the eyes, temperature normal.\n\nLife update, the numbers. Length 192 cm along the back. About 190 kg from girth. Fat score 3 of 5: middling, respectable for March with two big yearlings still nursing. Hair, blood, fat biopsy from the rump; Pipaluk labelled each before the next.\n\nOld collar off: a band of flattened hair, no sore. New one on with two fingers' room, drop-off set, first fix on the handset.\n\nThe yearlings: the bigger one about 90 kg, the smaller about 75, by girth. Hair, blood, an ear tag in each ear. No collars. Photo: both asleep beside her, tagged and measured.\n\n10:35 Stood back. Fifty minutes of work. She was down about an hour.\n\n11:00 She lifted her head and looked straight at us. We left.\n\n13:05 From a distance: she stood, then the bigger one, then the smaller. All three walked north-west together. Counted them twice.",
+  "text": "06:30 Clear, calm, bright sun, -17 °C. Night batch: she has barely moved, 1.4 km. 77 km out.\n\n08:15 Off.\n\n09:05 Jens saw the tracks first: three sets in fresh snow. Then her, sitting up on a drift, the yearlings beside her.\n\n09:20 One approach. Dart in her rump from about eight metres. She ran a short way, down within minutes. The yearlings would not leave her. A small dart each. All three down by 09:40.\n\n09:45 Photo. Breathing steady. Ointment, cloth over the eyes, temperature normal.\n\nLife update, the numbers. Length 192 cm along the back. About 190 kg from girth. Fat score 3 of 5: middling, respectable for March with two big yearlings still nursing. Hair, blood, fat biopsy from the rump; Pipaluk labelled each before the next.\n\nOld collar off: a band of flattened hair, no sore. New one on with two fingers' room, drop-off set, first fix on the handset.\n\nThe yearlings: Lisa about 90 kg, Koen about 75, by girth. Hair, blood, an ear tag in each ear. No collars. Photo: both asleep beside her, tagged and measured.\n\n10:35 Stood back. Fifty minutes of work. She was down about an hour.\n\n11:00 She lifted her head and looked straight at us. We left.\n\n13:05 From a distance: she stood, then Lisa, then Koen. All three walked north-west together. Counted them twice.",
+  "notes": [
+   {
+    "after": 10,
+    "text": "Up in order of rank. Lisa will want that noted. Noted."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-03-24-1-3cf225ecdb59607d.webp",
@@ -325,12 +355,12 @@
    },
    {
     "src": "/photos/2027-03-24-2-0877c964c745ee7c.webp",
-    "caption": "Both yearlings asleep beside her, ear-tagged, measured. About 90 and 75 kg."
+    "caption": "Lisa and Koen asleep beside her, ear-tagged, measured. About 90 and 75 kg."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Captured: 190 kg, fat score 3, yearlings tagged"
+   "title": "Captured: 190 kg, fat score 3; Lisa 90, Koen 75 kg"
   }
  },
  {
@@ -353,7 +383,13 @@
   "tempC": -23,
   "weather": "bright, thin cloud",
   "kind": "normal",
-  "text": "06:40 30.4 km east. Bright, thin cloud, -23 °C. 61 km from the station. A long, purposeful day. Best piece of data all month.\n\nLife update. She is fine after the capture. Walking normally, a full day's distance, two days after the drug. The yearlings presumably at her heels; nothing in a fix says so.\n\n10:00 Capture sheet entered properly. April 2025 she was a lone female fattening for a den. No fair comparison with a mother at the end of winter who has fed two yearlings for fifteen months. Wrote that in the margin so nobody makes the comparison later without the note. Including me.\n\n14:00 Pipaluk packed for the lab: fat and blood frozen, hair in paper envelopes, a temperature logger in the box. Cold chain sheet against the labels, one tube at a time. Then she sat back: \"That's her.\"\n\nA few grams of her. I understood.\n\n16:00 Old collar in a bag on the shelf. Scuffed. A bite mark on the battery housing that is not hers. One of the yearlings, sometime this winter.",
+  "text": "06:40 30.4 km east. Bright, thin cloud, -23 °C. 61 km from the station. A long, purposeful day. Best piece of data all month.\n\nLife update. She is fine after the capture. Walking normally, a full day's distance, two days after the drug. Lisa and Koen presumably at her heels; nothing in a fix says so.\n\n10:00 Capture sheet entered properly. April 2025 she was a lone female fattening for a den. No fair comparison with a mother at the end of winter who has fed two yearlings for fifteen months. Wrote that in the margin so nobody makes the comparison later without the note. Including me.\n\n14:00 Pipaluk packed for the lab: fat and blood frozen, hair in paper envelopes, a temperature logger in the box. Cold chain sheet against the labels, one tube at a time. Then she sat back: \"That's her.\"\n\nA few grams of her. I understood.\n\n16:00 Old collar in a bag on the shelf. Scuffed. A bite mark on the battery housing that is not hers. One of the yearlings, sometime this winter.",
+  "notes": [
+   {
+    "after": 5,
+    "text": "Suspects: Lisa (inspecting equipment), Koen (bored in a storm)."
+   }
+  ],
   "event": {
    "kind": "update",
    "title": "Fine after the capture: 30 km in a day"
@@ -383,20 +419,42 @@
    "count": 2,
    "how": "tracks and a dug-out lair, seen from the sledge"
   },
-  "text": "06:00 Out with Aqqaluk and the dogs. Clear, light wind from the north, -24 °C. Light on the fast ice so bright I wore the goggles all day. Her batch: 14.2 km.\n\n10:30 About forty kilometres out, among the outer islands, a line of tracks crossed ours. One large set, two smaller, the small ones sometimes stepping in hers, sometimes off to the side and back. Aqqaluk stopped the dogs well short and walked over.\n\n10:45 He read them. The wind turned north yesterday evening. Sharp edges, no drift on the lee side: made after it turned. Clean claw marks. One yearling went up on a ridge alone and came running back down; he showed me where it slid. Photo of the three sets.\n\n11:15 Along a drift beside a pressure ridge: a broken roof of snow, a hollow under it, the breathing hole at the bottom skinned with new ice. Blood on the snow, a few white hairs. A lair, dug open from above. Where she came down with both forelegs. Where the yearlings stood, waiting. Photo.\n\n20:15 Home. About 90 km on the runners.\n\nThe collar tells me where she was. Aqqaluk told me what she did.",
+  "text": "06:00 Out with Aqqaluk and the dogs. Clear, light wind from the north, -24 °C. Light on the fast ice so bright I wore the goggles all day. Her batch: 14.2 km.\n\n10:30 About forty kilometres out, among the outer islands, a line of tracks crossed ours. One large set, two smaller, the small ones sometimes stepping in hers, sometimes off to the side and back. Aqqaluk stopped the dogs well short and walked over.\n\n10:45 He read them. The wind turned north yesterday evening. Sharp edges, no drift on the lee side: made after it turned. Clean claw marks. Photo of the three sets.\n\n11:00 Where they met a refrozen lead, a grey seam of new ice across the white, the bigger of the two small sets went over first. Lisa. Her mother's prints follow hers, then Koen's. Aqqaluk tested the new ice with his harpoon shaft before the dogs crossed. She had tested it with her nose.\n\n11:10 On the far side, a snowdrift under a ridge with a smooth groove down it, belly-wide. Small prints climbing back up beside it. Then another groove, and another. Up and down, many times. Aqqaluk did not need to say which one. Photo of the grooves.\n\n11:15 Along a drift beside a pressure ridge: a broken roof of snow, a hollow under it, the breathing hole at the bottom skinned with new ice. Blood on the snow, a few white hairs. A lair, dug open from above. Where she came down with both forelegs. Where the yearlings stood, waiting. Photo.\n\n20:15 Home. About 90 km on the runners.\n\nThe collar tells me where she was. Aqqaluk told me what she did.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Lisa promoted: Captain (acting) of the lead."
+   },
+   {
+    "after": 4,
+    "text": "Koen vs. wind: 0–14. The wind built the drift, so it counts."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-03-28-1-e674b865a0f444ba.webp",
-    "caption": "Her tracks, the bigger one's, the smaller one's. Two days old, Aqqaluk says, by the edges."
+    "caption": "Her tracks, Lisa's, Koen's. Made since last night, Aqqaluk says, by the sharp edges."
    },
    {
     "src": "/photos/2027-03-28-2-008c5086ad914267.webp",
     "caption": "A lair she dug open. Blood at the bottom. A good meal, for once with proof."
+   },
+   {
+    "src": "/photos/2027-03-28-3-13d225e832c285a0.webp",
+    "caption": "Koen's slide. Up, down, up, down. Aqqaluk counted eleven.",
+    "notes": [
+     {
+      "text": "Koen's slide, take 11 →",
+      "x": 0.3,
+      "y": 0.22
+     }
+    ]
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Tracks of three and a lair she dug open"
+   "title": "Lisa first across a refrozen lead; Koen slides",
+   "rank": "Captain (acting) of the lead"
   }
  },
  {
@@ -419,11 +477,11 @@
   "tempC": -25,
   "weather": "clear, calm, bright",
   "kind": "normal",
-  "text": "06:45 24.1 km west. Clear, calm, bright, -25 °C. 73 km out.\n\n18:30 Supper at Aqqaluk's. Naja wanted the capture photographs. Brought the laptop. She went through them twice, very seriously, a finger on the touchpad.\n\nShe stopped at the one Pipaluk took just after the cloth came off: ice crystals on the muzzle and in the fur round the face, glittering.\n\n\"Aputsiaq,\" Naja said. Snowflake. Then she went through the rest to check that it fitted. It did.\n\n20:00 She drew her on the back of a printout before I left, the bear and the two small ones behind. Photo of it taped on the station wall, above the kettle.\n\nI don't name study animals. In the database, the reports, the capture sheet she is BB-117 and stays BB-117. Names make us careless with numbers and sentimental with data. A rule I believe in.\n\nThis is not the database. Here she is Aputsiaq.",
+  "text": "06:45 24.1 km west. Clear, calm, bright, -25 °C. 73 km out.\n\n18:30 Supper at Aqqaluk's. Naja wanted the capture photographs. Brought the laptop. She went through them twice, very seriously, a finger on the touchpad.\n\nShe stopped at the one Pipaluk took just after the cloth came off: ice crystals on the muzzle and in the fur round the face, glittering.\n\n\"Aputsiaq,\" Naja said. Snowflake. Then she went through the rest to check that it fitted. It did.\n\n20:00 She drew her on the back of a printout before I left, the bear and the two small ones behind, Lisa a step ahead of Koen. Photo of it taped on the station wall, above the kettle.\n\nI don't name study animals. In the database, the reports, the capture sheet she is BB-117 and stays BB-117. Names make us careless with numbers and sentimental with data. A rule I believe in.\n\nThis is not the database. Here she is Aputsiaq.",
   "photos": [
    {
     "src": "/photos/2027-03-30-1-3870d423bce5ff85.webp",
-    "caption": "Naja's drawing, on the station wall: Aputsiaq and the two small ones."
+    "caption": "Naja's drawing, on the station wall: Aputsiaq, Lisa and Koen."
    }
   ],
   "event": {
@@ -440,10 +498,16 @@
   "tempC": -22,
   "weather": "clear, calm, bright",
   "kind": "normal",
-  "text": "06:50 Day 121. 9.2 km east-north-east. Clear, calm, bright, -22 °C. 72 km north-west of the station, on the ice west of the islands.\n\nLife update, the winter's quarter. From the fast ice off Clyde River on 1 December, out on the pack, round the middle of the bay in the dark, the turn east on 19 February, the last fortnight tangled up west of us. Something over 2,000 km fix to fix; the real walk is longer. Net gain about 450 km. Eight kills I could see. Fat score 3 a week ago. Two yearlings, as far as I know, every day of it.\n\n20:00 Sun up about fourteen hours today. When I started this notebook, noon was a blue twilight.\n\nThe seal pups are in the drifts. The season she was waiting for, if a bear waits. In a few weeks the ice begins to change; I'll be reading Ida's charts more closely than I'd like.\n\n22:00 Bjarne opened the last of the good coffee. Pipaluk asleep. Jens goes south tomorrow. The new collar sends fixes from somewhere I could reach in a day, with dogs and Aqqaluk.",
+  "text": "06:50 Day 121. 9.2 km east-north-east. Clear, calm, bright, -22 °C. 72 km north-west of the station, on the ice west of the islands.\n\nLife update, the winter's quarter. From the fast ice off Clyde River on 1 December, out on the pack, round the middle of the bay in the dark, the turn east on 19 February, the last fortnight tangled up west of us. Something over 2,000 km fix to fix; the real walk is longer. Net gain about 450 km. Eight kills I could see. Fat score 3 a week ago. Lisa and Koen, as far as I know, every day of it.\n\n20:00 Sun up about fourteen hours today. When I started this notebook, noon was a blue twilight.\n\nThe seal pups are in the drifts. The season she was waiting for, if a bear waits. In a few weeks the ice begins to change; I'll be reading Ida's charts more closely than I'd like.\n\n22:00 Bjarne opened the last of the good coffee. Pipaluk asleep. Jens goes south tomorrow. The new collar sends fixes from somewhere I could reach in a day, with dogs and Aqqaluk.",
+  "notes": [
+   {
+    "after": 1,
+    "text": "Winter's ranks: Lisa, Captain (acting). Koen vs. wind: 0–14."
+   }
+  ],
   "event": {
    "kind": "update",
-   "title": "The winter in sum: eight kills, two yearlings"
+   "title": "The winter in sum: eight kills, Lisa and Koen"
   }
  }
 ]

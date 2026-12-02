@@ -70,6 +70,12 @@
   "weather": "fog over the floes",
   "kind": "long",
   "text": "05:30 Night batch: 65.1 km since yesterday. A long day. 72.4° N 67.9° W. -1 °C, fog over the floes.\n\n06:00 The fixes are evenly spaced, almost a straight line south-west, a steady 10 to 12 km between each. A bear walking does not do that for 24 hours. That is the floe, carrying her. I would say most of the 65.1 km is drift, and she rode it.\n\n07:30 Out with Tagak, the sound behind us, to the floe edge.\n\n10:00 The edge: flat white sheet ending in dark water, and beyond it loose ice, floes the size of football pitches, wet and grey on top, fog lying over all of it. Photo from the boat. This is not her ice, but it is what her ice looks like now, some 330 km east of here.\n\n11:20 Tagak watched the fog move for a long time. \"When the fog goes against the wind, the ice is going with the current.\" He pointed: the floes moving south-east while the air came from the south. I would not have seen it.\n\n16:00 Home, cold to the bone, happy.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "A whole day riding one floe. Koen will give the wind the credit."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-07-06-1-c3a312f6a78ae8b5.webp",
@@ -101,7 +107,13 @@
    "count": 2,
    "how": "from the ice-patrol flight out of Pond Inlet: three bears on one floe"
   },
-  "text": "05:30 Night batch: 23.5 km south-east. 72.1° N 67.3° W. 1 °C, bright, midnight sun all the way.\n\n07:10 Wheels up.\n\n09:45 Over the pack. Scattered floes, dark water between, the last fix on the screen.\n\n10:20 Found her. Three bears on one floe, about 160 km offshore from the nearest Baffin coast. Her, lying flat, collar dark against the white, and two big pale shapes beside her. Both yearlings. Photo through the window at about 300 m.\n\n10:22 Counted them twice, as in March. Three.\n\nLife event: all three together on the pack, 8 July. My first look at all three since June. The smaller one got up and walked to the floe's edge and back, normally. No limp I could see from the air.\n\n10:30 One circle and away. The pilot did not ask why I was so quiet.\n\n13:30 Back on the ground. Rang Aqqaluk. He said, \"Good,\" and then told Naja, and I heard her in the background.",
+  "text": "05:30 Night batch: 23.5 km south-east. 72.1° N 67.3° W. 1 °C, bright, midnight sun all the way.\n\n07:10 Wheels up.\n\n09:45 Over the pack. Scattered floes, dark water between, the last fix on the screen.\n\n10:20 Found her. Three bears on one floe, about 160 km offshore from the nearest Baffin coast. Her, lying flat, collar dark against the white, and two big pale shapes beside her. Both yearlings: Lisa, Koen. Photo through the window at about 300 m.\n\n10:22 Counted them twice, as in March. Three.\n\nLife event: all three together on the pack, 8 July. My first look at all three since June. Koen got up and walked to the floe's edge, stood there a while with his nose up into the wind over the open water, and walked back, normally. No limp I could see from the air. Lisa did not get up. Colonels rest when they can.\n\n10:30 One circle and away. The pilot did not ask why I was so quiet.\n\n13:30 Back on the ground. Rang Aqqaluk. He said, \"Good,\" and then told Naja, and I heard her in the background.",
+  "notes": [
+   {
+    "after": 5,
+    "text": "Koen at the floe's edge, nose up: the weather station reports in."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-07-08-1-171bfc7f8ee882fd.webp",
@@ -122,7 +134,13 @@
   "tempC": 2,
   "weather": "gale from the north-west, rain",
   "kind": "storm",
-  "text": "Gale from the north-west, rain. 2 °C. Two fixes all day, the rest missing or late. 1.2 km between them. Lying flat on the floe in the wind, I hope.\n\nThe window rattled all night. The sound has lost its grey sheen; it is moving."
+  "text": "Gale from the north-west, rain. 2 °C. Two fixes all day, the rest missing or late. 1.2 km between them. Lying flat on the floe in the wind, I hope.\n\nThe window rattled all night. The sound has lost its grey sheen; it is moving.",
+  "notes": [
+   {
+    "after": 1,
+    "text": "Gale from the north-west. Koen vs. wind: 1–22, I assume."
+   }
+  ]
  },
  {
   "date": "2027-07-10",
@@ -155,7 +173,13 @@
   "tempC": 6,
   "weather": "fog banks, calm",
   "kind": "rest",
-  "text": "07:00 Night batch: rest. 1.8 km all day. 72.2° N 67.5° W. 6 °C, fog banks, calm.\n\n6 °C on the pack. Warm, for a bear. On days like this they lie flat on the ice, belly down, to lose heat.\n\nLife update, as far as I can tell from one look on the 8th and what I know:\n\nHer condition: I think she peaked in late June. From the air in June I guessed fat score 4. Now she is losing slowly, as she should: summer pack, few seals she can reach, open water everywhere. Perhaps 240 kg now, by eye; a guess with a wide margin. Fat score 3 in March, so she put it on and is now spending it.\n\nThe yearlings: about 18 months. The bigger one already looks like a small adult. The smaller one walked normally on the 8th. Nursing now rarely, I would think; the milk goes down as her condition goes down.\n\nNo sign of the male since mid-May. None expected; the mating season is over.\n\n20:00 Fog still sitting on the sound.",
+  "text": "07:00 Night batch: rest. 1.8 km all day. 72.2° N 67.5° W. 6 °C, fog banks, calm.\n\n6 °C on the pack. Warm, for a bear. On days like this they lie flat on the ice, belly down, to lose heat.\n\nLife update, as far as I can tell from one look on the 8th and what I know:\n\nHer condition: I think she peaked in late June. From the air in June I guessed fat score 4. Now she is losing slowly, as she should: summer pack, few seals she can reach, open water everywhere. Perhaps 240 kg now, by eye; a guess with a wide margin. Fat score 3 in March, so she put it on and is now spending it.\n\nThe yearlings: about 18 months. Lisa already looks like a small adult. Koen walked normally on the 8th. Nursing now rarely, I would think; the milk goes down as her condition goes down.\n\nNo sign of the male since mid-May. None expected; the mating season is over.\n\n20:00 Fog still sitting on the sound.",
+  "notes": [
+   {
+    "after": 5,
+    "text": "Lisa: eighteen months old, a Colonel, and acting like it."
+   }
+  ],
   "event": {
    "kind": "update",
    "title": "Condition: past her peak, perhaps 240 kg by eye"
@@ -253,7 +277,13 @@
   "tempC": 5,
   "weather": "fog over the floes",
   "kind": "normal",
-  "text": "06:40 Night batch: 16.7 km, west. 72.1° N 71.8° W. 5 °C, fog over the floes.\n\nFixes come in batches as always, but tonight the 14:00 fix was missing. Under water, probably. Then the 18:00 fix on ice again, 3 km further on. So she swam from one floe to another at least once today. It begins.\n\n11:00 Tagak said the wind will turn north-west tomorrow. He read it from the clouds over Bylot Island, which were moving one way while the wind on the beach blew the other. \"Up there it's already turned.\"\n\n14:00 Packed a small bag for a possible boat trip. Survival suit, sleeping bag, tins, the long lens.\n\n20:00 Fog came in over the sound, thick. I could hear the motors of the boats coming back in without seeing them.",
+  "text": "06:40 Night batch: 16.7 km, west. 72.1° N 71.8° W. 5 °C, fog over the floes.\n\nFixes come in batches as always, but tonight the 14:00 fix was missing. Under water, probably. Then the 18:00 fix on ice again, 3 km further on. So she swam from one floe to another at least once today. It begins.\n\n11:00 Tagak said the wind will turn north-west tomorrow. He read it from the clouds over Bylot Island, which were moving one way while the wind on the beach blew the other. \"Up there it's already turned.\" Koen would have told him the same, nose up on a floe.\n\n14:00 Packed a small bag for a possible boat trip. Survival suit, sleeping bag, tins, the long lens.\n\n20:00 Fog came in over the sound, thick. I could hear the motors of the boats coming back in without seeing them.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Tagak reads the wind from the clouds. Koen reads it with his nose."
+   }
+  ],
   "event": {
    "kind": "event",
    "title": "A fix missing: the first swim between floes"
@@ -352,11 +382,17 @@
    "count": 2,
    "how": "from the boat: both yearlings ashore with her"
   },
-  "text": "02:30 Out with Tagak. Bright, calm, the sun up in the north. 1 °C.\n\n03:50 Night batch on the satellite messenger as we left the sound: 11.5 km, she moved north along the coast in the night. 71.8° N 74.9° W.\n\n08:40 The coast: steep dark cliffs, snow in the gullies, a fjord opening, stranded ice at the water's edge. Tagak slowed and stood in the boat.\n\n09:15 There. On a gravel beach below the cliffs, wet, greyish: her, with the collar. Then a second shape, then a third. Both yearlings ashore with her. All three. Photo with the long lens from about 500 m.\n\nLife event: all three ashore together, 27 July.\n\n09:20 Wet fur makes every bear look thin. Even so: thinner than in March, all three, I think. Dry, she'll look better.\n\n09:45 We stayed in the boat. Tagak would not land: \"They smell us. Let them rest.\"\n\n11:30 A second photo: the boat, anchored, and the coast she chose.\n\nCamp at a hunters' cabin up the coast. Fixes forwarded by text.",
+  "text": "02:30 Out with Tagak. Bright, calm, the sun up in the north. 1 °C.\n\n03:50 Night batch on the satellite messenger as we left the sound: 11.5 km, she moved north along the coast in the night. 71.8° N 74.9° W.\n\n08:40 The coast: steep dark cliffs, snow in the gullies, a fjord opening, stranded ice at the water's edge. Tagak slowed and stood in the boat.\n\n09:15 There. On a gravel beach below the cliffs, wet, greyish: her, with the collar. Then a second shape, then a third. Both yearlings ashore with her. All three. Lisa first up the beach, ahead of her mother, already at the foot of the cliffs and looking along them. Koen last out of the water, shaking himself so hard he sat down. Photo with the long lens from about 500 m.\n\nLife event: all three ashore together, 27 July.\n\n09:20 Wet fur makes every bear look thin. Even so: thinner than in March, all three, I think. Dry, she'll look better.\n\n09:45 We stayed in the boat. Tagak would not land: \"They smell us. Let them rest.\"\n\n11:30 A second photo: the boat, anchored, and the coast she chose.\n\nCamp at a hunters' cabin up the coast. Fixes forwarded by text.",
+  "notes": [
+   {
+    "after": 4,
+    "text": "Lisa promoted: Brigadier. First up the beach, as ever."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-07-27-1-8654ecdf2db9d54d.webp",
-    "caption": "Ashore. Wet, thinner than in March, and all three of them."
+    "caption": "Ashore. Wet, thinner than in March, and all three of them. Lisa first up the beach."
    },
    {
     "src": "/photos/2027-07-27-2-75eef809a0e4b40f.webp",
@@ -365,7 +401,8 @@
   ],
   "event": {
    "kind": "event",
-   "title": "All three ashore on a beach near Buchan Gulf"
+   "title": "All three ashore near Buchan Gulf; Lisa first up",
+   "rank": "Brigadier"
   }
  },
  {
@@ -392,7 +429,13 @@
   "tempC": 3,
   "weather": "fog along the coast",
   "kind": "rest",
-  "text": "07:00 Fixes: 1.6 km. Rest. 71.6° N 75.0° W. 3 °C, fog along the coast.\n\nFog so thick we can't see the water from the cabin door.\n\n12:00 Tagak: \"Not today.\" We played cards. He won. I think he let me win one.\n\n18:00 She has hardly moved. Lying in a gully out of the wind, probably, with the yearlings. Saving energy. That is the summer now."
+  "text": "07:00 Fixes: 1.6 km. Rest. 71.6° N 75.0° W. 3 °C, fog along the coast.\n\nFog so thick we can't see the water from the cabin door.\n\n12:00 Tagak: \"Not today.\" We played cards. He won. I think he let me win one.\n\n18:00 She has hardly moved. Lying in a gully out of the wind, probably, with the yearlings. Saving energy. That is the summer now.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Me vs. Tagak at cards: about Koen's score against the wind."
+   }
+  ]
  },
  {
   "date": "2027-07-30",
@@ -424,6 +467,12 @@
   "tempC": 6,
   "weather": "grey, wind 7 m/s",
   "kind": "normal",
-  "text": "07:00 Night batch: 10.5 km west. Land, Baffin Island near Buchan Gulf, 71.6° N 75.6° W. 6 °C, grey, wind 7 m/s.\n\nDay 243. The summer on land begins.\n\n10:00 Printed April to July on one page. From the fast ice west of Upernavik on 1 April to the hills behind Buchan Gulf: about 2,400 km fix to fix, about 650 km in a straight line. Eleven kill clusters, all April to June; none in July. Seal pups in the lairs, a male following in May, a limp that healed, the ice going west and her with it, a swim, and land.\n\nTwo yearlings, as far as I know, every day of it.\n\n14:00 Wrote to Aqqaluk, Naja, Ida, Pipaluk, Jens. One photo each, the beach.\n\nNow the long wait. She lives on her fat until November. I'll watch the fixes and the weight I can't measure.\n\nTagak says the char are running. Tomorrow."
+  "text": "07:00 Night batch: 10.5 km west. Land, Baffin Island near Buchan Gulf, 71.6° N 75.6° W. 6 °C, grey, wind 7 m/s.\n\nDay 243. The summer on land begins.\n\n10:00 Printed April to July on one page. From the fast ice west of Upernavik on 1 April to the hills behind Buchan Gulf: about 2,400 km fix to fix, about 650 km in a straight line. Eleven kill clusters, all April to June; none in July. Seal pups in the lairs, a male following in May, a limp that healed, the ice going west and her with it, a swim, and land.\n\nLisa and Koen, as far as I know, every day of it.\n\n14:00 Wrote to Aqqaluk, Naja, Ida, Pipaluk, Jens. One photo each, the beach.\n\nNow the long wait. She lives on her fat until November. I'll watch the fixes and the weight I can't measure.\n\nTagak says the char are running. Tomorrow.",
+  "notes": [
+   {
+    "after": 6,
+    "text": "Wind on the hills. Koen vs. wind: 1–23, I assume."
+   }
+  ]
  }
 ]

@@ -16,7 +16,7 @@
   ],
   "2026-12-03": [
    {
-    "caption": "Sent from Clyde River by a hunter, by phone: one big trail, two small, heading north along the floe edge.",
+    "caption": "Sent from Clyde River by a hunter, by phone: one big trail, two small, one of them looping off downwind after the snow.",
     "prompt": "Phone photograph in dim blue polar-night twilight on new sea ice near a floe edge off Baffin Island: three lines of fresh polar bear tracks in thin snow walking side by side, one set of large prints and two sets of smaller ones, dark open water and frost smoke on the horizon, a snowmobile's headlight glow at the edge of the frame, grainy."
    }
   ],
@@ -106,12 +106,28 @@
   ],
   "2027-02-23": [
    {
-    "caption": "From the survey plane at 150 m: 117 and both yearlings. Both. I said it out loud.",
+    "caption": "From the survey plane: 117 and both yearlings, Lisa up on the ridge in front. Both. I said it out loud.",
     "prompt": "Aerial photograph from a small survey aircraft at about 150 m over rough pack ice in Baffin Bay in late February: an adult female polar bear with a dark GPS collar walking, two yearling polar bears close behind her, their long shadows in low pink-gold sunlight, pressure ridges and refrozen leads."
    },
    {
-    "caption": "The yearlings, closer. The bigger one in front, as usual.",
+    "caption": "Lisa and Koen, closer. Lisa in front on the ridge, as usual.",
     "prompt": "Telephoto aerial photograph over sea ice: two yearling polar bears (no collars), one clearly bigger than the other, looking up at the aircraft, standing on wind-packed snow beside a pressure ridge, low winter sun, crisp shadows, slight grain."
+   },
+   {
+    "caption": "Spindrift, 150 m below us. Koen lost his footing; Lisa did not.",
+    "prompt": "Use case: photorealistic-natural Asset type: standalone documentary field photograph, landscape 3:2, intended final size 1536 x 1024 px Primary request: A telephoto aerial photograph from a small survey aircraft at about 150 m over rough sea ice in Baffin Bay on 2027-02-23. Exactly three bears, all clearly visible: the smaller yearling tumbling on its back in a gust of blowing snow, paws in the air; the bigger yearling standing on top of a pressure ridge a little ahead; the collared mother a little way off. Preserve readable spacing between all three animals and show enough rough ice to establish the aerial viewpoint. Scene/backdrop: Rough Arctic sea ice with pressure ridges and blowing snow across the surface. Subject: An adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, wearing a dark grey GPS radio collar with a small box under the throat. Her two yearlings are about 13-17 months old, have NO collars, and each is about half to two-thirds her size; the bigger one is female and bolder, the smaller one is male and slighter. Exactly three bears. Style/medium: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and telephoto lens; natural colour, observational and unstaged. Composition/framing: Telephoto aerial view from about 150 m; all three bears fully in frame and individually identifiable against the snow and ice. Lighting/mood: Low pink-gold late-February Arctic sun with long shadows; spindrift blowing across the snow. Constraints: True Arctic light for Baffin Bay in late February. Exactly three bears, all visible. No text, no logos, no watermark, no frame, no human faces. Avoid: Extra or duplicated bears, collars on either yearling, people, aircraft parts in frame, cinematic grading, illustration, or mockup.",
+    "notes": [
+     {
+      "text": "← Koen, losing to the wind again",
+      "x": 0.31,
+      "y": 0.8
+     },
+     {
+      "text": "Lt. Lisa, on the ridge ↓",
+      "x": 0.22,
+      "y": 0.13
+     }
+    ]
    }
   ],
   "2027-02-28": [
@@ -150,23 +166,34 @@
     "prompt": "On bright sea ice, an adult female polar bear lying sedated on her side in the snow, a new dark GPS collar on her neck, two researchers in red snowsuits kneeling beside her seen from behind, one measuring with a tape, sample kit open on the snow, a helicopter parked in the background, clear March sun, no faces visible."
    },
    {
-    "caption": "Both yearlings asleep beside her, ear-tagged, measured. About 90 and 75 kg.",
+    "caption": "Lisa and Koen asleep beside her, ear-tagged, measured. About 90 and 75 kg.",
     "prompt": "Two sedated yearling polar bears (no collars, small yellow ear tags) lying asleep side by side on the snow on sea ice, one bigger than the other, a gloved hand at the edge of the frame, bright March sunlight, blue shadows."
    }
   ],
   "2027-03-28": [
    {
-    "caption": "Her tracks, the bigger one's, the smaller one's. Two days old, Aqqaluk says, by the edges.",
+    "caption": "Her tracks, Lisa's, Koen's. Made since last night, Aqqaluk says, by the sharp edges.",
     "prompt": "Fresh polar bear tracks crossing wind-packed snow on sea ice in March: one line of large adult prints and two lines of smaller yearling prints walking together, low sun raking across them, a dog sledge's runner marks and resting sled dogs blurred in the background, pressure ridge beyond."
    },
    {
     "caption": "A lair she dug open. Blood at the bottom. A good meal, for once with proof.",
     "prompt": "A ringed seal birth lair dug open from above by a polar bear in a snowdrift beside a pressure ridge on fast ice: a broken snow roof, a hollow chamber, a little blood and fur at the bottom around a small breathing hole, large paw prints around the edge, bright March sun."
+   },
+   {
+    "caption": "Koen's slide. Up, down, up, down. Aqqaluk counted eleven.",
+    "prompt": "Use case: photorealistic-natural Asset type: standalone documentary field photograph, landscape 3:2, intended final size 1536 x 1024 px Primary request: Looking down a wind-packed snowdrift beside a pressure ridge on sea ice in bright March sun, on 2027-03-28. NO bears in the picture, no people. Show a smooth belly-slide groove made by a young bear sliding down the drift, with small yearling paw prints climbing back up beside it. The slide and climb have been repeated many times, so the drift is grooved over and over. A line of big adult polar bear prints passes by at the foot of the drift. Scene/backdrop: Wind-packed snowdrift beside a pressure ridge on Arctic sea ice. Subject: Repeated belly-slide grooves and small yearling paw prints climbing back up; one line of large adult polar bear prints at the foot of the drift. No animals present. Style/medium: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a wide lens; natural colour, observational and unstaged. Composition/framing: Looking down the length of the snowdrift; show the repeated parallel slide-and-climb marks and adult track line clearly, landscape 3:2. Lighting/mood: Bright March Arctic sun with natural snow detail and crisp but realistic shadows. Constraints: True Arctic light for Baffin Bay in March. Exactly the described track evidence; no bears and no people. No text, no logos, no watermark, no frame, no human faces. Avoid: Any bears, people, dogs, sledges, additional animals, blood, cinematic grading, illustration, or mockup.",
+    "notes": [
+     {
+      "text": "Koen's slide, take 11 →",
+      "x": 0.3,
+      "y": 0.22
+     }
+    ]
    }
   ],
   "2027-03-30": [
    {
-    "caption": "Naja's drawing, on the station wall: Aputsiaq and the two small ones.",
+    "caption": "Naja's drawing, on the station wall: Aputsiaq, Lisa and Koen.",
     "prompt": "A child's crayon drawing taped to a wooden wall: a big white polar bear with a dark collar and two smaller bears, blue sea ice, a yellow sun, simple and joyful, no writing on it, with the edge of a window and a mug on a shelf beside it, warm daylight."
    }
   ],
@@ -196,11 +223,22 @@
    {
     "caption": "The dogs, resting, and pretending they had not noticed.",
     "prompt": "A Greenlandic dog team resting on sea ice in a fan formation, thick-coated sled dogs lying in the snow, a wooden sledge with a reindeer-skin and a rifle case, bright April sun, pressure ridges behind, no people's faces."
+   },
+   {
+    "caption": "Koen, nose into the gale, reading the weather for the rest of us.",
+    "prompt": "Use case: photorealistic-natural Asset type: standalone documentary field photograph, landscape 3:2, intended final size 1536 x 1024 px Primary request: A telephoto photograph from a dog sledge across flat sea ice in bright April sun with a low ground blizzard, snow streaming along the surface, on 2027-04-12. Exactly three bears: in the foreground-middle the smaller yearling stands upright on its hind legs into the wind, nose held high, fur blown back; behind it the bigger yearling and the collared mother are at a dug-out seal lair, a broken snow hollow with no blood. Scene/backdrop: Flat Arctic sea ice with low ground blizzard and a dug-out seal lair, a broken snow hollow. Subject: An adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, wearing a dark grey GPS radio collar with a small box under the throat. Her two yearlings are about 13-17 months old, have NO collars, and each is about half to two-thirds her size; the bigger one is female and bolder, the smaller one is male and slighter. Exactly three bears. Style/medium: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and telephoto lens; natural colour, observational and unstaged. Composition/framing: Telephoto view from a dog sledge; flat ice and blowing snow establish distance. The smaller yearling is clearly upright in the foreground-middle; the other two bears remain visible behind at the lair. Lighting/mood: Bright April Arctic sun with low ground blizzard, snow streaming along the surface. Constraints: True Arctic light for Baffin Bay in April. Exactly three bears, all visible. No blood. No text, no logos, no watermark, no frame, no human faces. Avoid: Extra or duplicated bears, collars on either yearling, people or sledge visible in frame, dogs visible in frame, blood, cinematic grading, illustration, or mockup.",
+    "notes": [
+     {
+      "text": "← the weather station",
+      "x": 0.38,
+      "y": 0.62
+     }
+    ]
    }
   ],
   "2027-04-19": [
    {
-    "caption": "From the survey plane: the bigger yearling digging at a lair of its own. Her mother 200 m off, not helping.",
+    "caption": "From the survey plane: Lisa digging at a lair of her own. Her mother 200 m off, not helping. A minute later she had the pup.",
     "prompt": "Aerial photograph from a small survey aircraft at about 150 m above sea ice: a yearling polar bear alone digging into a snowdrift beside a pressure ridge, its tracks leading to it; further away an adult female polar bear with a dark collar and the second yearling lying on the snow; crisp April light, long shadows."
    }
   ],
@@ -236,7 +274,7 @@
   ],
   "2027-05-21": [
    {
-    "caption": "From the helicopter at about 300 m. The smaller one is holding its left foreleg up.",
+    "caption": "From the helicopter at about 300 m. Koen is holding his left foreleg up, and keeping up.",
     "prompt": "Aerial telephoto photograph from a helicopter over sea ice in May: an adult female polar bear with a dark GPS collar walking, followed by two yearlings, the smaller yearling limping with one front leg held up, their shadows on the snow, slight motion blur, overcast bright light."
    }
   ],
@@ -266,7 +304,7 @@
   ],
   "2027-06-09": [
    {
-    "caption": "Three bears on a floe in the middle of the bay. Both yearlings, both walking well. I counted twice.",
+    "caption": "Three bears on a floe in the middle of the bay. Lisa at the edge, Koen walking well. I counted twice.",
     "prompt": "Aerial photograph from a survey aircraft: a large ice floe in Baffin Bay surrounded by dark water and smaller floes, an adult female polar bear with a dark collar and two large yearlings on it, all walking normally, overcast June light."
    }
   ],
@@ -326,7 +364,7 @@
   ],
   "2027-07-27": [
    {
-    "caption": "Ashore. Wet, thinner than in March, and all three of them.",
+    "caption": "Ashore. Wet, thinner than in March, and all three of them. Lisa first up the beach.",
     "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar and two large yearlings on a gravel beach below steep dark cliffs on the coast of Baffin Island, fur still damp and greyish, a few stranded ice pieces at the water's edge, low midnight sun."
    },
    {
@@ -354,7 +392,7 @@
   ],
   "2027-08-12": [
    {
-    "caption": "All three on a day bed above the beach, dug into the last snow patch. Nobody got up for us.",
+    "caption": "All three on a day bed above the beach, Lisa on the uphill side. Nobody got up for us.",
     "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar lying on a patch of old snow on a steep slope above a gravel beach on Baffin Island in August, two large yearlings lying beside her, brown and grey rock and green tundra around, calm sea in front, low golden light."
    },
    {
@@ -400,7 +438,7 @@
   ],
   "2027-09-14": [
    {
-    "caption": "Both yearlings still with her. The smaller one thin, and always a little behind.",
+    "caption": "Both yearlings still with her. Koen thin and always a little behind; Lisa stops and waits for him.",
     "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar walking along a rocky shore on Baffin Island in September, first frost on the ground, two yearlings following, the second one visibly thinner and lagging behind, low clear morning light, calm water in the foreground."
    }
   ],
@@ -430,8 +468,20 @@
   ],
   "2027-10-15": [
    {
-    "caption": "From the helicopter: her and the bigger one. We flew the valleys for an hour. No third bear.",
-    "prompt": "Aerial photograph from a helicopter: an adult female polar bear with a dark GPS collar and one large yearling walking across a snow-covered slope on Baffin Island in October, long low-sun shadows, rocks showing through the snow, only two bears in the frame, wide empty landscape."
+    "caption": "From the helicopter, after an hour of valleys: all three. Lisa in front, then her, then Koen. Thin. Walking.",
+    "prompt": "Photorealistic documentary field photograph from a helicopter at about 250 m altitude looking down over a snow-covered slope on Baffin Island in mid-October 2027, low grey overcast Arctic daylight. Landscape 3:2, 1536 x 1024. Exactly three polar bears walking in a line, small in frame but clearly three: bigger, bolder, uncollared female yearling several metres AHEAD in front; then her mother, an adult female polar bear about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, dark grey GPS radio collar with a small box under her throat; then a visibly thinner, slighter, uncollared male yearling behind. Both yearlings are 18-20 months old, each about half to two-thirds adult size, no collars. Thin snow with dark rock showing through; their tracks trailing behind them. Wide, almost straight-down aerial view, broad terrain dominates. Natural colour and true mid-October Baffin light; quiet observational ecologist photograph from a mirrorless camera. House style: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a telephoto or wide lens; natural colour, true Arctic light for the date and latitude, no text, no logos, no watermark, no frame, no human faces. Exactly three bears, no extras, no duplicated animals, no collars on yearlings, no dramatic grading, no gore.",
+    "notes": [
+     {
+      "text": "Field Marshal Lisa ↓",
+      "x": 0.7,
+      "y": 0.22
+     },
+     {
+      "text": "↑ Koen. Thin. Here.",
+      "x": 0.08,
+      "y": 0.72
+     }
+    ]
    }
   ],
   "2027-10-20": [
@@ -442,7 +492,7 @@
   ],
   "2027-10-28": [
    {
-    "caption": "Two sets of tracks now, on a beach where the ice will come.",
+    "caption": "Two sets of tracks, three bears: Koen walks in his mother's prints.",
     "prompt": "Two sets of polar bear tracks in snow on a beach at the edge of the sea in late October, one large and one almost as large, thin new ice along the shoreline, grey dusk light, Baffin Island."
    }
   ],
@@ -466,8 +516,15 @@
   ],
   "2027-11-19": [
    {
-    "caption": "Her first seal since July, photographed by the hunters from a long way off.",
-    "prompt": "Telephoto photograph at a distance in blue polar twilight: an adult female polar bear with a dark GPS collar and one large yearling on flat new sea ice beside a seal carcass, a little red on the snow, seen from far away, grainy low light, November."
+    "caption": "Her first seal since July, photographed by the hunters from a long way off. Three bears at it.",
+    "prompt": "Photorealistic documentary field photograph from a long distance with a telephoto lens across flat new grey sea ice off Baffin Island in blue polar twilight, 2027-11-19. Landscape 3:2, 1536 x 1024. Exactly three polar bears: an adult female polar bear about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, with a dark grey GPS radio collar and small box under the throat, feeding beside a ringed seal she has killed; her two uncollared 18-20-month yearlings stand beside her, each about half to two-thirds her size, bigger female bolder, smaller slighter male standing with his nose raised high into the wind. The seal is indicated only by a small dark stain on the ice, not gory, with no visible blood or flesh. Compose all three bears as a small, readable group with ample flat ice and cool negative space; long-distance observational framing. Grainy low light, subtle high-ISO texture, natural blue Arctic twilight, subdued grey ice, candid field-documentary realism from a polar bear ecologist's mirrorless camera. House style: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a telephoto or wide lens; natural colour, true Arctic light for the date and latitude, no text, no logos, no watermark, no frame, no human faces. Exactly three bears, no extras, no duplicates, no collars on yearlings, no visible blood or flesh, no dramatic grading, no text or watermark.",
+    "notes": [
+     {
+      "text": "Koen, forecasting ↓",
+      "x": 0.62,
+      "y": 0.34
+     }
+    ]
    }
   ],
   "2027-11-24": [
@@ -480,6 +537,10 @@
    {
     "caption": "The year on one screen: 365 dots, and the last one almost on the first.",
     "prompt": "A laptop on a desk under a warm lamp at night, the screen showing a plain map of a large bay with a long looping GPS track of small dots that ends close to where it began, no readable text, no logos, a child's crayon drawing of a polar bear pinned to the wall behind it, a coffee mug."
+   },
+   {
+    "caption": "Sent from Clyde River, like a year ago: one big trail, two small.",
+    "prompt": "Photorealistic documentary phone photograph on new sea ice off Baffin Island, 2027-11-30, in dim blue polar-night twilight. Landscape 3:2, 1536 x 1024. No bears and no people. Show exactly three lines of fresh polar bear tracks in thin windblown snow, side by side heading away into the distance along a floe edge: one set of large prints and two sets of smaller prints. Dark open water and faint frost smoke behind the floe edge. Low-light phone-camera look, grainy, slightly imperfect natural exposure but with all three track lines readable. True subdued blue Arctic twilight, documentary field photograph, uncomposed evidence of passage, no cinematic styling. House style: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a telephoto or wide lens; natural colour, true Arctic light for the date and latitude, no text, no logos, no watermark, no frame, no human faces. Exactly three track lines only, one large and two smaller. No bears, no people, no other animals, no text, logos, watermark, frame, footprints from humans, excessive clarity or artificial light."
    }
   ]
  }

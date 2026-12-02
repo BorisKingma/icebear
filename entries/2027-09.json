@@ -62,7 +62,7 @@
   "tempC": 0,
   "weather": "sleet showers",
   "kind": "rest",
-  "text": "06:40 Night batch: 5.3 km. Rest. 71.3° N 73.3° W. 0 °C, sleet showers.\n\nSleet on the roof from four o'clock. She is lying up somewhere in it, I suppose, nose under a paw, and the yearlings against her flank. Three bears in a snow shower, perfectly still.\n\n11:00 Tagak came by to look at the sky. He said the first real snow is coming this week, on the hills, and he said it the way I'd say the bus is late. He is also going to take me down the coast, if the wind lets us, around the 12th. Four days. I have been wanting to say yes since July.\n\n13:30 Wrote the list for the trip: camp stove, spare batteries, the long lens, the satellite messenger, 40 litres of fuel, oatmeal, coffee. Coffee twice on the list.\n\n16:00 Called Ida. Nothing new. She said the water off the coast is still 3 to 4 degrees at the surface, \"warm, for September.\" Warm. I have started to hate that word as a unit."
+  "text": "06:40 Night batch: 5.3 km. Rest. 71.3° N 73.3° W. 0 °C, sleet showers.\n\nSleet on the roof from four o'clock. She is lying up somewhere in it, I suppose, nose under a paw, and Lisa and Koen against her flank. Three bears in a snow shower, perfectly still.\n\n11:00 Tagak came by to look at the sky. He said the first real snow is coming this week, on the hills, and he said it the way I'd say the bus is late. He is also going to take me down the coast, if the wind lets us, around the 12th. Four days. I have been wanting to say yes since July.\n\n13:30 Wrote the list for the trip: camp stove, spare batteries, the long lens, the satellite messenger, 40 litres of fuel, oatmeal, coffee. Coffee twice on the list.\n\n16:00 Called Ida. Nothing new. She said the water off the coast is still 3 to 4 degrees at the surface, \"warm, for September.\" Warm. I have started to hate that word as a unit."
  },
  {
   "date": "2027-09-06",
@@ -85,6 +85,12 @@
   "weather": "gale, sleet, first snow on the hills",
   "kind": "storm",
   "text": "06:50 Night batch: 2.5 km. Storm. 71.4° N 73.1° W. 4 °C, gale, sleet, first snow on the hills.\n\nThree fixes in six hours and no more. The rest are probably there, only the satellites were late.\n\nPhoto. The hills behind town went white overnight. The sea is dark and open and slate-coloured and the houses look suddenly bright: a handful of red and yellow paint on a slope. Tagak came to my door in the sleet to look at it with me. \"Not yet for the sea,\" he said. The hills, yes. The sea, no.\n\n14:00 Stayed in. Gale 20 m/s on the harbour side. A boat that was on the beach has moved.\n\n22:00 Wind dropping. I think she is lying in a hollow on that slope too, in a bed she dug into frozen gravel, snow settling on her back, and not minding.",
+  "notes": [
+   {
+    "after": 4,
+    "text": "Gale, 20 m/s. Koen vs. wind: 1–25, I assume."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-09-07-1-45995080115630ed.webp",
@@ -166,7 +172,13 @@
   "tempC": 4,
   "weather": "light snow",
   "kind": "normal",
-  "text": "06:30 Night batch, forwarded by text: 12.5 km east. 71.3° N 73.7° W. 4 °C, light snow.\n\nSnow on the cabin roof, little and dry. The sea in the morning light is like iron.\n\n08:00 Out in the boat along the shore, slowly, Tagak standing and looking, me with the binoculars. Cliffs, scree, gullies, some old kelp heaps on the beach. A group of eiders. No bears.\n\n11:00 Landed on a spit to look inland. Nothing, and a lot of nothing. Tagak read the ground: where a bear had walked along the water's edge, two days old, sand dried and sharp. \"Three,\" he said. One large, two smaller. Photographed the tracks, not very well.\n\n15:00 The fixes put her about 12 km inland of us, up the valley. Tagak: \"Tomorrow, early. They come down to the shore in the morning, sometimes.\"\n\n20:00 Tea. Snow flurries again. A small bunting at the cabin door, white.",
+  "text": "06:30 Night batch, forwarded by text: 12.5 km east. 71.3° N 73.7° W. 4 °C, light snow.\n\nSnow on the cabin roof, little and dry. The sea in the morning light is like iron.\n\n08:00 Out in the boat along the shore, slowly, Tagak standing and looking, me with the binoculars. Cliffs, scree, gullies, some old kelp heaps on the beach. A group of eiders. No bears.\n\n11:00 Landed on a spit to look inland. Nothing, and a lot of nothing. Tagak read the ground: where a bear had walked along the water's edge, two days old, sand dried and sharp. \"Three,\" he said. One large, two smaller. One of the smaller sets went up every bank first and came back down; that will be Lisa. Photographed the tracks, not very well.\n\n15:00 The fixes put her about 12 km inland of us, up the valley. Tagak: \"Tomorrow, early. They come down to the shore in the morning, sometimes.\"\n\n20:00 Tea. Snow flurries again. A small bunting at the cabin door, white.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Lisa's tracks first up every bank. The Brigadier, scouting."
+   }
+  ],
   "event": {
    "kind": "event",
    "title": "Tracks of three along the water's edge, two days old"
@@ -183,18 +195,25 @@
   "kind": "normal",
   "cubs": {
    "count": 2,
-   "how": "from the boat: both yearlings with her, the smaller one thin and lagging"
+   "how": "from the boat: both yearlings with her, Koen thin and lagging"
   },
-  "text": "06:20 Night batch: 10.7 km. Land, Baffin Island near Buchan Gulf, 71.2° N 73.6° W. 1 °C, clear, calm, first frost on the ground.\n\nDay 288. Moving along the shore again, near us. Out before it was light.\n\n08:10 Tagak stopped the engine. A bear on the shore, a half kilometre ahead, in the low sun, dark collar around her neck. Her. Then a second bear behind her, then a third, a little way off, and always a little behind.\n\nPhoto. Long lens from the boat, about 450 m. The big one walking along the shoreline on the rocks, one yearling right behind her, the other behind that, not keeping up.\n\nLife event: both yearlings still with her, 14 September. The smaller one thin, ribs showing, hips sharp under the fur, head low. It lags, stops, catches up. She waits for it, I think. Twice she looked back.\n\n08:40 Bigger one looks fine. Leaner than in July, but with energy.\n\n09:20 They turned inland up a gully and were gone. Tagak said nothing for a long time. Then: \"That little one.\" I said, \"Yes.\"\n\nI don't know how to write the rest of this day.",
+  "text": "06:20 Night batch: 10.7 km. Land, Baffin Island near Buchan Gulf, 71.2° N 73.6° W. 1 °C, clear, calm, first frost on the ground.\n\nDay 288. Moving along the shore again, near us. Out before it was light.\n\n08:10 Tagak stopped the engine. A bear on the shore, a half kilometre ahead, in the low sun, dark collar around her neck. Her. Then a second bear behind her, then a third, a little way off, and always a little behind.\n\nPhoto. Long lens from the boat, about 450 m. Aputsiaq walking along the shoreline on the rocks, Lisa right behind her, Koen behind that, not keeping up.\n\nLife event: both yearlings still with her, 14 September. Koen thin, ribs showing, hips sharp under the fur, head low. He lags, stops, catches up. And Lisa waits for him. Twice she stopped on the rocks, looked back, and stood there until he was at her shoulder. Only then did she go on after her mother.\n\n08:40 Lisa looks fine. Leaner than in July, but with energy.\n\n09:20 They turned inland up a gully and were gone, Lisa last this time, behind her brother. Tagak said nothing for a long time. Then: \"That little one.\" I said, \"Yes. And his sister.\"\n\nHe is thin. He is walking. I wrote both down, in that order.",
+  "notes": [
+   {
+    "after": 4,
+    "text": "Lisa promoted: General. For waiting, not for leading."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-09-14-1-e4165d9e4e6335cf.webp",
-    "caption": "Both yearlings still with her. The smaller one thin, and always a little behind."
+    "caption": "Both yearlings still with her. Koen thin and always a little behind; Lisa stops and waits for him."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Both yearlings with her; the smaller one thin, lagging"
+   "title": "Koen thin and lagging; Lisa waits for him",
+   "rank": "General"
   }
  },
  {
@@ -206,10 +225,10 @@
   "tempC": -1,
   "weather": "sunny, cold wind",
   "kind": "rest",
-  "text": "06:40 Night batch: 4.6 km. Rest. 71.2° N 73.4° W. -1 °C, sunny, cold wind.\n\nRest day for them. We didn't look for them again; Tagak said no, and he was right. We had what we came for.\n\n08:00 Looked at the photos on the little screen over tea. Enlarged the smaller yearling. Shoulders narrow, spine clear. Fat score, if I ask the old chart, a 1 or 1.5. The bigger one a 2. Her: 2, maybe, or 2.5, hard in a telephoto.\n\n10:00 Left the cabin. Frost on the tent, on the boat, on everything. Photographed it, for no reason.\n\n12:30 Back along the coast, north, into the swell. Cold hands. Tagak steering with one eye shut, as he does when he's thinking.\n\n16:30 \"It will be hard on the small one,\" he said once, over the engine. Nothing else about it all day.\n\n20:15 Pond Inlet. Unloaded in the dusk. A shower. Wrote to Aqqaluk: both there, the small one thin.",
+  "text": "06:40 Night batch: 4.6 km. Rest. 71.2° N 73.4° W. -1 °C, sunny, cold wind.\n\nRest day for them. We didn't look for them again; Tagak said no, and he was right. We had what we came for.\n\n08:00 Looked at the photos on the little screen over tea. Enlarged Koen. Shoulders narrow, spine clear. Fat score, if I ask the old chart, a 1 or 1.5. Lisa a 2. Her: 2, maybe, or 2.5, hard in a telephoto.\n\n10:00 Left the cabin. Frost on the tent, on the boat, on everything. Photographed it, for no reason.\n\n12:30 Back along the coast, north, into the swell. Cold hands. Tagak steering with one eye shut, as he does when he's thinking.\n\n16:30 \"It will be hard on the small one,\" he said once, over the engine. Nothing else about it all day.\n\n20:15 Pond Inlet. Unloaded in the dusk. A shower. Wrote to Aqqaluk: both there, the small one thin.",
   "event": {
    "kind": "update",
-   "title": "Fat scores from photos: the smaller 1 to 1.5, she 2 or so"
+   "title": "Fat scores from photos: Koen 1 to 1.5, she 2 or so"
   }
  },
  {
@@ -232,7 +251,7 @@
   "tempC": -6,
   "weather": "grey, calm",
   "kind": "normal",
-  "text": "06:40 Night batch: 10.1 km east. 71.2° N 73.1° W. -6 °C, grey, calm.\n\nWalking again, at an easy pace: 10 km, five stops. Whatever the small one is, it is keeping up with the day's distance, if the fixes can tell me that. They can't.\n\n09:30 Aqqaluk rang. He had seen the photo. He talked for a while about bears and a hungry autumn: that when a mother's milk goes and the young one cannot find its own food, there is little to be done, \"and she knows it before you do.\" He said that a mother who has two will walk on at the pace of the one who can keep up. I don't want that to be true. It seems to be true.\n\n13:00 Naja on the line, briefly, with questions: is Aputsiaq warm, does she have friends, what does she eat. I told her: she is sleeping a lot, and she is warm in her fur, and she has the two young ones with her. All true.\n\n17:00 Sat with the photo again."
+  "text": "06:40 Night batch: 10.1 km east. 71.2° N 73.1° W. -6 °C, grey, calm.\n\nWalking again, at an easy pace: 10 km, five stops. If Koen is with her, he is keeping up with the day's distance. The fixes cannot tell me that. I'd like them to.\n\n09:30 Aqqaluk rang. He had seen the photo. He talked for a while about bears and a hungry autumn: a thin yearling in September is not news, he said, it is September. The ones that walk slowly still walk, and the ice comes. \"And she knows how fast the small one can go. Better than you do.\" I want that to be true. I wrote it down twice.\n\n13:00 Naja on the line, briefly, with questions: is Aputsiaq warm, does she have friends, what does she eat. I told her: she is sleeping a lot, and she is warm in her fur, and she has the two young ones with her. All true.\n\n17:00 Sat with the photo again."
  },
  {
   "date": "2027-09-18",
@@ -254,7 +273,13 @@
   "tempC": 0,
   "weather": "storm from the south-east, snow",
   "kind": "storm",
-  "text": "06:50 Night batch: 0.5 km. Storm. 71.1° N 73.0° W. 0 °C, storm from the south-east, snow.\n\nOne short stretch of fixes. Shelter, a gully probably. Storm 25 m/s at the harbour. Snow flat across the windows.\n\nPower went off at noon and came back at three. Candles, a thermos, a book.\n\nNo news and no fixes. Three bears in a bed in a storm, the best they can do."
+  "text": "06:50 Night batch: 0.5 km. Storm. 71.1° N 73.0° W. 0 °C, storm from the south-east, snow.\n\nOne short stretch of fixes. Shelter, a gully probably. Storm 25 m/s at the harbour. Snow flat across the windows.\n\nPower went off at noon and came back at three. Candles, a thermos, a book.\n\nNo news and no fixes. Three bears in a bed in a storm, the best they can do.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Storm, 25 m/s. Koen vs. wind: 1–26, I assume. Lying down counts."
+   }
+  ]
  },
  {
   "date": "2027-09-20",
@@ -265,7 +290,7 @@
   "tempC": -1,
   "weather": "sleet showers",
   "kind": "normal",
-  "text": "06:30 Night batch: 24.5 km, south-east. Land, Baffin Island near Scott Inlet, 71.0° N 72.4° W. -1 °C, sleet showers.\n\nAfter the storm, she walks. 24.5 km, with a break around 11:00, south-east along the Scott Inlet side. A proper walking day, then.\n\n09:00 The question, as always: are they all with her? I cannot know. The collar says the collar walked 24 km. The small one is on its own legs.\n\n11:30 Walked to the beach with the binoculars. Sea 3 degrees, I think, by the thermometer on the slip. A raft of eiders, a skua. The grey line of the far shore.\n\n15:00 Tagak, at the slip, mending a net. \"She'll walk until she can't,\" he said. I think he meant it kindly.\n\n19:00 Ida: the first nilas in the narrow fjords in the far north, a stripe along one shore. \"It's coming. Slowly.\""
+  "text": "06:30 Night batch: 24.5 km, south-east. Land, Baffin Island near Scott Inlet, 71.0° N 72.4° W. -1 °C, sleet showers.\n\nAfter the storm, she walks. 24.5 km, with a break around 11:00, south-east along the Scott Inlet side. A proper walking day, then.\n\n09:00 The question, as always: are they all with her? I cannot know. The collar says the collar walked 24 km. Koen is on his own legs, and Lisa, I would bet, on the far side of every stream first.\n\n11:30 Walked to the beach with the binoculars. Sea 3 degrees, I think, by the thermometer on the slip. A raft of eiders, a skua. The grey line of the far shore.\n\n15:00 Tagak, at the slip, mending a net. \"They walk until the ice comes,\" he said. \"Then they eat.\" I think he meant it kindly.\n\n19:00 Ida: the first nilas in the narrow fjords in the far north, a stripe along one shore. \"It's coming. Slowly.\""
  },
  {
   "date": "2027-09-21",
@@ -288,6 +313,12 @@
   "weather": "sunny, cold wind",
   "kind": "normal",
   "text": "06:40 Night batch: 19.5 km east. Land, Baffin Island near Scott Inlet, 71.1° N 71.9° W. -5 °C, sunny, cold wind.\n\nEquinox, nearly. Day and night the same length, which we do not feel here, where the days now lose 7 minutes a day and gain nothing back. Sunrise 06:20, sunset 18:20.\n\n12:00 A long loop east for her, then down to the shore. Nothing I can read into it.\n\n21:50 Went out alone to the shore road. The sky began to move. First a pale green arch over Bylot Island, then curtains, folding.\n\nPhoto. The first real aurora of the autumn, over the sound, a long green band in the north, the mountains black beneath, the water still enough to reflect it. A few house lights on the shore. Cold: -5 °C and no wind. My fingers hurt on the camera.\n\n23:30 Still going. I stood there until I couldn't feel my feet. Then I thought about the three of them under the same sky, 200 km away. Cannot know that, either, but there it is.",
+  "notes": [
+   {
+    "after": 5,
+    "text": "Lisa would inspect the aurora. Koen would try to catch it."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-09-22-1-5a1467f0a49d420e.webp",
@@ -304,7 +335,13 @@
   "tempC": -1,
   "weather": "overcast, wind 10 m/s",
   "kind": "rest",
-  "text": "06:50 Night batch: 3.2 km. Rest. 71.1° N 71.8° W. -1 °C, overcast, wind 10 m/s.\n\nRest day, overcast, so no aurora tonight. The sky has gone back to being a lid.\n\nSlept six hours, which I'll count as a good night. A day of small jobs: backed up the fixes on two drives, labelled the cabin photo files, wrote three overdue emails.\n\n13:00 Tagak: it was a very fine aurora, he said, he saw it too. \"My grandmother said you must not whistle at it.\" I did not whistle.\n\n18:30 Cold wind off the sound. Ice on puddles all day."
+  "text": "06:50 Night batch: 3.2 km. Rest. 71.1° N 71.8° W. -1 °C, overcast, wind 10 m/s.\n\nRest day, overcast, so no aurora tonight. The sky has gone back to being a lid.\n\nSlept six hours, which I'll count as a good night. A day of small jobs: backed up the fixes on two drives, labelled the cabin photo files, wrote three overdue emails.\n\n13:00 Tagak: it was a very fine aurora, he said, he saw it too. \"My grandmother said you must not whistle at it.\" I did not whistle.\n\n18:30 Cold wind off the sound. Ice on puddles all day.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Wind 10 m/s. Koen vs. wind: 1–27, I assume."
+   }
+  ]
  },
  {
   "date": "2027-09-24",
@@ -348,7 +385,7 @@
   "tempC": -1,
   "weather": "clear, frost at night",
   "kind": "normal",
-  "text": "06:40 Night batch: 12 km south-east. Land, Baffin Island near Scott Inlet, 71.2° N 71.8° W. -1 °C, clear, frost at night.\n\nLife update, from the boat photos and the fixes. Condition, as far as I can tell: she is thin. Fat score 2, maybe, from the telephoto on the 14th; in March she was a 3, at about 190 kg. By the rule of thumb a kilo a day since 25 July is about 60 kg gone: that would put her around 130 to 140 kg. I do not trust that number and I write it down.\n\nThe bigger yearling: leaner but strong, about her shoulder height now at 22 months. The smaller one: thin, lagging, with a head that hangs a little low. Whether it is still nursing: I'd guess not much, and she can't give much.\n\nWhat she has, which they don't: a decade of knowing where the world is. Not fat, though.\n\n13:00 Told Tagak about the weights. He said, \"Don't tell Naja the numbers.\"",
+  "text": "06:40 Night batch: 12 km south-east. Land, Baffin Island near Scott Inlet, 71.2° N 71.8° W. -1 °C, clear, frost at night.\n\nLife update, from the boat photos and the fixes. Condition, as far as I can tell: she is thin. Fat score 2, maybe, from the telephoto on the 14th; in March she was a 3, at about 190 kg. By the rule of thumb a kilo a day since 25 July is about 60 kg gone: that would put her around 130 to 140 kg. I do not trust that number and I write it down.\n\nLisa: leaner but strong, about her mother's shoulder height now at 22 months. Koen: thin, lagging, with a head that hangs a little low. But walking. Whether it is still nursing: I'd guess not much, and she can't give much.\n\nWhat she has, which they don't: a decade of knowing where the world is. Not fat, though.\n\n13:00 Told Tagak about the weights. He said, \"Don't tell Naja the numbers.\"",
   "event": {
    "kind": "update",
    "title": "Condition: thin, fat score 2, perhaps 130 to 140 kg"
@@ -391,6 +428,12 @@
   "tempC": -1,
   "weather": "sunny, cold wind",
   "kind": "rest",
-  "text": "06:30 Night batch: 1.5 km. Rest. 71.2° N 71.5° W. -1 °C, sunny, cold wind.\n\nMonth in numbers. About 367 km walked fix to fix, in 30 days: the longest day 60.7 km on the 12th, the shortest 0.5 km in the storm on the 19th. Fourteen rest days. Two storm days. No kills, no food. Both yearlings seen once, on the 14th, and the smaller one thin.\n\nDay 304. Sixty-seven days on land. Ida says the sea will not freeze this week.\n\nTomorrow is October."
+  "text": "06:30 Night batch: 1.5 km. Rest. 71.2° N 71.5° W. -1 °C, sunny, cold wind.\n\nMonth in numbers. About 367 km walked fix to fix, in 30 days: the longest day 60.7 km on the 12th, the shortest 0.5 km in the storm on the 19th. Fourteen rest days. Two storm days. No kills, no food. Both yearlings seen once, on the 14th: Koen thin, Lisa waiting for him.\n\nDay 304. Sixty-seven days on land. Ida says the sea will not freeze this week.\n\nTomorrow is October.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Koen vs. wind, end of September: 1–27. Hold on, meteorologist."
+   }
+  ]
  }
 ]

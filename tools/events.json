@@ -1,5 +1,5 @@
 {
- "note": "Life events of the bears for the timeline: a milestone (event) or an update on how they are doing (update), at most one a day. tools/build-track.js adds each to its day; the Worker sends it only with its day.",
+ "note": "Life events of the bears for the timeline: a milestone (event) or an update on how they are doing (update), at most one a day; a promotion of Lisa's carries her new rank. tools/build-track.js adds each to its day; the Worker sends it only with its day.",
  "events": {
   "2026-12-01": {
    "kind": "event",
@@ -12,6 +12,11 @@
   "2026-12-04": {
    "kind": "update",
    "title": "Lean after the fast; perhaps 170 to 180 kg"
+  },
+  "2026-12-07": {
+   "kind": "event",
+   "title": "Naja names the yearlings: Lisa and Koen",
+   "rank": "Private"
   },
   "2026-12-09": {
    "kind": "event",
@@ -35,7 +40,7 @@
   },
   "2026-12-26": {
    "kind": "update",
-   "title": "The yearlings' first winter on the ice"
+   "title": "Lisa and Koen's first winter on the ice"
   },
   "2026-12-28": {
    "kind": "event",
@@ -63,7 +68,8 @@
   },
   "2027-01-12": {
    "kind": "event",
-   "title": "60.9 km in one day, and the yearlings kept up"
+   "title": "60.9 km in a day; Lisa made Corporal (in absentia)",
+   "rank": "Corporal (in absentia)"
   },
   "2027-01-13": {
    "kind": "update",
@@ -87,7 +93,7 @@
   },
   "2027-01-28": {
    "kind": "update",
-   "title": "Fed and rested; perhaps 170 to 185 kg"
+   "title": "Fed and rested; perhaps 170 to 185 kg, Lisa heavier"
   },
   "2027-02-03": {
    "kind": "update",
@@ -115,11 +121,12 @@
   },
   "2027-02-23": {
    "kind": "event",
-   "title": "From the air: 117 and both yearlings, all walking"
+   "title": "From the air: all three; Lisa Lieutenant of the Ridge",
+   "rank": "Lieutenant of the Ridge"
   },
   "2027-02-25": {
    "kind": "update",
-   "title": "Fat score 3, maybe; yearlings 70 to 90 kg each"
+   "title": "Fat score 3, maybe; Lisa and Koen 70 to 90 kg each"
   },
   "2027-02-26": {
    "kind": "event",
@@ -159,7 +166,7 @@
   },
   "2027-03-24": {
    "kind": "event",
-   "title": "Captured: 190 kg, fat score 3, yearlings tagged"
+   "title": "Captured: 190 kg, fat score 3; Lisa 90, Koen 75 kg"
   },
   "2027-03-26": {
    "kind": "update",
@@ -167,7 +174,8 @@
   },
   "2027-03-28": {
    "kind": "event",
-   "title": "Tracks of three and a lair she dug open"
+   "title": "Lisa first across a refrozen lead; Koen slides",
+   "rank": "Captain (acting) of the lead"
   },
   "2027-03-30": {
    "kind": "event",
@@ -175,7 +183,7 @@
   },
   "2027-03-31": {
    "kind": "update",
-   "title": "The winter in sum: eight kills, two yearlings"
+   "title": "The winter in sum: eight kills, Lisa and Koen"
   },
   "2027-04-02": {
    "kind": "event",
@@ -191,15 +199,16 @@
   },
   "2027-04-12": {
    "kind": "event",
-   "title": "All three at a dug-out lair, seen from the sledge"
+   "title": "All three at a lair; Koen's first point vs. the wind"
   },
   "2027-04-13": {
    "kind": "update",
-   "title": "Condition: fat score 3, perhaps a bit more, from 400 m"
+   "title": "Lisa square and heavy, Koen at his mother's flank"
   },
   "2027-04-19": {
    "kind": "event",
-   "title": "The bigger yearling digs at a lair alone"
+   "title": "Lisa's first seal on her own, a pup from a lair",
+   "rank": "Major"
   },
   "2027-04-21": {
    "kind": "update",
@@ -243,11 +252,11 @@
   },
   "2027-05-21": {
    "kind": "event",
-   "title": "Both yearlings seen; the smaller one limps, left foreleg"
+   "title": "Both seen; Koen limps on his left foreleg, keeps up"
   },
   "2027-05-25": {
    "kind": "update",
-   "title": "Yearlings: both alive on the 21st, none seen since"
+   "title": "Lisa and Koen: both alive on the 21st, none seen since"
   },
   "2027-05-29": {
    "kind": "update",
@@ -263,11 +272,12 @@
   },
   "2027-06-09": {
    "kind": "event",
-   "title": "Both yearlings on a floe; the limp has mended"
+   "title": "Lisa faces down a young male; Koen's limp mended",
+   "rank": "Colonel"
   },
   "2027-06-10": {
    "kind": "update",
-   "title": "Photos: she wide in the rump, the yearlings long and lean"
+   "title": "Photos: she wide in the rump, Lisa and Koen long and lean"
   },
   "2027-06-13": {
    "kind": "update",
@@ -307,7 +317,8 @@
   },
   "2027-07-27": {
    "kind": "event",
-   "title": "All three ashore on a beach near Buchan Gulf"
+   "title": "All three ashore near Buchan Gulf; Lisa first up",
+   "rank": "Brigadier"
   },
   "2027-07-28": {
    "kind": "event",
@@ -319,7 +330,7 @@
   },
   "2027-08-04": {
    "kind": "update",
-   "title": "The yearlings, 19 months: near her height, much lighter"
+   "title": "Lisa and Koen, 19 months: near her height, much lighter"
   },
   "2027-08-06": {
    "kind": "update",
@@ -331,7 +342,7 @@
   },
   "2027-08-13": {
    "kind": "update",
-   "title": "The smaller yearling thin in the neck; no ribs showing"
+   "title": "Koen thin in the neck; no ribs showing"
   },
   "2027-08-18": {
    "kind": "event",
@@ -367,11 +378,12 @@
   },
   "2027-09-14": {
    "kind": "event",
-   "title": "Both yearlings with her; the smaller one thin, lagging"
+   "title": "Koen thin and lagging; Lisa waits for him",
+   "rank": "General"
   },
   "2027-09-15": {
    "kind": "update",
-   "title": "Fat scores from photos: the smaller 1 to 1.5, she 2 or so"
+   "title": "Fat scores from photos: Koen 1 to 1.5, she 2 or so"
   },
   "2027-09-27": {
    "kind": "update",
@@ -379,19 +391,20 @@
   },
   "2027-10-02": {
    "kind": "event",
-   "title": "Tracks of three in new snow: both yearlings there"
+   "title": "Tracks of three in new snow: Lisa and Koen both there"
   },
   "2027-10-05": {
    "kind": "event",
    "title": "58.2 km north in a straight line, unexplained"
   },
   "2027-10-09": {
-   "kind": "event",
-   "title": "Hunters report a female with one yearling"
+   "kind": "update",
+   "title": "A week without a sighting; Koen's odds, counted"
   },
   "2027-10-15": {
    "kind": "event",
-   "title": "The smaller yearling lost: only two bears from the air"
+   "title": "All three from the air: Koen thin, Lisa in front",
+   "rank": "Field Marshal"
   },
   "2027-10-20": {
    "kind": "event",
@@ -399,11 +412,11 @@
   },
   "2027-10-26": {
    "kind": "update",
-   "title": "Condition: fat score 2, maybe less; the yearling a male"
+   "title": "Condition: she fat score 2; Koen 1, but walking"
   },
   "2027-10-28": {
    "kind": "event",
-   "title": "Two sets of tracks on a beach west of Clyde River"
+   "title": "Two sets of tracks, three bears: Koen in her prints"
   },
   "2027-10-31": {
    "kind": "event",
@@ -415,7 +428,7 @@
   },
   "2027-11-12": {
    "kind": "event",
-   "title": "Tracks on the beach: a female and one smaller"
+   "title": "Two sets of tracks on the beach: Koen in her prints"
   },
   "2027-11-14": {
    "kind": "update",
@@ -427,7 +440,7 @@
   },
   "2027-11-19": {
    "kind": "event",
-   "title": "First seal since July, one yearling with her"
+   "title": "First seal since July; Lisa and Koen at the kill"
   },
   "2027-11-23": {
    "kind": "event",
@@ -439,11 +452,11 @@
   },
   "2027-11-29": {
    "kind": "update",
-   "title": "The yearling's last winter with her, likely"
+   "title": "Lisa and Koen's last winter with her, likely"
   },
   "2027-11-30": {
    "kind": "event",
-   "title": "Day 365: 26 km from the first fix"
+   "title": "Day 365: tracks of three, 26 km from the first fix"
   }
  }
 }
