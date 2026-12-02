@@ -52,7 +52,11 @@
   "tempC": -17,
   "weather": "storm easing, drifting snow",
   "kind": "storm",
-  "text": "Storm easing out there, drifting snow, and 1.0 km between the daily positions. Two fixes came through in twenty-four hours, both nearly on top of each other.\n\nA collar does not like a bear that has dug in. In a storm a bear will lie with her back to the wind, or scoop a shallow pit in a drift and let the snow cover her, and then the antenna is looking at snow and fur instead of sky. Missing fixes on a storm day are not bad news. They are a bear doing the sensible thing.\n\nThe odd number today is the temperature: -17, seven degrees warmer than yesterday and fourteen warmer than three days ago. In calm polar night the air at the surface goes very cold under a lid of warmer air above. A strong wind stirs the two together. So the storm brings its own warmth, of a sort that nobody would choose.\n\nHere the station shook all night. At four I got up to see whether the window in the store room had given in. It had not. A drift has filled the porch to the handle."
+  "text": "Storm easing out there, drifting snow, and 1.0 km between the daily positions. Two fixes came through in twenty-four hours, both nearly on top of each other.\n\nA collar does not like a bear that has dug in. In a storm a bear will lie with her back to the wind, or scoop a shallow pit in a drift and let the snow cover her, and then the antenna is looking at snow and fur instead of sky. Missing fixes on a storm day are not bad news. They are a bear doing the sensible thing.\n\nThe odd number today is the temperature: -17, seven degrees warmer than yesterday and fourteen warmer than three days ago. In calm polar night the air at the surface goes very cold under a lid of warmer air above. A strong wind stirs the two together. So the storm brings its own warmth, of a sort that nobody would choose.\n\nHere the station shook all night. At four I got up to see whether the window in the store room had given in. It had not. A drift has filled the porch to the handle.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: fair, the yearlings still at her side"
+  }
  },
  {
   "date": "2027-01-06",

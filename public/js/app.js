@@ -13,6 +13,7 @@ let index = -1;
 let ice = null;
 let view = null;
 let home = null;
+let lifeAll = false;
 const cache = new Map();
 
 function el(name, attrs = {}, parent) {
@@ -281,6 +282,43 @@ function renderStrip() {
   if (cur) strip.scrollLeft = cur.offsetLeft - strip.clientWidth / 2 + cur.clientWidth / 2;
 }
 
+// The life-events timeline: the bears' milestones and Maren's updates, newest first, only of days already listed
+// (the Worker sends a day's event with its day, never before). Each opens its day; the rest wait behind "Show all".
+const LIFE_SHOWN = 8;
+function renderLife() {
+  const list = days.map((d, i) => [d, i]).filter(([d]) => d.event).reverse();
+  $('life').hidden = !list.length;
+  const shown = lifeAll ? list : list.slice(0, LIFE_SHOWN);
+  $('life-list').replaceChildren(...shown.map(([d, i]) => {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    const what = d.event.kind === 'update' ? 'update' : 'event';
+    b.type = 'button';
+    b.className = `ev ev-${what}`;
+    b.dataset.date = d.date;
+    const [, m, dd] = d.date.split('-');
+    const when = document.createElement('span');
+    when.className = 'ev-when num';
+    when.textContent = `${Number(dd)} ${SHORT[m - 1]} · Day ${d.day}`;
+    const title = document.createElement('span');
+    title.className = 'ev-title';
+    title.textContent = d.event.title;
+    b.append(when, title);
+    b.setAttribute('aria-label', `${fmtDate(d.date)}, day ${d.day}, ${what}: ${d.event.title}`);
+    if (i === index) b.setAttribute('aria-current', 'true');
+    b.addEventListener('click', async () => {
+      await select(i);
+      $('entry').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+      $('e-date').focus({ preventScroll: true });
+    });
+    li.append(b);
+    return li;
+  }));
+  const more = $('life-more');
+  more.hidden = lifeAll || list.length <= LIFE_SHOWN;
+  more.textContent = `Show all ${list.length}`;
+}
+
 async function select(i, { push = true } = {}) {
   if (i < 0 || i >= days.length) return;
   const d = days[i];
@@ -305,6 +343,11 @@ async function select(i, { push = true } = {}) {
     $('e-new').hidden = !wasNew;
     $('e-place').textContent = e.place;
     $('e-weather').textContent = `${e.tempC < 0 ? '−' : ''}${Math.abs(e.tempC)} °C, ${e.weather}`;
+    // The day's life event, if it has one, in a line above the text.
+    const what = e.event?.kind === 'update' ? 'update' : 'event';
+    $('e-life').hidden = !e.event;
+    $('e-life').className = `life-tag ev-${what}`;
+    $('e-life').textContent = e.event ? `Life ${what}: ${e.event.title}` : '';
     $('e-km').textContent = e.day === 1 ? 'first fix of the diary' : `${e.km.toLocaleString('en', { maximumFractionDigits: 1 })} km since yesterday`;
     prose.replaceChildren(...e.text.split(/\n\s*\n/).map((t) => {
       const p = document.createElement('p');
@@ -324,6 +367,7 @@ async function select(i, { push = true } = {}) {
   prose.classList.remove('fade');
   markRead(d.date);
   renderStrip();
+  renderLife();
 }
 
 // The day's photographs: each a button that opens it large; a tap on the large one zooms in and out.
@@ -369,6 +413,11 @@ function wireViewer() {
 }
 
 function wireDays() {
+  $('life-more').addEventListener('click', () => {
+    lifeAll = true;
+    renderLife();
+    $('life-list').children[LIFE_SHOWN]?.querySelector('button').focus();
+  });
   $('prev').addEventListener('click', () => select(index - 1));
   $('next').addEventListener('click', () => select(index + 1));
   document.addEventListener('keydown', (e) => {

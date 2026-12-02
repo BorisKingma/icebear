@@ -248,7 +248,11 @@
     "src": "/photos/2027-04-19-1-ebf2ae53ecad7158.webp",
     "caption": "From the survey plane: the bigger yearling digging at a lair of its own. Her mother 200 m off, not helping."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "The bigger yearling digs at a lair alone"
+  }
  },
  {
   "date": "2027-04-20",

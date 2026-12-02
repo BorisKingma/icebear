@@ -128,6 +128,13 @@ function photosOf(date) {
   return list.length ? { photos: list } : {};
 }
 
+// A day's life event for the timeline (tools/events.json): a milestone or an update on how the bears are doing.
+const eventList = JSON.parse(fs.readFileSync(path.join(root, 'tools/events.json'), 'utf8')).events;
+function eventOf(date) {
+  const ev = eventList[date];
+  return ev ? { event: { kind: ev.kind, title: ev.title } } : {};
+}
+
 const byMonth = {};
 for (const d of days) (byMonth[d.date.slice(0, 7)] ||= []).push(d);
 fs.mkdirSync(path.join(root, 'entries'), { recursive: true });
@@ -146,6 +153,7 @@ for (const [month, list] of Object.entries(byMonth)) {
     ...(extra[d.date] ? { cubs: extra[d.date] } : {}),
     text: text[d.date] || '',
     ...photosOf(d.date),
+    ...eventOf(d.date),
   }));
   fs.writeFileSync(path.join(root, 'entries', `${month}.json`), JSON.stringify(out, null, 1) + '\n');
   const missing = out.filter((e) => !e.text).length;

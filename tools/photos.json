@@ -2,61 +2,485 @@
  "note": "The diary's photographs: made by an image model (Codex, via autodev's designer), as if taken by Maren in the field. public/photos/<date>-<n>.webp; tools/build-track.js adds a day's photos to its entry when the file exists.",
  "style": "Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a telephoto or wide lens; natural colour, true Arctic light for the date and latitude, no text, no logos, no watermark, no frame. The bear: an adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, a dark grey GPS radio collar with a small box under the throat. Her two yearlings (about 15 to 19 months old): no collars, each about half to two-thirds her size, the bigger one bolder, the smaller one slighter. People appear only small, from behind or at a distance, invented, faces not recognisable.",
  "photos": {
-  "2027-04-01": [{ "caption": "Upernavik at eight in the morning. The sea ice still reaches the horizon.", "prompt": "The small town of Upernavik, West Greenland, on a rocky island: colourful wooden houses (red, blue, yellow, green) on snow-covered granite slopes, a small white church, sea ice stretching flat and white to the horizon beyond, low clear April morning sun with long blue shadows, early April." }],
-  "2027-04-05": [{ "caption": "A seal lair a bear dug open, out among the islands. The breathing hole at the bottom has already skinned over.", "prompt": "Close view of a ringed seal birth lair dug open from above by a polar bear on fast ice: a snowdrift beside a low pressure ridge broken open into a hollow, a small round breathing hole at the bottom skinned with new grey ice, a little blood on the snow, large bear paw prints around it, bright April sun, blue shadows." }],
-  "2027-04-09": [{ "caption": "Storm. The view from my desk, all day.", "prompt": "View through a frosted window of a small field station in Upernavik during a snowstorm: blowing snow, the outline of a red house barely visible, on the windowsill inside a mug of coffee and a field notebook, warm interior light against the white-grey storm outside." }],
+  "2026-12-01": [
+   {
+    "caption": "Noon in Upernavik. This is all the day there is until the end of January.",
+    "prompt": "Upernavik, West Greenland, at noon in early December during the polar night: colourful wooden houses (red, yellow, blue) on snowy granite slopes under a deep blue twilight sky, a faint pink glow low on the southern horizon, warm lit windows, frozen harbour with a few icebergs, no sun, quiet, no people's faces."
+   }
+  ],
+  "2026-12-02": [
+   {
+    "caption": "From the station steps, 21:30. My fingers gave up before the aurora did.",
+    "prompt": "A pale green aurora curtain over snow-covered islands and the dark frozen sea, seen from the wooden steps of a small field station in Upernavik, West Greenland, a railing with frost in the foreground, stars, deep night, long exposure look, no people."
+   }
+  ],
+  "2026-12-03": [
+   {
+    "caption": "Sent from Clyde River by a hunter, by phone: one big trail, two small, heading north along the floe edge.",
+    "prompt": "Phone photograph in dim blue polar-night twilight on new sea ice near a floe edge off Baffin Island: three lines of fresh polar bear tracks in thin snow walking side by side, one set of large prints and two sets of smaller ones, dark open water and frost smoke on the horizon, a snowmobile's headlight glow at the edge of the frame, grainy."
+   }
+  ],
+  "2026-12-07": [
+   {
+    "caption": "Feeding time below the station. Twelve dogs, one sack of frozen fish, then silence.",
+    "prompt": "Greenlandic sled dogs staked out on a snowy slope below colourful wooden houses in Upernavik during the polar night, blue twilight at noon, a man in a fur-trimmed parka seen from behind throwing frozen fish from a sack, dogs lunging and eating, a lamp on a house wall, frozen harbour below."
+   }
+  ],
+  "2026-12-14": [
+   {
+    "caption": "65 km in one day, north-east, in the dark. The longest line on my screen so far.",
+    "prompt": "A laptop on a wooden desk in a dim room at night showing a simple map of Baffin Bay sea ice with a GPS track of small dots and one long straight segment (no readable text, no logos), a desk lamp, a mug of coffee, a paper field notebook with pencil notes, a dark window with blue polar-night light."
+   }
+  ],
+  "2026-12-21": [
+   {
+    "caption": "Solstice, 12:30. The darkest noon of the year. From here the light comes back a few minutes a day.",
+    "prompt": "The small white church and colourful wooden houses of Upernavik, West Greenland, on the winter solstice at noon: deep indigo twilight, a thin band of orange-pink low on the southern horizon over the frozen sea, snow on the rocks, lit windows, frost in the air, no people."
+   }
+  ],
+  "2026-12-24": [
+   {
+    "caption": "Christmas Eve. A paper star in every window on the way to Aqqaluk's.",
+    "prompt": "A snowy path between colourful wooden houses in Upernavik on Christmas Eve during the polar night, each window glowing with a red or white Greenlandic paper Christmas star (poinsettia-shaped lantern), deep blue twilight, falling light snow, warm and quiet, no people's faces."
+   }
+  ],
+  "2026-12-31": [
+   {
+    "caption": "Midnight over the harbour. The dogs were not impressed.",
+    "prompt": "New Year's fireworks over the frozen harbour of Upernavik, West Greenland, at midnight: bursts of colour reflected faintly on the sea ice and icebergs, dark houses on the slope with lit windows, a few small figures seen from behind on the hill, cold clear night."
+   }
+  ],
+  "2027-01-05": [
+   {
+    "caption": "After the storm. The drift reached the door handle. I went out through the kitchen.",
+    "prompt": "The wooden front door of a small field station in Upernavik buried by a deep wind-sculpted snowdrift up to the handle after a storm, blue polar-night twilight, a shovel stuck in the snow, sastrugi patterns, an outside lamp lit."
+   }
+  ],
+  "2027-01-09": [
+   {
+    "caption": "Frost smoke over a lead south of the islands. At her position today, the same.",
+    "prompt": "Arctic sea smoke (frost smoke) rising thickly from a dark open lead in sea ice, lit pink and orange by twilight under the horizon, flat white sea ice in the foreground, icebergs frozen in, extreme cold, January, no sun visible."
+   }
+  ],
+  "2027-01-14": [
+   {
+    "caption": "Ida's chart this week: the bay white almost across, the North Water still open at the top.",
+    "prompt": "A laptop screen on a wooden desk showing a colour-coded sea-ice concentration chart of Baffin Bay, almost entirely white and red (full ice cover) with a small dark-blue open area at the top (no readable text, no logos), a coffee mug and a pencil-annotated notebook beside it, lamp light, a dark window."
+   }
+  ],
+  "2027-01-18": [
+   {
+    "caption": "Aqqaluk testing the fjord ice with the chisel. Two taps, a look, then a third. 'Not yet.'",
+    "prompt": "A Greenlandic hunter in a dark parka and sealskin trousers seen from behind, standing at the shoreline of a frozen fjord tapping the sea ice with a long-handled ice chisel, blue noon twilight in January, snowy rocks, a dog sledge resting on the shore, no face visible."
+   }
+  ],
+  "2027-01-24": [
+   {
+    "caption": "My desk at noon: the fixes printed, the chart, a headlamp because the bulb has gone.",
+    "prompt": "A cluttered wooden desk by a frosted window in a small Arctic field station: printed tables of GPS fixes with pencil marks (no readable text), a sea chart, a headlamp lying on a field notebook, a thermos, a VHF radio, blue twilight outside the window."
+   }
+  ],
+  "2027-01-27": [
+   {
+    "caption": "Minus 36 on the window thermometer. Ice fog in the harbour. She had minus 36 too.",
+    "prompt": "Close photo of an old analog window thermometer outside a frosted wooden window frame, the needle near minus 36 degrees (no readable brand), heavy ice fog over the harbour behind it in blue-grey light, hoarfrost on everything."
+   }
+  ],
+  "2027-01-31": [
+   {
+    "caption": "11:58. The rim of the sun over the sea, the first since November. People on the hill, cheering.",
+    "prompt": "The first thin rim of the sun just appearing on the southern sea horizon over sea ice and icebergs, seen from a hill in Upernavik at the end of January, golden light on snow, a few small figures in winter clothes seen from behind on the rocks, cold clear air, long blue shadows."
+   }
+  ],
+  "2027-02-05": [
+   {
+    "caption": "The fjord ice is good at last. Aqqaluk took the dogs out, and me with them.",
+    "prompt": "A Greenlandic dog sledge pulled by a fan of sled dogs crossing flat sea ice between snowy islands near Upernavik in early February, a hunter in fur seen from behind on the sledge, low pink sun barely above the horizon, long shadows, icebergs frozen in."
+   }
+  ],
+  "2027-02-19": [
+   {
+    "caption": "The turn. Four weeks of zigzags, then three days of one direction: east, towards us.",
+    "prompt": "Close photo of a laptop screen showing a simple dark-blue map with a GPS track of dots that zigzags and then turns in a clear line to the right (no readable text, no logos), a hand with a pencil pointing at it, a coffee mug, daylight from a window on the side."
+   }
+  ],
+  "2027-02-23": [
+   {
+    "caption": "From the survey plane at 150 m: 117 and both yearlings. Both. I said it out loud.",
+    "prompt": "Aerial photograph from a small survey aircraft at about 150 m over rough pack ice in Baffin Bay in late February: an adult female polar bear with a dark GPS collar walking, two yearling polar bears close behind her, their long shadows in low pink-gold sunlight, pressure ridges and refrozen leads."
+   },
+   {
+    "caption": "The yearlings, closer. The bigger one in front, as usual.",
+    "prompt": "Telephoto aerial photograph over sea ice: two yearling polar bears (no collars), one clearly bigger than the other, looking up at the aircraft, standing on wind-packed snow beside a pressure ridge, low winter sun, crisp shadows, slight grain."
+   }
+  ],
+  "2027-02-28": [
+   {
+    "caption": "Four in the afternoon and the sun still up. Icebergs in the strait going pink.",
+    "prompt": "Large icebergs frozen into sea ice off Upernavik, West Greenland, in late February, lit pink and gold by a low afternoon sun, long blue shadows across the flat ice, snowy islands, clear cold sky."
+   }
+  ],
+  "2027-03-04": [
+   {
+    "caption": "Pipaluk's plane. She carried the sample box on her knees from Ilulissat.",
+    "prompt": "A small red Dash-8 style regional propeller plane (no readable markings, no logos) on the snowy gravel airstrip of Upernavik, West Greenland, in March, a young woman in a parka seen from behind carrying a white insulated box, mountains of snow, bright low sun."
+   }
+  ],
+  "2027-03-12": [
+   {
+    "caption": "A breathing hole Aqqaluk found under the snow. A nose-sized hole in a metre of ice.",
+    "prompt": "Close photograph of a ringed seal breathing hole on sea ice: snow scraped away from a small frosted ice dome, a nose-sized round hole at its centre showing dark water, a gloved hand pointing at it for scale, bright March sun, blue shadows, a dog sledge blurred in the background."
+   }
+  ],
+  "2027-03-18": [
+   {
+    "caption": "Pressure ridges west of the islands. She is 40 km beyond them, eating.",
+    "prompt": "Rows of jagged pressure ridges of broken blue-white sea ice blocks on the fast ice west of Upernavik in March, bright sun and deep blue shadows, wind-sculpted snow, a distant iceberg, vast and empty."
+   }
+  ],
+  "2027-03-21": [
+   {
+    "caption": "Jens's helicopter on the pad behind the station. Three days to the capture.",
+    "prompt": "A small red-and-white helicopter (no readable markings, no logos) parked on a snowy helipad behind colourful wooden houses in Upernavik, a pilot in a dark jacket seen from behind checking the rotor, fuel drums, bright March sun, the frozen sea beyond."
+   }
+  ],
+  "2027-03-24": [
+   {
+    "caption": "The capture. Down for about an hour; we needed fifty minutes. Collar off, collar on.",
+    "prompt": "On bright sea ice, an adult female polar bear lying sedated on her side in the snow, a new dark GPS collar on her neck, two researchers in red snowsuits kneeling beside her seen from behind, one measuring with a tape, sample kit open on the snow, a helicopter parked in the background, clear March sun, no faces visible."
+   },
+   {
+    "caption": "Both yearlings asleep beside her, ear-tagged, measured. About 90 and 75 kg.",
+    "prompt": "Two sedated yearling polar bears (no collars, small yellow ear tags) lying asleep side by side on the snow on sea ice, one bigger than the other, a gloved hand at the edge of the frame, bright March sunlight, blue shadows."
+   }
+  ],
+  "2027-03-28": [
+   {
+    "caption": "Her tracks, the bigger one's, the smaller one's. Two days old, Aqqaluk says, by the edges.",
+    "prompt": "Fresh polar bear tracks crossing wind-packed snow on sea ice in March: one line of large adult prints and two lines of smaller yearling prints walking together, low sun raking across them, a dog sledge's runner marks and resting sled dogs blurred in the background, pressure ridge beyond."
+   },
+   {
+    "caption": "A lair she dug open. Blood at the bottom. A good meal, for once with proof.",
+    "prompt": "A ringed seal birth lair dug open from above by a polar bear in a snowdrift beside a pressure ridge on fast ice: a broken snow roof, a hollow chamber, a little blood and fur at the bottom around a small breathing hole, large paw prints around the edge, bright March sun."
+   }
+  ],
+  "2027-03-30": [
+   {
+    "caption": "Naja's drawing, on the station wall: Aputsiaq and the two small ones.",
+    "prompt": "A child's crayon drawing taped to a wooden wall: a big white polar bear with a dark collar and two smaller bears, blue sea ice, a yellow sun, simple and joyful, no writing on it, with the edge of a window and a mug on a shelf beside it, warm daylight."
+   }
+  ],
+  "2027-04-01": [
+   {
+    "caption": "Upernavik at eight in the morning. The sea ice still reaches the horizon.",
+    "prompt": "The small town of Upernavik, West Greenland, on a rocky island: colourful wooden houses (red, blue, yellow, green) on snow-covered granite slopes, a small white church, sea ice stretching flat and white to the horizon beyond, low clear April morning sun with long blue shadows, early April."
+   }
+  ],
+  "2027-04-05": [
+   {
+    "caption": "A seal lair a bear dug open, out among the islands. The breathing hole at the bottom has already skinned over.",
+    "prompt": "Close view of a ringed seal birth lair dug open from above by a polar bear on fast ice: a snowdrift beside a low pressure ridge broken open into a hollow, a small round breathing hole at the bottom skinned with new grey ice, a little blood on the snow, large bear paw prints around it, bright April sun, blue shadows."
+   }
+  ],
+  "2027-04-09": [
+   {
+    "caption": "Storm. The view from my desk, all day.",
+    "prompt": "View through a frosted window of a small field station in Upernavik during a snowstorm: blowing snow, the outline of a red house barely visible, on the windowsill inside a mug of coffee and a field notebook, warm interior light against the white-grey storm outside."
+   }
+  ],
   "2027-04-12": [
-   { "caption": "From the sledge, at about 400 m. She stood, looked at us, and went back to the seal.", "prompt": "Telephoto photograph across flat sea ice in bright April sun: an adult female polar bear with a dark GPS collar standing at a dug-out seal lair, two yearling polar bears beside her, one eating; in the blurred foreground the back of a Greenlandic dog sledge and a few resting sled dogs; low sun, long shadows, icy haze." },
-   { "caption": "The dogs, resting, and pretending they had not noticed.", "prompt": "A Greenlandic dog team resting on sea ice in a fan formation, thick-coated sled dogs lying in the snow, a wooden sledge with a reindeer-skin and a rifle case, bright April sun, pressure ridges behind, no people's faces." }
+   {
+    "caption": "From the sledge, at about 400 m. She stood, looked at us, and went back to the seal.",
+    "prompt": "Telephoto photograph across flat sea ice in bright April sun: an adult female polar bear with a dark GPS collar standing at a dug-out seal lair, two yearling polar bears beside her, one eating; in the blurred foreground the back of a Greenlandic dog sledge and a few resting sled dogs; low sun, long shadows, icy haze."
+   },
+   {
+    "caption": "The dogs, resting, and pretending they had not noticed.",
+    "prompt": "A Greenlandic dog team resting on sea ice in a fan formation, thick-coated sled dogs lying in the snow, a wooden sledge with a reindeer-skin and a rifle case, bright April sun, pressure ridges behind, no people's faces."
+   }
   ],
-  "2027-04-19": [{ "caption": "From the survey plane: the bigger yearling digging at a lair of its own. Her mother 200 m off, not helping.", "prompt": "Aerial photograph from a small survey aircraft at about 150 m above sea ice: a yearling polar bear alone digging into a snowdrift beside a pressure ridge, its tracks leading to it; further away an adult female polar bear with a dark collar and the second yearling lying on the snow; crisp April light, long shadows." }],
-  "2027-04-26": [{ "caption": "Ida's chart on my screen. The first leads opening along the coast, a week early.", "prompt": "A laptop on a wooden desk showing a colour-coded sea-ice concentration chart of Baffin Bay (blues, greens, reds for ice concentration, no readable text, no logos), a coffee mug and a pencil-annotated paper notebook beside it, a window with bright snowy daylight." }],
-  "2027-05-07": [{ "caption": "A hunter from Kullorsuaq sent this. Her tracks, the yearlings', and on top of them a male's, much bigger.", "prompt": "Looking down at fresh snow on sea ice: three sets of polar bear tracks, one adult and two smaller, walking together, and a fourth set of much larger paw prints following on top of them; overcast soft May light, a snow-machine track at the edge of the frame." }],
-  "2027-05-08": [{ "caption": "Twenty to one in the morning. The sun did not set tonight and will not for three months.", "prompt": "The midnight sun low over the frozen sea off Upernavik, West Greenland: a golden sun just above the horizon at midnight, long icebergs frozen into the sea ice casting long shadows, the snow tinted gold and pink, calm, early May." }],
-  "2027-05-10": [{ "caption": "Two days, about 120 km, almost a straight line. That is not how she walks.", "prompt": "Close photo of a laptop screen showing a simple map of sea ice and a coastline with a GPS track of dots, the last two days a long straight line, no readable text, no logos; a hand holding a pencil in the foreground, desk lamp, notebook." }],
-  "2027-05-14": [{ "caption": "The first snow bunting of the year, on the railing outside the kitchen.", "prompt": "A male snow bunting in breeding plumage (white and black) perched on a weathered wooden railing, Upernavik houses blurred behind, patches of snow and bare rock, bright May sun." }],
-  "2027-05-21": [{ "caption": "From the helicopter at about 300 m. The smaller one is holding its left foreleg up.", "prompt": "Aerial telephoto photograph from a helicopter over sea ice in May: an adult female polar bear with a dark GPS collar walking, followed by two yearlings, the smaller yearling limping with one front leg held up, their shadows on the snow, slight motion blur, overcast bright light." }],
-  "2027-05-26": [{ "caption": "The first open lead I have seen from the hill. It was not there on Monday.", "prompt": "View from a rocky hill above Upernavik over sea ice with a long dark open lead of water cutting through it, islands with patches of snow, soft late-May light, a few houses at the bottom of the frame." }],
-  "2027-05-30": [{ "caption": "Pipaluk's last box: 84 tubes, labelled twice, going south.", "prompt": "A white insulated sample box open on a lab bench in a small field station, rows of labelled sample tubes (no readable text) with hair and fat samples, nitrile gloves, a clipboard, a window with spring light." }],
-  "2027-06-02": [{ "caption": "Ringed seals out on the ice in the sun. This is when they are easiest to see, and for a bear, hardest to catch.", "prompt": "Several ringed seals basking on sea ice beside their holes in June sunshine, scattered across a flat white surface with meltwater patches, telephoto, heat haze, distant icebergs." }],
-  "2027-06-05": [{ "caption": "Melt ponds, from the helicopter to Kullorsuaq.", "prompt": "Aerial photograph of sea ice in June covered with turquoise melt ponds, dark cracks and leads, from a helicopter at 500 m, bright light, an iceberg frozen in." }],
-  "2027-06-09": [{ "caption": "Three bears on a floe in the middle of the bay. Both yearlings, both walking well. I counted twice.", "prompt": "Aerial photograph from a survey aircraft: a large ice floe in Baffin Bay surrounded by dark water and smaller floes, an adult female polar bear with a dark collar and two large yearlings on it, all walking normally, overcast June light." }],
-  "2027-06-14": [{ "caption": "Ida's chart for this week: the Greenland side opening, the ice going west.", "prompt": "Close photo of a printed sea-ice chart pinned to a wall above a desk, coloured patches of ice concentration over Baffin Bay with the eastern side mostly blue open water (no readable text, no logos), a pencil line drawn on it, a coffee mug." }],
-  "2027-06-21": [{ "caption": "National Day in Upernavik. A flag on every house, coffee and cake all afternoon.", "prompt": "Upernavik, West Greenland, on 21 June: colourful wooden houses with red-and-white Greenlandic flags on flagpoles, bright midsummer sun, scattered snow on north-facing rocks, sea ice breaking into floes in the harbour, a few small distant people in festive clothing seen from behind." }],
-  "2027-06-27": [{ "caption": "Packing for Pond Inlet. Everything I own fits in three boxes and a rifle case.", "prompt": "Field gear packed on a wooden floor: three plastic boxes, an orange survival suit, a rifle case, a GPS unit, binoculars, a stack of paper notebooks, a thermos, warm window light." }],
-  "2027-06-29": [{ "caption": "From the plane window over the bay: what is left of the winter.", "prompt": "View through a small aircraft window over Baffin Bay in late June: broken sea ice in floes and bands separated by dark open water, low cloud wisps, the wing tip visible at the edge, bright light." }],
-  "2027-07-01": [{ "caption": "Pond Inlet. Bylot Island across the sound, still white.", "prompt": "The hamlet of Pond Inlet, Nunavut, in early July: low wooden houses on a gravel slope, Eclipse Sound still covered with rotting sea ice and meltwater, the snowy mountains and glaciers of Bylot Island across the sound, midnight-sun light, no readable signs." }],
-  "2027-07-06": [{ "caption": "What the ice looks like now: floes the size of football pitches, and fog.", "prompt": "Loose drifting pack ice in July: rough white floes separated by grey calm water, fog bank on the horizon, wet slushy surface, soft diffuse light, seen from a small boat." }],
-  "2027-07-08": [{ "caption": "From the ice-patrol plane: three bears on one floe, 160 km offshore.", "prompt": "Aerial photograph from a patrol aircraft at 300 m: a single ice floe in dark open water with an adult female polar bear with a dark collar and two large yearlings resting on it, scattered smaller floes, midnight-sun light." }],
-  "2027-07-15": [{ "caption": "A bearded seal on a floe off the mouth of the sound, from the boat. It let us pass at 30 m.", "prompt": "A bearded seal with long white whiskers lying on a small ice floe in calm grey water, July, soft light, photographed from a small boat at close range." }],
-  "2027-07-21": [{ "caption": "The floe edge from the boat at midnight.", "prompt": "The floe edge at midnight in July: a flat sheet of sea ice ending in open dark blue water, the low midnight sun golden behind thin cloud, the mountains of Baffin Island on the horizon, calm sea, a gull." }],
+  "2027-04-19": [
+   {
+    "caption": "From the survey plane: the bigger yearling digging at a lair of its own. Her mother 200 m off, not helping.",
+    "prompt": "Aerial photograph from a small survey aircraft at about 150 m above sea ice: a yearling polar bear alone digging into a snowdrift beside a pressure ridge, its tracks leading to it; further away an adult female polar bear with a dark collar and the second yearling lying on the snow; crisp April light, long shadows."
+   }
+  ],
+  "2027-04-26": [
+   {
+    "caption": "Ida's chart on my screen. The first leads opening along the coast, a week early.",
+    "prompt": "A laptop on a wooden desk showing a colour-coded sea-ice concentration chart of Baffin Bay (blues, greens, reds for ice concentration, no readable text, no logos), a coffee mug and a pencil-annotated paper notebook beside it, a window with bright snowy daylight."
+   }
+  ],
+  "2027-05-07": [
+   {
+    "caption": "A hunter from Kullorsuaq sent this. Her tracks, the yearlings', and on top of them a male's, much bigger.",
+    "prompt": "Looking down at fresh snow on sea ice: three sets of polar bear tracks, one adult and two smaller, walking together, and a fourth set of much larger paw prints following on top of them; overcast soft May light, a snow-machine track at the edge of the frame."
+   }
+  ],
+  "2027-05-08": [
+   {
+    "caption": "Twenty to one in the morning. The sun did not set tonight and will not for three months.",
+    "prompt": "The midnight sun low over the frozen sea off Upernavik, West Greenland: a golden sun just above the horizon at midnight, long icebergs frozen into the sea ice casting long shadows, the snow tinted gold and pink, calm, early May."
+   }
+  ],
+  "2027-05-10": [
+   {
+    "caption": "Two days, about 120 km, almost a straight line. That is not how she walks.",
+    "prompt": "Close photo of a laptop screen showing a simple map of sea ice and a coastline with a GPS track of dots, the last two days a long straight line, no readable text, no logos; a hand holding a pencil in the foreground, desk lamp, notebook."
+   }
+  ],
+  "2027-05-14": [
+   {
+    "caption": "The first snow bunting of the year, on the railing outside the kitchen.",
+    "prompt": "A male snow bunting in breeding plumage (white and black) perched on a weathered wooden railing, Upernavik houses blurred behind, patches of snow and bare rock, bright May sun."
+   }
+  ],
+  "2027-05-21": [
+   {
+    "caption": "From the helicopter at about 300 m. The smaller one is holding its left foreleg up.",
+    "prompt": "Aerial telephoto photograph from a helicopter over sea ice in May: an adult female polar bear with a dark GPS collar walking, followed by two yearlings, the smaller yearling limping with one front leg held up, their shadows on the snow, slight motion blur, overcast bright light."
+   }
+  ],
+  "2027-05-26": [
+   {
+    "caption": "The first open lead I have seen from the hill. It was not there on Monday.",
+    "prompt": "View from a rocky hill above Upernavik over sea ice with a long dark open lead of water cutting through it, islands with patches of snow, soft late-May light, a few houses at the bottom of the frame."
+   }
+  ],
+  "2027-05-30": [
+   {
+    "caption": "Pipaluk's last box: 84 tubes, labelled twice, going south.",
+    "prompt": "A white insulated sample box open on a lab bench in a small field station, rows of labelled sample tubes (no readable text) with hair and fat samples, nitrile gloves, a clipboard, a window with spring light."
+   }
+  ],
+  "2027-06-02": [
+   {
+    "caption": "Ringed seals out on the ice in the sun. This is when they are easiest to see, and for a bear, hardest to catch.",
+    "prompt": "Several ringed seals basking on sea ice beside their holes in June sunshine, scattered across a flat white surface with meltwater patches, telephoto, heat haze, distant icebergs."
+   }
+  ],
+  "2027-06-05": [
+   {
+    "caption": "Melt ponds, from the helicopter to Kullorsuaq.",
+    "prompt": "Aerial photograph of sea ice in June covered with turquoise melt ponds, dark cracks and leads, from a helicopter at 500 m, bright light, an iceberg frozen in."
+   }
+  ],
+  "2027-06-09": [
+   {
+    "caption": "Three bears on a floe in the middle of the bay. Both yearlings, both walking well. I counted twice.",
+    "prompt": "Aerial photograph from a survey aircraft: a large ice floe in Baffin Bay surrounded by dark water and smaller floes, an adult female polar bear with a dark collar and two large yearlings on it, all walking normally, overcast June light."
+   }
+  ],
+  "2027-06-14": [
+   {
+    "caption": "Ida's chart for this week: the Greenland side opening, the ice going west.",
+    "prompt": "Close photo of a printed sea-ice chart pinned to a wall above a desk, coloured patches of ice concentration over Baffin Bay with the eastern side mostly blue open water (no readable text, no logos), a pencil line drawn on it, a coffee mug."
+   }
+  ],
+  "2027-06-21": [
+   {
+    "caption": "National Day in Upernavik. A flag on every house, coffee and cake all afternoon.",
+    "prompt": "Upernavik, West Greenland, on 21 June: colourful wooden houses with red-and-white Greenlandic flags on flagpoles, bright midsummer sun, scattered snow on north-facing rocks, sea ice breaking into floes in the harbour, a few small distant people in festive clothing seen from behind."
+   }
+  ],
+  "2027-06-27": [
+   {
+    "caption": "Packing for Pond Inlet. Everything I own fits in three boxes and a rifle case.",
+    "prompt": "Field gear packed on a wooden floor: three plastic boxes, an orange survival suit, a rifle case, a GPS unit, binoculars, a stack of paper notebooks, a thermos, warm window light."
+   }
+  ],
+  "2027-06-29": [
+   {
+    "caption": "From the plane window over the bay: what is left of the winter.",
+    "prompt": "View through a small aircraft window over Baffin Bay in late June: broken sea ice in floes and bands separated by dark open water, low cloud wisps, the wing tip visible at the edge, bright light."
+   }
+  ],
+  "2027-07-01": [
+   {
+    "caption": "Pond Inlet. Bylot Island across the sound, still white.",
+    "prompt": "The hamlet of Pond Inlet, Nunavut, in early July: low wooden houses on a gravel slope, Eclipse Sound still covered with rotting sea ice and meltwater, the snowy mountains and glaciers of Bylot Island across the sound, midnight-sun light, no readable signs."
+   }
+  ],
+  "2027-07-06": [
+   {
+    "caption": "What the ice looks like now: floes the size of football pitches, and fog.",
+    "prompt": "Loose drifting pack ice in July: rough white floes separated by grey calm water, fog bank on the horizon, wet slushy surface, soft diffuse light, seen from a small boat."
+   }
+  ],
+  "2027-07-08": [
+   {
+    "caption": "From the ice-patrol plane: three bears on one floe, 160 km offshore.",
+    "prompt": "Aerial photograph from a patrol aircraft at 300 m: a single ice floe in dark open water with an adult female polar bear with a dark collar and two large yearlings resting on it, scattered smaller floes, midnight-sun light."
+   }
+  ],
+  "2027-07-15": [
+   {
+    "caption": "A bearded seal on a floe off the mouth of the sound, from the boat. It let us pass at 30 m.",
+    "prompt": "A bearded seal with long white whiskers lying on a small ice floe in calm grey water, July, soft light, photographed from a small boat at close range."
+   }
+  ],
+  "2027-07-21": [
+   {
+    "caption": "The floe edge from the boat at midnight.",
+    "prompt": "The floe edge at midnight in July: a flat sheet of sea ice ending in open dark blue water, the low midnight sun golden behind thin cloud, the mountains of Baffin Island on the horizon, calm sea, a gull."
+   }
+  ],
   "2027-07-27": [
-   { "caption": "Ashore. Wet, thinner than in March, and all three of them.", "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar and two large yearlings on a gravel beach below steep dark cliffs on the coast of Baffin Island, fur still damp and greyish, a few stranded ice pieces at the water's edge, low midnight sun." },
-   { "caption": "The boat, and the coast she chose.", "prompt": "A small open freighter canoe with an outboard motor anchored off a rocky coast of Baffin Island, steep cliffs with patches of snow, calm water, a fjord opening, midnight-sun light, no people's faces." }
+   {
+    "caption": "Ashore. Wet, thinner than in March, and all three of them.",
+    "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar and two large yearlings on a gravel beach below steep dark cliffs on the coast of Baffin Island, fur still damp and greyish, a few stranded ice pieces at the water's edge, low midnight sun."
+   },
+   {
+    "caption": "The boat, and the coast she chose.",
+    "prompt": "A small open freighter canoe with an outboard motor anchored off a rocky coast of Baffin Island, steep cliffs with patches of snow, calm water, a fjord opening, midnight-sun light, no people's faces."
+   }
   ],
-  "2027-07-30": [{ "caption": "Her tracks in the mud above the beach, three sets, heading for the hills.", "prompt": "Polar bear tracks in wet mud and gravel above a beach on Baffin Island in summer, one adult and two slightly smaller sets, tundra with low plants and lichen, fog on the hills behind, drizzle." }],
-  "2027-08-01": [{ "caption": "Pond Inlet from my window, Bylot Island across the sound. Not a piece of ice in sight.", "prompt": "View from a small house window in Pond Inlet, Nunavut, in early August: a few houses on a gravel slope, Eclipse Sound open and ice-free, the glaciers and mountains of Bylot Island across the water, low midnight-sun light, a mug on the windowsill, no text." }],
-  "2027-08-06": [{ "caption": "The laptop at breakfast: her fixes since the swim, clustered in the hills.", "prompt": "A laptop on a kitchen table in a simple Arctic house, the screen showing a plain GPS track map of a coast with a line of small dots clustered inland, no readable text, no logos, a mug of coffee and a notebook beside it, soft morning light from a window." }],
-  "2027-08-12": [{ "caption": "All three on a day bed above the beach, dug into the last snow patch. Nobody got up for us.", "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar lying on a patch of old snow on a steep slope above a gravel beach on Baffin Island in August, two large yearlings lying beside her, brown and grey rock and green tundra around, calm sea in front, low golden light." }, { "caption": "Tagak, watching them through the glasses, the engine off.", "prompt": "A man seen from behind, dark jacket and cap, sitting in a small open freighter canoe with binoculars raised towards a rocky coast with cliffs and snow patches, calm water, August Arctic light, face not visible." }],
-  "2027-08-20": [{ "caption": "Kelp on the tideline, turned over by something big. Her fixes say she was here at 04:00.", "prompt": "A gravel beach on Baffin Island with heaps of brown kelp at the tideline, some kelp pulled apart and scattered, large polar bear paw prints in the wet sand, grey overcast sky, low hills behind." }],
-  "2027-08-26": [{ "caption": "Ida's chart of the bay: open water nearly everywhere, a month before anything freezes.", "prompt": "A laptop screen showing a plain blue sea-ice chart of a large bay with almost no ice, only a tiny white patch in the far north, no readable text, no logos, on a wooden table with a notebook and pencil." }],
-  "2027-08-30": [{ "caption": "The first dark at midnight. One star, then a lot.", "prompt": "Late August night at Pond Inlet: deep blue twilight over Eclipse Sound, the dark shape of Bylot Island's mountains, a few first stars, a few house lights on the shore, calm water." }],
-  "2027-09-03": [{ "caption": "Inland, where the fixes are: brown tundra, a river, nothing for a bear to eat.", "prompt": "A wide valley on Baffin Island in early September: brown and rust tundra, a braided river, low grey mountains, a dusting of cloud, no animals, a sense of emptiness, natural light." }],
-  "2027-09-07": [{ "caption": "First snow on the hills behind town. Tagak: 'Not yet for the sea.'", "prompt": "A small Arctic settlement of coloured wooden houses on a slope, the hills behind covered with the first thin snow, the sea dark and open, a grey stormy sky with sleet, September." }],
-  "2027-09-10": [{ "caption": "The sealift ship in the bay. Half the town on the beach, a year's supplies coming ashore.", "prompt": "A cargo ship anchored in an Arctic bay in September, a barge bringing containers to a gravel beach, small figures and pickup trucks on the shore seen from a distance, faces not visible, grey water, mountains across the sound." }],
-  "2027-09-14": [{ "caption": "Both yearlings still with her. The smaller one thin, and always a little behind.", "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar walking along a rocky shore on Baffin Island in September, first frost on the ground, two yearlings following, the second one visibly thinner and lagging behind, low clear morning light, calm water in the foreground." }],
-  "2027-09-22": [{ "caption": "Equinox. The first real aurora of the autumn over the sound.", "prompt": "Green aurora borealis over Eclipse Sound at night in late September, the dark mountains of Bylot Island, still water reflecting the light, a few house lights on the shore, starry sky." }],
-  "2027-09-29": [{ "caption": "The hunters' cabin we slept in on the way back, and frost on everything.", "prompt": "A small weathered wooden hunters' cabin on a gravel shore of Baffin Island in late September, a tent beside it white with frost, open dark sea, cold clear morning light, snow on the hills." }],
-  "2027-10-02": [{ "caption": "Snow that stays. Clyde River hunters sent this: tracks along a ridge, one big set and two smaller.", "prompt": "Fresh polar bear tracks in thin new snow along a rocky ridge on Baffin Island in early October, one large set and two smaller sets side by side, grey sky, low light, the dark sea far below." }],
-  "2027-10-13": [{ "caption": "Clyde River from the plane. Grey water, no ice yet in the bay.", "prompt": "Aerial view from a small propeller plane window of a small Arctic settlement on a flat coastal plain beside a wide bay, a dusting of snow on the land, the sea dark and open with no ice, low October sun, part of the plane's wing visible." }],
-  "2027-10-15": [{ "caption": "From the helicopter: her and the bigger one. We flew the valleys for an hour. No third bear.", "prompt": "Aerial photograph from a helicopter: an adult female polar bear with a dark GPS collar and one large yearling walking across a snow-covered slope on Baffin Island in October, long low-sun shadows, rocks showing through the snow, only two bears in the frame, wide empty landscape." }],
-  "2027-10-20": [{ "caption": "Grease ice in the bay at Clyde River. It comes and goes with the wind.", "prompt": "The first thin grease ice and small pancakes forming on calm dark water in a bay in late October, frost smoke rising, a snowy shore, low pinkish Arctic light, a few small boats pulled up on the beach." }],
-  "2027-10-28": [{ "caption": "Two sets of tracks now, on a beach where the ice will come.", "prompt": "Two sets of polar bear tracks in snow on a beach at the edge of the sea in late October, one large and one almost as large, thin new ice along the shoreline, grey dusk light, Baffin Island." }],
-  "2027-11-02": [{ "caption": "New ice along the shore, thin enough to see the stones through it.", "prompt": "Close view of thin new sea ice, dark and transparent, along a rocky shore in early November, stones visible beneath, frost flowers on the ice surface, blue twilight light." }],
-  "2027-11-11": [{ "caption": "Shore ice ten centimetres, says the hunter with the auger. Not enough for her yet. Nearly.", "prompt": "A hand-turned ice auger standing in a hole in grey new sea ice near a snowy shore in November twilight, a snowmobile and sled in the distance, a person seen far away from behind, faces not visible." }],
-  "2027-11-17": [{ "caption": "Frost smoke over the bay, and her tracks going out onto the new ice.", "prompt": "Polar bear tracks, one large set and one smaller set, leading from a snowy beach out onto flat new grey sea ice, frost smoke rising from open water far out, pale pink twilight, Clyde River coast, November." }],
-  "2027-11-19": [{ "caption": "Her first seal since July, photographed by the hunters from a long way off.", "prompt": "Telephoto photograph at a distance in blue polar twilight: an adult female polar bear with a dark GPS collar and one large yearling on flat new sea ice beside a seal carcass, a little red on the snow, seen from far away, grainy low light, November." }],
-  "2027-11-24": [{ "caption": "Upernavik in the blue noon. Home, or the nearest thing to it.", "prompt": "Small colourful wooden houses on a rocky island in Upernavik, Greenland, in the blue polar-night noon of late November, warm lit windows, snow, frozen harbour, a faint pink glow on the southern horizon, no sun." }],
-  "2027-11-30": [{ "caption": "The year on one screen: 365 dots, and the last one almost on the first.", "prompt": "A laptop on a desk under a warm lamp at night, the screen showing a plain map of a large bay with a long looping GPS track of small dots that ends close to where it began, no readable text, no logos, a child's crayon drawing of a polar bear pinned to the wall behind it, a coffee mug." }]
+  "2027-07-30": [
+   {
+    "caption": "Her tracks in the mud above the beach, three sets, heading for the hills.",
+    "prompt": "Polar bear tracks in wet mud and gravel above a beach on Baffin Island in summer, one adult and two slightly smaller sets, tundra with low plants and lichen, fog on the hills behind, drizzle."
+   }
+  ],
+  "2027-08-01": [
+   {
+    "caption": "Pond Inlet from my window, Bylot Island across the sound. Not a piece of ice in sight.",
+    "prompt": "View from a small house window in Pond Inlet, Nunavut, in early August: a few houses on a gravel slope, Eclipse Sound open and ice-free, the glaciers and mountains of Bylot Island across the water, low midnight-sun light, a mug on the windowsill, no text."
+   }
+  ],
+  "2027-08-06": [
+   {
+    "caption": "The laptop at breakfast: her fixes since the swim, clustered in the hills.",
+    "prompt": "A laptop on a kitchen table in a simple Arctic house, the screen showing a plain GPS track map of a coast with a line of small dots clustered inland, no readable text, no logos, a mug of coffee and a notebook beside it, soft morning light from a window."
+   }
+  ],
+  "2027-08-12": [
+   {
+    "caption": "All three on a day bed above the beach, dug into the last snow patch. Nobody got up for us.",
+    "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar lying on a patch of old snow on a steep slope above a gravel beach on Baffin Island in August, two large yearlings lying beside her, brown and grey rock and green tundra around, calm sea in front, low golden light."
+   },
+   {
+    "caption": "Tagak, watching them through the glasses, the engine off.",
+    "prompt": "A man seen from behind, dark jacket and cap, sitting in a small open freighter canoe with binoculars raised towards a rocky coast with cliffs and snow patches, calm water, August Arctic light, face not visible."
+   }
+  ],
+  "2027-08-20": [
+   {
+    "caption": "Kelp on the tideline, turned over by something big. Her fixes say she was here at 04:00.",
+    "prompt": "A gravel beach on Baffin Island with heaps of brown kelp at the tideline, some kelp pulled apart and scattered, large polar bear paw prints in the wet sand, grey overcast sky, low hills behind."
+   }
+  ],
+  "2027-08-26": [
+   {
+    "caption": "Ida's chart of the bay: open water nearly everywhere, a month before anything freezes.",
+    "prompt": "A laptop screen showing a plain blue sea-ice chart of a large bay with almost no ice, only a tiny white patch in the far north, no readable text, no logos, on a wooden table with a notebook and pencil."
+   }
+  ],
+  "2027-08-30": [
+   {
+    "caption": "The first dark at midnight. One star, then a lot.",
+    "prompt": "Late August night at Pond Inlet: deep blue twilight over Eclipse Sound, the dark shape of Bylot Island's mountains, a few first stars, a few house lights on the shore, calm water."
+   }
+  ],
+  "2027-09-03": [
+   {
+    "caption": "Inland, where the fixes are: brown tundra, a river, nothing for a bear to eat.",
+    "prompt": "A wide valley on Baffin Island in early September: brown and rust tundra, a braided river, low grey mountains, a dusting of cloud, no animals, a sense of emptiness, natural light."
+   }
+  ],
+  "2027-09-07": [
+   {
+    "caption": "First snow on the hills behind town. Tagak: 'Not yet for the sea.'",
+    "prompt": "A small Arctic settlement of coloured wooden houses on a slope, the hills behind covered with the first thin snow, the sea dark and open, a grey stormy sky with sleet, September."
+   }
+  ],
+  "2027-09-10": [
+   {
+    "caption": "The sealift ship in the bay. Half the town on the beach, a year's supplies coming ashore.",
+    "prompt": "A cargo ship anchored in an Arctic bay in September, a barge bringing containers to a gravel beach, small figures and pickup trucks on the shore seen from a distance, faces not visible, grey water, mountains across the sound."
+   }
+  ],
+  "2027-09-14": [
+   {
+    "caption": "Both yearlings still with her. The smaller one thin, and always a little behind.",
+    "prompt": "Telephoto photograph from a boat: an adult female polar bear with a dark GPS collar walking along a rocky shore on Baffin Island in September, first frost on the ground, two yearlings following, the second one visibly thinner and lagging behind, low clear morning light, calm water in the foreground."
+   }
+  ],
+  "2027-09-22": [
+   {
+    "caption": "Equinox. The first real aurora of the autumn over the sound.",
+    "prompt": "Green aurora borealis over Eclipse Sound at night in late September, the dark mountains of Bylot Island, still water reflecting the light, a few house lights on the shore, starry sky."
+   }
+  ],
+  "2027-09-29": [
+   {
+    "caption": "The hunters' cabin we slept in on the way back, and frost on everything.",
+    "prompt": "A small weathered wooden hunters' cabin on a gravel shore of Baffin Island in late September, a tent beside it white with frost, open dark sea, cold clear morning light, snow on the hills."
+   }
+  ],
+  "2027-10-02": [
+   {
+    "caption": "Snow that stays. Clyde River hunters sent this: tracks along a ridge, one big set and two smaller.",
+    "prompt": "Fresh polar bear tracks in thin new snow along a rocky ridge on Baffin Island in early October, one large set and two smaller sets side by side, grey sky, low light, the dark sea far below."
+   }
+  ],
+  "2027-10-13": [
+   {
+    "caption": "Clyde River from the plane. Grey water, no ice yet in the bay.",
+    "prompt": "Aerial view from a small propeller plane window of a small Arctic settlement on a flat coastal plain beside a wide bay, a dusting of snow on the land, the sea dark and open with no ice, low October sun, part of the plane's wing visible."
+   }
+  ],
+  "2027-10-15": [
+   {
+    "caption": "From the helicopter: her and the bigger one. We flew the valleys for an hour. No third bear.",
+    "prompt": "Aerial photograph from a helicopter: an adult female polar bear with a dark GPS collar and one large yearling walking across a snow-covered slope on Baffin Island in October, long low-sun shadows, rocks showing through the snow, only two bears in the frame, wide empty landscape."
+   }
+  ],
+  "2027-10-20": [
+   {
+    "caption": "Grease ice in the bay at Clyde River. It comes and goes with the wind.",
+    "prompt": "The first thin grease ice and small pancakes forming on calm dark water in a bay in late October, frost smoke rising, a snowy shore, low pinkish Arctic light, a few small boats pulled up on the beach."
+   }
+  ],
+  "2027-10-28": [
+   {
+    "caption": "Two sets of tracks now, on a beach where the ice will come.",
+    "prompt": "Two sets of polar bear tracks in snow on a beach at the edge of the sea in late October, one large and one almost as large, thin new ice along the shoreline, grey dusk light, Baffin Island."
+   }
+  ],
+  "2027-11-02": [
+   {
+    "caption": "New ice along the shore, thin enough to see the stones through it.",
+    "prompt": "Close view of thin new sea ice, dark and transparent, along a rocky shore in early November, stones visible beneath, frost flowers on the ice surface, blue twilight light."
+   }
+  ],
+  "2027-11-11": [
+   {
+    "caption": "Shore ice ten centimetres, says the hunter with the auger. Not enough for her yet. Nearly.",
+    "prompt": "A hand-turned ice auger standing in a hole in grey new sea ice near a snowy shore in November twilight, a snowmobile and sled in the distance, a person seen far away from behind, faces not visible."
+   }
+  ],
+  "2027-11-17": [
+   {
+    "caption": "Frost smoke over the bay, and her tracks going out onto the new ice.",
+    "prompt": "Polar bear tracks, one large set and one smaller set, leading from a snowy beach out onto flat new grey sea ice, frost smoke rising from open water far out, pale pink twilight, Clyde River coast, November."
+   }
+  ],
+  "2027-11-19": [
+   {
+    "caption": "Her first seal since July, photographed by the hunters from a long way off.",
+    "prompt": "Telephoto photograph at a distance in blue polar twilight: an adult female polar bear with a dark GPS collar and one large yearling on flat new sea ice beside a seal carcass, a little red on the snow, seen from far away, grainy low light, November."
+   }
+  ],
+  "2027-11-24": [
+   {
+    "caption": "Upernavik in the blue noon. Home, or the nearest thing to it.",
+    "prompt": "Small colourful wooden houses on a rocky island in Upernavik, Greenland, in the blue polar-night noon of late November, warm lit windows, snow, frozen harbour, a faint pink glow on the southern horizon, no sun."
+   }
+  ],
+  "2027-11-30": [
+   {
+    "caption": "The year on one screen: 365 dots, and the last one almost on the first.",
+    "prompt": "A laptop on a desk under a warm lamp at night, the screen showing a plain map of a large bay with a long looping GPS track of small dots that ends close to where it began, no readable text, no logos, a child's crayon drawing of a polar bear pinned to the wall behind it, a coffee mug."
+   }
+  ]
  }
 }

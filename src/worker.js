@@ -37,6 +37,8 @@ export function handleApi(url, now = Date.now(), entries = ENTRIES) {
       days: days.map((e) => ({
         date: e.date, day: dayNumber(e.date), lat: e.lat, lon: e.lon, km: e.km,
         ...(e.cubs ? { cubs: e.cubs } : {}),
+        // A life event is listed with its day, so one still to come is never sent.
+        ...(e.event ? { event: e.event } : {}),
       })),
     });
   }

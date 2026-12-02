@@ -188,7 +188,11 @@
     "src": "/photos/2027-10-15-1-08bce89a167e9337.webp",
     "caption": "From the helicopter: her and the bigger one. We flew the valleys for an hour. No third bear."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Only two now: the smaller yearling is lost"
+  }
  },
  {
   "date": "2027-10-16",
