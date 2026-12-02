@@ -13,6 +13,7 @@ const CHROME = ['chromium', 'chromium-browser', 'google-chrome'].find((c) => {
   try { execFileSync('which', [c], { stdio: 'ignore' }); return true; } catch { return false; }
 });
 const NOW = '2027-01-10T07:00:00Z'; // day 41
+const LATER = '2027-07-27T07:00:00Z'; // day 239
 
 async function cdp(wsUrl) {
   const ws = new WebSocket(wsUrl);
@@ -55,6 +56,8 @@ async function until(fn, what, ms = 8000) {
 test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'no chromium', timeout: 150000 }, async () => {
   const server = await serve(0, NOW);
   const port = server.address().port;
+  const server2 = await serve(0, LATER);
+  const port2 = server2.address().port;
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'icebear-proof-'));
   let chrome;
   try {
@@ -128,6 +131,40 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         }
         await c.evaluate(`history.replaceState(null, '', '/')`);
       }
+
+      // Later in the year: 27 July, ashore, with two photos; a later day's photo is not reachable yet.
+      for (const width of [390, 360]) {
+        await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
+        await c.send('Page.navigate', { url: `http://127.0.0.1:${port2}/` });
+        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('27 July 2027')`), 'the July day');
+        await until(() => c.evaluate(`[...document.querySelectorAll('#e-photos img')].length === 2
+          && [...document.querySelectorAll('#e-photos img')].every((i) => i.complete && i.naturalWidth === 1200)`), 'the photos to load', 10000);
+        const p = await c.evaluate(`({
+          dots: document.querySelectorAll('.m-dot').length,
+          place: document.getElementById('e-place').textContent,
+          caps: [...document.querySelectorAll('#e-photos figcaption')].map((f) => f.textContent),
+          scrollW: document.documentElement.scrollWidth,
+        })`);
+        assert.equal(p.dots, 239);
+        assert.match(p.place, /^land, Baffin Island/);
+        assert.equal(p.caps.length, 2);
+        for (const cap of p.caps) assert.match(cap, /image: generated$/);
+        assert.ok(p.scrollW <= width, `no sideways scroll at ${width}: ${p.scrollW}`);
+        assert.equal(await c.evaluate(`fetch('/photos/2027-07-30-1.webp').then((r) => r.status)`), 404, 'a later photo is not served');
+        assert.equal(await c.evaluate(`fetch('/photos/2027-04-12-1.webp').then((r) => r.status)`), 200);
+        await c.evaluate(`document.querySelector('#e-photos')?.scrollIntoView()`);
+        await shot(c, `july-photos-${width}`);
+        await c.evaluate(`document.querySelector('#e-photos button').click()`);
+        await until(() => c.evaluate(`document.getElementById('viewer').open`), 'the photo viewer');
+        assert.match(await c.evaluate(`document.querySelector('.viewer .v-cap').textContent`), /Ashore.*image: generated/);
+        await shot(c, `viewer-${width}`);
+        await c.evaluate(`document.getElementById('v-close').click()`);
+        assert.equal(await c.evaluate(`document.getElementById('viewer').open`), false);
+        if (process.env.ICEBEAR_SHOTS) {
+          await c.evaluate(`scrollTo(0, 0)`);
+          await shot(c, `july-top-${width}`);
+        }
+      }
     } finally {
       c.close();
     }
@@ -135,5 +172,6 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
     if (chrome) { chrome.kill('SIGKILL'); await new Promise((r) => (chrome.exitCode !== null ? r() : chrome.once('exit', r))); }
     fs.rmSync(profile, { recursive: true, force: true });
     server.close();
+    server2.close();
   }
 });

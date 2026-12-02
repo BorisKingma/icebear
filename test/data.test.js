@@ -57,7 +57,7 @@ test('entries are 80 to 300 words, with a few short days', () => {
 });
 
 test('only the invented cast is named', () => {
-  const cast = ['Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq'];
+  const cast = ['Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak'];
   // Capitalised words that are not at a sentence start and not places, months or common words.
   const known = new Set([...cast, 'BB-117', 'Upernavik', 'Clyde', 'River', 'Baffin', 'Bay', 'Island', 'Greenland', 'Copenhagen',
     'Nuuk', 'Nunavut', 'Canada', 'Pond', 'Inlet', 'Melville', 'Davis', 'Strait', 'Kangiqtugaapik', 'Kullorsuaq', 'Qaanaaq',
@@ -86,12 +86,35 @@ test('days of diary left after today', () => {
   assert.ok(left >= 0, 'the diary has run out of written days');
 });
 
+test('photos: each listed photo exists, is a small webp, and sits on its own day', () => {
+  const dir = path.join(root, 'public/photos');
+  const files = fs.readdirSync(dir);
+  const listed = ENTRIES.flatMap((e) => (e.photos || []).map((p) => [e.date, p]));
+  assert.ok(listed.length >= 25, `${listed.length} photos`);
+  for (const [date, p] of listed) {
+    assert.match(p.src, new RegExp(`^/photos/${date}-\\d\\.webp$`));
+    const size = fs.statSync(path.join(root, 'public', p.src)).size;
+    assert.ok(size <= 260_000, `${p.src}: ${size} bytes`);
+    assert.ok(p.caption.length > 10, `${p.src} has a caption`);
+  }
+  for (const f of files) assert.ok(listed.some(([, p]) => p.src === `/photos/${f}`), `${f} is not on any day`);
+});
+
+test('the year after part 2: April to July have their story beats on land and ice', () => {
+  const byDate = Object.fromEntries(ENTRIES.map((e) => [e.date, e]));
+  assert.match(byDate['2027-07-31'].place, /^land/, 'she is ashore at the end of July');
+  assert.ok(!byDate['2027-07-24'].place.startsWith('land'), 'still on the ice before the swim');
+  assert.ok(ENTRIES.filter((e) => e.date >= '2027-04-01' && e.cubs).length >= 6, 'the yearlings are seen through the spring');
+});
+
 test('no entry text or position ships in the public files', () => {
   const sample = ENTRIES.at(-1).text.slice(0, 60);
   const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? walk(path.join(dir, f.name)) : [path.join(dir, f.name)]));
-  for (const f of walk(path.join(root, 'public'))) {
+  // A position is a lat and lon together (a coastline can share one number with it by chance).
+  const { lat, lon } = ENTRIES.at(-1);
+  for (const f of walk(path.join(root, 'public')).filter((f) => !f.endsWith('.webp'))) {
     const s = fs.readFileSync(f, 'utf8');
     assert.ok(!s.includes(sample), `${f} carries entry text`);
-    assert.ok(!s.includes(String(ENTRIES.at(-1).lat)), `${f} carries a position`);
+    assert.ok(!s.includes(`"lat":${lat}`) && !s.includes(`${lon},${lat}`), `${f} carries a position`);
   }
 });

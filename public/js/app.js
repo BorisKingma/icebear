@@ -283,7 +283,17 @@ async function select(i, { push = true } = {}) {
     $('e-place').textContent = e.place;
     $('e-weather').textContent = `${e.tempC < 0 ? '−' : ''}${Math.abs(e.tempC)} °C, ${e.weather}`;
     $('e-km').textContent = e.day === 1 ? 'first fix of the diary' : `${e.km.toLocaleString('en', { maximumFractionDigits: 1 })} km since yesterday`;
-    prose.replaceChildren(...e.text.split(/\n\s*\n/).map((t) => { const p = document.createElement('p'); p.textContent = t.trim(); return p; }));
+    prose.replaceChildren(...e.text.split(/\n\s*\n/).map((t) => {
+      const p = document.createElement('p');
+      const m = /^(\d{2}:\d{2})\s+([\s\S]*)$/.exec(t.trim());
+      if (!m) { p.textContent = t.trim(); return p; }
+      const time = document.createElement('span');
+      time.className = 't'; time.textContent = m[1];
+      p.className = 'at-time';
+      p.append(time, m[2]);
+      return p;
+    }));
+    renderPhotos(e.photos || []);
     document.title = `${fmtDate(e.date)}, day ${e.day} · icebear`;
   } catch {
     prose.innerHTML = '<p class="loading">This page of the notebook did not load. Try again in a moment.</p>';
@@ -291,6 +301,48 @@ async function select(i, { push = true } = {}) {
   prose.classList.remove('fade');
   markRead(d.date);
   renderStrip();
+}
+
+// The day's photographs: each a button that opens it large; a tap on the large one zooms in and out.
+function renderPhotos(list) {
+  $('e-photos').replaceChildren(...list.map((ph) => {
+    const fig = document.createElement('figure');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.setAttribute('aria-label', `Open the photo larger: ${ph.caption}`);
+    const img = document.createElement('img');
+    img.src = ph.src; img.alt = ph.caption; img.loading = 'lazy'; img.width = 1200; img.height = 800;
+    btn.append(img);
+    btn.addEventListener('click', () => openPhoto(ph));
+    const cap = document.createElement('figcaption');
+    cap.textContent = ph.caption;
+    const gen = document.createElement('span');
+    gen.className = 'gen'; gen.textContent = 'image: generated';
+    cap.append(' ', gen);
+    fig.append(btn, cap);
+    return fig;
+  }));
+}
+
+function openPhoto(ph) {
+  const dlg = $('viewer');
+  $('v-img').src = ph.src; $('v-img').alt = ph.caption;
+  $('v-cap').textContent = ph.caption;
+  dlg.classList.remove('zoom');
+  dlg.showModal();
+}
+
+function wireViewer() {
+  const dlg = $('viewer');
+  $('v-close').addEventListener('click', () => dlg.close());
+  $('v-img').addEventListener('click', (e) => {
+    const sc = $('v-scroll');
+    const r = e.target.getBoundingClientRect();
+    const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+    dlg.classList.toggle('zoom');
+    if (dlg.classList.contains('zoom')) { sc.scrollLeft = fx * sc.scrollWidth - sc.clientWidth / 2; sc.scrollTop = fy * sc.scrollHeight - sc.clientHeight / 2; }
+  });
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
 }
 
 function wireDays() {
@@ -329,7 +381,7 @@ async function main() {
   if (!days.length) { $('e-text').innerHTML = '<p>The diary begins soon.</p>'; return; }
   drawTrack();
   home = frame(); view = { ...home }; applyView();
-  wireMap(); wireDays();
+  wireMap(); wireDays(); wireViewer();
   const fromHash = days.findIndex((d) => `#${d.date}` === location.hash);
   await select(fromHash >= 0 ? fromHash : days.length - 1, { push: false });
 }

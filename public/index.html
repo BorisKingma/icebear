@@ -44,6 +44,7 @@
         <div><b>Weather</b><span id="e-weather"></span><br><span id="e-km"></span></div>
       </div>
       <div class="prose" id="e-text"><p class="loading">Opening the notebook…</p></div>
+      <div class="photos" id="e-photos"></div>
 
       <nav class="daynav" aria-label="Diary days">
         <button type="button" id="prev">‹ Earlier</button>
@@ -70,6 +71,11 @@
     <p class="fict">A fictional field diary. BB-117 and Dr. Maren Holt are invented; the ice, the seals and the science are real.</p>
   </footer>
 </div>
+<dialog class="viewer" id="viewer" aria-label="Photo">
+  <div class="v-scroll" id="v-scroll"><img id="v-img" alt=""></div>
+  <p class="v-cap"><span id="v-cap"></span> <span class="gen">image: generated</span></p>
+  <button type="button" class="v-close" id="v-close">Close</button>
+</dialog>
 <script type="module" src="/js/app.js"></script>
 </body>
 </html>
