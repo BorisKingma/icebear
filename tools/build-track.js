@@ -113,6 +113,15 @@ function readDiary(month) {
   return out;
 }
 
+// A day's photographs (tools/photos.json), those whose file is in public/photos.
+const photoList = JSON.parse(fs.readFileSync(path.join(root, 'tools/photos.json'), 'utf8')).photos;
+function photosOf(date) {
+  const list = (photoList[date] || [])
+    .map((p, i) => ({ src: `/photos/${date}-${i + 1}.webp`, caption: p.caption }))
+    .filter((p) => fs.existsSync(path.join(root, 'public', p.src)));
+  return list.length ? { photos: list } : {};
+}
+
 const byMonth = {};
 for (const d of days) (byMonth[d.date.slice(0, 7)] ||= []).push(d);
 fs.mkdirSync(path.join(root, 'entries'), { recursive: true });
@@ -130,6 +139,7 @@ for (const [month, list] of Object.entries(byMonth)) {
     kind: d.kind,
     ...(extra[d.date] ? { cubs: extra[d.date] } : {}),
     text: text[d.date] || '',
+    ...photosOf(d.date),
   }));
   fs.writeFileSync(path.join(root, 'entries', `${month}.json`), JSON.stringify(out, null, 1) + '\n');
   const missing = out.filter((e) => !e.text).length;

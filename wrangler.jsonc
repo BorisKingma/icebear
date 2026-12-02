@@ -2,6 +2,6 @@
   "name": "icebear",
   "main": "src/worker.js",
   "compatibility_date": "2025-06-01",
-  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/photos/*"] },
   "routes": [{ "pattern": "icebear.glyx.one", "custom_domain": true }]
 }
