@@ -350,7 +350,13 @@
   "tempC": -1,
   "weather": "sunny, cold wind",
   "kind": "normal",
-  "text": "06:40 Night batch: 10.3 km east. Land, Baffin Island near Scott Inlet, 71.2° N 71.5° W. -1 °C, sunny, cold wind.\n\nDay 303. She has been on land for 66 days, since the swim and landfall on 25 July.\n\nPhoto. Printed the picture of the hunters' cabin at the shop in town, the one we slept in on the way back from the trip: a small weathered plank hut on a gravel spit, the tent beside it white with frost, the open sea behind, snow on the hills. Taken on the 15th, in the morning light. I put it on the wall beside Naja's drawing. The bear and the hut. Two different kinds of shelter.\n\n13:00 Fixes are normal. The count: 10.3 km, four fixes within 3 km of each other, then a long leg late in the day. She is going east, along the coast.\n\n19:00 Not tired. Strange."
+  "text": "06:40 Night batch: 10.3 km east. Land, Baffin Island near Scott Inlet, 71.2° N 71.5° W. -1 °C, sunny, cold wind.\n\nDay 303. She has been on land for 66 days, since the swim and landfall on 25 July.\n\nPhoto. Printed the picture of the hunters' cabin at the shop in town, the one we slept in on the way back from the trip: a small weathered plank hut on a gravel spit, the tent beside it white with frost, the open sea behind, snow on the hills. Taken on the 15th, in the morning light. I put it on the wall beside Naja's drawing. The bear and the hut. Two different kinds of shelter.\n\n13:00 Fixes are normal. The count: 10.3 km, four fixes within 3 km of each other, then a long leg late in the day. She is going east, along the coast.\n\n19:00 Not tired. Strange.",
+  "photos": [
+   {
+    "src": "/photos/2027-09-29-1-2057b292d2b59dbc.webp",
+    "caption": "The hunters' cabin we slept in on the way back, and frost on everything."
+   }
+  ]
  },
  {
   "date": "2027-09-30",
