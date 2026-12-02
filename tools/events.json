@@ -1,0 +1,449 @@
+{
+ "note": "Life events of the bears for the timeline: a milestone (event) or an update on how they are doing (update), at most one a day. tools/build-track.js adds each to its day; the Worker sends it only with its day.",
+ "events": {
+  "2026-12-01": {
+   "kind": "event",
+   "title": "Day 1: on the new ice off Clyde River"
+  },
+  "2026-12-03": {
+   "kind": "event",
+   "title": "Tracks of three: both yearlings alive"
+  },
+  "2026-12-04": {
+   "kind": "update",
+   "title": "Lean after the fast; perhaps 170 to 180 kg"
+  },
+  "2026-12-09": {
+   "kind": "event",
+   "title": "Probable kill: the first seal of the winter"
+  },
+  "2026-12-10": {
+   "kind": "update",
+   "title": "Resting at the kill; two growing appetites"
+  },
+  "2026-12-14": {
+   "kind": "event",
+   "title": "65.3 km in one day, along a refrozen lead"
+  },
+  "2026-12-16": {
+   "kind": "update",
+   "title": "Condition unseen; hunting hole to hole"
+  },
+  "2026-12-20": {
+   "kind": "update",
+   "title": "Twenty days: hunting in bouts, holding"
+  },
+  "2026-12-26": {
+   "kind": "update",
+   "title": "The yearlings' first winter on the ice"
+  },
+  "2026-12-28": {
+   "kind": "event",
+   "title": "Probable kill, nineteen days after the last"
+  },
+  "2026-12-30": {
+   "kind": "update",
+   "title": "Lean, working; about 175 kg, give or take"
+  },
+  "2027-01-02": {
+   "kind": "update",
+   "title": "Condition unknown; walking well, fed on 28 December"
+  },
+  "2027-01-04": {
+   "kind": "event",
+   "title": "Storm: one fix all day, the family lying up"
+  },
+  "2027-01-07": {
+   "kind": "update",
+   "title": "Ten days since a seal; steady pace, no sign of trouble"
+  },
+  "2027-01-09": {
+   "kind": "event",
+   "title": "Probable kill: a seal by the leads"
+  },
+  "2027-01-12": {
+   "kind": "event",
+   "title": "60.9 km in one day, and the yearlings kept up"
+  },
+  "2027-01-13": {
+   "kind": "update",
+   "title": "Condition fair to good; hunting the leads"
+  },
+  "2027-01-18": {
+   "kind": "update",
+   "title": "Three days east at an easy pace; no new sighting"
+  },
+  "2027-01-20": {
+   "kind": "event",
+   "title": "265 km from the station, the closest yet"
+  },
+  "2027-01-23": {
+   "kind": "update",
+   "title": "Fourteen days without a seal; holding, not gaining"
+  },
+  "2027-01-26": {
+   "kind": "event",
+   "title": "Probable kill: the second seal of January"
+  },
+  "2027-01-28": {
+   "kind": "update",
+   "title": "Fed and rested; perhaps 170 to 185 kg"
+  },
+  "2027-02-03": {
+   "kind": "update",
+   "title": "Condition unknown; slow hunting stops in the pack"
+  },
+  "2027-02-08": {
+   "kind": "update",
+   "title": "Two days lying up in the storm, the sensible thing"
+  },
+  "2027-02-11": {
+   "kind": "event",
+   "title": "49 km west in one straight line, along a lead"
+  },
+  "2027-02-14": {
+   "kind": "event",
+   "title": "A kill, almost certainly: five fixes inside 400 m"
+  },
+  "2027-02-18": {
+   "kind": "update",
+   "title": "Walking after the seal; about 190 kg, a pure guess"
+  },
+  "2027-02-19": {
+   "kind": "event",
+   "title": "The turn east, towards the Greenland side"
+  },
+  "2027-02-23": {
+   "kind": "event",
+   "title": "From the air: 117 and both yearlings, all walking"
+  },
+  "2027-02-25": {
+   "kind": "update",
+   "title": "Fat score 3, maybe; yearlings 70 to 90 kg each"
+  },
+  "2027-02-26": {
+   "kind": "event",
+   "title": "55 km north-west along a new lead: a detour"
+  },
+  "2027-02-28": {
+   "kind": "update",
+   "title": "Three bears, 70 km closer than on 1 February"
+  },
+  "2027-03-01": {
+   "kind": "update",
+   "title": "Condition unknown; three of them last seen 23 February"
+  },
+  "2027-03-06": {
+   "kind": "event",
+   "title": "A kill, the first cluster in twenty days"
+  },
+  "2027-03-10": {
+   "kind": "event",
+   "title": "64 km in a straight line, away from something"
+  },
+  "2027-03-11": {
+   "kind": "update",
+   "title": "Hunting, not travelling, apart from one day"
+  },
+  "2027-03-16": {
+   "kind": "update",
+   "title": "Shorter, tangled days: looking for lairs"
+  },
+  "2027-03-18": {
+   "kind": "event",
+   "title": "A day on one spot: probably her first lair"
+  },
+  "2027-03-21": {
+   "kind": "update",
+   "title": "Drifting in towards the islands, on the lairs"
+  },
+  "2027-03-24": {
+   "kind": "event",
+   "title": "Captured: 190 kg, fat score 3, yearlings tagged"
+  },
+  "2027-03-26": {
+   "kind": "update",
+   "title": "Fine after the capture: 30 km in a day"
+  },
+  "2027-03-28": {
+   "kind": "event",
+   "title": "Tracks of three and a lair she dug open"
+  },
+  "2027-03-30": {
+   "kind": "event",
+   "title": "Named: Aputsiaq"
+  },
+  "2027-03-31": {
+   "kind": "update",
+   "title": "The winter in sum: eight kills, two yearlings"
+  },
+  "2027-04-02": {
+   "kind": "event",
+   "title": "A kill cluster, most likely a pup in a lair"
+  },
+  "2027-04-03": {
+   "kind": "update",
+   "title": "Fat biopsy: a winter of mostly ringed seal"
+  },
+  "2027-04-07": {
+   "kind": "update",
+   "title": "Condition: fat score 3 in March, three kills since"
+  },
+  "2027-04-12": {
+   "kind": "event",
+   "title": "All three at a dug-out lair, seen from the sledge"
+  },
+  "2027-04-13": {
+   "kind": "update",
+   "title": "Condition: fat score 3, perhaps a bit more, from 400 m"
+  },
+  "2027-04-19": {
+   "kind": "event",
+   "title": "The bigger yearling digs at a lair alone"
+  },
+  "2027-04-21": {
+   "kind": "update",
+   "title": "Condition: five kills in three weeks, she should gain"
+  },
+  "2027-04-25": {
+   "kind": "update",
+   "title": "From the fixes: steady, like a bear with yearlings"
+  },
+  "2027-04-29": {
+   "kind": "event",
+   "title": "59.6 km in a day, to the edge of Melville Bay"
+  },
+  "2027-05-04": {
+   "kind": "update",
+   "title": "Condition: good, perhaps 20 to 30 kg heavier, a guess"
+  },
+  "2027-05-07": {
+   "kind": "event",
+   "title": "A large male's tracks over theirs, off Kullorsuaq"
+  },
+  "2027-05-09": {
+   "kind": "event",
+   "title": "54 km due west into Melville Bay, a ruler line"
+  },
+  "2027-05-10": {
+   "kind": "event",
+   "title": "Another 49.6 km: about 120 km in two days"
+  },
+  "2027-05-12": {
+   "kind": "update",
+   "title": "Walking normally again; of the male, no news"
+  },
+  "2027-05-15": {
+   "kind": "update",
+   "title": "Condition: good, more fat than at any point yet"
+  },
+  "2027-05-18": {
+   "kind": "update",
+   "title": "Hair isotopes: last summer lean, seal and little else"
+  },
+  "2027-05-21": {
+   "kind": "event",
+   "title": "Both yearlings seen; the smaller one limps, left foreleg"
+  },
+  "2027-05-25": {
+   "kind": "update",
+   "title": "Yearlings: both alive on the 21st, none seen since"
+  },
+  "2027-05-29": {
+   "kind": "update",
+   "title": "About 580 km in May; she looked broad on the 21st"
+  },
+  "2027-06-03": {
+   "kind": "update",
+   "title": "Condition: two kills since 21 May, in no hurry"
+  },
+  "2027-06-05": {
+   "kind": "event",
+   "title": "51.5 km south-west, out of Melville Bay"
+  },
+  "2027-06-09": {
+   "kind": "event",
+   "title": "Both yearlings on a floe; the limp has mended"
+  },
+  "2027-06-10": {
+   "kind": "update",
+   "title": "Photos: she wide in the rump, the yearlings long and lean"
+  },
+  "2027-06-13": {
+   "kind": "update",
+   "title": "No kill for eleven days; living on the spring"
+  },
+  "2027-06-15": {
+   "kind": "event",
+   "title": "A kill cluster on the floes, the first since the 2nd"
+  },
+  "2027-06-18": {
+   "kind": "update",
+   "title": "Condition: fat score 4 from the air, perhaps"
+  },
+  "2027-06-24": {
+   "kind": "update",
+   "title": "Condition: movement normal, unseen since the 9th"
+  },
+  "2027-07-08": {
+   "kind": "event",
+   "title": "Three bears on one floe, 160 km off Baffin Island"
+  },
+  "2027-07-12": {
+   "kind": "update",
+   "title": "Condition: past her peak, perhaps 240 kg by eye"
+  },
+  "2027-07-20": {
+   "kind": "event",
+   "title": "A fix missing: the first swim between floes"
+  },
+  "2027-07-23": {
+   "kind": "event",
+   "title": "60 km south-west to the last ice off Buchan Gulf"
+  },
+  "2027-07-25": {
+   "kind": "event",
+   "title": "Twelve hours without fixes, then land: the swim ashore"
+  },
+  "2027-07-27": {
+   "kind": "event",
+   "title": "All three ashore on a beach near Buchan Gulf"
+  },
+  "2027-07-28": {
+   "kind": "event",
+   "title": "The fast on land begins, about a kilogram a day"
+  },
+  "2027-07-30": {
+   "kind": "event",
+   "title": "Three sets of tracks in the mud, going inland"
+  },
+  "2027-08-04": {
+   "kind": "update",
+   "title": "The yearlings, 19 months: near her height, much lighter"
+  },
+  "2027-08-06": {
+   "kind": "update",
+   "title": "Condition: perhaps 10 kg off since landfall, fat 3 or 4"
+  },
+  "2027-08-12": {
+   "kind": "event",
+   "title": "All three dug into a snow patch above a beach"
+  },
+  "2027-08-13": {
+   "kind": "update",
+   "title": "The smaller yearling thin in the neck; no ribs showing"
+  },
+  "2027-08-18": {
+   "kind": "event",
+   "title": "58.5 km east towards Scott Inlet, unexplained"
+  },
+  "2027-08-20": {
+   "kind": "event",
+   "title": "At the kelp on a beach; one big paw print"
+  },
+  "2027-08-22": {
+   "kind": "update",
+   "title": "Condition: perhaps 20 to 30 kg below the landfall"
+  },
+  "2027-08-28": {
+   "kind": "update",
+   "title": "Fat and hair results: a good winter, mostly ringed seal"
+  },
+  "2027-08-29": {
+   "kind": "update",
+   "title": "Lying more than walking; nobody has seen them since the 12th"
+  },
+  "2027-09-01": {
+   "kind": "event",
+   "title": "50.7 km west, inland, back towards the landfall"
+  },
+  "2027-09-12": {
+   "kind": "event",
+   "title": "60.7 km west, back to the Buchan Gulf side"
+  },
+  "2027-09-13": {
+   "kind": "event",
+   "title": "Tracks of three along the water's edge, two days old"
+  },
+  "2027-09-14": {
+   "kind": "event",
+   "title": "Both yearlings with her; the smaller one thin, lagging"
+  },
+  "2027-09-15": {
+   "kind": "update",
+   "title": "Fat scores from photos: the smaller 1 to 1.5, she 2 or so"
+  },
+  "2027-09-27": {
+   "kind": "update",
+   "title": "Condition: thin, fat score 2, perhaps 130 to 140 kg"
+  },
+  "2027-10-02": {
+   "kind": "event",
+   "title": "Tracks of three in new snow: both yearlings there"
+  },
+  "2027-10-05": {
+   "kind": "event",
+   "title": "58.2 km north in a straight line, unexplained"
+  },
+  "2027-10-09": {
+   "kind": "event",
+   "title": "Hunters report a female with one yearling"
+  },
+  "2027-10-15": {
+   "kind": "event",
+   "title": "The smaller yearling lost: only two bears from the air"
+  },
+  "2027-10-20": {
+   "kind": "event",
+   "title": "59.3 km west, back along the coast to Scott Inlet"
+  },
+  "2027-10-26": {
+   "kind": "update",
+   "title": "Condition: fat score 2, maybe less; the yearling a male"
+  },
+  "2027-10-28": {
+   "kind": "event",
+   "title": "Two sets of tracks on a beach west of Clyde River"
+  },
+  "2027-10-31": {
+   "kind": "event",
+   "title": "98 days ashore, 12 km from Clyde River"
+  },
+  "2027-11-01": {
+   "kind": "update",
+   "title": "99 days ashore; perhaps 150 kg left, a guess"
+  },
+  "2027-11-12": {
+   "kind": "event",
+   "title": "Tracks on the beach: a female and one smaller"
+  },
+  "2027-11-14": {
+   "kind": "update",
+   "title": "Condition: thin, fat score 2, perhaps about 100 kg"
+  },
+  "2027-11-17": {
+   "kind": "event",
+   "title": "Out on the new ice after 115 days ashore"
+  },
+  "2027-11-19": {
+   "kind": "event",
+   "title": "First seal since July, one yearling with her"
+  },
+  "2027-11-23": {
+   "kind": "event",
+   "title": "52 km east, out on the new sea ice"
+  },
+  "2027-11-27": {
+   "kind": "event",
+   "title": "A second kill, eight days after the first"
+  },
+  "2027-11-29": {
+   "kind": "update",
+   "title": "The yearling's last winter with her, likely"
+  },
+  "2027-11-30": {
+   "kind": "event",
+   "title": "Day 365: 26 km from the first fix"
+  }
+ }
+}

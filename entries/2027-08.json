@@ -47,7 +47,11 @@
   "tempC": -1,
   "weather": "low cloud, drizzle",
   "kind": "rest",
-  "text": "06:40 Night batch: 5.4 km east. Land, Baffin Island near Buchan Gulf, 71.6° N 74.9° W. -1 °C, low cloud, drizzle.\n\nRest day. Drizzle on the window all morning, a low sky the colour of dishwater.\n\n09:00 Wrote up the char trip for the field log: net, catch, weather. Nothing to do with the bear, but I like the log to show what the month was actually like.\n\n11:30 Thought about the yearlings. About nineteen months old now. At this age they are near their mother's size at the shoulder and still much lighter, and they are doing exactly what she does: lying down, walking a bit, lying down again. No seal to learn on. Nothing to practise but patience.\n\n15:00 Called Ida, no answer. Left a message: the bay, when she has a minute.\n\n22:00 Still some light at ten, but the sun is dropping behind the hills now. Bed."
+  "text": "06:40 Night batch: 5.4 km east. Land, Baffin Island near Buchan Gulf, 71.6° N 74.9° W. -1 °C, low cloud, drizzle.\n\nRest day. Drizzle on the window all morning, a low sky the colour of dishwater.\n\n09:00 Wrote up the char trip for the field log: net, catch, weather. Nothing to do with the bear, but I like the log to show what the month was actually like.\n\n11:30 Thought about the yearlings. About nineteen months old now. At this age they are near their mother's size at the shoulder and still much lighter, and they are doing exactly what she does: lying down, walking a bit, lying down again. No seal to learn on. Nothing to practise but patience.\n\n15:00 Called Ida, no answer. Left a message: the bay, when she has a minute.\n\n22:00 Still some light at ten, but the sun is dropping behind the hills now. Bed.",
+  "event": {
+   "kind": "update",
+   "title": "The yearlings, 19 months: near her height, much lighter"
+  }
  },
  {
   "date": "2027-08-05",
@@ -75,7 +79,11 @@
     "src": "/photos/2027-08-06-1-4221e8d1e24ef409.webp",
     "caption": "The laptop at breakfast: her fixes since the swim, clustered in the hills."
    }
-  ]
+  ],
+  "event": {
+   "kind": "update",
+   "title": "Condition: perhaps 10 kg off since landfall, fat 3 or 4"
+  }
  },
  {
   "date": "2027-08-07",
@@ -155,7 +163,11 @@
     "src": "/photos/2027-08-12-2-253ef873e5532656.webp",
     "caption": "Tagak, watching them through the glasses, the engine off."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "All three dug into a snow patch above a beach"
+  }
  },
  {
   "date": "2027-08-13",
@@ -166,7 +178,11 @@
   "tempC": 2,
   "weather": "grey, wind 8 m/s",
   "kind": "rest",
-  "text": "06:40 Night batch: 5.3 km north. Land, Baffin Island near Buchan Gulf, 71.5° N 74.0° W. 2 °C, grey, wind 8 m/s.\n\nShe moved a little uphill after we left, or at dusk. We did not disturb her, I think. The fixes show no panic, no run. Four hours of nothing, then a short walk, then nothing.\n\n10:00 Wrote up yesterday properly. What I could see: the bigger yearling lay with its chin on the snow, clearly bigger than the smaller one; the smaller one was held in against the mother's flank. Coats still creamy, a bit stained from the mud and the bed. Ribs: none visible, from 300 metres, in either. The smaller one looked thin in the neck. Is it a worry? It looked thin in March too.\n\n14:00 Sent the notes and the pictures to Aqqaluk and Naja. Naja will ask whether Aputsiaq looked at the boat. Yes. She did not mind us.\n\n17:00 Asleep in a chair for an hour. Yesterday was 19 hours."
+  "text": "06:40 Night batch: 5.3 km north. Land, Baffin Island near Buchan Gulf, 71.5° N 74.0° W. 2 °C, grey, wind 8 m/s.\n\nShe moved a little uphill after we left, or at dusk. We did not disturb her, I think. The fixes show no panic, no run. Four hours of nothing, then a short walk, then nothing.\n\n10:00 Wrote up yesterday properly. What I could see: the bigger yearling lay with its chin on the snow, clearly bigger than the smaller one; the smaller one was held in against the mother's flank. Coats still creamy, a bit stained from the mud and the bed. Ribs: none visible, from 300 metres, in either. The smaller one looked thin in the neck. Is it a worry? It looked thin in March too.\n\n14:00 Sent the notes and the pictures to Aqqaluk and Naja. Naja will ask whether Aputsiaq looked at the boat. Yes. She did not mind us.\n\n17:00 Asleep in a chair for an hour. Yesterday was 19 hours.",
+  "event": {
+   "kind": "update",
+   "title": "The smaller yearling thin in the neck; no ribs showing"
+  }
  },
  {
   "date": "2027-08-14",
@@ -221,7 +237,11 @@
   "tempC": 8,
   "weather": "fog along the coast",
   "kind": "long",
-  "text": "06:40 Night batch: 58.5 km east. Land, Baffin Island near Scott Inlet, 71.5° N 72.4° W. 8 °C, fog along the coast. Not a mistake in the batch. I checked: six fixes since yesterday, all good, a clean line east.\n\nFifty-eight kilometres in a day from a bear that was lying down on the 17th.\n\n08:00 Why? I can think of four reasons and I like none of them: a carcass smelled from far off (a whale, a walrus on a beach); a thaw on a snow patch; the yearlings or herself disturbed by something (a helicopter, a boat, a hunter); or no reason at all, which bears have as much as we do.\n\n10:00 Called Tagak. He had heard nothing from the coast. He will ask on the radio whether anyone has seen anything washed ashore along the Scott Inlet side.\n\n13:00 She went east without stopping, from the look of the fixes. No stops of more than one fix. If the yearlings were with her, it was a hard day for the smaller one. I put the question mark in the log next to \"both\".\n\n20:00 Nothing from the radio. Thirty kilometres I could have explained. Fifty-eight I cannot."
+  "text": "06:40 Night batch: 58.5 km east. Land, Baffin Island near Scott Inlet, 71.5° N 72.4° W. 8 °C, fog along the coast. Not a mistake in the batch. I checked: six fixes since yesterday, all good, a clean line east.\n\nFifty-eight kilometres in a day from a bear that was lying down on the 17th.\n\n08:00 Why? I can think of four reasons and I like none of them: a carcass smelled from far off (a whale, a walrus on a beach); a thaw on a snow patch; the yearlings or herself disturbed by something (a helicopter, a boat, a hunter); or no reason at all, which bears have as much as we do.\n\n10:00 Called Tagak. He had heard nothing from the coast. He will ask on the radio whether anyone has seen anything washed ashore along the Scott Inlet side.\n\n13:00 She went east without stopping, from the look of the fixes. No stops of more than one fix. If the yearlings were with her, it was a hard day for the smaller one. I put the question mark in the log next to \"both\".\n\n20:00 Nothing from the radio. Thirty kilometres I could have explained. Fifty-eight I cannot.",
+  "event": {
+   "kind": "event",
+   "title": "58.5 km east towards Scott Inlet, unexplained"
+  }
  },
  {
   "date": "2027-08-19",
@@ -249,7 +269,11 @@
     "src": "/photos/2027-08-20-1-292ddf1067e1aa66.webp",
     "caption": "Kelp on the tideline, turned over by something big. Her fixes say she was here at 04:00."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "At the kelp on a beach; one big paw print"
+  }
  },
  {
   "date": "2027-08-21",
@@ -271,7 +295,11 @@
   "tempC": 8,
   "weather": "sunny, calm",
   "kind": "rest",
-  "text": "06:40 Night batch: 2.4 km. Land, Baffin Island near Scott Inlet, 71.4° N 72.4° W. 8 °C, sunny, calm. A day bed.\n\nLife update, on a day with nothing else. She is about 28 days ashore, and I'd put her weight, if pressed, at something like 20 to 30 kg below where she was at the landfall. A lactating female loses more than a single bear does, because the milk takes its share. I can't check any of that from here.\n\nThe yearlings: nursing now and then, if at all, as the milk dries up. They are about 19 and 20 months old; the bigger one nearly her height at the shoulder. The smaller one is the one I keep wondering about.\n\n12:00 Warm. Sat outside with the sun on the wall, and the dogs in the next yard asleep on their sides. Same posture as her, I thought. Everyone is waiting for the cold.\n\n18:00 Wrote to Naja: a postcard-sized letter about the beach, the kelp, and the fact that Aputsiaq has moved house three times this month. She likes news with places in it."
+  "text": "06:40 Night batch: 2.4 km. Land, Baffin Island near Scott Inlet, 71.4° N 72.4° W. 8 °C, sunny, calm. A day bed.\n\nLife update, on a day with nothing else. She is about 28 days ashore, and I'd put her weight, if pressed, at something like 20 to 30 kg below where she was at the landfall. A lactating female loses more than a single bear does, because the milk takes its share. I can't check any of that from here.\n\nThe yearlings: nursing now and then, if at all, as the milk dries up. They are about 19 and 20 months old; the bigger one nearly her height at the shoulder. The smaller one is the one I keep wondering about.\n\n12:00 Warm. Sat outside with the sun on the wall, and the dogs in the next yard asleep on their sides. Same posture as her, I thought. Everyone is waiting for the cold.\n\n18:00 Wrote to Naja: a postcard-sized letter about the beach, the kelp, and the fact that Aputsiaq has moved house three times this month. She likes news with places in it.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: perhaps 20 to 30 kg below the landfall"
+  }
  },
  {
   "date": "2027-08-23",
@@ -343,7 +371,11 @@
   "tempC": -1,
   "weather": "fog along the coast",
   "kind": "normal",
-  "text": "06:40 Night batch: 10.9 km south. Land, Baffin Island near Buchan Gulf, 71.4° N 73.0° W. -1 °C, fog along the coast.\n\nPipaluk emailed this morning, subject line \"Good news, mostly\".\n\n09:00 Her results, from the fat biopsy and the hair from the March capture: a good winter. Mostly ringed seal blubber in the fatty acids, a high place in the food chain in the isotopes, little from anything but the sea. She was well fed when she went on the ice in March, which fits the fat score of 3 and the weight we measured. Pipaluk added, in her own style, that the bear \"does not appear to be a fussy eater, which is to her credit\".\n\nGood news for the summer too: the better her winter, the more she has to burn. It does not make the waiting shorter. It makes the margin a bit wider. For the yearlings the margin is only what she gives them.\n\n12:00 Replied: thank you, and keep the tubes cold. Fog at the window. Her bed up there, I guess, in the same fog.\n\n18:00 First frost on the grass behind the room. It crunched."
+  "text": "06:40 Night batch: 10.9 km south. Land, Baffin Island near Buchan Gulf, 71.4° N 73.0° W. -1 °C, fog along the coast.\n\nPipaluk emailed this morning, subject line \"Good news, mostly\".\n\n09:00 Her results, from the fat biopsy and the hair from the March capture: a good winter. Mostly ringed seal blubber in the fatty acids, a high place in the food chain in the isotopes, little from anything but the sea. She was well fed when she went on the ice in March, which fits the fat score of 3 and the weight we measured. Pipaluk added, in her own style, that the bear \"does not appear to be a fussy eater, which is to her credit\".\n\nGood news for the summer too: the better her winter, the more she has to burn. It does not make the waiting shorter. It makes the margin a bit wider. For the yearlings the margin is only what she gives them.\n\n12:00 Replied: thank you, and keep the tubes cold. Fog at the window. Her bed up there, I guess, in the same fog.\n\n18:00 First frost on the grass behind the room. It crunched.",
+  "event": {
+   "kind": "update",
+   "title": "Fat and hair results: a good winter, mostly ringed seal"
+  }
  },
  {
   "date": "2027-08-29",
@@ -354,7 +386,11 @@
   "tempC": 4,
   "weather": "sunny, calm",
   "kind": "rest",
-  "text": "06:40 Night batch: 5.7 km south-east. Land, Baffin Island near Scott Inlet, 71.4° N 72.9° W. 4 °C, sunny, calm. Rest.\n\nDay 272. Only two days to the end of the month, and I have just noticed.\n\n10:00 Went to look at the water at low tide, where the kelp comes in. Brown and slippery, still smelling of the sea. She might be at a beach like it right now, nosing at it, if she hasn't lain down yet. Picked up one blade the length of my arm and put it in the sink at the room, because I am a scientist and an idiot.\n\n13:00 Life update, a short one: she is lying a lot more than she walks, as the weeks pass. About 35 days since the landfall, by my count. She has not killed, and has not tried, as far as the fixes tell. The yearlings: I do not know. No one has seen them since the 12th.\n\n16:00 Tagak, at the door, with the plan for September if the weather allows: a four-day trip down the coast. Cabin to sleep in. I said yes before he had finished.\n\n21:00 Bed."
+  "text": "06:40 Night batch: 5.7 km south-east. Land, Baffin Island near Scott Inlet, 71.4° N 72.9° W. 4 °C, sunny, calm. Rest.\n\nDay 272. Only two days to the end of the month, and I have just noticed.\n\n10:00 Went to look at the water at low tide, where the kelp comes in. Brown and slippery, still smelling of the sea. She might be at a beach like it right now, nosing at it, if she hasn't lain down yet. Picked up one blade the length of my arm and put it in the sink at the room, because I am a scientist and an idiot.\n\n13:00 Life update, a short one: she is lying a lot more than she walks, as the weeks pass. About 35 days since the landfall, by my count. She has not killed, and has not tried, as far as the fixes tell. The yearlings: I do not know. No one has seen them since the 12th.\n\n16:00 Tagak, at the door, with the plan for September if the weather allows: a four-day trip down the coast. Cabin to sleep in. I said yes before he had finished.\n\n21:00 Bed.",
+  "event": {
+   "kind": "update",
+   "title": "Lying more than walking; nobody has seen them since the 12th"
+  }
  },
  {
   "date": "2027-08-30",

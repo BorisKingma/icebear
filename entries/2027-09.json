@@ -8,7 +8,11 @@
   "tempC": 2,
   "weather": "sunny, cold wind",
   "kind": "long",
-  "text": "06:40 Night batch: 50.7 km, west-north-west. Land, Baffin Island near Buchan Gulf, 71.5° N 73.6° W. 2 °C, sunny, cold wind.\n\nDay 275. Fifty kilometres on land is a lot for a bear that is living on stored fat. Yesterday's fix was at 71.3° N 72.3° W, so she has gone up and over, inland, back towards where she landed in July. Six fixes, all good, the line straight as a ruler between the last two.\n\n08:30 Asked Tagak what draws a bear across fifty kilometres of tundra in a day. \"Berries. Or a smell. Or nothing.\" Then: \"Or she's looking for the ice.\" The ice is a hundred and fifty kilometres away and not yet there. I wrote that down anyway.\n\n11:00 Looked at the fixes against the topographic map. Two river valleys, a pass. Walked by the easy ground, as bears do.\n\n15:00 Coffee, third. Wrote to Ida: is there any ice anywhere near her yet? Reply tomorrow.\n\n21:40 It is dark enough now at this hour to put on the lamp. In July I forgot what a lamp was for."
+  "text": "06:40 Night batch: 50.7 km, west-north-west. Land, Baffin Island near Buchan Gulf, 71.5° N 73.6° W. 2 °C, sunny, cold wind.\n\nDay 275. Fifty kilometres on land is a lot for a bear that is living on stored fat. Yesterday's fix was at 71.3° N 72.3° W, so she has gone up and over, inland, back towards where she landed in July. Six fixes, all good, the line straight as a ruler between the last two.\n\n08:30 Asked Tagak what draws a bear across fifty kilometres of tundra in a day. \"Berries. Or a smell. Or nothing.\" Then: \"Or she's looking for the ice.\" The ice is a hundred and fifty kilometres away and not yet there. I wrote that down anyway.\n\n11:00 Looked at the fixes against the topographic map. Two river valleys, a pass. Walked by the easy ground, as bears do.\n\n15:00 Coffee, third. Wrote to Ida: is there any ice anywhere near her yet? Reply tomorrow.\n\n21:40 It is dark enough now at this hour to put on the lamp. In July I forgot what a lamp was for.",
+  "event": {
+   "kind": "event",
+   "title": "50.7 km west, inland, back towards the landfall"
+  }
  },
  {
   "date": "2027-09-02",
@@ -147,7 +151,11 @@
   "tempC": 0,
   "weather": "sleet showers",
   "kind": "long",
-  "text": "04:50 Left the beach with Tagak. 0 °C, sleet showers, grey light.\n\n06:40 Night batch on the messenger: 60.7 km west. Land, Baffin Island near Buchan Gulf, 71.3° N 74.0° W. Sixty kilometres in one go, back to the Buchan Gulf side. A long day, the longest of the month. Six fixes, all good. It is as if she heard us coming.\n\n09:00 Out of the sound, a long swell. Sleet in sheets. Tagak at the tiller, hood up, not talking. Black cliffs, snow on the ledges. I held the messenger in my lap in a plastic bag.\n\n13:00 Sheltered in a bay for lunch. Tea, bread, cheese. The fixes say she is moving along the hills above the next bay but one.\n\n17:30 Reached the hunters' cabin, a small plank hut on a gravel spit with a stove and a bunk for two. Tagak lit the stove. I lit the stove again.\n\n20:00 Wet to the skin, glad of it. Bed."
+  "text": "04:50 Left the beach with Tagak. 0 °C, sleet showers, grey light.\n\n06:40 Night batch on the messenger: 60.7 km west. Land, Baffin Island near Buchan Gulf, 71.3° N 74.0° W. Sixty kilometres in one go, back to the Buchan Gulf side. A long day, the longest of the month. Six fixes, all good. It is as if she heard us coming.\n\n09:00 Out of the sound, a long swell. Sleet in sheets. Tagak at the tiller, hood up, not talking. Black cliffs, snow on the ledges. I held the messenger in my lap in a plastic bag.\n\n13:00 Sheltered in a bay for lunch. Tea, bread, cheese. The fixes say she is moving along the hills above the next bay but one.\n\n17:30 Reached the hunters' cabin, a small plank hut on a gravel spit with a stove and a bunk for two. Tagak lit the stove. I lit the stove again.\n\n20:00 Wet to the skin, glad of it. Bed.",
+  "event": {
+   "kind": "event",
+   "title": "60.7 km west, back to the Buchan Gulf side"
+  }
  },
  {
   "date": "2027-09-13",
@@ -158,7 +166,11 @@
   "tempC": 4,
   "weather": "light snow",
   "kind": "normal",
-  "text": "06:30 Night batch, forwarded by text: 12.5 km east. 71.3° N 73.7° W. 4 °C, light snow.\n\nSnow on the cabin roof, little and dry. The sea in the morning light is like iron.\n\n08:00 Out in the boat along the shore, slowly, Tagak standing and looking, me with the binoculars. Cliffs, scree, gullies, some old kelp heaps on the beach. A group of eiders. No bears.\n\n11:00 Landed on a spit to look inland. Nothing, and a lot of nothing. Tagak read the ground: where a bear had walked along the water's edge, two days old, sand dried and sharp. \"Three,\" he said. One large, two smaller. Photographed the tracks, not very well.\n\n15:00 The fixes put her about 12 km inland of us, up the valley. Tagak: \"Tomorrow, early. They come down to the shore in the morning, sometimes.\"\n\n20:00 Tea. Snow flurries again. A small bunting at the cabin door, white."
+  "text": "06:30 Night batch, forwarded by text: 12.5 km east. 71.3° N 73.7° W. 4 °C, light snow.\n\nSnow on the cabin roof, little and dry. The sea in the morning light is like iron.\n\n08:00 Out in the boat along the shore, slowly, Tagak standing and looking, me with the binoculars. Cliffs, scree, gullies, some old kelp heaps on the beach. A group of eiders. No bears.\n\n11:00 Landed on a spit to look inland. Nothing, and a lot of nothing. Tagak read the ground: where a bear had walked along the water's edge, two days old, sand dried and sharp. \"Three,\" he said. One large, two smaller. Photographed the tracks, not very well.\n\n15:00 The fixes put her about 12 km inland of us, up the valley. Tagak: \"Tomorrow, early. They come down to the shore in the morning, sometimes.\"\n\n20:00 Tea. Snow flurries again. A small bunting at the cabin door, white.",
+  "event": {
+   "kind": "event",
+   "title": "Tracks of three along the water's edge, two days old"
+  }
  },
  {
   "date": "2027-09-14",
@@ -179,7 +191,11 @@
     "src": "/photos/2027-09-14-1-e4165d9e4e6335cf.webp",
     "caption": "Both yearlings still with her. The smaller one thin, and always a little behind."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Both yearlings with her; the smaller one thin, lagging"
+  }
  },
  {
   "date": "2027-09-15",
@@ -190,7 +206,11 @@
   "tempC": -1,
   "weather": "sunny, cold wind",
   "kind": "rest",
-  "text": "06:40 Night batch: 4.6 km. Rest. 71.2° N 73.4° W. -1 °C, sunny, cold wind.\n\nRest day for them. We didn't look for them again; Tagak said no, and he was right. We had what we came for.\n\n08:00 Looked at the photos on the little screen over tea. Enlarged the smaller yearling. Shoulders narrow, spine clear. Fat score, if I ask the old chart, a 1 or 1.5. The bigger one a 2. Her: 2, maybe, or 2.5, hard in a telephoto.\n\n10:00 Left the cabin. Frost on the tent, on the boat, on everything. Photographed it, for no reason.\n\n12:30 Back along the coast, north, into the swell. Cold hands. Tagak steering with one eye shut, as he does when he's thinking.\n\n16:30 \"It will be hard on the small one,\" he said once, over the engine. Nothing else about it all day.\n\n20:15 Pond Inlet. Unloaded in the dusk. A shower. Wrote to Aqqaluk: both there, the small one thin."
+  "text": "06:40 Night batch: 4.6 km. Rest. 71.2° N 73.4° W. -1 °C, sunny, cold wind.\n\nRest day for them. We didn't look for them again; Tagak said no, and he was right. We had what we came for.\n\n08:00 Looked at the photos on the little screen over tea. Enlarged the smaller yearling. Shoulders narrow, spine clear. Fat score, if I ask the old chart, a 1 or 1.5. The bigger one a 2. Her: 2, maybe, or 2.5, hard in a telephoto.\n\n10:00 Left the cabin. Frost on the tent, on the boat, on everything. Photographed it, for no reason.\n\n12:30 Back along the coast, north, into the swell. Cold hands. Tagak steering with one eye shut, as he does when he's thinking.\n\n16:30 \"It will be hard on the small one,\" he said once, over the engine. Nothing else about it all day.\n\n20:15 Pond Inlet. Unloaded in the dusk. A shower. Wrote to Aqqaluk: both there, the small one thin.",
+  "event": {
+   "kind": "update",
+   "title": "Fat scores from photos: the smaller 1 to 1.5, she 2 or so"
+  }
  },
  {
   "date": "2027-09-16",
@@ -328,7 +348,11 @@
   "tempC": -1,
   "weather": "clear, frost at night",
   "kind": "normal",
-  "text": "06:40 Night batch: 12 km south-east. Land, Baffin Island near Scott Inlet, 71.2° N 71.8° W. -1 °C, clear, frost at night.\n\nLife update, from the boat photos and the fixes. Condition, as far as I can tell: she is thin. Fat score 2, maybe, from the telephoto on the 14th; in March she was a 3, at about 190 kg. By the rule of thumb a kilo a day since 25 July is about 60 kg gone: that would put her around 130 to 140 kg. I do not trust that number and I write it down.\n\nThe bigger yearling: leaner but strong, about her shoulder height now at 22 months. The smaller one: thin, lagging, with a head that hangs a little low. Whether it is still nursing: I'd guess not much, and she can't give much.\n\nWhat she has, which they don't: a decade of knowing where the world is. Not fat, though.\n\n13:00 Told Tagak about the weights. He said, \"Don't tell Naja the numbers.\""
+  "text": "06:40 Night batch: 12 km south-east. Land, Baffin Island near Scott Inlet, 71.2° N 71.8° W. -1 °C, clear, frost at night.\n\nLife update, from the boat photos and the fixes. Condition, as far as I can tell: she is thin. Fat score 2, maybe, from the telephoto on the 14th; in March she was a 3, at about 190 kg. By the rule of thumb a kilo a day since 25 July is about 60 kg gone: that would put her around 130 to 140 kg. I do not trust that number and I write it down.\n\nThe bigger yearling: leaner but strong, about her shoulder height now at 22 months. The smaller one: thin, lagging, with a head that hangs a little low. Whether it is still nursing: I'd guess not much, and she can't give much.\n\nWhat she has, which they don't: a decade of knowing where the world is. Not fat, though.\n\n13:00 Told Tagak about the weights. He said, \"Don't tell Naja the numbers.\"",
+  "event": {
+   "kind": "update",
+   "title": "Condition: thin, fat score 2, perhaps 130 to 140 kg"
+  }
  },
  {
   "date": "2027-09-28",

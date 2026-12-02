@@ -8,7 +8,7 @@
   "tempC": -28,
   "weather": "frost smoke over the leads",
   "kind": "normal",
-  "text": "Day 63. Yesterday the sun was a rim. Today, a little before two by the clock (noon comes late here, this far west of the time zone's meridian), there was very nearly a whole disc on the southern horizon, squashed flat by the cold air and the colour of tinned apricots. It stayed a few minutes and sank sideways. Two boys on the slope behind the church cheered it. I did not cheer, but I stood there until I couldn't feel my fingers, which amounts to the same thing.\n\n117 had a slow day: 10.6 km from first fix to last, short legs, drifting south. The batch came in at twenty to five, four fixes at once, the newest already five hours old. That is the rhythm of this work. I live a few hours behind her, about 245 km to the west-northwest.\n\nAt her position -28 and frost smoke over the leads, if the weather model is to be believed. Open water steaming into air that cold means new ice forming at the edges, and seals coming up to breathe in it. She has reason to dawdle. I'll take dawdling."
+  "text": "04:40 Night batch, four fixes at once, the newest already five hours old. 10.6 km, short legs, drifting south. Sea ice, 73.4° N 63.4° W. -28 °C, frost smoke over the leads.\n\nDay 63. About 245 km west-north-west of me. I live a few hours behind her.\n\n11:50 Up the hill again. Yesterday a rim; today very nearly a whole disc on the southern horizon, squashed flat by the cold air, the colour of tinned apricots. A few minutes, then it slid away sideways. Two boys on the slope behind the church cheered it. I stood there until I couldn't feel my fingers. Same thing.\n\n15:00 Frost smoke at her position means open water steaming into air at -28 °C: new ice at the edges of the leads, seals coming up to breathe in it. Reason to dawdle.\n\nI'll take dawdling."
  },
  {
   "date": "2027-02-02",
@@ -19,7 +19,7 @@
   "tempC": -27,
   "weather": "overcast, light snow",
   "kind": "normal",
-  "text": "Ida called from Copenhagen at ten my time, one in the afternoon hers, with the weekly chart open in front of both of us. Her summary, in her words: \"Your bay is shut.\" Baffin Bay is frozen across, coast to coast. On the chart it is red almost everywhere, nine to ten tenths, mostly first-year ice, grey fast ice along both coasts, the Upernavik archipelago a grey fringe with our islands in it.\n\nThe exception is up at the top. The North Water, between Greenland and Ellesmere, is partly open as it is every winter: a ragged patch of open water and new ice on the chart. Ida explained it again for my notebook. North winds and the current carry the ice south out of it about as fast as it forms, so the sea there never quite gets the chance to close. The open water steams, the steam drifts, and her satellite images show the plume like a smudge on a window.\n\nI asked what the chart means for a bear. She said that is my department. Fair. What it means, I think, is that 117 has a solid floor from here to Canada, cracked by leads that open and refreeze with every wind shift, and that the floor is moving, slowly, south with the current, whether she walks or not.\n\nShe walked 14 km today, south-southwest, in overcast and light snow, -27. Ida's next chart comes in a week."
+  "text": "06:40 Night batch: 14 km south-south-west. Sea ice, 73.2° N 63.6° W. -27 °C, overcast, light snow.\n\n10:00 Ida from Copenhagen, the weekly chart open on both screens. Her summary: \"Your bay is shut.\" Frozen across, coast to coast. Red almost everywhere, nine to ten tenths, mostly first-year ice. Grey fast ice along both coasts, our archipelago a grey fringe.\n\nThe exception at the top: the North Water, between Greenland and Ellesmere, partly open as every winter. North winds and the current carry the ice south about as fast as it forms. Her satellite images show the steam plume like a smudge on a window.\n\n10:30 Asked what the chart means for a bear. \"Your department.\" Fair.\n\nMy reading: a solid floor from here to Canada, cracked by leads that open and refreeze with every wind, and the whole floor moving slowly south with the current, whether she walks or not.\n\nNext chart in a week."
  },
  {
   "date": "2027-02-03",
@@ -30,7 +30,11 @@
   "tempC": -29,
   "weather": "frost smoke over the leads",
   "kind": "normal",
-  "text": "Booked the survey flight. A Twin Otter, one day, with a window of several days around the 23rd so the weather can choose. The quote made me sit down. The budget line for \"aerial work\" is now mostly a memory, but a collar tells you where a bear is, not how she looks, and not whether she still has two yearlings walking behind her. Tracks of two small bears off Clyde River on 3 December is the last word anyone has on them. Two months is a long time to be a yearling on the pack.\n\n117 today: 9.8 km, south-east, six fixes all present. -29 out there, frost smoke again over the leads. The spacing of the fixes is uneven: two close together near midday, then a longer leg. That pattern, in winter, usually means waiting at a hole and then moving on. Nothing to show she caught anything.\n\nThe station's oil stove made a new noise this evening, a sort of cough. I have asked it politely not to."
+  "text": "06:40 Night batch: 9.8 km south-east. Sea ice, 73.2° N 63.5° W. -29 °C, frost smoke over the leads. Six fixes, all present.\n\nUneven spacing: two close together near midday, then a longer leg. In winter that usually means waiting at a breathing hole, then moving on. Nothing to show she caught anything.\n\n11:00 Booked the survey flight. A Twin Otter, one day, a window of several days around the 23rd so the weather can choose. The quote made me sit down. The \"aerial work\" line in the budget is now mostly a memory.\n\nBut a collar tells you where a bear is. Not how she looks, and not whether two yearlings still walk behind her. Last word on them: tracks of two small bears off Clyde River, 3 December.\n\nLife update. Condition: unknown, honestly. The pattern says hunting, slowly, in the pack: short stops, short legs. The yearlings would be about thirteen months now, if they are alive. Two months is a long time to be a yearling on the pack.\n\n21:00 The oil stove made a new noise, a sort of cough. Asked it politely not to.",
+  "event": {
+   "kind": "update",
+   "title": "Condition unknown; slow hunting stops in the pack"
+  }
  },
  {
   "date": "2027-02-04",
@@ -41,7 +45,7 @@
   "tempC": -30,
   "weather": "haze, calm",
   "kind": "normal",
-  "text": "A long walk for her, 22 km south-east, in haze and calm at -30. She is moving towards us, roughly, though I am trying not to read intent into one day. A bear in the pack crosses and recrosses her own track; a month of fixes looks like wool a cat has had.\n\nAqqaluk came by on his way back from feeding his dogs and stayed for coffee. I asked him when the fast ice between the islands would be good for the sledge. He said the ice in the open sound west of town is fine now, but he would not drive the dogs through the narrow channels yet, where the current runs between islands and eats the ice from underneath. Snow is the danger, he says: it falls on new ice, keeps the cold out, and hides the thin places. He tests with the iron-tipped pole, strikes it in front of him and listens. Good ice answers; bad ice gives. He wants a hand's length of ice, at least, for a loaded sledge and a full team, and more after a warm spell.\n\nThen he said the old men used to sledge out in January without thinking about it. He did not say what he thinks about that now. He didn't have to.\n\nLong blue dusk this afternoon, nearly two hours of it. The icebergs frozen into the sound go violet and then disappear."
+  "text": "06:40 Night batch: 22 km south-east. Sea ice, 73.0° N 62.9° W. -30 °C, haze, calm. Roughly towards us. Not reading intent into one day. A month of her fixes looks like wool a cat has had.\n\n13:00 Aqqaluk on his way back from the dogs, coffee. When will the ice be good for the sledge? The fjord and the open sound west of town are fine now, he says. The narrow channels not yet: the current runs between the islands and eats the ice from underneath. Snow is the danger. It falls on new ice, keeps the cold out, hides the thin places. He tests with the iron-tipped pole, strikes it ahead of him and listens. Good ice answers; bad ice gives. A hand's length at least for a loaded sledge and a full team, more after a warm spell.\n\n\"Tomorrow, if it stays calm,\" he said. \"The fjord.\"\n\nThen: the old men used to sledge out in January without thinking about it. He did not say what he thinks about that now. Didn't have to.\n\n15:30 Long blue dusk, nearly two hours. The icebergs frozen into the sound go violet, then gone."
  },
  {
   "date": "2027-02-05",
@@ -52,7 +56,13 @@
   "tempC": -30,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": "Clear, calm, -30 at her position. 12.1 km, mostly east-northeast. She is about 212 km from Upernavik tonight, the closest she has been this month, and it means nothing yet.\n\nSpent the day on the capture plan for late March. The permit for the capture has come through from Nuuk; the welfare approval is renewed; the hunters' association here has been told, and Aqqaluk says they have no objection as long as we don't scare bears off towards anyone's hunting grounds. The helicopter is pencilled in; Jens, who flies it, can be here from about the 20th of March.\n\nThe work itself I have written out so often I could do it in my sleep, which is a reason to write it out again. Dart from the helicopter with tiletamine-zolazepam, dose from estimated mass. She goes down within minutes and stays down for about an hour. Collar off, new collar on, drop-off timer set. Straight-line length, axillary girth, mass from girth. Fat score, one to five. Hair, blood, a fat biopsy for Pipaluk. If the yearlings are with her: smaller darts, measurements, ear tags. Then we leave when she lifts her head, and watch from a distance.\n\nAll of this depends on her being within reach of Upernavik when the helicopter is."
+  "text": "06:40 Night batch: 12.1 km, mostly east-north-east. Sea ice, 73.1° N 62.6° W. -30 °C, clear, calm. About 212 km from Upernavik, the closest this month. Means nothing yet.\n\n10:30 Calm here too. Aqqaluk at the door with the team already in harness. Out onto the fjord ice, him walking ahead with the pole for the first stretch, then riding. The dogs in a fan, the sun a pink smear just over the horizon, every shadow a hundred metres long. Photo. The fjord ice is good at last. My face is not.\n\n13:30 Back, thawed, to the capture plan for late March. Permit from Nuuk through; welfare approval renewed; the hunters' association told. Aqqaluk: no objection, as long as we don't scare bears off towards anyone's hunting grounds. Helicopter pencilled in; Jens can be here from about 20 March.\n\n16:00 Wrote the procedure out again. Dart from the helicopter, tiletamine-zolazepam, dose from estimated mass. Down within minutes, for about an hour. Old collar off (nearly two years on her neck, battery sliding), new one on, drop-off set. Length, girth, mass from girth. Fat score 1 to 5. Hair, blood, fat biopsy for Pipaluk. Yearlings, if there: smaller darts, measurements, ear tags. Leave when she lifts her head.\n\nAll of it depends on her being within reach when the helicopter is.",
+  "photos": [
+   {
+    "src": "/photos/2027-02-05-1-1718b043237a7f2c.webp",
+    "caption": "The fjord ice is good at last. Aqqaluk took the dogs out, and me with them."
+   }
+  ]
  },
  {
   "date": "2027-02-06",
@@ -63,7 +73,7 @@
   "tempC": -31,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": "-31, clear and calm out there, and 15 km south-southwest. Nothing unusual in the fixes. I find I am glad of days like this. The interesting days are seldom good days for the bear.\n\nNaja came after school with a drawing: a white bear with a black collar, and behind it two smaller bears and a sun with very long rays. The yearlings, she informed me, are \"the big one and the little one\". I said nobody has seen them since December. She said, patiently, that they are in the drawing. I have pinned it above the desk next to Ida's chart. It is the more optimistic of the two documents.\n\nA gale is forecast for tomorrow, out in the bay and probably here too. Filled both thermoses and the water containers, checked the torch batteries, and moved the laptop away from the window that leaks."
+  "text": "06:40 Night batch: 15 km south-south-west. Sea ice, 73.0° N 62.8° W. -31 °C, clear, calm. Nothing unusual.\n\nGlad of days like this. The interesting days are seldom good days for the bear.\n\n15:30 Naja after school with a drawing: a white bear with a black collar, two smaller bears behind it, a sun with very long rays. The yearlings, she informed me, are \"the big one and the little one\". I said nobody has seen them since December. She said, patiently, that they are in the drawing.\n\nPinned it above the desk next to Ida's chart. The more optimistic of the two documents.\n\n18:00 Gale forecast for tomorrow, out in the bay and probably here too. Filled both thermoses and the water containers. Torch batteries. Laptop away from the window that leaks."
  },
  {
   "date": "2027-02-07",
@@ -74,7 +84,7 @@
   "tempC": -30,
   "weather": "storm, wind 24 m/s, whiteout",
   "kind": "storm",
-  "text": "Storm. 24 m/s and whiteout at her position, -30. Two fixes all day, 2.7 km apart. She is lying down somewhere with her back to it; so, more or less, am I."
+  "text": "Storm. 24 m/s and whiteout at her position, -30 °C. Sea ice, 73.0° N 62.8° W. Two fixes all day, 2.7 km apart.\n\nShe is lying down somewhere with her back to it. So, more or less, am I.\n\nCoffee."
  },
  {
   "date": "2027-02-08",
@@ -85,7 +95,11 @@
   "tempC": -28,
   "weather": "storm, wind 18 m/s",
   "kind": "storm",
-  "text": "Still blowing, 18 m/s out there and -28. Three fixes came through, all within 1.6 km of each other. The missing ones I don't worry about: a collar under a curled bear and a metre of drifted snow is not going to see many satellites.\n\nWhat a female does in a storm like this is the most sensible thing in the Arctic. She lies down in the lee of a ridge, nose to tail, and lets the snow drift over her. The yearlings press in against her belly and flanks. Under the snow it is calm, and a polar bear loses very little heat. They will be hungry when it stops. They will not be cold.\n\nHere the house shook all night and the stove coughed, and at three in the morning I gave up and read old capture notes by torchlight. Her 2018 file: subadult, two years old from the premolar, thin. She was small then. She has done well since, by any reasonable measure."
+  "text": "03:00 House shaking, stove coughing. Gave up on sleep and read old capture notes by torchlight. Her 2018 file: subadult, two years old from the premolar, thin. Small then.\n\n07:10 Night batch: three fixes, all within 1.6 km of each other. Sea ice, 73.0° N 62.8° W. Still blowing out there, 18 m/s, -28 °C. The missing fixes don't worry me: a collar under a curled bear and a metre of drifted snow sees few satellites.\n\nLife update. What a female does in a storm is the most sensible thing in the Arctic: lies down in the lee of a ridge, nose to tail, lets the snow drift over her. The yearlings press in at her belly and flanks. Under the snow it is calm, and a polar bear loses very little heat. Hungry when it stops; not cold. Condition, as far as a collar in a snowdrift can say: alive, lying still, sensible. She has done well since 2018, by any reasonable measure.",
+  "event": {
+   "kind": "update",
+   "title": "Two days lying up in the storm, the sensible thing"
+  }
  },
  {
   "date": "2027-02-09",
@@ -96,7 +110,7 @@
   "tempC": -29,
   "weather": "ice fog",
   "kind": "normal",
-  "text": "The storm cleared to ice fog, -29, and the fixes came back, all six. She moved 30.5 km south-southwest, which surprised me after two days of nothing. Some of that is hers and some may be the ice's. A storm that strong shoves the pack about, and the collar can't tell me whether the floor moved or the bear did. Bears often walk hard after a storm in any case. The snow has filled the old breathing holes and drifted over the seals' structures, and the smells are new.\n\nNearly every kilometre of her track since December has been on ice that did not exist in October. I keep thinking about that.\n\nUpernavik dug itself out. Aqqaluk's dogs, curled in their snow, came up looking exactly like small drifts that had started barking."
+  "text": "06:40 Night batch, all six back: 30.5 km south-south-west. Sea ice, 72.7° N 63.3° W. -29 °C, ice fog.\n\nSurprised, after two days of nothing. Some of that is hers and some may be the ice's: a storm that strong shoves the pack about, and the collar can't tell me whether the floor moved or the bear did. Bears often walk hard after a storm anyway. The snow has filled the old breathing holes and drifted over the seals' structures. New smells.\n\n11:00 Nearly every kilometre of her track since December is on ice that did not exist in October. I keep coming back to that.\n\n14:00 Upernavik dug itself out. Aqqaluk's dogs, curled in their snow, came up looking like small drifts that had started barking."
  },
  {
   "date": "2027-02-10",
@@ -107,7 +121,7 @@
   "tempC": -33,
   "weather": "clear, low sun",
   "kind": "normal",
-  "text": "Clear, low sun, -33 out there, 20.6 km north-east. A sharp clean day here too. The noon sun is about two and a half degrees up now and climbs a degree every three days or so. Already the light has changed the station: there are shadows on the floor around midday, and I keep noticing dust I had not had to look at since November.\n\nUnpacked and inventoried the capture kit. Dart rifle and spare, darts in three sizes, the drug locked in its cabinet with the log beside it. Eye lubricant, because sedated bears keep their eyes open. Thermometer, stethoscope, pulse oximeter. Biopsy punches. Hair envelopes. Blood tubes and a small centrifuge that runs off the generator. Tape measures, two, because one always ends up under a bear. Ear tags for yearlings. The spare collar, its drop-off to be set before we leave.\n\nMissing: one headlamp, one pair of forceps, and the good tape for labels. Small things, and exactly the small things you miss on the ice at -25 with an hour on the clock."
+  "text": "06:40 Night batch: 20.6 km north-east. Sea ice, 72.9° N 62.8° W. -33 °C, clear, low sun.\n\nSharp clean day here too. The noon sun about two and a half degrees up, climbing a degree every three days or so. Shadows on the station floor at midday, and dust I had not had to look at since November.\n\n10:00 Capture kit out and counted. Dart rifle and spare. Darts in three sizes. The drug cabinet, empty and locked, the log beside it; the drug comes on a plane this week. Eye lubricant (sedated bears keep their eyes open). Thermometer, stethoscope, pulse oximeter. Biopsy punches, hair envelopes, blood tubes, a small centrifuge that runs off the generator. Two tape measures, because one always ends up under a bear. Ear tags for yearlings. The spare collar, drop-off to be set before we leave.\n\nMissing: one headlamp, one pair of forceps, the good tape for labels. Small things, exactly the small things you miss on the ice at -25 with an hour on the clock.\n\n15:00 Ordered."
  },
  {
   "date": "2027-02-11",
@@ -118,7 +132,11 @@
   "tempC": -34,
   "weather": "frost smoke over the leads",
   "kind": "long",
-  "text": "49.3 km west-northwest. Frost smoke over the leads and -34 out there.\n\nMy first thought was a bad fix. My second, a bad fix plus a wrong date. Neither: six good fixes, evenly spaced, in a nearly straight line, pointing back the way she came last week. A long day, not an error.\n\nThere are a few honest explanations. A lead opened in the cold (the frost smoke says open water was steaming somewhere) and she walked its edge, where seals come up in the new ice. Or the ice itself moved under her, adding distance the collar records as hers. Probably both. A bear can cover fifty kilometres in a day without difficulty, and a lead edge is a road with a larder. With yearlings in tow it is a long day for small legs, if they are still with her, and I can't keep writing that \"if\" for much longer without it starting to wear a groove.\n\n259 km from Upernavik. Further than she has been all month."
+  "text": "06:40 Night batch: 49.3 km west-north-west. Sea ice, 73.1° N 64.0° W. -34 °C, frost smoke over the leads.\n\nFirst thought: a bad fix. Second: a bad fix plus a wrong date. Neither. Six good fixes, evenly spaced, a nearly straight line, back the way she came last week. A long day, not an error.\n\nHonest explanations: a lead opened in the cold (the frost smoke says open water steamed somewhere) and she walked its edge, where seals come up in the new ice. Or the ice moved under her and the collar books it as hers. Probably both. Fifty kilometres in a day is nothing to a bear, and a lead edge is a road with a larder.\n\nFor small legs it is a long day. If they are still with her. I can't keep writing that \"if\" much longer without it wearing a groove.\n\n259 km from Upernavik. Further than all month.",
+  "event": {
+   "kind": "event",
+   "title": "49 km west in one straight line, along a lead"
+  }
  },
  {
   "date": "2027-02-12",
@@ -129,7 +147,7 @@
   "tempC": -30,
   "weather": "clear, low sun",
   "kind": "normal",
-  "text": "19.8 km back east-southeast, clear, -30, low sun on her ice and on mine.\n\nAqqaluk again, this time on purpose, with a map I had printed. I asked him where the bears come to us in spring. He did not look at the map for long. They come in with the ice to the outer islands, he says, then go along the edge of the fast ice and into it, where the snow lies deep: behind pressure ridges, in the lee of icebergs frozen into the fjords and sounds. That is where the seals make their lairs and have their pups. A bear goes where the snow drifts, because that is where the seals are.\n\nWhen? When the seals are in the lairs, he said, as if I had asked what colour the snow is. March, April. Then he added something I wrote down word for word: \"The bear knows when before the seal does.\"\n\nI asked whether there are fewer bears than when he was young. He said fewer here, at the times he expects them, and more at times he doesn't, and that he couldn't say if that meant fewer bears. That is a better answer than most I hear at conferences."
+  "text": "06:40 Night batch: 19.8 km back east-south-east. Sea ice, 73.0° N 63.5° W. -30 °C, clear, low sun on her ice and on mine.\n\n11:00 Aqqaluk, on purpose this time, and a map I had printed. Where do the bears come to us in spring? He did not look at the map long. In with the ice to the outer islands, he says, then along the edge of the fast ice and into it, where the snow lies deep: behind pressure ridges, in the lee of icebergs frozen into the fjords and sounds. That is where the seals make their lairs and have their pups. A bear goes where the snow drifts, because that is where the seals are.\n\nWhen? When the seals are in the lairs. As if I had asked what colour the snow is. March, April. Then, word for word: \"The bear knows when before the seal does.\"\n\n11:40 Fewer bears than when he was young? Fewer here at the times he expects them, more at times he doesn't, and he couldn't say if that meant fewer bears.\n\nBetter answer than most I hear at conferences."
  },
  {
   "date": "2027-02-13",
@@ -140,7 +158,7 @@
   "tempC": -29,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": "Clear, calm, -29 out there, 14.8 km north-east. Nothing much.\n\nThe tiletamine-zolazepam arrived on the afternoon plane, with its import paper, its customs form and its own small cardboard coffin of a box. It is now in the locked cabinet and logged, and I signed for it twice, once for the airport and once for myself. The pharmacy in Denmark had enclosed a note wishing me a good season. I am not sure they know what they sent.\n\nThe blue dusk is long now and very fine. At four this afternoon the whole archipelago was the colour of a gas flame, the sky above it pale green, and the harbour ice threw back what light there was. I went out to look at it and came back in when my eyelashes froze together."
+  "text": "06:40 Night batch: 14.8 km north-east. Sea ice, 73.1° N 63.2° W. -29 °C, clear, calm. Nothing much.\n\n14:30 The tiletamine-zolazepam on the afternoon plane, with its import paper, its customs form and its own small cardboard coffin of a box. Into the locked cabinet, logged. Signed for it twice: once for the airport, once for myself. The pharmacy in Denmark enclosed a note wishing me a good season. I am not sure they know what they sent.\n\n16:00 Long blue dusk, very fine. The whole archipelago the colour of a gas flame, the sky above it pale green, the harbour ice throwing back what light there was. Went out to look. Came back in when my eyelashes froze together."
  },
  {
   "date": "2027-02-14",
@@ -151,7 +169,11 @@
   "tempC": -30,
   "weather": "overcast, light snow",
   "kind": "kill",
-  "text": "A kill, almost certainly. Five of today's six fixes sit within about 400 metres of each other, and the sixth only a little apart. 3.2 km in all, overcast, light snow, -30.\n\nThat pattern, after the walking of the last few days, is the one I wait for: hours spent in one place on the open pack. Probably a seal. A ringed seal most likely, simply because they are the commonest; out in the pack it could be a bearded seal, which would feed three bears for some time. The collar can't tell me and I can't fly out to look.\n\nIt also says nothing about the yearlings, except that if they are there, they are eating tonight. It is a rule of this work that the best news arrives indirectly.\n\nA heart on the shop door for Valentine's Day. My own celebration was a cluster of GPS fixes. I am not unhappy about this."
+  "text": "06:40 Night batch: 3.2 km. Sea ice, 73.1° N 63.1° W. -30 °C, overcast, light snow.\n\nKill, almost certainly. Five of six fixes within about 400 m of each other, the sixth only a little apart. After days of walking, hours in one place on the open pack. The pattern I wait for.\n\nProbably a seal. Ringed most likely, because they are the commonest. Out in the pack it could be a bearded seal, which would feed three bears for some time. The collar can't tell me and I can't fly out to look.\n\nNothing about the yearlings either, except that if they are there, they are eating tonight. The best news in this work comes indirectly.\n\n12:00 A heart on the shop door for Valentine's Day. My own celebration: a cluster of GPS fixes. Not unhappy about it.",
+  "event": {
+   "kind": "event",
+   "title": "A kill, almost certainly: five fixes inside 400 m"
+  }
  },
  {
   "date": "2027-02-15",
@@ -162,7 +184,7 @@
   "tempC": -29,
   "weather": "clear, wind 10 m/s",
   "kind": "rest",
-  "text": "2.1 km. Clear, wind 10 m/s, -29. Resting by the kill, I'd guess. Good."
+  "text": "06:40 Night batch: 2.1 km. Sea ice, 73.1° N 63.0° W. -29 °C, clear, wind 10 m/s.\n\nResting by the kill, I'd guess. Good. A bear that has eaten lies down and lets the fat do its work.\n\n10:00 Wrote. Nothing else to report, which is the report."
  },
  {
   "date": "2027-02-16",
@@ -173,7 +195,7 @@
   "tempC": -32,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": "22.8 km north-north-east, clear and calm, -32. On the move again after the meal.\n\nEmail from Pipaluk in Nuuk. She arrives in early March and has sent a list of what she needs from each bear: hair from the shoulder, plucked, not cut, with the roots; the fat biopsy kept cold and dark, in a tube of the right kind; and the dates of the last known kills so she can think about what the tissue is telling her. Hair grows over months and keeps a record of what the bear ate while it grew; fat turns over faster. Between them, she says, you can tell a winter of seals from a summer of not much. I mean to give her both from 117.\n\nI like her already. Her list had the line \"please don't let the hair touch your gloves\", underlined. Somebody has had her samples ruined before.\n\nThe noon sun cleared the islands to the south for the first time today without my having to climb the hill to see it."
+  "text": "06:40 Night batch: 22.8 km north-north-east. Sea ice, 73.3° N 62.7° W. -32 °C, clear, calm. On the move again after the meal.\n\n09:30 Email from Pipaluk in Nuuk. Arrives early March. Her list for each bear: hair from the shoulder, plucked, not cut, with the roots; the fat biopsy kept cold and dark, in a tube of the right kind; the dates of the last known kills. Hair grows over months and keeps a record of what the bear ate while it grew; fat turns over faster. Between them, she says, you can tell a winter of seals from a summer of not much.\n\nI mean to give her both from 117. First date on her list: 14 February, one seal, probably.\n\nUnderlined in her email: \"please don't let the hair touch your gloves\". Somebody ruined her samples once. I like her already.\n\n12:00 The noon sun cleared the islands to the south for the first time without my climbing the hill to see it."
  },
  {
   "date": "2027-02-17",
@@ -184,7 +206,7 @@
   "tempC": -30,
   "weather": "ice fog",
   "kind": "normal",
-  "text": "26.3 km west, in ice fog, -30, and back out to 243 km. She went west and I sulked.\n\nHonestly, this is the part of the plan that keeps me awake. The capture can only happen where the helicopter can reach and come back with margin, and where we can land on solid ice near her. A bear in the middle of Baffin Bay in late March is a bear we photograph from the air and wish well. I have planned for this, more or less: a second window in April, and the patience of everyone involved, which is not unlimited, and the money, which is less.\n\nShe has no idea about any of this, and wouldn't care. I am writing it down so that I can stop thinking about it."
+  "text": "06:40 Night batch: 26.3 km west. Sea ice, 73.2° N 63.5° W. -30 °C, ice fog. Back out to 243 km.\n\nShe went west and I sulked.\n\n10:00 The part of the plan that keeps me awake. The capture only works where the helicopter can reach her and come back with margin, and land on solid ice nearby. A bear in the middle of Baffin Bay in late March is a bear we photograph from the air and wish well.\n\nFallback: a second window in April. The patience of everyone involved, which is not unlimited. The money, which is less.\n\nShe has no idea about any of this and wouldn't care. Writing it down so I can stop thinking about it."
  },
  {
   "date": "2027-02-18",
@@ -195,7 +217,11 @@
   "tempC": -36,
   "weather": "haze, calm",
   "kind": "normal",
-  "text": "-36 at her position, haze and calm. The coldest fix this month. 18.7 km south-east.\n\nAt -36 the collar's battery voltage in the Argos message dipped by a hair and came back. Batteries dislike the cold; this one lives on a warm neck and will be fine. Mine, in the headlamp, did not.\n\nThe station water container froze at the rim overnight. A neighbour's boy came and knocked ice out of the door frame with a hammer, cheerfully and much too hard."
+  "text": "06:40 Night batch: 18.7 km south-east. Sea ice, 73.1° N 63.1° W. -36 °C, haze, calm. Coldest fix this month.\n\n07:00 The collar's battery voltage in the Argos message dipped at -36 and came back. Not quite all the way. Nearly two years on her neck, and the curve has been sliding since autumn; it should last to March. It has to. Batteries hate cold; this one lives on a warm neck. Mine, in the headlamp, did not.\n\nLife update. Four days since the kill, and about 70 km walked since, which is what a bear does with a seal inside her. Weight, a pure guess: somewhere around 190 kg; the yearlings perhaps 70 to 90 each, if they are thriving. A guess built on last year's numbers and a hope. A collar can't weigh anything.\n\n09:00 The station water container froze at the rim overnight. A neighbour's boy came and knocked ice out of the door frame with a hammer, cheerfully and much too hard.",
+  "event": {
+   "kind": "update",
+   "title": "Walking after the seal; about 190 kg, a pure guess"
+  }
  },
  {
   "date": "2027-02-19",
@@ -206,7 +232,17 @@
   "tempC": -36,
   "weather": "frost smoke over the leads",
   "kind": "normal",
-  "text": "She turned east. 28 km east-northeast, at -36 and frost smoke over the leads, and the fixes in a straight, deliberate line. It may be nothing. It may be the start of the crossing to our side of the bay.\n\nWhy a female would move east in late winter has a sensible answer, and I am going to keep it modest. Ringed seals give birth in snow lairs on stable fast ice from about mid-March, and the fast ice along the Greenland coast, the archipelago and the fjords, is where a lot of that happens on this side. A female with yearlings needs food more than anyone, and seal pups in their lairs are the easiest, richest food of the year. Some females make the move. Some stay in the pack. Some go the other way, to the Baffin Island coast.\n\nThat is the general picture. It isn't a prediction for one bear, and certainly not for this one, who went the wrong way two days ago. One day of walking east is one day of walking east. I'll count the days.\n\n206 km from Upernavik."
+  "text": "06:40 Night batch: 28 km east-north-east. Sea ice, 73.2° N 62.3° W. -36 °C, frost smoke over the leads. The fixes in a straight, deliberate line.\n\nShe turned east.\n\n09:00 Laptop, pencil, coffee. Photo of the screen: four weeks of zigzags, then one whole day in one line, east, towards us. A joke against myself, if she turns back tomorrow.\n\nWhy would a female go east in late winter? There is a sensible answer and I'll keep it modest. Ringed seals give birth in snow lairs on stable fast ice from about mid-March, and the fast ice along the Greenland coast, the archipelago and the fjords, is where a lot of that happens on this side. A female with yearlings needs food more than anyone, and seal pups in lairs are the easiest, richest food of the year. Some females make the move. Some stay in the pack. Some go to the Baffin Island coast.\n\nThe general picture. Not a prediction for one bear, certainly not for this one, who went the wrong way two days ago. One day east is one day east. I'll count the days.\n\n206 km from Upernavik.",
+  "photos": [
+   {
+    "src": "/photos/2027-02-19-1-b451fbfdcbbffb4e.webp",
+    "caption": "The turn. Four weeks of zigzags, then three days of one direction: east, towards us."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "The turn east, towards the Greenland side"
+  }
  },
  {
   "date": "2027-02-20",
@@ -217,7 +253,7 @@
   "tempC": -34,
   "weather": "haze, calm",
   "kind": "normal",
-  "text": "A second day east. 23.1 km, almost due east, haze and calm, -34. 183 km now.\n\nIda rang about this week's chart. The fast ice along our coast has grown since January: the grey band through the archipelago is wider, with the floe edge out past the outer islands. Between that edge and the pack there is a belt of ice that is thinner and newer, with leads that open and close in the wind. If 117 holds her course she will meet it in a week or two, depending on her mood and the seals.\n\nOn the phone Ida said, \"Your bear is coming home.\" I told her not to say it out loud. Neither of us is superstitious, of course."
+  "text": "06:40 Night batch: 23.1 km, almost due east. Sea ice, 73.2° N 61.6° W. -34 °C, haze, calm. Second day east. 183 km.\n\n10:00 Ida on this week's chart. The fast ice along our coast has grown since January: the grey band through the archipelago wider, the floe edge out past the outer islands. Between that edge and the pack, a belt of thinner, newer ice with leads that open and close in the wind. If 117 holds her course she meets it in a week or two, depending on her mood and the seals.\n\n10:20 Ida: \"Your bear is coming home.\" I told her not to say it out loud.\n\nNeither of us is superstitious, of course."
  },
  {
   "date": "2027-02-21",
@@ -228,7 +264,7 @@
   "tempC": -31,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": "17 km east-southeast, clear, calm, -31. 166 km away. Third day east.\n\nWent out on the sledge with Aqqaluk, the first time this winter, just across the sound and back to his halibut lines. He walked ahead of the dogs for the first stretch, striking the ice with the pole every few steps, then rode. The ice in the sound is thick enough now, he says, a hand's length and more, and it was: it neither creaked nor gave. Only near the point he swung the team wide, where the current runs close to the rocks. The snow there was smooth and looked like everything else. \"That is why,\" he said.\n\nThe line came up with two halibut, hard as planks within a minute of reaching the air.\n\nHe asked about the bear. I told him she was coming east. He nodded as if this was something he already knew, which it may have been."
+  "text": "06:40 Night batch: 17 km east-south-east. Sea ice, 73.1° N 61.1° W. -31 °C, clear, calm. 166 km. Third day east.\n\n11:00 With Aqqaluk on the sledge, further this time: through the channel to his halibut lines and back. He walked ahead of the dogs for the first stretch, striking the ice with the pole every few steps, then rode. A hand's length and more in the channel now, he says, and it was: it neither creaked nor gave. Only near the point he swung the team wide, where the current runs close to the rocks. The snow there was smooth and looked like everything else. \"That is why,\" he said.\n\n13:00 Two halibut on the line, hard as planks within a minute of reaching the air.\n\nHe asked about the bear. I said she was coming east. He nodded as if this was something he already knew. It may have been."
  },
  {
   "date": "2027-02-22",
@@ -239,7 +275,7 @@
   "tempC": -30,
   "weather": "clear, wind 10 m/s",
   "kind": "normal",
-  "text": "The Twin Otter landed this afternoon with its crew of two, in clear weather and a wind at her position of 10 m/s, -30. 117 moved 31 km, mostly north-north-east. The forecast for her area tomorrow is haze and calm. Calm is what matters.\n\nThe VHF antennas are on the wing struts and tested. The beacon on her collar will bring us the last few kilometres once we are close, because the latest Argos fix will be hours old by the time we're over her.\n\nPlan: fly to her last position at the start of the light, search with the receiver, stay at 300 metres or higher and offset to one side, a single pass and a wide circle, photographs, then leave. No low passes. A Twin Otter is a loud thing over a quiet ice field, and the data aren't worth a bear running with yearlings in tow.\n\nOf course the question I don't say out loud is whether there will be two yearlings to see. I've told myself all winter that the collar's behaviour looks like a female with young: short hunting stops, a slow pace. That is an inference, not an observation. Tomorrow, with luck, it becomes an observation, one way or the other."
+  "text": "06:40 Night batch: 31 km, mostly north-north-east. Sea ice, 73.4° N 60.8° W. -30 °C, clear, wind 10 m/s.\n\n14:30 The Twin Otter landed, crew of two, clear weather. Forecast for her area tomorrow: haze, calm. Calm is what matters.\n\n16:00 VHF antennas on the wing struts, tested. The beacon on her collar will bring us the last few kilometres; the latest Argos fix will be hours old by the time we're over her.\n\nPlan: her last position at the start of the light, search with the receiver, 300 m or higher, offset to one side. A single pass and a wide circle, photographs, leave. No low passes. A Twin Otter is a loud thing over a quiet ice field, and the data aren't worth a bear running with yearlings in tow.\n\nThe question I don't say out loud: two yearlings, or fewer? All winter I've told myself the collar looks like a female with young: short hunting stops, a slow pace. That is an inference. Tomorrow, with luck, an observation, one way or the other."
  },
  {
   "date": "2027-02-23",
@@ -254,10 +290,20 @@
    "count": 2,
    "how": "seen from the survey aircraft"
   },
-  "text": "We found her, and she has both of them.\n\nWe took off at ten, west over the outer islands and the floe edge, then the pack: ridges, pans, refrozen leads like scars, haze on the horizon. We flew to the morning fix and listened. Twenty minutes later the beacon came up in the headphones. We followed it at 300 metres, and the co-pilot saw her first, a pale yellow shape against white, made easy by the low sun and her long blue shadow.\n\nThen two smaller shadows behind her.\n\nShe was walking east along a refrozen lead, steady, head low. Long-bodied, broad over the hips, not round; from the air a fair 3, and I'll wait to put a hand on her in March. The collar a dark band at her neck. The yearlings each more than half her length: the bigger one, perhaps two thirds, at her flank; the smaller one a few paces behind, putting its feet into her prints where the snow was soft. Behind them three lines of tracks ran back into the haze.\n\nNo kill near that we could see. Two kilometres back along the tracks, a small pink-stained patch by a ridge with fox tracks all over it. A small seal, possibly, eaten between fixes. The collar never saw it.\n\nWe kept a kilometre off to one side. She stopped and lifted her head toward the noise. The yearlings came in to her side at once; the smaller one stood on its hind legs to look. Then she walked on at the same pace. One wide circle, four minutes in all, and we turned for home.\n\n134 km from Upernavik. I said very little on the way back.",
+  "text": "06:40 Night batch: 31.6 km east. Sea ice, 73.3° N 59.8° W. -29 °C, haze, calm.\n\n10:00 Off. West over the outer islands and the floe edge, then the pack: ridges, pans, refrozen leads like scars, haze on the horizon.\n\n11:10 Beacon in the headphones. Followed it at 300 m. The co-pilot saw her first: a pale yellow shape on white, a long blue shadow in the low sun.\n\n11:12 Two smaller shadows behind her. Both. I said it out loud. Photo.\n\nWalking east along a refrozen lead, steady, head low. Long-bodied, broad over the hips, not round: from the air a fair 3. The collar a dark band at the neck. The yearlings each more than half her length. The bigger one perhaps two thirds, at her flank. The smaller one a few paces behind, putting its feet into her prints where the snow was soft. Three lines of tracks back into the haze.\n\n11:14 She stopped and lifted her head to the noise. The yearlings came in to her side at once; the smaller one stood on its hind legs to look. Telephoto. Photo: the two of them, the bigger one in front. Then she walked on at the same pace. We kept a kilometre off to the side. One wide circle, four minutes.\n\n11:30 Two kilometres back along the tracks, a small pink stain by a ridge, fox tracks all over it. A small seal, possibly, eaten between fixes. The collar never saw it.\n\n134 km from Upernavik. Said very little on the way home.",
+  "photos": [
+   {
+    "src": "/photos/2027-02-23-1-52c8ec6caef13f5e.webp",
+    "caption": "From the survey plane at 150 m: 117 and both yearlings. Both. I said it out loud."
+   },
+   {
+    "src": "/photos/2027-02-23-2-9d4d224676a54b96.webp",
+    "caption": "The yearlings, closer. The bigger one in front, as usual."
+   }
+  ],
   "event": {
    "kind": "event",
-   "title": "From the air: 117 and both yearlings"
+   "title": "From the air: 117 and both yearlings, all walking"
   }
  },
  {
@@ -269,7 +315,7 @@
   "tempC": -30,
   "weather": "frost smoke over the leads",
   "kind": "normal",
-  "text": "9.4 km, a little west, frost smoke, -30. No sign she was troubled by us. Four hundred photographs to sort. Naja has been told: \"the big one and the little one\", exactly as drawn."
+  "text": "06:40 Night batch: 9.4 km, a little west. Sea ice, 73.4° N 60.1° W. -30 °C, frost smoke over the leads. No sign she was troubled by us. Good.\n\n09:00 Four hundred photographs to sort. Started, stopped, made coffee, started again.\n\n12:00 The Twin Otter left at noon. The crew asked for a print of the three. They will get one.\n\n15:30 Naja told, after school. \"The big one and the little one,\" exactly as drawn. She was not surprised. She took the drawing down, looked at it, put it back up."
  },
  {
   "date": "2027-02-25",
@@ -280,7 +326,11 @@
   "tempC": -28,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": "16.8 km north-west, clear and calm, -28. She is drifting away from our side again, gently, and I have decided not to mind until she does it for three days.\n\nWent through the photographs properly, with the coffee pot on. The best frames are from the start of the circle, when she had stopped: full side views of all three, a scale I can use against her known length from the 2025 capture if I am careful about angle and altitude. I am careful, and the result is still a range rather than a number, which is what an honest photograph gives you. The yearlings look alike in build, though the bigger one has a longer, heavier head. Both have the clean, slightly gangly look of animals that are still growing out of their own legs.\n\nSent a short note and a few frames to Ida, who replied with one word in capitals, and to Pipaluk, who replied with a question about whether the yearlings' hair could also be sampled. It can, if we catch them.\n\nNaja came in, inspected the screen, and pointed to the smaller one standing on its hind legs. \"He is looking at you,\" she said. She is right; he was."
+  "text": "06:40 Night batch: 16.8 km north-west. Sea ice, 73.5° N 60.5° W. -28 °C, clear, calm. Drifting away from our side again, gently. Not minding until she does it three days running.\n\n10:00 The photographs properly, coffee pot on. Best frames from the start of the circle, when she had stopped: full side views of all three. A scale I can use against her known length from 2025, if I'm careful about angle and altitude. I am careful, and the result is a range, not a number. Which is what an honest photograph gives you.\n\nLife update. Her: fat score 3 from the air, maybe; about 180 to 200 kg, a guess with wide arms. The yearlings, about thirteen months: alike in build, the bigger one with a longer, heavier head; both with the gangly look of animals growing out of their own legs. Seventy to ninety kilos each, from length alone, which is not how you weigh a bear. Both keeping pace. Both alive, which is the number I wanted.\n\n14:00 A few frames to Ida, who replied with one word in capitals. To Pipaluk, who asked whether the yearlings' hair could also be sampled. It can, if we catch them.\n\n16:00 Naja inspected the screen and pointed at the smaller one on its hind legs. \"He is looking at you.\" He was.",
+  "event": {
+   "kind": "update",
+   "title": "Fat score 3, maybe; yearlings 70 to 90 kg each"
+  }
  },
  {
   "date": "2027-02-26",
@@ -291,7 +341,11 @@
   "tempC": -29,
   "weather": "frost smoke over the leads",
   "kind": "long",
-  "text": "55.4 km north-west, frost smoke over the leads, -29. The longest day of the month, and in the wrong direction: she is 214 km out tonight, 80 km further than when we saw her.\n\nThe fixes run in an almost straight line, evenly spaced, the way they did on the 11th. Ida's radar image, which sees through dark and cloud, shows a fresh lead opening in the last days, running roughly north-west to south-east across the area. My best reading is that she walked its edge. New ice on a lead is where seals come to breathe, and a lead in the pack is a road. Some of the distance may also be the ice moving under her. I can't separate the two, and I won't pretend to.\n\nWhat I did check first, before coffee: whether this was us. It wasn't. The flight was three days ago, and the day after it she moved 9 km. Bears that are badly disturbed by an aircraft run at once, not three days later.\n\nSo: not a retreat, I think, just a detour. The crossing was never going to be a straight line. Bears don't read the plan."
+  "text": "06:40 Night batch: 55.4 km north-west. Sea ice, 73.7° N 61.9° W. -29 °C, frost smoke over the leads. Longest day of the month, and the wrong way: 214 km out tonight, 80 km further than when we saw her.\n\n07:00 First thing, before coffee: was it us? No. The flight was three days ago and the day after it she moved 9.4 km. A bear badly disturbed by an aircraft runs at once, not three days later.\n\n09:30 Fixes in an almost straight line, evenly spaced, like the 11th. Ida's radar image, which sees through dark and cloud, shows a fresh lead opening in the last days, running roughly north-west to south-east across her area. Best reading: she walked its edge. New ice on a lead is where seals come to breathe. Some of the distance may be the ice moving under her. I can't separate the two and won't pretend to.\n\nNot a retreat, I think. A detour. The crossing was never going to be a straight line.\n\nBears don't read the plan.",
+  "event": {
+   "kind": "event",
+   "title": "55 km north-west along a new lead: a detour"
+  }
  },
  {
   "date": "2027-02-27",
@@ -302,7 +356,7 @@
   "tempC": -28,
   "weather": "ice fog",
   "kind": "normal",
-  "text": "Back east-southeast, 18.4 km, in ice fog at -28. Detour over, or so I'll write until tomorrow's fixes tell me otherwise."
+  "text": "06:40 Night batch: 18.4 km east-south-east. Sea ice, 73.7° N 61.4° W. -28 °C, ice fog.\n\nBack east. Detour over, or so I'll write until tomorrow's fixes say otherwise.\n\n12:00 Wrote to Jens: she is back on our half of the bay, more or less, and the March window holds. He wrote back \"ok\". Pilots."
  },
  {
   "date": "2027-02-28",
@@ -313,6 +367,16 @@
   "tempC": -22,
   "weather": "ice fog",
   "kind": "normal",
-  "text": "Day 90. 23.2 km east-southeast, ice fog, and -22 at her position, the mildest of the month. She ends February about 173 km west-northwest of Upernavik, a good 70 km closer than she began it, by a route that would embarrass a drunk.\n\nThe month in numbers, from the collar: 28 days, about 550 km of track, one clear kill, a couple of hunting stops that might have been more, two days of storm and one confirmed headcount of three. The noon sun has gone from just touching the horizon to nine degrees up, and the day here is now longer than eight hours. The blue dusks are still the best part of it.\n\nThe plan for March is written: Pipaluk arrives early in the month, Jens around the 20th, the kit counted, the drug logged, the permits on the wall. Aqqaluk's view, which I trust more than mine, is that the bears come in to the outer islands when the seals go into their lairs, and that the ice will tell us when. Ida's view is that the floe edge is where it should be, for now.\n\nMine is that I know where she is, roughly, and that she has her yearlings. Two months ago I had neither. That will do for a month."
+  "text": "06:40 Night batch: 23.2 km east-south-east. Sea ice, 73.6° N 60.8° W. -22 °C, ice fog. Mildest of the month.\n\nDay 90. She ends February about 173 km west-north-west of Upernavik, a good 70 km closer than she began it, by a route that would embarrass a drunk.\n\nThe month from the collar: 28 days, about 550 km of track, one clear kill, a couple of hunting stops that might have been more, two days of storm, one confirmed headcount of three.\n\nLife update. Three bears, seen, walking. She looked a fair 3; the yearlings keeping pace, the smaller one curious. Since the flight the collar says travelling, with stops. What it can't say: whether they ate this week.\n\n16:00 Four in the afternoon and the sun still up. Out on the rocks: the icebergs in the strait going pink, blue shadows across the flat ice. Photo. Noon sun nine degrees up now, the day longer than eight hours. The blue dusks still the best part of it.\n\nPlan for March, written: Pipaluk early in the month, Jens around the 20th, the kit counted, the drug logged, the permits on the wall. Aqqaluk: the bears come in to the outer islands when the seals go into their lairs; the ice will tell us when. Ida: the floe edge is where it should be, for now.\n\nI know where she is, roughly, and that she has her yearlings. Two months ago I had neither. That will do for a month.",
+  "photos": [
+   {
+    "src": "/photos/2027-02-28-1-51afc6479889a956.webp",
+    "caption": "Four in the afternoon and the sun still up. Icebergs in the strait going pink."
+   }
+  ],
+  "event": {
+   "kind": "update",
+   "title": "Three bears, 70 km closer than on 1 February"
+  }
  }
 ]

@@ -8,7 +8,11 @@
   "tempC": -12,
   "weather": "ice fog",
   "kind": "rest",
-  "text": "06:40 Night batch: 4.9 km. Rest. Land, Baffin Island near Clyde River, 70.6° N 68.8° W. -12 °C, ice fog.\n\nDay 336. Ninety-nine days ashore, if I count from the swim. Six fixes, all in the same few hundred metres. A day bed, I'd say, in the lee of a ridge. The ice fog is thick enough here that the guesthouse windows have gone white on the outside.\n\n09:30 Walked down to the shore with my coffee. The sea smoked. Out past the skerries it is still black water, and the cold is pulling the warmth off it in columns. Grease ice in the little bays, slow and grey, like porridge that has been left standing.\n\n13:00 Wrote the October numbers into the table. 98 days ashore on 31 October, so 99 today. Still a kilogram a day, give or take. She cannot have much more than 150 kg left, I think. A guess, not a number.\n\n16:20 Phone call with Ida. \"Freeze-up is coming. Late.\" She said it twice, as if I had argued.\n\n20:00 Bed. The room smells of the heater and wet wool."
+  "text": "06:40 Night batch: 4.9 km. Rest. Land, Baffin Island near Clyde River, 70.6° N 68.8° W. -12 °C, ice fog.\n\nDay 336. Ninety-nine days ashore, if I count from the swim. Six fixes, all in the same few hundred metres. A day bed, I'd say, in the lee of a ridge. The ice fog is thick enough here that the guesthouse windows have gone white on the outside.\n\n09:30 Walked down to the shore with my coffee. The sea smoked. Out past the skerries it is still black water, and the cold is pulling the warmth off it in columns. Grease ice in the little bays, slow and grey, like porridge that has been left standing.\n\n13:00 Wrote the October numbers into the table. 98 days ashore on 31 October, so 99 today. Still a kilogram a day, give or take. She cannot have much more than 150 kg left, I think. A guess, not a number.\n\n16:20 Phone call with Ida. \"Freeze-up is coming. Late.\" She said it twice, as if I had argued.\n\n20:00 Bed. The room smells of the heater and wet wool.",
+  "event": {
+   "kind": "update",
+   "title": "99 days ashore; perhaps 150 kg left, a guess"
+  }
  },
  {
   "date": "2027-11-02",
@@ -141,7 +145,11 @@
   "tempC": -16,
   "weather": "clear, wind 10 m/s",
   "kind": "normal",
-  "text": "06:40 Night batch: 16.4 km, west. Land, Baffin Island near Clyde River, 70.5° N 68.9° W. -16 °C, clear, wind 10 m/s.\n\nTurned back west after yesterday's east. Pacing. Seven fixes between the beach and the bluffs, back and forth. Looking for a way onto the ice that is not there yet?\n\n10:00 Walked the shore road to the end of the houses, then on. The bay is ice from the beach out to about 200 m in some places, grey and then white where the snow blew onto it, and the black water beyond.\n\n14:20 Spoke to the HTO about her. They have a report from a hunter: bear tracks on the beach, a female and one smaller, about 20 km north of the airstrip, yesterday. \"One smaller\": one yearling, as we know now. I wrote the date in the table, and then sat with the pencil.\n\n17:30 Dinner: char from a freezer in the guesthouse, boiled, with potatoes. I ate everything on the plate."
+  "text": "06:40 Night batch: 16.4 km, west. Land, Baffin Island near Clyde River, 70.5° N 68.9° W. -16 °C, clear, wind 10 m/s.\n\nTurned back west after yesterday's east. Pacing. Seven fixes between the beach and the bluffs, back and forth. Looking for a way onto the ice that is not there yet?\n\n10:00 Walked the shore road to the end of the houses, then on. The bay is ice from the beach out to about 200 m in some places, grey and then white where the snow blew onto it, and the black water beyond.\n\n14:20 Spoke to the HTO about her. They have a report from a hunter: bear tracks on the beach, a female and one smaller, about 20 km north of the airstrip, yesterday. \"One smaller\": one yearling, as we know now. I wrote the date in the table, and then sat with the pencil.\n\n17:30 Dinner: char from a freezer in the guesthouse, boiled, with potatoes. I ate everything on the plate.",
+  "event": {
+   "kind": "event",
+   "title": "Tracks on the beach: a female and one smaller"
+  }
  },
  {
   "date": "2027-11-13",
@@ -163,7 +171,11 @@
   "tempC": -16,
   "weather": "overcast, light snow",
   "kind": "rest",
-  "text": "06:50 Night batch: 1.1 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 68.9° W. -16 °C, overcast, light snow.\n\nBarely a move: six fixes within 100 m. She is lying in a day bed in a drift, snow settling on her back, almost certainly.\n\nLife update. Condition, as far as I can tell: thin. Fat score 2, maybe lower. Nobody has seen her closer than the helicopter on 15 October, so I am guessing from the arithmetic: about 112 days at a kilogram a day, so around 110 kg gone since the swim, give or take twenty, with the nursing on top. She was about 190 kg at the capture in March, and heavier in July. So perhaps 100 kg now, less than that if the fat is as gone as it looks. I write \"about 100\" and know it is more like a feeling. The yearling: nearly her size, they say. A male, probably. It does the same as she does, lies down when she lies down.\n\n10:30 Called Aqqaluk about it. \"A mother keeps going,\" he said, again. \"She is the one who knows how much is left.\"\n\n15:00 Snow. The first that stays and does not blow off."
+  "text": "06:50 Night batch: 1.1 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 68.9° W. -16 °C, overcast, light snow.\n\nBarely a move: six fixes within 100 m. She is lying in a day bed in a drift, snow settling on her back, almost certainly.\n\nLife update. Condition, as far as I can tell: thin. Fat score 2, maybe lower. Nobody has seen her closer than the helicopter on 15 October, so I am guessing from the arithmetic: about 112 days at a kilogram a day, so around 110 kg gone since the swim, give or take twenty, with the nursing on top. She was about 190 kg at the capture in March, and heavier in July. So perhaps 100 kg now, less than that if the fat is as gone as it looks. I write \"about 100\" and know it is more like a feeling. The yearling: nearly her size, they say. A male, probably. It does the same as she does, lies down when she lies down.\n\n10:30 Called Aqqaluk about it. \"A mother keeps going,\" he said, again. \"She is the one who knows how much is left.\"\n\n15:00 Snow. The first that stays and does not blow off.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: thin, fat score 2, perhaps about 100 kg"
+  }
  },
  {
   "date": "2027-11-15",
@@ -202,7 +214,11 @@
     "src": "/photos/2027-11-17-1-6337f990240e0cf8.webp",
     "caption": "Frost smoke over the bay, and her tracks going out onto the new ice."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Out on the new ice after 115 days ashore"
+  }
  },
  {
   "date": "2027-11-18",
@@ -234,7 +250,11 @@
     "src": "/photos/2027-11-19-1-6264e2fb4f640887.webp",
     "caption": "Her first seal since July, photographed by the hunters from a long way off."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "First seal since July, one yearling with her"
+  }
  },
  {
   "date": "2027-11-20",
@@ -278,7 +298,11 @@
   "tempC": -19,
   "weather": "clear, calm",
   "kind": "long",
-  "text": "06:30 Night batch: 52.1 km, east. Sea ice, 70.6° N 66.6° W. -19 °C, clear, calm.\n\nA long walk. 52 km, out from the coast of Baffin Island, farther from land than before, on the new ice. The yearling at her heels, presumably, though I cannot see it. A good walk on a good day.\n\n09:00 Nuuk to Ilulissat. Over the bay again: all white. Ice from Greenland to the horizon, then a lead like a pencil line.\n\n12:30 Ilulissat. The icefjord, the sky silver. A bowl of soup in the airport, then a wait with the other passengers for the Upernavik plane. Dark by 14:30.\n\n18:40 The last leg. Small plane, very full. Arrived Upernavik at 20:10. Dark and about -12 °C. Aqqaluk was at the airstrip with the sledge, and Naja asleep in a blanket on top of it. I hadn't expected either. He took my bag and said, \"Welcome.\" The dogs barked."
+  "text": "06:30 Night batch: 52.1 km, east. Sea ice, 70.6° N 66.6° W. -19 °C, clear, calm.\n\nA long walk. 52 km, out from the coast of Baffin Island, farther from land than before, on the new ice. The yearling at her heels, presumably, though I cannot see it. A good walk on a good day.\n\n09:00 Nuuk to Ilulissat. Over the bay again: all white. Ice from Greenland to the horizon, then a lead like a pencil line.\n\n12:30 Ilulissat. The icefjord, the sky silver. A bowl of soup in the airport, then a wait with the other passengers for the Upernavik plane. Dark by 14:30.\n\n18:40 The last leg. Small plane, very full. Arrived Upernavik at 20:10. Dark and about -12 °C. Aqqaluk was at the airstrip with the sledge, and Naja asleep in a blanket on top of it. I hadn't expected either. He took my bag and said, \"Welcome.\" The dogs barked.",
+  "event": {
+   "kind": "event",
+   "title": "52 km east, out on the new sea ice"
+  }
  },
  {
   "date": "2027-11-24",
@@ -328,7 +352,11 @@
   "tempC": -16,
   "weather": "ice fog",
   "kind": "kill",
-  "text": "06:30 Night batch: 2.8 km. Kill. Fast ice off Clyde River, 70.8° N 67.9° W. -16 °C, ice fog.\n\nA cluster of six fixes in 100 m. She has killed again, eight days after the last. That is good. The yearling must have eaten too, I hope.\n\n10:00 No news from the hunters. In ice fog, nobody will see anything. I looked at the fixes for a long time anyway.\n\n14:00 She is not far from the place where she fed on the 20th, a few kilometres east of it. A seal every week or so is enough to keep a bear from sliding. It does not make her fat.\n\n17:00 Bjarne wrote from Denmark to ask whether the stove still works. It does, after some coaxing."
+  "text": "06:30 Night batch: 2.8 km. Kill. Fast ice off Clyde River, 70.8° N 67.9° W. -16 °C, ice fog.\n\nA cluster of six fixes in 100 m. She has killed again, eight days after the last. That is good. The yearling must have eaten too, I hope.\n\n10:00 No news from the hunters. In ice fog, nobody will see anything. I looked at the fixes for a long time anyway.\n\n14:00 She is not far from the place where she fed on the 20th, a few kilometres east of it. A seal every week or so is enough to keep a bear from sliding. It does not make her fat.\n\n17:00 Bjarne wrote from Denmark to ask whether the stove still works. It does, after some coaxing.",
+  "event": {
+   "kind": "event",
+   "title": "A second kill, eight days after the first"
+  }
  },
  {
   "date": "2027-11-28",
@@ -350,7 +378,11 @@
   "tempC": -20,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": "06:40 Night batch: 24.6 km, north. Sea ice, 71.0° N 68.1° W. -20 °C, clear, calm.\n\nNorth and out onto the sea ice again, 25 km in a day, a long walk on a good surface, then rest. The yearling is following, I would say, because the fixes stop each time and start again as if someone were calling.\n\nLife update. This is probably the last winter with her for the yearling: next spring, at about two and a half, it will leave her. Aqqaluk says it happens at the time when the seals are in their lairs and the mother has stopped nursing. Then she may mate, in a spring or the one after; den the autumn after that; cubs a winter later. Two years at least, perhaps three, before another litter. All of that is in the future of a collar that has to last for it.\n\nThe collar: the battery is made for about two years from March, then the timed drop-off releases it, if it is set as I remember. I will check the file tomorrow.\n\n20:00 Naja drew Aputsiaq again, for the wall of the station this time, with a small bear at her side. Only one."
+  "text": "06:40 Night batch: 24.6 km, north. Sea ice, 71.0° N 68.1° W. -20 °C, clear, calm.\n\nNorth and out onto the sea ice again, 25 km in a day, a long walk on a good surface, then rest. The yearling is following, I would say, because the fixes stop each time and start again as if someone were calling.\n\nLife update. This is probably the last winter with her for the yearling: next spring, at about two and a half, it will leave her. Aqqaluk says it happens at the time when the seals are in their lairs and the mother has stopped nursing. Then she may mate, in a spring or the one after; den the autumn after that; cubs a winter later. Two years at least, perhaps three, before another litter. All of that is in the future of a collar that has to last for it.\n\nThe collar: the battery is made for about two years from March, then the timed drop-off releases it, if it is set as I remember. I will check the file tomorrow.\n\n20:00 Naja drew Aputsiaq again, for the wall of the station this time, with a small bear at her side. Only one.",
+  "event": {
+   "kind": "update",
+   "title": "The yearling's last winter with her, likely"
+  }
  },
  {
   "date": "2027-11-30",
@@ -367,6 +399,10 @@
     "src": "/photos/2027-11-30-1-0c59a46e60cb2372.webp",
     "caption": "The year on one screen: 365 dots, and the last one almost on the first."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Day 365: 26 km from the first fix"
+  }
  }
 ]

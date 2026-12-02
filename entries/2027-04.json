@@ -25,7 +25,11 @@
   "tempC": -19,
   "weather": "overcast, light snow",
   "kind": "kill",
-  "text": "06:50 Batch in. Five fixes inside a few hundred metres, 2 km all day. Kill, most likely. A pup in a lair, if the season is doing what it should.\n\n09:00 Overcast, light snow, -19 °C. The kind of grey where the islands disappear.\n\n11:30 Pipaluk on the phone with the lab, door half closed. Came out pretending she had not been asking about her samples. She had.\n\n14:00 Went through the kill clusters again. Three in March (6th, 18th, 29th), now one on the 2nd of April. If the lairs are full, the gaps between clusters should shorten from here. Watching for that. Writing it down now so that I can be wrong in public.\n\n17:40 Bjarne: seal stew. Nobody remarked on it.\n\n22:15 Snow still falling. Quiet."
+  "text": "06:50 Batch in. Five fixes inside a few hundred metres, 2 km all day. Kill, most likely. A pup in a lair, if the season is doing what it should.\n\n09:00 Overcast, light snow, -19 °C. The kind of grey where the islands disappear.\n\n11:30 Pipaluk on the phone with the lab, door half closed. Came out pretending she had not been asking about her samples. She had.\n\n14:00 Went through the kill clusters again. Three in March (6th, 18th, 29th), now one on the 2nd of April. If the lairs are full, the gaps between clusters should shorten from here. Watching for that. Writing it down now so that I can be wrong in public.\n\n17:40 Bjarne: seal stew. Nobody remarked on it.\n\n22:15 Snow still falling. Quiet.",
+  "event": {
+   "kind": "event",
+   "title": "A kill cluster, most likely a pup in a lair"
+  }
  },
  {
   "date": "2027-04-03",
@@ -36,7 +40,11 @@
   "tempC": -17,
   "weather": "clear, low drifting snow",
   "kind": "normal",
-  "text": "07:10 9.3 km south. Clear, low drifting snow, -17 °C. 33 km north-west of the station, the closest she has been this spring.\n\n10:40 Pipaluk's first fatty-acid results, from the fat biopsy of 24 March. The lab ran it ahead of the queue as a favour.\n\nMostly ringed seal. Some bearded seal. Nothing odd. Exactly what a winter on the Baffin Bay pack should look like, and I am still pleased, which says something about field work.\n\n11:00 Pipaluk is more than pleased. She printed the bar chart and stuck it on the fridge, next to Bjarne's shopping list.\n\nCaveats, for the record: the fat reflects what she ate over weeks to months, so this is her winter, not her March. One sample, one bear. Pipaluk knows this better than I do and said so first.\n\n15:30 Walked to the shop. Snow squeaking underfoot. A child's sledge outside every second house.\n\n21:30 Two batches today, all fixes good."
+  "text": "07:10 9.3 km south. Clear, low drifting snow, -17 °C. 33 km north-west of the station, the closest she has been this spring.\n\n10:40 Pipaluk's first fatty-acid results, from the fat biopsy of 24 March. The lab ran it ahead of the queue as a favour.\n\nMostly ringed seal. Some bearded seal. Nothing odd. Exactly what a winter on the Baffin Bay pack should look like, and I am still pleased, which says something about field work.\n\n11:00 Pipaluk is more than pleased. She printed the bar chart and stuck it on the fridge, next to Bjarne's shopping list.\n\nCaveats, for the record: the fat reflects what she ate over weeks to months, so this is her winter, not her March. One sample, one bear. Pipaluk knows this better than I do and said so first.\n\n15:30 Walked to the shop. Snow squeaking underfoot. A child's sledge outside every second house.\n\n21:30 Two batches today, all fixes good.",
+  "event": {
+   "kind": "update",
+   "title": "Fat biopsy: a winter of mostly ringed seal"
+  }
  },
  {
   "date": "2027-04-04",
@@ -86,7 +94,11 @@
   "tempC": -15,
   "weather": "clear, low drifting snow",
   "kind": "normal",
-  "text": "06:45 19.7 km south-west. Clear, low drifting snow, -15 °C. 30 km west-north-west of the station.\n\n09:00 Two weeks since the capture. Life update, the numbers on one page, for myself.\n\nAputsiaq (BB-117) on 24 March: length 192 cm along the back, about 190 kg from girth, fat score 3 of 5. Middling, for a mother at the end of winter with two big yearlings still nursing.\n\nThe yearlings: the bigger one about 90 kg, the smaller one about 75. Both ear-tagged. Fifteen months old, give or take.\n\nCondition, as far as I can tell: at least three kills since then by the clusters (29 March, 2 April, 5 April). If the lairs keep giving, she can put on a lot before June. I'd like her at score 4 by then. I won't be close enough to know.\n\n11:30 Pipaluk asked what the yearlings get. Milk, still, now and then. Scraps. She eats the blubber first and often leaves the meat; they have the meat, and some of the blubber if they are quick.\n\n15:00 Long walk round the island. Ravens at the dump.\n\n21:40 Sky pink in the west. Bed."
+  "text": "06:45 19.7 km south-west. Clear, low drifting snow, -15 °C. 30 km west-north-west of the station.\n\n09:00 Two weeks since the capture. Life update, the numbers on one page, for myself.\n\nAputsiaq (BB-117) on 24 March: length 192 cm along the back, about 190 kg from girth, fat score 3 of 5. Middling, for a mother at the end of winter with two big yearlings still nursing.\n\nThe yearlings: the bigger one about 90 kg, the smaller one about 75. Both ear-tagged. Fifteen months old, give or take.\n\nCondition, as far as I can tell: at least three kills since then by the clusters (29 March, 2 April, 5 April). If the lairs keep giving, she can put on a lot before June. I'd like her at score 4 by then. I won't be close enough to know.\n\n11:30 Pipaluk asked what the yearlings get. Milk, still, now and then. Scraps. She eats the blubber first and often leaves the meat; they have the meat, and some of the blubber if they are quick.\n\n15:00 Long walk round the island. Ravens at the dump.\n\n21:40 Sky pink in the west. Bed.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: fat score 3 in March, three kills since"
+  }
  },
  {
   "date": "2027-04-08",
@@ -161,7 +173,11 @@
     "src": "/photos/2027-04-12-2-db3b73b78302a86f.webp",
     "caption": "The dogs, resting, and pretending they had not noticed."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "All three at a dug-out lair, seen from the sledge"
+  }
  },
  {
   "date": "2027-04-13",
@@ -172,7 +188,11 @@
   "tempC": -13,
   "weather": "clear, calm, bright",
   "kind": "normal",
-  "text": "06:30 19.9 km north-north-east. Clear, calm, bright, -13 °C. 60 km out.\n\n09:00 Went through yesterday's pictures at full size. Life update, the three of them:\n\nThe bigger one: square in the head already, heavy in the shoulders. The one that took its piece away and ate alone.\n\nThe smaller one: narrower, longer in the face, close to her the whole time. Not small in any worrying way. Just second.\n\nHer: from the side, a rounder back than at the capture. Fat score 3 still, perhaps 3 and a bit. I would not swear to it from 400 m.\n\n11:00 Aqqaluk came for coffee and the photos. He tapped the smaller one. \"That one watches. Watching is learning.\"\n\n16:00 Backs of my thighs, again. Two sledge days in a week is my limit now. It wasn't ten years ago.\n\n22:10 Pale light outside. Bed."
+  "text": "06:30 19.9 km north-north-east. Clear, calm, bright, -13 °C. 60 km out.\n\n09:00 Went through yesterday's pictures at full size. Life update, the three of them:\n\nThe bigger one: square in the head already, heavy in the shoulders. The one that took its piece away and ate alone.\n\nThe smaller one: narrower, longer in the face, close to her the whole time. Not small in any worrying way. Just second.\n\nHer: from the side, a rounder back than at the capture. Fat score 3 still, perhaps 3 and a bit. I would not swear to it from 400 m.\n\n11:00 Aqqaluk came for coffee and the photos. He tapped the smaller one. \"That one watches. Watching is learning.\"\n\n16:00 Backs of my thighs, again. Two sledge days in a week is my limit now. It wasn't ten years ago.\n\n22:10 Pale light outside. Bed.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: fat score 3, perhaps a bit more, from 400 m"
+  }
  },
  {
   "date": "2027-04-14",
@@ -274,7 +294,11 @@
   "tempC": -13,
   "weather": "sunny, light wind",
   "kind": "kill",
-  "text": "07:00 Kill. 1.3 km, the fixes in a tight bunch since late yesterday. Sunny, light wind, -13 °C.\n\nNumber five for April: 2nd, 5th, 12th, 16th, 21st.\n\n10:30 Pipaluk set out the hydrophone on the long table: cable, recorder, headphones, spare batteries in a sock. Tomorrow, the crack near town, if Aqqaluk says it is safe. He came over and said it is safe if we walk where he walks.\n\n15:00 Condition, as far as I can tell: five kills in three weeks, plus whatever I can't see in the fixes. A ringed seal pup in April is mostly fat. She should be gaining. The yearlings too. I have no scale out there, only arithmetic and hope.\n\n21:30 Sun low over the sea at half past nine. Bed."
+  "text": "07:00 Kill. 1.3 km, the fixes in a tight bunch since late yesterday. Sunny, light wind, -13 °C.\n\nNumber five for April: 2nd, 5th, 12th, 16th, 21st.\n\n10:30 Pipaluk set out the hydrophone on the long table: cable, recorder, headphones, spare batteries in a sock. Tomorrow, the crack near town, if Aqqaluk says it is safe. He came over and said it is safe if we walk where he walks.\n\n15:00 Condition, as far as I can tell: five kills in three weeks, plus whatever I can't see in the fixes. A ringed seal pup in April is mostly fat. She should be gaining. The yearlings too. I have no scale out there, only arithmetic and hope.\n\n21:30 Sun low over the sea at half past nine. Bed.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: five kills in three weeks, she should gain"
+  }
  },
  {
   "date": "2027-04-22",
@@ -318,7 +342,11 @@
   "tempC": -9,
   "weather": "clear, low drifting snow",
   "kind": "normal",
-  "text": "06:20 10.8 km east-north-east. Clear, low drifting snow, -9 °C.\n\n09:00 A crust on everything after the wet snow, and new drift on top of the crust. Aqqaluk was right: no dogs today.\n\n11:30 Life update, from the fixes only. She moves less on the days after kills and more between them, the usual pattern. Rest days the 6th and 17th. Longest day so far 31.1 km, the 14th. Nothing tells me the yearlings are still with her except that she behaves like a bear with yearlings: steady, not ranging. Last sighting of all three: the 19th.\n\n14:00 The station roof dripping, then freezing, then dripping.\n\n20:00 Ida called ahead of tomorrow's chart. \"There's something on it you'll want to see.\" Not very Ida, to announce.\n\n22:30 Light still. Bed."
+  "text": "06:20 10.8 km east-north-east. Clear, low drifting snow, -9 °C.\n\n09:00 A crust on everything after the wet snow, and new drift on top of the crust. Aqqaluk was right: no dogs today.\n\n11:30 Life update, from the fixes only. She moves less on the days after kills and more between them, the usual pattern. Rest days the 6th and 17th. Longest day so far 31.1 km, the 14th. Nothing tells me the yearlings are still with her except that she behaves like a bear with yearlings: steady, not ranging. Last sighting of all three: the 19th.\n\n14:00 The station roof dripping, then freezing, then dripping.\n\n20:00 Ida called ahead of tomorrow's chart. \"There's something on it you'll want to see.\" Not very Ida, to announce.\n\n22:30 Light still. Bed.",
+  "event": {
+   "kind": "update",
+   "title": "From the fixes: steady, like a bear with yearlings"
+  }
  },
  {
   "date": "2027-04-26",
@@ -368,7 +396,11 @@
   "tempC": -14,
   "weather": "clear, calm, bright",
   "kind": "long",
-  "text": "06:10 Night batch. Read it twice.\n\n59.6 km north-west in one day. Clear, calm, bright, -14 °C. Now 74.5° N 58.5° W, still off Kullorsuaq but out at the southern edge of Melville Bay, about 200 km from the station.\n\nThe longest day of the month, by almost double. A straight line between fixes, so the real walk was longer.\n\n09:00 Why? Nothing on the chart: no new lead out there, no storm. No kill before it. No sighting. Pipaluk suggested the hunter's big bear. Possible. Just as possible: a smell, better drifts, nothing at all. I don't know.\n\n11:00 Called Ida. On her chart the ice where she is now looks the same as where she was.\n\n14:00 Aqqaluk, when I showed him: \"She knows where she is going. You don't.\" Then coffee.\n\n20:00 60 km with yearlings sixteen months old. They can do it. I'd still like to see them."
+  "text": "06:10 Night batch. Read it twice.\n\n59.6 km north-west in one day. Clear, calm, bright, -14 °C. Now 74.5° N 58.5° W, still off Kullorsuaq but out at the southern edge of Melville Bay, about 200 km from the station.\n\nThe longest day of the month, by almost double. A straight line between fixes, so the real walk was longer.\n\n09:00 Why? Nothing on the chart: no new lead out there, no storm. No kill before it. No sighting. Pipaluk suggested the hunter's big bear. Possible. Just as possible: a smell, better drifts, nothing at all. I don't know.\n\n11:00 Called Ida. On her chart the ice where she is now looks the same as where she was.\n\n14:00 Aqqaluk, when I showed him: \"She knows where she is going. You don't.\" Then coffee.\n\n20:00 60 km with yearlings sixteen months old. They can do it. I'd still like to see them.",
+  "event": {
+   "kind": "event",
+   "title": "59.6 km in a day, to the edge of Melville Bay"
+  }
  },
  {
   "date": "2027-04-30",

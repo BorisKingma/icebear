@@ -107,7 +107,11 @@
     "src": "/photos/2027-07-08-1-171bfc7f8ee882fd.webp",
     "caption": "From the ice-patrol plane: three bears on one floe, 160 km offshore."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Three bears on one floe, 160 km off Baffin Island"
+  }
  },
  {
   "date": "2027-07-09",
@@ -151,7 +155,11 @@
   "tempC": 6,
   "weather": "fog banks, calm",
   "kind": "rest",
-  "text": "07:00 Night batch: rest. 1.8 km all day. 72.2° N 67.5° W. 6 °C, fog banks, calm.\n\n6 °C on the pack. Warm, for a bear. On days like this they lie flat on the ice, belly down, to lose heat.\n\nLife update, as far as I can tell from one look on the 8th and what I know:\n\nHer condition: I think she peaked in late June. From the air in June I guessed fat score 4. Now she is losing slowly, as she should: summer pack, few seals she can reach, open water everywhere. Perhaps 240 kg now, by eye; a guess with a wide margin. Fat score 3 in March, so she put it on and is now spending it.\n\nThe yearlings: about 18 months. The bigger one already looks like a small adult. The smaller one walked normally on the 8th. Nursing now rarely, I would think; the milk goes down as her condition goes down.\n\nNo sign of the male since mid-May. None expected; the mating season is over.\n\n20:00 Fog still sitting on the sound."
+  "text": "07:00 Night batch: rest. 1.8 km all day. 72.2° N 67.5° W. 6 °C, fog banks, calm.\n\n6 °C on the pack. Warm, for a bear. On days like this they lie flat on the ice, belly down, to lose heat.\n\nLife update, as far as I can tell from one look on the 8th and what I know:\n\nHer condition: I think she peaked in late June. From the air in June I guessed fat score 4. Now she is losing slowly, as she should: summer pack, few seals she can reach, open water everywhere. Perhaps 240 kg now, by eye; a guess with a wide margin. Fat score 3 in March, so she put it on and is now spending it.\n\nThe yearlings: about 18 months. The bigger one already looks like a small adult. The smaller one walked normally on the 8th. Nursing now rarely, I would think; the milk goes down as her condition goes down.\n\nNo sign of the male since mid-May. None expected; the mating season is over.\n\n20:00 Fog still sitting on the sound.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: past her peak, perhaps 240 kg by eye"
+  }
  },
  {
   "date": "2027-07-13",
@@ -245,7 +253,11 @@
   "tempC": 5,
   "weather": "fog over the floes",
   "kind": "normal",
-  "text": "06:40 Night batch: 16.7 km, west. 72.1° N 71.8° W. 5 °C, fog over the floes.\n\nFixes come in batches as always, but tonight the 14:00 fix was missing. Under water, probably. Then the 18:00 fix on ice again, 3 km further on. So she swam from one floe to another at least once today. It begins.\n\n11:00 Tagak said the wind will turn north-west tomorrow. He read it from the clouds over Bylot Island, which were moving one way while the wind on the beach blew the other. \"Up there it's already turned.\"\n\n14:00 Packed a small bag for a possible boat trip. Survival suit, sleeping bag, tins, the long lens.\n\n20:00 Fog came in over the sound, thick. I could hear the motors of the boats coming back in without seeing them."
+  "text": "06:40 Night batch: 16.7 km, west. 72.1° N 71.8° W. 5 °C, fog over the floes.\n\nFixes come in batches as always, but tonight the 14:00 fix was missing. Under water, probably. Then the 18:00 fix on ice again, 3 km further on. So she swam from one floe to another at least once today. It begins.\n\n11:00 Tagak said the wind will turn north-west tomorrow. He read it from the clouds over Bylot Island, which were moving one way while the wind on the beach blew the other. \"Up there it's already turned.\"\n\n14:00 Packed a small bag for a possible boat trip. Survival suit, sleeping bag, tins, the long lens.\n\n20:00 Fog came in over the sound, thick. I could hear the motors of the boats coming back in without seeing them.",
+  "event": {
+   "kind": "event",
+   "title": "A fix missing: the first swim between floes"
+  }
  },
  {
   "date": "2027-07-21",
@@ -284,7 +296,11 @@
   "tempC": -2,
   "weather": "sunny, calm",
   "kind": "long",
-  "text": "06:00 Night batch: 59.9 km, call it 60. 71.8° N 74.3° W. -2 °C, sunny, calm. A long day, south-west, the longest this month.\n\n09:20 Ida on the phone with this week's chart. Concentration under three-tenths where she is. Three-tenths: less than a third of the sea surface is ice. Mostly water. She drew a little circle around the fix on her screen and said, \"This is about the last of it, here.\"\n\n11:00 On the map she is a few kilometres off the coast at the mouth of Buchan Gulf, where Tagak put his finger on the 13th. Close enough to see the cliffs, if bears look at cliffs. The floe does not touch land, it seems.\n\n14:30 Told Tagak. He nodded. \"Wait.\"\n\n17:00 Everything packed by the door. The boat is fuelled.\n\n22:30 Bed early. Not sleeping."
+  "text": "06:00 Night batch: 59.9 km, call it 60. 71.8° N 74.3° W. -2 °C, sunny, calm. A long day, south-west, the longest this month.\n\n09:20 Ida on the phone with this week's chart. Concentration under three-tenths where she is. Three-tenths: less than a third of the sea surface is ice. Mostly water. She drew a little circle around the fix on her screen and said, \"This is about the last of it, here.\"\n\n11:00 On the map she is a few kilometres off the coast at the mouth of Buchan Gulf, where Tagak put his finger on the 13th. Close enough to see the cliffs, if bears look at cliffs. The floe does not touch land, it seems.\n\n14:30 Told Tagak. He nodded. \"Wait.\"\n\n17:00 Everything packed by the door. The boat is fuelled.\n\n22:30 Bed early. Not sleeping.",
+  "event": {
+   "kind": "event",
+   "title": "60 km south-west to the last ice off Buchan Gulf"
+  }
  },
  {
   "date": "2027-07-24",
@@ -306,7 +322,11 @@
   "tempC": 5,
   "weather": "fog banks, calm",
   "kind": "long",
-  "text": "07:40 Night batch: one fix, 02:00, on a floe, near yesterday's place. Then 06:00: no fix.\n\n11:50 Next batch: 10:00, no fix.\n\n15:30 Next: 14:00, no fix. Twelve hours. Under water, then, repeatedly, long enough for the collar to fail each time it tried. In fog, with calm water between the floes, I know what I think.\n\n19:40 Batch: 18:00 fix. Land. Baffin Island near Buchan Gulf, 71.7° N 75.1° W. 56.8 km since yesterday. 5 °C, fog banks, calm.\n\nLife event: the swim and landfall, 25 July. Whatever she did between 02:00 and 18:00 ended on land.\n\n20:10 Were the yearlings with her? Unknown. The collar can't tell me that. Nothing can, from here.\n\n21:00 Rang Tagak. \"We'll go and look. When the weather lets us.\"\n\n23:00 Not sleeping. The sun on the sound, low and gold."
+  "text": "07:40 Night batch: one fix, 02:00, on a floe, near yesterday's place. Then 06:00: no fix.\n\n11:50 Next batch: 10:00, no fix.\n\n15:30 Next: 14:00, no fix. Twelve hours. Under water, then, repeatedly, long enough for the collar to fail each time it tried. In fog, with calm water between the floes, I know what I think.\n\n19:40 Batch: 18:00 fix. Land. Baffin Island near Buchan Gulf, 71.7° N 75.1° W. 56.8 km since yesterday. 5 °C, fog banks, calm.\n\nLife event: the swim and landfall, 25 July. Whatever she did between 02:00 and 18:00 ended on land.\n\n20:10 Were the yearlings with her? Unknown. The collar can't tell me that. Nothing can, from here.\n\n21:00 Rang Tagak. \"We'll go and look. When the weather lets us.\"\n\n23:00 Not sleeping. The sun on the sound, low and gold.",
+  "event": {
+   "kind": "event",
+   "title": "Twelve hours without fixes, then land: the swim ashore"
+  }
  },
  {
   "date": "2027-07-26",
@@ -342,7 +362,11 @@
     "src": "/photos/2027-07-27-2-75eef809a0e4b40f.webp",
     "caption": "The boat, and the coast she chose."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "All three ashore on a beach near Buchan Gulf"
+  }
  },
  {
   "date": "2027-07-28",
@@ -353,7 +377,11 @@
   "tempC": 2,
   "weather": "overcast, light rain",
   "kind": "normal",
-  "text": "06:20 Fixes by text: 15.3 km, south along the coast. 71.6° N 75.0° W. 2 °C, overcast, light rain.\n\nRain on the cabin roof all night. Tagak slept like a stone. I didn't.\n\n10:00 They have moved away from the beach, south, behind the cliffs. No sightings today. We stayed at the cabin. Tea, oatmeal, rain.\n\n13:00 This is the beginning of the fast. On land there's almost nothing for her: some kelp on the shore, perhaps eggs if she finds a colony, carrion if something has died. She will live on her fat until the ice comes back in November. About a kilogram a day, a female like her. Four months.\n\n16:00 Tagak mending a net. He said bears on land walk slowly and lie down a lot. \"They know what's coming. They don't hurry.\"\n\n21:00 Rain stopped. The coast steaming."
+  "text": "06:20 Fixes by text: 15.3 km, south along the coast. 71.6° N 75.0° W. 2 °C, overcast, light rain.\n\nRain on the cabin roof all night. Tagak slept like a stone. I didn't.\n\n10:00 They have moved away from the beach, south, behind the cliffs. No sightings today. We stayed at the cabin. Tea, oatmeal, rain.\n\n13:00 This is the beginning of the fast. On land there's almost nothing for her: some kelp on the shore, perhaps eggs if she finds a colony, carrion if something has died. She will live on her fat until the ice comes back in November. About a kilogram a day, a female like her. Four months.\n\n16:00 Tagak mending a net. He said bears on land walk slowly and lie down a lot. \"They know what's coming. They don't hurry.\"\n\n21:00 Rain stopped. The coast steaming.",
+  "event": {
+   "kind": "event",
+   "title": "The fast on land begins, about a kilogram a day"
+  }
  },
  {
   "date": "2027-07-29",
@@ -381,7 +409,11 @@
     "src": "/photos/2027-07-30-1-978769ba0567dfc8.webp",
     "caption": "Her tracks in the mud above the beach, three sets, heading for the hills."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Three sets of tracks in the mud, going inland"
+  }
  },
  {
   "date": "2027-07-31",

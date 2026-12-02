@@ -36,7 +36,11 @@
   "tempC": -2,
   "weather": "bright, midnight sun",
   "kind": "normal",
-  "text": "06:45 Batch in, six fixes. 17.7 km, south-west then west. 74.8° N 61.0° W, minus 2, bright.\n\nMoving off after a kill the way she does: not far, not fast, the meal settling.\n\n10:00 Entered yesterday's seal count in the institute's file, with a note that it was not a survey. 23 seals, four hours, one sledge, no method.\n\nCondition, as far as I can tell: nobody has seen her since 21 May. Two kills I'm fairly sure of since then (the 22nd and yesterday) and the movement of a bear in no hurry. The smaller one's leg I can't know about from here. I keep writing that sentence in different words.\n\n14:30 Naja after school with a question for her class: does Aputsiaq know it's June? I said she knows the seals are lying on top of the ice now, which for a bear is the same thing. Naja wrote that down.\n\n22:00 Bright. Blinds down. Bed."
+  "text": "06:45 Batch in, six fixes. 17.7 km, south-west then west. 74.8° N 61.0° W, minus 2, bright.\n\nMoving off after a kill the way she does: not far, not fast, the meal settling.\n\n10:00 Entered yesterday's seal count in the institute's file, with a note that it was not a survey. 23 seals, four hours, one sledge, no method.\n\nCondition, as far as I can tell: nobody has seen her since 21 May. Two kills I'm fairly sure of since then (the 22nd and yesterday) and the movement of a bear in no hurry. The smaller one's leg I can't know about from here. I keep writing that sentence in different words.\n\n14:30 Naja after school with a question for her class: does Aputsiaq know it's June? I said she knows the seals are lying on top of the ice now, which for a bear is the same thing. Naja wrote that down.\n\n22:00 Bright. Blinds down. Bed.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: two kills since 21 May, in no hurry"
+  }
  },
  {
   "date": "2027-06-04",
@@ -64,7 +68,11 @@
     "src": "/photos/2027-06-05-1-bd00dfea66444c8e.webp",
     "caption": "Melt ponds, from the helicopter to Kullorsuaq."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "51.5 km south-west, out of Melville Bay"
+  }
  },
  {
   "date": "2027-06-06",
@@ -118,7 +126,11 @@
     "src": "/photos/2027-06-09-1-a5275617c8a9550c.webp",
     "caption": "Three bears on a floe in the middle of the bay. Both yearlings, both walking well. I counted twice."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Both yearlings on a floe; the limp has mended"
+  }
  },
  {
   "date": "2027-06-10",
@@ -129,7 +141,11 @@
   "tempC": 8,
   "weather": "grey, wind 8 m/s",
   "kind": "normal",
-  "text": "06:30 Six fixes. 13.7 km, a short loop south-east. 74.4° N 62.7° W. Plus 8, grey, wind 8 m/s. Warmest fix of the year.\n\n09:00 Went through yesterday's photos on the big screen. The floe was about 300 m across. Her: wide across the rump, belly swinging. The yearlings: long and lean, the bigger one's head nearly level with her shoulder.\n\n12:00 Sent the sighting note to the institute and to Ida. Ida wrote back one line: \"Good. Now the floe has to hold.\"\n\n15:00 She's right. They're on floes now, not on fast ice. Every floe is drifting somewhere.\n\n17:30 Naja came to see the photos and asked which one is the smaller one. I showed her. She said, \"But they're the same.\" Not quite. From the air, almost."
+  "text": "06:30 Six fixes. 13.7 km, a short loop south-east. 74.4° N 62.7° W. Plus 8, grey, wind 8 m/s. Warmest fix of the year.\n\n09:00 Went through yesterday's photos on the big screen. The floe was about 300 m across. Her: wide across the rump, belly swinging. The yearlings: long and lean, the bigger one's head nearly level with her shoulder.\n\n12:00 Sent the sighting note to the institute and to Ida. Ida wrote back one line: \"Good. Now the floe has to hold.\"\n\n15:00 She's right. They're on floes now, not on fast ice. Every floe is drifting somewhere.\n\n17:30 Naja came to see the photos and asked which one is the smaller one. I showed her. She said, \"But they're the same.\" Not quite. From the air, almost.",
+  "event": {
+   "kind": "update",
+   "title": "Photos: she wide in the rump, the yearlings long and lean"
+  }
  },
  {
   "date": "2027-06-11",
@@ -162,7 +178,11 @@
   "tempC": 1,
   "weather": "sunny, melt ponds",
   "kind": "normal",
-  "text": "06:30 Batch, six of six. 14.7 km north-west. 74.0° N 62.4° W. Plus 1, sunny, melt ponds.\n\n10:00 Sun on the station for the first time in three days. Opened every window.\n\n13:00 Snow buntings feeding young in the wall of the old store. In and out every couple of minutes with insects. A month ago they came in with the snow.\n\nLife update, short: two quiet days of 15 and 17 km since the long one, no kill cluster since the 2nd, which is eleven days. Not alarming. Basking seals are hard to catch (Aqqaluk's two in a dozen). She has had the best of the spring already and is living partly on it. I would like another cluster soon.\n\n20:00 Naja and two friends on the hill with a kite. No wind. They ran."
+  "text": "06:30 Batch, six of six. 14.7 km north-west. 74.0° N 62.4° W. Plus 1, sunny, melt ponds.\n\n10:00 Sun on the station for the first time in three days. Opened every window.\n\n13:00 Snow buntings feeding young in the wall of the old store. In and out every couple of minutes with insects. A month ago they came in with the snow.\n\nLife update, short: two quiet days of 15 and 17 km since the long one, no kill cluster since the 2nd, which is eleven days. Not alarming. Basking seals are hard to catch (Aqqaluk's two in a dozen). She has had the best of the spring already and is living partly on it. I would like another cluster soon.\n\n20:00 Naja and two friends on the hill with a kite. No wind. They ran.",
+  "event": {
+   "kind": "update",
+   "title": "No kill for eleven days; living on the spring"
+  }
  },
  {
   "date": "2027-06-14",
@@ -190,7 +210,11 @@
   "tempC": 0,
   "weather": "sunny, melt ponds",
   "kind": "kill",
-  "text": "06:30 Batch in. Six fixes within 1.5 km. 74.1° N 62.8° W. 0 °C, sunny, melt ponds. A kill cluster, the first since the 2nd.\n\nRelief, in proportion. One seal.\n\n09:00 Aqqaluk for coffee. I asked how a bear catches a seal basking on a floe with water all round. He put his cup down and showed me with his hand on the table: she goes into the water, or into a melt channel, and comes along under the edge with only the nose up, and comes out at the hole, between the seal and the water. Or she walks up flat across the ice and freezes every time the head lifts. The water way works better in summer, he says. His grandfather told him; he has seen it twice himself.\n\nThe GPS can't fix under water, so a stalk through water would look like nothing in my data. A fix before and a fix after.\n\n14:00 Six fixes in 1.5 km, sun. She'll be lying beside it, eating, with the yearlings tearing at the other end. I'd like to think."
+  "text": "06:30 Batch in. Six fixes within 1.5 km. 74.1° N 62.8° W. 0 °C, sunny, melt ponds. A kill cluster, the first since the 2nd.\n\nRelief, in proportion. One seal.\n\n09:00 Aqqaluk for coffee. I asked how a bear catches a seal basking on a floe with water all round. He put his cup down and showed me with his hand on the table: she goes into the water, or into a melt channel, and comes along under the edge with only the nose up, and comes out at the hole, between the seal and the water. Or she walks up flat across the ice and freezes every time the head lifts. The water way works better in summer, he says. His grandfather told him; he has seen it twice himself.\n\nThe GPS can't fix under water, so a stalk through water would look like nothing in my data. A fix before and a fix after.\n\n14:00 Six fixes in 1.5 km, sun. She'll be lying beside it, eating, with the yearlings tearing at the other end. I'd like to think.",
+  "event": {
+   "kind": "event",
+   "title": "A kill cluster on the floes, the first since the 2nd"
+  }
  },
  {
   "date": "2027-06-16",
@@ -223,7 +247,11 @@
   "tempC": 0,
   "weather": "fog, calm",
   "kind": "rest",
-  "text": "06:40 Six fixes inside 2 km. Rest. 73.9° N 63.7° W. 0 °C, fog, calm.\n\nDay 200.\n\n10:00 Life update, a proper one, from the 9 June photos and three weeks of fixes.\n\nCondition, as far as I can tell: she looks fat. From the air, perhaps a 4; wide behind, a belly that sways when she walks. At the capture she was a 3. If she is a 4, the spring did what it should. How many kilograms that is I won't write down; nobody has weighed her, and from 300 m nobody can.\n\nThe yearlings: nearly at her shoulder now. When they stood together the bigger one's head was level with her back. About seventeen and a half months old. Both walking, both keeping pace.\n\nThe male: nothing. No sighting, no report, no long run in the fixes since 9 and 10 May. The Kullorsuaq hunter's tracks went north and came back alone. I'm treating that chapter as closed. In pencil.\n\n15:00 Fog. Coffee. Two hundred days in this notebook."
+  "text": "06:40 Six fixes inside 2 km. Rest. 73.9° N 63.7° W. 0 °C, fog, calm.\n\nDay 200.\n\n10:00 Life update, a proper one, from the 9 June photos and three weeks of fixes.\n\nCondition, as far as I can tell: she looks fat. From the air, perhaps a 4; wide behind, a belly that sways when she walks. At the capture she was a 3. If she is a 4, the spring did what it should. How many kilograms that is I won't write down; nobody has weighed her, and from 300 m nobody can.\n\nThe yearlings: nearly at her shoulder now. When they stood together the bigger one's head was level with her back. About seventeen and a half months old. Both walking, both keeping pace.\n\nThe male: nothing. No sighting, no report, no long run in the fixes since 9 and 10 May. The Kullorsuaq hunter's tracks went north and came back alone. I'm treating that chapter as closed. In pencil.\n\n15:00 Fog. Coffee. Two hundred days in this notebook.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: fat score 4 from the air, perhaps"
+  }
  },
  {
   "date": "2027-06-19",
@@ -295,7 +323,11 @@
   "tempC": 7,
   "weather": "overcast, drizzle",
   "kind": "normal",
-  "text": "06:30 Batch in. 17.9 km north. 73.1° N 64.8° W. Plus 7, overcast, drizzle.\n\nBack north. Against the drift, by Aqqaluk's rule: she wants to stay somewhere. Or there was a seal she could smell.\n\nCondition, short: nothing new to see, nobody has seen them since the 9th. Movement normal, two kills I know of this month. About the yearlings I have only assumption now, two weeks of it, and a good photograph.\n\n11:00 Wrote to the survey people: if anything flies over the middle of the bay before mid-July, I'll send her fixes the same hour.\n\n15:00 Drizzle all afternoon.\n\nEvening: soup, the radio, and the novel I have been meaning to finish since January."
+  "text": "06:30 Batch in. 17.9 km north. 73.1° N 64.8° W. Plus 7, overcast, drizzle.\n\nBack north. Against the drift, by Aqqaluk's rule: she wants to stay somewhere. Or there was a seal she could smell.\n\nCondition, short: nothing new to see, nobody has seen them since the 9th. Movement normal, two kills I know of this month. About the yearlings I have only assumption now, two weeks of it, and a good photograph.\n\n11:00 Wrote to the survey people: if anything flies over the middle of the bay before mid-July, I'll send her fixes the same hour.\n\n15:00 Drizzle all afternoon.\n\nEvening: soup, the radio, and the novel I have been meaning to finish since January.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: movement normal, unseen since the 9th"
+  }
  },
  {
   "date": "2027-06-25",

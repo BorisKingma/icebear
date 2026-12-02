@@ -41,7 +41,11 @@
   "tempC": -8,
   "weather": "clear, wind 6 m/s",
   "kind": "normal",
-  "text": "06:50 Batch: 16.6 km west-south-west after the kill. Clear, wind 6 m/s, minus 8.\n\nCondition, as far as I can tell: good. Fat score 3 at the capture, six weeks ago, and since then a kill cluster every few days, most of them pups, I think. A female in this season eats well if the lairs are there and she is not chased off them. My guess is that she is heavier than in March by a fair margin. Twenty, thirty kilograms? A guess is all it is, and it stays here, not in the report.\n\nThe yearlings: nothing seen since the survey flight on 19 April, when the bigger one was digging at a lair alone, all elbows, and probably found nothing. Both about 16 months old. Still nursing now and then, I assume. Still eating her leftovers, certainly.\n\n11:30 Wrote to the hunters in Kullorsuaq, via Aqqaluk, to thank them. He says thanks by radio is enough. I sent coffee on the next boat anyway, which means next month.\n\n20:40 Sun still well up."
+  "text": "06:50 Batch: 16.6 km west-south-west after the kill. Clear, wind 6 m/s, minus 8.\n\nCondition, as far as I can tell: good. Fat score 3 at the capture, six weeks ago, and since then a kill cluster every few days, most of them pups, I think. A female in this season eats well if the lairs are there and she is not chased off them. My guess is that she is heavier than in March by a fair margin. Twenty, thirty kilograms? A guess is all it is, and it stays here, not in the report.\n\nThe yearlings: nothing seen since the survey flight on 19 April, when the bigger one was digging at a lair alone, all elbows, and probably found nothing. Both about 16 months old. Still nursing now and then, I assume. Still eating her leftovers, certainly.\n\n11:30 Wrote to the hunters in Kullorsuaq, via Aqqaluk, to thank them. He says thanks by radio is enough. I sent coffee on the next boat anyway, which means next month.\n\n20:40 Sun still well up.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: good, perhaps 20 to 30 kg heavier, a guess"
+  }
  },
  {
   "date": "2027-05-05",
@@ -84,7 +88,11 @@
     "src": "/photos/2027-05-07-1-e07df658de5471c5.webp",
     "caption": "A hunter from Kullorsuaq sent this. Her tracks, the yearlings', and on top of them a male's, much bigger."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "A large male's tracks over theirs, off Kullorsuaq"
+  }
  },
  {
   "date": "2027-05-08",
@@ -112,7 +120,11 @@
   "tempC": -6,
   "weather": "sunny, calm",
   "kind": "long",
-  "text": "06:50 Batch: 54 km. West, almost due west, out into Melville Bay. Sunny, calm, minus 6. 74.5° N 60.7° W.\n\n06:55 Six fixes evenly spaced along a ruler line. Not a hunting walk. No zigzag, no stopping at drifts.\n\n09:30 Same as 29 April, the 60 km run with no reason I could see. That one turned out to be nothing, as far as I know.\n\n12:00 Rang Aqqaluk. He said a bear moving like that is going somewhere or leaving somewhere. Then: \"With a male behind her, leaving.\" He did not dress it up.\n\n14:30 The worry, written down so I can look at it: adult males sometimes kill cubs, yearlings too, more rarely. Not to eat, mostly, though sometimes that too. A female will fight a male much bigger than herself. Or run, and keep running, and the yearlings must keep up.\n\n17:00 Next batch, two fixes, still west.\n\n21:40 Sun on the wall. Pipaluk brought me tea without being asked. Bad sign about my face."
+  "text": "06:50 Batch: 54 km. West, almost due west, out into Melville Bay. Sunny, calm, minus 6. 74.5° N 60.7° W.\n\n06:55 Six fixes evenly spaced along a ruler line. Not a hunting walk. No zigzag, no stopping at drifts.\n\n09:30 Same as 29 April, the 60 km run with no reason I could see. That one turned out to be nothing, as far as I know.\n\n12:00 Rang Aqqaluk. He said a bear moving like that is going somewhere or leaving somewhere. Then: \"With a male behind her, leaving.\" He did not dress it up.\n\n14:30 The worry, written down so I can look at it: adult males sometimes kill cubs, yearlings too, more rarely. Not to eat, mostly, though sometimes that too. A female will fight a male much bigger than herself. Or run, and keep running, and the yearlings must keep up.\n\n17:00 Next batch, two fixes, still west.\n\n21:40 Sun on the wall. Pipaluk brought me tea without being asked. Bad sign about my face.",
+  "event": {
+   "kind": "event",
+   "title": "54 km due west into Melville Bay, a ruler line"
+  }
  },
  {
   "date": "2027-05-10",
@@ -129,7 +141,11 @@
     "src": "/photos/2027-05-10-1-4b33c83dbe6aa07b.webp",
     "caption": "Two days, about 120 km, almost a straight line. That is not how she walks."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Another 49.6 km: about 120 km in two days"
+  }
  },
  {
   "date": "2027-05-11",
@@ -151,7 +167,11 @@
   "tempC": -3,
   "weather": "bright, midnight sun",
   "kind": "normal",
-  "text": "07:05 Batch: 19.8 km north-west. Bright, midnight sun out there too, minus 3. 74.8° N 59.5° W.\n\n07:10 Six for six. The collar does not care how I slept.\n\nLife update, such as it is: she has been walking normally for two days, short stretches, turns, small clusters. Two possible small kills last night, three fixes close together, not enough to call. The male: no news. The hunters from Kullorsuaq have not been out that far since Thursday.\n\n11:30 Asked the institute whether there is money for a survey flight this month. They will see. There is a charter booked for the 21st, Jens flying a helicopter north, and they might buy 40 minutes of it. Might.\n\n15:00 Snow going grey along the road. Puddles at noon, ice again by evening.\n\n21:30 Naja came with Aqqaluk to return a book. She asked whether Aputsiaq has been eaten. I said no. Was I sure? No. She accepted this better than I do."
+  "text": "07:05 Batch: 19.8 km north-west. Bright, midnight sun out there too, minus 3. 74.8° N 59.5° W.\n\n07:10 Six for six. The collar does not care how I slept.\n\nLife update, such as it is: she has been walking normally for two days, short stretches, turns, small clusters. Two possible small kills last night, three fixes close together, not enough to call. The male: no news. The hunters from Kullorsuaq have not been out that far since Thursday.\n\n11:30 Asked the institute whether there is money for a survey flight this month. They will see. There is a charter booked for the 21st, Jens flying a helicopter north, and they might buy 40 minutes of it. Might.\n\n15:00 Snow going grey along the road. Puddles at noon, ice again by evening.\n\n21:30 Naja came with Aqqaluk to return a book. She asked whether Aputsiaq has been eaten. I said no. Was I sure? No. She accepted this better than I do.",
+  "event": {
+   "kind": "update",
+   "title": "Walking normally again; of the male, no news"
+  }
  },
  {
   "date": "2027-05-13",
@@ -190,7 +210,11 @@
   "tempC": -5,
   "weather": "bright, midnight sun",
   "kind": "normal",
-  "text": "06:50 Batch: 12 km south-south-east. Bright, midnight sun, minus 5. 74.8° N 59.4° W.\n\n09:00 Short day, slow fixes, still near the kill. Leftovers. The yearlings would be eating, if they are there. I keep writing \"if\".\n\nLife update: condition, as far as I can tell from the track, good. Two kills in May so far that I would sign, and a week of hard walking in between. I would guess she is carrying more fat now than at any point since I started this notebook. The yearlings at 16 or 17 months should be close to 100 kg each now, the bigger one more. They eat what she leaves, and at a pup kill she leaves little. At a bearded seal she would leave a lot.\n\n13:00 Pipaluk is writing her methods chapter. Read two pages. Corrected one comma.\n\n17:30 Sun on the far wall at 21:00 now, and at 03:00."
+  "text": "06:50 Batch: 12 km south-south-east. Bright, midnight sun, minus 5. 74.8° N 59.4° W.\n\n09:00 Short day, slow fixes, still near the kill. Leftovers. The yearlings would be eating, if they are there. I keep writing \"if\".\n\nLife update: condition, as far as I can tell from the track, good. Two kills in May so far that I would sign, and a week of hard walking in between. I would guess she is carrying more fat now than at any point since I started this notebook. The yearlings at 16 or 17 months should be close to 100 kg each now, the bigger one more. They eat what she leaves, and at a pup kill she leaves little. At a bearded seal she would leave a lot.\n\n13:00 Pipaluk is writing her methods chapter. Read two pages. Corrected one comma.\n\n17:30 Sun on the far wall at 21:00 now, and at 03:00.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: good, more fat than at any point yet"
+  }
  },
  {
   "date": "2027-05-16",
@@ -223,7 +247,11 @@
   "tempC": -3,
   "weather": "clear, wind 6 m/s",
   "kind": "normal",
-  "text": "06:50 Batch: 28.2 km south-east, back towards Kullorsuaq. Clear, wind 6 m/s, minus 3. 74.6° N 58.8° W, 46 km from the village.\n\n10:00 Pipaluk's isotope results from the March hair. Hair grows in summer and autumn, so it remembers last year, not this spring. Her summer on Baffin Island and the first ice in November, written in carbon and nitrogen.\n\n10:15 The numbers: a mostly marine diet, high in the food chain, as expected, ringed seal territory. Little from land. Very little. No berries, no birds' eggs to speak of, no carrion from shore, or not enough to show.\n\n10:20 And lean. Pipaluk says: the hair says she ate seal when she could get it and not much else. A summer on fat and little else, with two cubs of the year nursing.\n\n13:00 That is the summer ahead of her again, from August. Pipaluk was quiet about that. So was I.\n\n17:30 Celebrated the results with Bjarne's cake anyway. It's still good data."
+  "text": "06:50 Batch: 28.2 km south-east, back towards Kullorsuaq. Clear, wind 6 m/s, minus 3. 74.6° N 58.8° W, 46 km from the village.\n\n10:00 Pipaluk's isotope results from the March hair. Hair grows in summer and autumn, so it remembers last year, not this spring. Her summer on Baffin Island and the first ice in November, written in carbon and nitrogen.\n\n10:15 The numbers: a mostly marine diet, high in the food chain, as expected, ringed seal territory. Little from land. Very little. No berries, no birds' eggs to speak of, no carrion from shore, or not enough to show.\n\n10:20 And lean. Pipaluk says: the hair says she ate seal when she could get it and not much else. A summer on fat and little else, with two cubs of the year nursing.\n\n13:00 That is the summer ahead of her again, from August. Pipaluk was quiet about that. So was I.\n\n17:30 Celebrated the results with Bjarne's cake anyway. It's still good data.",
+  "event": {
+   "kind": "update",
+   "title": "Hair isotopes: last summer lean, seal and little else"
+  }
  },
  {
   "date": "2027-05-19",
@@ -266,7 +294,11 @@
     "src": "/photos/2027-05-21-1-7c4b32f286929556.webp",
     "caption": "From the helicopter at about 300 m. The smaller one is holding its left foreleg up."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Both yearlings seen; the smaller one limps, left foreleg"
+  }
  },
  {
   "date": "2027-05-22",
@@ -310,7 +342,11 @@
   "tempC": -3,
   "weather": "bright, midnight sun",
   "kind": "normal",
-  "text": "06:50 Batch: 9.3 km south. Bright, midnight sun, minus 3. 75.0° N 60.7° W.\n\n07:00 A short day. Resting, or waiting. A female waits for a lame yearling. That is the reading I want, so I distrust it.\n\n10:30 Aqqaluk again, via the radio: the Kullorsuaq hunter saw tracks at a lair near the edge of the bay a week ago, one adult and two smaller, one of the small ones uneven, as if it favoured a foot. \"Maybe.\" The tracks were already old. He said it to be kind, I think.\n\nThe yearlings, as far as I know: alive on the 21st, both. The smaller one hurt, and keeping pace. Since then, no sight of either. She has walked 60 km in the last three days. They could keep up or not.\n\n15:20 Bjarne asked what I want for the last supper on Friday. Something nobody has to catch.\n\n20:00 Bed early. Did not sleep early."
+  "text": "06:50 Batch: 9.3 km south. Bright, midnight sun, minus 3. 75.0° N 60.7° W.\n\n07:00 A short day. Resting, or waiting. A female waits for a lame yearling. That is the reading I want, so I distrust it.\n\n10:30 Aqqaluk again, via the radio: the Kullorsuaq hunter saw tracks at a lair near the edge of the bay a week ago, one adult and two smaller, one of the small ones uneven, as if it favoured a foot. \"Maybe.\" The tracks were already old. He said it to be kind, I think.\n\nThe yearlings, as far as I know: alive on the 21st, both. The smaller one hurt, and keeping pace. Since then, no sight of either. She has walked 60 km in the last three days. They could keep up or not.\n\n15:20 Bjarne asked what I want for the last supper on Friday. Something nobody has to catch.\n\n20:00 Bed early. Did not sleep early.",
+  "event": {
+   "kind": "update",
+   "title": "Yearlings: both alive on the 21st, none seen since"
+  }
  },
  {
   "date": "2027-05-26",
@@ -360,7 +396,11 @@
   "tempC": -11,
   "weather": "bright, midnight sun",
   "kind": "normal",
-  "text": "07:05 Batch: 29.2 km north-north-east. Bright, midnight sun, minus 11. 75.1° N 60.3° W. Cold again; the ice tightens up a bit.\n\n08:00 Six for six. Good.\n\nLife update: she has walked about 580 km this month, fix to fix, with two long days of running, one long day west, and three kills I would sign. If she has kept her condition through this, she is fat. From the photos of the 21st I would not dare a fat score. She looked broad. The bigger yearling looked strong on the 21st, the smaller one smaller, and limping. Both alive on that day. Nothing since.\n\n12:30 Pipaluk packed the samples. The box is ready, cooling blocks in the freezer for the morning.\n\n16:00 Bjarne gave me his notebook of recipes \"for the winter\". I will not cook from it. I will read it.\n\n21:00 Quiet evening. Too quiet already."
+  "text": "07:05 Batch: 29.2 km north-north-east. Bright, midnight sun, minus 11. 75.1° N 60.3° W. Cold again; the ice tightens up a bit.\n\n08:00 Six for six. Good.\n\nLife update: she has walked about 580 km this month, fix to fix, with two long days of running, one long day west, and three kills I would sign. If she has kept her condition through this, she is fat. From the photos of the 21st I would not dare a fat score. She looked broad. The bigger yearling looked strong on the 21st, the smaller one smaller, and limping. Both alive on that day. Nothing since.\n\n12:30 Pipaluk packed the samples. The box is ready, cooling blocks in the freezer for the morning.\n\n16:00 Bjarne gave me his notebook of recipes \"for the winter\". I will not cook from it. I will read it.\n\n21:00 Quiet evening. Too quiet already.",
+  "event": {
+   "kind": "update",
+   "title": "About 580 km in May; she looked broad on the 21st"
+  }
  },
  {
   "date": "2027-05-30",

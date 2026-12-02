@@ -25,7 +25,11 @@
     "src": "/photos/2027-10-02-1-2719bf244cb10c5c.webp",
     "caption": "Snow that stays. Clyde River hunters sent this: tracks along a ridge, one big set and two smaller."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Tracks of three in new snow: both yearlings there"
+  }
  },
  {
   "date": "2027-10-03",
@@ -58,7 +62,11 @@
   "tempC": -7,
   "weather": "light snow",
   "kind": "long",
-  "text": "06:30 Night batch: 58.2 km N. Land, Baffin Island near Scott Inlet, 71.5° N 72.1° W. -7 °C, light snow.\n\nFifty-eight. I read the column twice.\n\n06:50 Six fixes, a straight line north from the day bed of the last three days, four hours apart and about ten kilometres between them. No kill cluster, no stops. A bear on land, with no food to seek, does not walk 58 km without a reason.\n\n08:00 Possible reasons. One: she is looking for something, and I think I know what. Two: a male's scent, which she would move away from; but I have no sign of a male here. Three: nothing at all, a restless bear on a long coast. I don't believe in three.\n\n10:30 Rang Ida. She had no better explanation. \"Seeing it from a screen I'd say she is on a mission.\" I said that's what I think too, and neither of us said what the mission might be.\n\n15:00 Nothing more to learn. Walked the beach in front of the town for an hour. Ice on the stones, grey sky, ravens.\n\nI wrote in the notebook: 5 Oct, 58.2 km, unexplained. Then underlined unexplained."
+  "text": "06:30 Night batch: 58.2 km N. Land, Baffin Island near Scott Inlet, 71.5° N 72.1° W. -7 °C, light snow.\n\nFifty-eight. I read the column twice.\n\n06:50 Six fixes, a straight line north from the day bed of the last three days, four hours apart and about ten kilometres between them. No kill cluster, no stops. A bear on land, with no food to seek, does not walk 58 km without a reason.\n\n08:00 Possible reasons. One: she is looking for something, and I think I know what. Two: a male's scent, which she would move away from; but I have no sign of a male here. Three: nothing at all, a restless bear on a long coast. I don't believe in three.\n\n10:30 Rang Ida. She had no better explanation. \"Seeing it from a screen I'd say she is on a mission.\" I said that's what I think too, and neither of us said what the mission might be.\n\n15:00 Nothing more to learn. Walked the beach in front of the town for an hour. Ice on the stones, grey sky, ravens.\n\nI wrote in the notebook: 5 Oct, 58.2 km, unexplained. Then underlined unexplained.",
+  "event": {
+   "kind": "event",
+   "title": "58.2 km north in a straight line, unexplained"
+  }
  },
  {
   "date": "2027-10-06",
@@ -106,7 +114,11 @@
    "count": 1,
    "how": "hunters from Clyde River: the female with one yearling"
   },
-  "text": "06:30 Night batch: 15.1 km S. Land, Baffin Island near Scott Inlet, 71.4° N 72.1° W. -14 °C, clear, calm.\n\nThe coldest morning so far. Bright, still, windows frosted at the corners.\n\n08:50 The HTO called back. Two hunters who were out by quad near Scott Inlet yesterday saw a female bear with one yearling. One. In the open, from some distance, a good look; they were sure.\n\n08:55 I asked: was the female collared? They couldn't say, too far. I asked about the size of the young one. \"Big,\" the hunter said. \"Almost as big as the mother.\"\n\n09:30 Here is my doubt, and I'll put it down fairly. There are other females on this coast. A female with one yearling is not rare. These hunters were near her position, but I only have her position to 5 or 10 km, and I can't be certain the bear they saw is the one with the collar. If it isn't, then my bear is somewhere close by with two. If it is, she has one.\n\n11:00 The fixes are all that I have. They can't count yearlings.\n\n13:00 Told Ida. Told nobody else yet. I'm not going to tell Aqqaluk or Naja a doubt.\n\n22:00 Flights are booked: the 13th, the morning plane, via Qikiqtarjuaq. Ask the HTO about a helicopter. Ask Tagak, tomorrow, what he thinks."
+  "text": "06:30 Night batch: 15.1 km S. Land, Baffin Island near Scott Inlet, 71.4° N 72.1° W. -14 °C, clear, calm.\n\nThe coldest morning so far. Bright, still, windows frosted at the corners.\n\n08:50 The HTO called back. Two hunters who were out by quad near Scott Inlet yesterday saw a female bear with one yearling. One. In the open, from some distance, a good look; they were sure.\n\n08:55 I asked: was the female collared? They couldn't say, too far. I asked about the size of the young one. \"Big,\" the hunter said. \"Almost as big as the mother.\"\n\n09:30 Here is my doubt, and I'll put it down fairly. There are other females on this coast. A female with one yearling is not rare. These hunters were near her position, but I only have her position to 5 or 10 km, and I can't be certain the bear they saw is the one with the collar. If it isn't, then my bear is somewhere close by with two. If it is, she has one.\n\n11:00 The fixes are all that I have. They can't count yearlings.\n\n13:00 Told Ida. Told nobody else yet. I'm not going to tell Aqqaluk or Naja a doubt.\n\n22:00 Flights are booked: the 13th, the morning plane, via Qikiqtarjuaq. Ask the HTO about a helicopter. Ask Tagak, tomorrow, what he thinks.",
+  "event": {
+   "kind": "event",
+   "title": "Hunters report a female with one yearling"
+  }
  },
  {
   "date": "2027-10-10",
@@ -191,7 +203,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Only two now: the smaller yearling is lost"
+   "title": "The smaller yearling lost: only two bears from the air"
   }
  },
  {
@@ -253,7 +265,11 @@
     "src": "/photos/2027-10-20-1-dddc66dbacc26f34.webp",
     "caption": "Grease ice in the bay at Clyde River. It comes and goes with the wind."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "59.3 km west, back along the coast to Scott Inlet"
+  }
  },
  {
   "date": "2027-10-21",
@@ -319,7 +335,11 @@
   "tempC": 1,
   "weather": "overcast, wind 12 m/s",
   "kind": "rest",
-  "text": "06:50 Night batch: 3.9 km. Rest. Land, Baffin Island near Clyde River, 70.7° N 70.3° W. 1 °C, overcast, wind 12 m/s.\n\nAbove zero, for the first time in three weeks. Fog of a sort over the water, and slush on the road.\n\nCondition, as far as I can tell: I can't see her, and she's not in any picture today, so this is a reading of the fixes and the helicopter photo from the 15th. The yearling, which I'll now simply call the yearling, is nearly her size and holds its head like a male: a heavy neck and a broad nose. A male, probably, though I can't be sure from the air. It walked beside her on the 15th as if it had been walking beside her all its life, which it has.\n\nHer: thinner. In the photo the shoulder blades show and the hips. Fat score 2, I'd say, maybe less. If the kilogram a day holds, she has lost about 90 kg since the landfall, 93 days. The collar must sit looser than in March. If she still lets him nurse, that costs her too.\n\n11:00 I don't know that she does. She may have stopped weeks ago. It would be a mercy.\n\n15:00 Wrote the condition line into the table, score 2, with a question mark."
+  "text": "06:50 Night batch: 3.9 km. Rest. Land, Baffin Island near Clyde River, 70.7° N 70.3° W. 1 °C, overcast, wind 12 m/s.\n\nAbove zero, for the first time in three weeks. Fog of a sort over the water, and slush on the road.\n\nCondition, as far as I can tell: I can't see her, and she's not in any picture today, so this is a reading of the fixes and the helicopter photo from the 15th. The yearling, which I'll now simply call the yearling, is nearly her size and holds its head like a male: a heavy neck and a broad nose. A male, probably, though I can't be sure from the air. It walked beside her on the 15th as if it had been walking beside her all its life, which it has.\n\nHer: thinner. In the photo the shoulder blades show and the hips. Fat score 2, I'd say, maybe less. If the kilogram a day holds, she has lost about 90 kg since the landfall, 93 days. The collar must sit looser than in March. If she still lets him nurse, that costs her too.\n\n11:00 I don't know that she does. She may have stopped weeks ago. It would be a mercy.\n\n15:00 Wrote the condition line into the table, score 2, with a question mark.",
+  "event": {
+   "kind": "update",
+   "title": "Condition: fat score 2, maybe less; the yearling a male"
+  }
  },
  {
   "date": "2027-10-27",
@@ -347,7 +367,11 @@
     "src": "/photos/2027-10-28-1-46fb89a98df94275.webp",
     "caption": "Two sets of tracks now, on a beach where the ice will come."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Two sets of tracks on a beach west of Clyde River"
+  }
  },
  {
   "date": "2027-10-29",
@@ -380,6 +404,10 @@
   "tempC": -8,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": "06:30 Night batch: 22.3 km E. Land, Baffin Island near Clyde River, 70.6° N 68.8° W. -8 °C, clear, calm.\n\nDay 335. The 98th day ashore. 22.3 km east, 70.6° N 68.8° W: about 12 km from the town now, and still on land. I told the monitor tonight.\n\n09:00 October in numbers, from the table. About 465 km for the month, a lot of it in six days: the 58 on the 5th and the 59 on the 20th, then 31 and 29 and 28 and 27. Fourteen rest days of under 6 km. One blizzard. Three bears in the tracks of 2 October, two on the helicopter flight of the 15th.\n\n11:00 What I know: both of them alive on the 28th, by the tracks. The yearling alive on the 15th, by the helicopter. A female with one young seen by two hunters on 8 October. A pencil note in the HTO's book. A letter to Naja.\n\nWhat I don't know: when, where, how. I think I should leave that as it is.\n\n14:00 Ida's last chart for the month: the ice in the north and west; a band of grease ice and nilas along parts of the Baffin coast, still not here. She expects it here in a week or two. We'll see.\n\n17:00 Dark by 16:30. Halloween in the settlement: children in costumes at the door of the guesthouse, asking for sweets. I had two bags of them, for this, and gave them all. A small bear in a fur hood ate two on the step and said, \"Grr.\"\n\nNovember next. The ice, if it comes."
+  "text": "06:30 Night batch: 22.3 km E. Land, Baffin Island near Clyde River, 70.6° N 68.8° W. -8 °C, clear, calm.\n\nDay 335. The 98th day ashore. 22.3 km east, 70.6° N 68.8° W: about 12 km from the town now, and still on land. I told the monitor tonight.\n\n09:00 October in numbers, from the table. About 465 km for the month, a lot of it in six days: the 58 on the 5th and the 59 on the 20th, then 31 and 29 and 28 and 27. Fourteen rest days of under 6 km. One blizzard. Three bears in the tracks of 2 October, two on the helicopter flight of the 15th.\n\n11:00 What I know: both of them alive on the 28th, by the tracks. The yearling alive on the 15th, by the helicopter. A female with one young seen by two hunters on 8 October. A pencil note in the HTO's book. A letter to Naja.\n\nWhat I don't know: when, where, how. I think I should leave that as it is.\n\n14:00 Ida's last chart for the month: the ice in the north and west; a band of grease ice and nilas along parts of the Baffin coast, still not here. She expects it here in a week or two. We'll see.\n\n17:00 Dark by 16:30. Halloween in the settlement: children in costumes at the door of the guesthouse, asking for sweets. I had two bags of them, for this, and gave them all. A small bear in a fur hood ate two on the step and said, \"Grr.\"\n\nNovember next. The ice, if it comes.",
+  "event": {
+   "kind": "event",
+   "title": "98 days ashore, 12 km from Clyde River"
+  }
  }
 ]
