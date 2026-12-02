@@ -210,5 +210,4 @@ a:hover { text-decoration-thickness: 2px; }
 @media (max-width: 420px) { .photo-note { font-size: 13px; } }
 .rank { flex: 0 0 auto; align-self: center; display: inline-flex; align-items: center; gap: 5px; padding: 0 7px 0 6px;
   border: 1px solid var(--pencil); border-radius: 9px; font: 600 11px/1.6 var(--sans); color: var(--pencil); white-space: nowrap; }
-.rank::before { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 2px 2px 0 0; transform: translateY(2px) rotate(-45deg); }
 .rank.promoted { background: var(--pencil); color: var(--paper); }

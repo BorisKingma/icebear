@@ -177,6 +177,8 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
         await c.send('Page.navigate', { url: `http://127.0.0.1:${port2}/` });
         await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('27 July 2027')`), 'the July day');
+        // The photos load lazily: bring them near the screen first (a longer entry puts them further down).
+        await c.evaluate(`document.getElementById('e-photos').scrollIntoView()`);
         await until(() => c.evaluate(`[...document.querySelectorAll('#e-photos img')].length === 2
           && [...document.querySelectorAll('#e-photos img')].every((i) => i.complete && i.naturalWidth === 1200)`), 'the photos to load', 10000);
         const p = await c.evaluate(`({
@@ -214,6 +216,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
         await c.send('Page.navigate', { url: `http://127.0.0.1:${port3}/` });
         await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('19 November 2027')`), 'the November day');
+        await c.evaluate(`document.getElementById('e-photos').scrollIntoView()`);
         await until(() => c.evaluate(`[...document.querySelectorAll('#e-photos img')].length === 1
           && document.querySelector('#e-photos img').complete && document.querySelector('#e-photos img').naturalWidth === 1200`), 'the November photo to load', 10000);
         const n = await c.evaluate(`({

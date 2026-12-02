@@ -26,8 +26,17 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   late. A timed drop-off releases a collar at the end of its life.
 - Denned inland of Clyde River in autumn 2025; **two cubs born around New Year 2026**; left the den in March 2026;
   summer 2026 on land on Baffin Island; walked out on the new fast ice off Clyde River in late November 2026.
-- The **two yearlings** are not collared; known only by sightings. In the diary Maren calls them "the yearlings",
-  later "the bigger one" and "the smaller one". They still nurse sometimes.
+- The **two yearlings** are not collared; known only by sightings. They still nurse sometimes. On 7 Dec 2026 Naja
+  names them **Lisa** (the bigger, a female) and **Koen** (the smaller, a male): the owner's choice of names
+  (2026-12-02), the one exception to invented names. Koen plays with the wind (the expedition's unofficial
+  meteorologist; the tally "Koen vs. wind" runs from 0–0 on 7 Dec to 2–33 on 30 Nov). Lisa leads and explores and
+  rises in rank: Private 7 Dec, Corporal (in absentia) 12 Jan, Lieutenant of the Ridge 23 Feb, Captain (acting) of
+  the lead 28 Mar, Major 19 Apr (her first seal, a pup from a lair), Colonel 9 Jun, Brigadier 27 Jul, General 14 Sep,
+  Field Marshal 15 Oct. The rank rides on the day's life event (`"rank"` in tools/events.json); the page shows it as
+  a badge beside her name in the timeline.
+- **Margin notes**: a one-line paragraph starting with `> ` (at most 70 characters) is Maren's pencil note on the
+  paragraph above it; build-track keeps it apart from the text (`notes`), and the page writes it in a second colour.
+  About one entry in four. A photo's notes (`notes` with x, y in tools/photos.json) are drawn over it by the page.
 
 ## The year (part 1 is written: Dec 2026 to Mar 2027)
 - Dec: along the fast-ice edge off Clyde River, then out on the pack; polar night (the sun left Upernavik in mid-
@@ -61,10 +70,12 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   place reads "land, ...".
 - Aug to Nov (part 3, written; brief: bus/requests/R3500/writers-brief.md): ashore from Buchan Gulf past Scott Inlet
   to near Clyde River; Maren in Pond Inlet to 13 Oct, Clyde River to 21 Nov, Upernavik from 23 Nov. 12 Aug all three
-  on a day bed; 14 Sep (boat trip with Tagak) the smaller yearling thin and lagging; 2 Oct the last tracks of three;
-  15 Oct (helicopter from Clyde River) the female and the bigger yearling only: the smaller one lost, cause unknown,
-  most likely the fast; 17 Nov out on the new ice after 115 days ashore; 19 Nov her first seal since July; 30 Nov
-  day 365, 26 km from the first fix. She does not den (young with her); the yearling should leave her in spring 2028.
+  on a day bed; 14 Sep (boat trip with Tagak) Koen thin and lagging, Lisa waits for him; 2 Oct tracks of three; 3 to
+  14 Oct no sighting at all (the worry, the odds counted); 15 Oct (helicopter from Clyde River) all three, Koen thin
+  but walking, Lisa in front; after that two sets of tracks are three bears (Koen walks in his mother's prints);
+  17 Nov out on the new ice after 115 days ashore; 19 Nov her first seal since July, both yearlings at the kill;
+  30 Nov day 365, 26 km from the first fix, Clyde River hunters report tracks of three. Both survive the year (the
+  owner, 2026-12-02). She does not den (young with her); Lisa and Koen should leave her in spring 2028.
 
 ## Facts to keep right
 - Ringed seals keep breathing holes open with their fore-claws all winter; pups born in snow lairs on the fast ice
