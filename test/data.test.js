@@ -108,6 +108,37 @@ test('photos: each listed photo exists, is a small webp, sits on its own day and
   for (const f of files) assert.ok(listed.some(([, p]) => p.src === `/photos/${f}`), `${f} is not on any day`);
 });
 
+test('December to March read as field notes: time-stamped lines and a life update every few days', () => {
+  const part1 = ENTRIES.filter((e) => e.date < '2027-04-01');
+  const stamped = part1.filter((e) => /^\d\d:\d\d /m.test(e.text)).length;
+  assert.ok(stamped >= part1.length * 0.9, `${stamped} of ${part1.length} entries have time-stamped lines`);
+  const updates = part1.filter((e) => /^Life update\./m.test(e.text)).map((e) => e.date);
+  assert.ok(updates.length >= 20, `${updates.length} life updates`);
+  for (const d of updates) assert.ok(ENTRIES.find((e) => e.date === d).event, `${d}: its life update is on the timeline`);
+  // Every few days the reader hears how the bears are: an update or a milestone at most a week apart.
+  const news = part1.filter((e) => e.event).map((e) => e.date);
+  for (let i = 1; i < news.length; i++) {
+    assert.ok(Date.parse(news[i]) - Date.parse(news[i - 1]) <= 7 * 864e5, `no news of the bears between ${news[i - 1]} and ${news[i]}`);
+  }
+  const photoDays = part1.filter((e) => e.photos?.length).length;
+  assert.ok(photoDays >= part1.length / 5, `photos on ${photoDays} of ${part1.length} days`);
+});
+
+test('life events: one plain line on a day, at most one a day, all year, never far apart', () => {
+  const events = ENTRIES.filter((e) => e.event);
+  for (const { date, event } of events) {
+    assert.ok(['event', 'update'].includes(event.kind), `${date}: kind ${event.kind}`);
+    assert.ok(event.title.length >= 10 && event.title.length <= 60, `${date}: "${event.title}"`);
+    assert.deepEqual(Object.keys(event).sort(), ['kind', 'title'], `${date}: only kind and title`);
+  }
+  const months = new Set(ENTRIES.map((e) => e.date.slice(0, 7)));
+  for (const m of months) assert.ok(events.filter((e) => e.date.startsWith(m)).length >= 6, `${m}: at least six life events`);
+  for (let i = 1; i < events.length; i++) {
+    assert.ok(Date.parse(events[i].date) - Date.parse(events[i - 1].date) <= 14 * 864e5, `a gap after ${events[i - 1].date}`);
+  }
+  assert.match(ENTRIES.find((e) => e.date === '2027-03-24').event.title, /^Captured/);
+});
+
 test('the year after part 2: April to July have their story beats on land and ice', () => {
   const byDate = Object.fromEntries(ENTRIES.map((e) => [e.date, e]));
   assert.match(byDate['2027-07-31'].place, /^land/, 'she is ashore at the end of July');

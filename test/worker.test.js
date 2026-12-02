@@ -58,6 +58,18 @@ test('a day names its photos only once the day has come', async () => {
   assert.doesNotMatch(JSON.stringify(days.body), /photos\//);
 });
 
+test('a life event is listed with its day and never before', async () => {
+  // 3 December's tracks of three: not on the 2nd, there from 06:00 UTC on the 3rd, and on the day itself.
+  const titles = async (iso) => (await get('/api/days', at(iso))).body.days.filter((d) => d.event).map((d) => d.event.title);
+  assert.ok(!(await titles('2026-12-03T05:59:00Z')).includes('Tracks of three: both yearlings alive'));
+  assert.ok((await titles('2026-12-03T06:00:00Z')).includes('Tracks of three: both yearlings alive'));
+  assert.equal((await get('/api/day/2026-12-03', at('2026-12-03T06:00:00Z'))).body.event.kind, 'event');
+  const jan = (await get('/api/days', at('2027-01-10T07:00:00Z'))).body.days;
+  assert.ok(jan.filter((d) => d.event).length >= 10);
+  assert.ok(jan.every((d) => !d.event || d.date <= '2027-01-10'));
+  assert.doesNotMatch(JSON.stringify(jan), /Probable kill: the second seal of January/);
+});
+
 test('every file in public/ is served as it is, photos too (the deploy checks each new one for a 200)', () => {
   const conf = JSON.parse(fs.readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'));
   assert.equal(conf.assets.run_worker_first, undefined);

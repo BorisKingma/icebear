@@ -101,7 +101,9 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           next: document.getElementById('next').disabled,
           adopt: [...document.querySelectorAll('a[data-adopt]')].map((a) => [a.href, a.target, a.rel]),
           note: document.querySelector('.entry .adopt p').textContent,
+          lifeTag: getComputedStyle(document.getElementById('e-life')).display,
         })`);
+        assert.equal(s.lifeTag, 'none', 'a day without a life event shows no event line');
         await shot(c, `today-${width}`);
         assert.match(s.day, /Day 41/);
         assert.ok(s.words > 5);
@@ -128,6 +130,31 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await c.evaluate(`document.getElementById('next').click()`);
         await until(() => c.evaluate(`document.getElementById('e-date').textContent === '21 December 2026'`), 'later');
         assert.match(await c.evaluate(`document.getElementById('e-day').textContent`), /Day 21/);
+
+        // The life-events timeline: newest first, nothing after today, a tap opens that day with its event line.
+        const life = await c.evaluate(`({
+          dates: [...document.querySelectorAll('#life-list .ev')].map((b) => b.dataset.date),
+          more: document.getElementById('life-more').hidden,
+        })`);
+        assert.equal(life.dates[0], '2027-01-09', 'the newest life event first');
+        assert.ok(life.dates.every((d) => d <= '2027-01-10'), 'no life event after today');
+        assert.equal(life.dates.length, 8);
+        assert.equal(life.more, false, 'the older ones behind "Show all"');
+        await c.evaluate(`document.getElementById('life-more').click()`);
+        assert.ok(await c.evaluate(`document.querySelectorAll('#life-list .ev').length`) > 8);
+        if (process.env.ICEBEAR_SHOTS) {
+          await c.evaluate(`document.getElementById('life').scrollIntoView()`);
+          await shot(c, `life-${width}`);
+        }
+        await c.evaluate(`document.querySelector('#life-list .ev[data-date="2026-12-03"]').click()`);
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '3 December 2026'`), 'the life event day');
+        assert.equal(await c.evaluate(`document.getElementById('e-life').textContent`), 'Life event: Tracks of three: both yearlings alive');
+        assert.ok(await c.evaluate(`document.querySelectorAll('#e-photos img').length`) === 1, 'the day has its photo');
+        if (process.env.ICEBEAR_SHOTS) {
+          await c.evaluate(`scrollTo(0, document.getElementById('entry').offsetTop)`);
+          await sleep(300);
+          await shot(c, `dec3-${width}`);
+        }
         if (process.env.ICEBEAR_SHOTS) {
           await c.evaluate(`document.getElementById('reset').click()`);
           await sleep(400);
