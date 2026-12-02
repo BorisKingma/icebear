@@ -12,7 +12,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:40 Night batch: 4.9 km. Rest. Land, Baffin Island near Clyde River, 70.6° N 68.8° W. -12 °C, ice fog.\n\nDay 336. Ninety-nine days ashore, if I count from the swim. Six fixes, all in the same few hundred metres. A day bed, I'd say, in the lee of a ridge. The ice fog is thick enough here that the guesthouse windows have gone white on the outside.\n\n09:30 Walked down to the shore with my coffee. The sea smoked. Out past the skerries it is still black water, and the cold is pulling the warmth off it in columns. Grease ice in the little bays, slow and grey, like porridge that has been left standing.\n\n13:00 Wrote the October numbers into the table. 98 days ashore on 31 October, so 99 today. Still a kilogram a day, give or take. She cannot have much more than 150 kg left, I think. A guess, not a number.\n\n16:20 Phone call with Ida. \"Freeze-up is coming. Late.\" She said it twice, as if I had argued.\n\n20:00 Bed. The room smells of the heater and wet wool.",
+  "previously": "the family has been ashore near Clyde River since July, all four together since 15 October, waiting for the sea to freeze.",
+  "text": "06:40 Night batch: 4.9 km. Rest. Land, Baffin Island near Clyde River, 70.6° N 68.8° W. -12 °C, ice fog.\n\nDay 336, and day 99 ashore if I count from the swim. Six fixes, all in the same few hundred metres. A day bed in the lee of a ridge, I'd say. Four bears in a heap: Aputsiaq at the bottom, Lisa on the side facing the wind, Koen in the warm middle, Pim on top. That is my guess. I have no data. I am sure.\n\n09:30 Coffee on the shore. The sea smokes. Out past the skerries it is still black water, and the cold pulls the warmth off it in columns. Grease ice in the little bays, slow and grey, like porridge left standing.\n\n13:00 The numbers. 99 days without a seal. About a kilogram a day. She cannot have much more than 150 kg left, I think. A guess, not a number.\n\n16:20 Ida phoned from Copenhagen. \"Freeze-up is coming. Late.\" She said it twice, as if I had argued.\n\n20:00 Bed. The room smells of heater and wet wool. Somewhere up the coast a family is waiting for the same thing I am.",
   "event": {
    "kind": "update",
    "title": "99 days ashore; perhaps 150 kg left, a guess"
@@ -31,7 +32,14 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:50 Night batch: 19.4 km, south-west. Land, Baffin Island near Clyde River, 70.5° N 69.3° W. -16 °C, dark, clear, aurora.\n\nUp from her day bed and walking, the first real move in a week. West and south of where she was, along the shore, then inland a little. Looking at the water? Or only walking because she is cold and bored. I allow both.\n\n11:10 Photo. Walked out to the rocks east of the airstrip at the noon twilight. New ice along the shore, thin enough to see the stones through it, with frost flowers on top like a scattering of salt. A few centimetres, no more. It rang when I dropped a pebble on it.\n\n11:40 A hunter on a snowmobile stopped on the shore road. He looked at the ice, then at me looking at the ice. \"Not yet,\" he said. I nodded as if I had been about to say the same.\n\n15:00 Aurora started early, green over the hills before 17:00. The sun gets about two hours of low light now.",
+  "previously": "four bears in a day bed in the ice fog, 99 days ashore, and all of us waiting for the sea to freeze.",
+  "text": "06:50 Night batch: 19.4 km, south-west. Land, Baffin Island near Clyde River, 70.5° N 69.3° W. -16 °C, dark, clear, aurora.\n\nUp and walking, the first real move in a week, west and south along the shore. The collar's activity sensor, a small motion counter that tells lying from walking from running, shows walk, stop, walk, stop, every half hour or so.\n\n08:15 Aqqaluk phoned from Upernavik. I read him the stops. \"She waits for them,\" he said. \"The young ones are playing.\" So: Lisa runs ahead to look at something. Pim runs after Lisa. Koen stops to sniff the wind. Aputsiaq sits down and lets them.\n\n11:10 Photo. The rocks east of the airstrip at the noon twilight. New ice along the shore, thin enough to see the stones through it, with frost flowers on top like spilled salt. It rang when I dropped a pebble on it.\n\n11:40 A hunter on a snowmobile stopped on the shore road. He looked at the ice, then at me looking at the ice. \"Not yet,\" he said. I nodded, as if I had been about to say so myself.\n\n17:00 Aurora, a green curtain over the hills. Koen, I am told by nobody, sat and watched it with his nose up, trying to smell it.",
+  "notes": [
+   {
+    "after": 5,
+    "text": "Koen's forecast for tonight: green, with a chance of more green."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-11-02-1-3c939a209cf7b5b4.webp",
@@ -52,7 +60,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:30 Night batch: 1 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 69.3° W. -19 °C, clear, calm.\n\nHardly a move. She is lying up again, where she ended yesterday. After nineteen kilometres, a day off.\n\n10:00 Laundry at the guesthouse. The machine takes only coins. Went to the co-op for coins and came back with oatmeal, tea, two tins of peaches and a toothbrush, none of which I had gone for. A tin of peaches costs about what a good lunch costs at home. I bought it anyway.\n\n14:00 Wrote the page for the institute's autumn report: \"Condition declining as expected.\" Deleted \"as expected\". Typed it again. Left it in.\n\n17:30 The air is so still that I can hear the generator from the other end of town."
+  "previously": "a 19 km walk along the shore, with a stop every half hour so the young ones could play.",
+  "text": "06:30 Night batch: 1 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 69.3° W. -19 °C, clear, calm.\n\nHardly a move. A day off after nineteen kilometres.\n\nBut the activity sensor has a funny line in it. At 03:10 she was lying still, the fixes say, and yet the collar bounced for twenty minutes. Small bumps, again and again. A bear lying down does not bounce. Unless somebody is climbing on her. And sliding off. And climbing on again. Suspects: Pim. Also Pim. Possibly Koen, as his helper.\n\n10:00 Laundry. The machine takes only coins. I went to the co-op for coins and came back with oatmeal, tea, two tins of peaches and a toothbrush, none of which I had gone for. A tin of peaches costs about what a good lunch costs at home. I bought it anyway.\n\n14:00 Wrote the autumn report. \"Condition declining as expected.\" I deleted \"as expected\". Then I typed it again. It is expected. I still do not like it.\n\n17:30 The air is so still I can hear the generator from the other end of town."
  },
  {
   "date": "2027-11-04",
@@ -67,7 +76,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:30 Night batch: 3.6 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 69.2° W. -21 °C, twilight, calm.\n\nAnother day bed. Same place, give or take 300 m.\n\n10:00 The coldest morning so far. The ice at the shore is now a hand's width wide in the bays, and the sea behind it still black and smoking.\n\n12:30 Called Pipaluk. She has the second batch of fatty acids from the March fat biopsy: seal blubber, nothing surprising. She wanted to know if the bear looked thin. I said I could not see her. She said she knew, but she wanted to hear me say it.\n\nQuiet day. Tea. Bed early."
+  "previously": "a lazy day bed, and a collar that bounced for twenty minutes while its owner lay perfectly still.",
+  "text": "06:30 Night batch: 3.6 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 69.2° W. -21 °C, twilight, calm.\n\nAnother day bed, the same place, give or take 300 m. The coldest morning yet. Good. Cold makes ice.\n\n10:00 The ice at the shore is a hand's width wide in the bays now. Behind it the sea is still black and smoking.\n\n11:50 Thursday. And there, over the bay in the noon twilight, a big dark bird with broad wings, turning slowly: our Thursday eagle, who has no business being this far north. The same one we had at Pond Inlet? I have decided yes. It flew along the shore toward where the family lies, and did not come back.\n\n12:30 Called Pipaluk. Her lab has the last fat results from March: seal blubber, nothing surprising. She asked if Aputsiaq looked thin. I said I could not see her. \"I know,\" she said. \"But I wanted you to say it.\" Then she asked about Pim. Everybody asks about Pim.\n\n16:00 Quiet. Tea. Half a tin of peaches.\n\n21:00 The last batch of the day. She got up at 20:00 and started walking. She never gets up at 20:00."
  },
  {
   "date": "2027-11-05",
@@ -82,7 +92,12 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:40 Night batch: 27.6 km, west-north-west. Land, Baffin Island near Clyde River, 70.6° N 69.9° W. -18 °C, twilight, calm.\n\nThe longest walk since the 2nd. I had pencilled her toward town. No: the other way, along the shore and up a river valley, away. Eight fixes if I count the late ones. A whole day on her feet, after three of lying.\n\n09:00 Went to the HTO office to ask. The bear-patrol monitor was out with the truck. A bear in the dump road area last night, a young one, the second this week, and another near the school field at dusk. Not hers: the collar was 40 km away. Bears are coming in from the hills for the ice. The patrol is busy and tired, and a boy in the office said so, kindly, when I stood too long in the doorway.\n\n13:00 So there are other bears about, hungry, near the coast. It is the same hunger as hers, in other animals.\n\n20:15 Checked the door twice."
+  "previously": "the family lay still for three days, then the collar woke at 20:00 and started walking, which it never does.",
+  "text": "06:40 Night batch: 27.6 km, west-north-west. Land, Baffin Island near Clyde River, 70.6° N 69.9° W. -18 °C, twilight, calm.\n\nShe walked all night. Away from town, along the shore and up a river valley. Eight fixes, all of them moving. A whole day on her feet after three of lying.\n\n09:00 At the hunters' office I learned why, maybe. The bear patrol was out with the truck: a young bear on the dump road last night, another by the school field at dusk. Bears are coming down from the hills to wait for the ice, and the coast near town is getting crowded.\n\n09:30 Aputsiaq does not like crowds. With three young ones at her side, she does not wait to be introduced. She took them up the valley, into the dark, where nobody is.\n\n13:00 I pictured the walk. Lisa in front, because Lisa is always in front. Pim behind Lisa, because Pim is always behind Lisa. Aputsiaq next. Koen last, in his mother's footprints, because they are big and already pressed flat and somebody else made them. A family on a night march, and nobody complaining.\n\n20:15 Checked the guesthouse door twice.",
+  "event": {
+   "kind": "event",
+   "title": "A 27.6 km night march away from the crowded coast"
+  }
  },
  {
   "date": "2027-11-06",
@@ -97,10 +112,11 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:30 Night batch: 4.7 km. Rest. Land, Baffin Island near Clyde River, 70.6° N 69.9° W. -15 °C, clear, wind 10 m/s.\n\nBack to resting after yesterday's long walk, at the far end of it. Wind from the north, 10 m/s, with drifting snow along the ground.\n\n10:00 The wind has scoured the new ice off the shore in places. Black water in the bays again. The hunters said this could happen.\n\n15:00 Ida emailed a chart. The north of the bay is white. Pond Inlet side, the same. Here: a thin white fringe, and then the dark. She wrote \"a week, maybe two, if it stays cold.\" I wrote back \"late?\" and she wrote \"yes.\"",
+  "previously": "a 27.6 km night march up a river valley, away from the crowded coast and the hungry young bears near town.",
+  "text": "06:30 Night batch: 4.7 km. Rest. Land, Baffin Island near Clyde River, 70.6° N 69.9° W. -15 °C, clear, wind 10 m/s.\n\nResting at the far end of yesterday's walk. Wind from the north, 10 m/s, with snow running along the ground like smoke.\n\nThe activity sensor shows her still, mostly. But out there a north wind is blowing across a valley full of loose snow, and lying beside her is a young bear who has never once ignored a north wind. I know what he did. He stood up in it. He bit it. It knocked him over. He stood up again.\n\n10:00 Here the wind has scoured the new ice off the shore in places. Black water in the bays again. The hunters said this could happen.\n\n15:00 Ida emailed a chart. The north of the bay is white. The Pond Inlet side, the same. Here: a thin white fringe, and then the dark. \"A week, maybe two, if it stays cold,\" she wrote. I wrote back \"late?\" She wrote \"yes.\"\n\n18:00 Pim, I imagine, chased whatever Koen chased, one step behind, and also got knocked over, and was very pleased about it.",
   "notes": [
    {
-    "after": 1,
+    "after": 2,
     "text": "Drifting snow, 10 m/s. Koen vs. wind: 1–31, I assume."
    }
   ]
@@ -118,7 +134,12 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:50 Night batch: 17.8 km, south-east. Land, Baffin Island near Clyde River, 70.5° N 69.5° W. -18 °C, dark, clear, aurora.\n\nSouth-east, back toward the coast, about 30 km west of town. If she keeps this up she will be on the beach by the end of the week. Walking in the dark, since the sun hardly gets over the hills now.\n\n10:30 Nothing in the field notes but the fixes. I looked at the map for an hour. The land between her and the shore is a rolling valley with a river, mostly frozen, and no shelter at all.\n\n16:30 Aurora, over the bay, a long green band with a pink edge. I stood on the porch in a borrowed parka. Somewhere under the same sky: a bear who cannot see the sea from where she is, or can she smell it?\n\n19:00 Aqqaluk by phone, short. \"Is she walking?\" \"She is.\" \"Good. She will tell you when.\""
+  "previously": "a windy rest day up a river valley, and a young meteorologist who almost certainly lost to the north wind again.",
+  "text": "06:50 Night batch: 17.8 km, south-east. Land, Baffin Island near Clyde River, 70.5° N 69.5° W. -18 °C, dark, clear, aurora.\n\nBack south-east toward the coast, about 30 km west of town. Walking in the dark: the sun hardly clears the hills now.\n\n10:30 Something odd in the activity record. Yesterday at 13:20, in the middle of a walk, she stood still for forty minutes. Not lying: standing. Aqqaluk, when I read it to him, laughed. \"A lemming. Under the snow. The small one found it, and she is waiting for him.\" How does he know it was the small one? \"The mother does not stop for a lemming.\"\n\nSo Pim found a lemming. Pim dug for it, with his whole front half in the snow and his back half waving. Pim, I am certain, did not get it. And Pim, I am also certain, told everybody about it all the way to the coast.\n\n16:30 Aurora over the bay, a long green band with a pink hem. I stood on the porch in a borrowed parka. Can the family see the sea from where they are? Can they smell it?\n\n19:00 Aqqaluk again, short. \"Is she walking?\" \"She is.\" \"Good. She will tell you when.\"",
+  "event": {
+   "kind": "event",
+   "title": "A forty-minute stop: Pim and a lemming, Aqqaluk says"
+  }
  },
  {
   "date": "2027-11-08",
@@ -133,7 +154,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:30 Night batch: two fixes, 0.8 km. Land, Baffin Island near Clyde River, 70.5° N 69.4° W. -15 °C, storm from the north, drifting snow.\n\nStorm. Two fixes. Coffee.\n\n12:00 The window shakes. Nothing moves in town but the snow, and one dog on a long chain, curled with its tail over its nose.\n\n18:00 Ida says the pack is breaking up on the sea ice charts. Here the new ice will go too: whatever formed along the shore, a week of work, is probably in the surf now.",
+  "previously": "the family walked back toward the coast, with a long stop while somebody small dug for a lemming.",
+  "text": "06:30 Night batch: two fixes, 0.8 km. Land, Baffin Island near Clyde River, 70.5° N 69.4° W. -15 °C, storm from the north, drifting snow.\n\nStorm. Two fixes. Coffee.\n\n12:00 The window shakes. Nothing moves in town but the snow, and one dog on a long chain, curled with its tail over its nose. Four bears, I hope, are curled the same way in the lee of a ridge, Pim in the middle where it is warmest.\n\n18:00 Ida says the new ice along this coast is breaking up. A week of freezing, back in the surf. Tomorrow I go and see how much is left.",
   "notes": [
    {
     "after": 1,
@@ -154,7 +176,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:40 Night batch: 5.4 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 69.3° W. -18 °C, clear, wind 10 m/s.\n\nThe storm is over and she has moved a few kilometres, little more. Six fixes in a small circle. She waited it out in the lee of something. She is good at that.\n\n11:00 The shore: broken plates of ice thrown up on the stones, grey and clear, some of them as big as a door. The sea behind them is black again, and steaming. The new ice had gone out overnight.\n\n14:30 Tagak called from Pond Inlet to ask how it looked here. I said it had gone. He said the same thing had happened there: \"It goes, it comes. Then it stays.\"\n\n16:00 Went out on the shore road to look at the water. A seal's head, then none. A ringed seal, I think, in the open water by the skerries. It dived. The ice will come back to it."
+  "previously": "a storm from the north, two fixes, and a week of new shore ice smashed back into the sea.",
+  "text": "06:40 Night batch: 5.4 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 69.3° W. -18 °C, clear, wind 10 m/s.\n\nThe storm is over. Six fixes in a small circle. They waited it out in the lee of something, and at 05:00 the activity sensor shows one big shake. A bear coming out of a snowdrift shakes like a wet dog, nose to tail, and anybody standing next to her gets a face full of snow. Somebody was standing next to her. Somebody always is.\n\n11:00 The shore: broken plates of ice thrown up on the stones, grey and clear, some as big as a door. The sea behind them black again, and steaming.\n\n14:30 Tagak called from Pond Inlet. \"Same here,\" he said. \"It goes, it comes. Then it stays.\" Then: \"How is the little one?\" I said Pim was fine, as far as a collar on his foster mother can tell me. He said that was quite far.\n\n16:00 Out on the shore road. A seal's head in the open water by the skerries, then none. A ringed seal, I think. It looked at the town for a while and dived. The ice will come back to it, and so will the bears."
  },
  {
   "date": "2027-11-10",
@@ -169,7 +192,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:40 Night batch: 3.6 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 69.3° W. -18 °C, twilight, calm.\n\nQuiet. She is lying in the same spot as yesterday, give or take.\n\n10:00 The shore has begun to freeze again, in the calm. A skin of ice between the broken plates. By noon it held a gull, standing, looking surprised.\n\n12:00 Wrote to Naja. I told her the sun is about to go away here, as it did at home. She wrote back a drawing of a sun with a face and a scarf. She does not ask after the bears this time. I notice that, and do not know what to do with it.\n\n18:00 -18 °C, no wind. Two hunters came into the guesthouse kitchen for tea. One of them, the older one, asked whether \"the mother\" was still on the shore. I said yes. He said \"She is waiting for it, like us.\""
+  "previously": "after the storm the shore ice was gone again; Tagak says it goes, it comes, then it stays.",
+  "text": "06:40 Night batch: 3.6 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 69.3° W. -18 °C, twilight, calm.\n\nQuiet. The same spot as yesterday, give or take.\n\n10:00 In the calm the shore has started to freeze again. A skin of ice between the broken plates. By noon it held a gull, standing, looking surprised.\n\n12:00 A letter from Naja, sent through her grandfather. A drawing: a sun with a face and a scarf, going down behind four bears on a hill. The smallest bear is standing on the biggest one's head. \"Pim wants to see the sea first,\" she wrote. Then: \"Is Koen fat yet?\" Not yet, I wrote back. Soon, I hope.\n\n18:00 Two hunters came into the guesthouse kitchen for tea. The older one asked whether \"the mother with the three\" was still on the shore. I said yes. He told me that young bears waiting for the ice slide down snowbanks on their bellies, over and over, because there is nothing else to do. He once watched two do it for an hour. \"And the mother?\" \"Asleep.\"\n\nSo that is what they did today. I have decided. Lisa feet first, steering. Koen nose first, into the wind. Pim every way at once, and then again."
  },
  {
   "date": "2027-11-11",
@@ -184,7 +208,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:50 Night batch: 31.5 km, east. Land, Baffin Island near Clyde River, 70.5° N 68.5° W. -16 °C, dark, clear, aurora.\n\nThirty-one and a half kilometres in a day, back along the coast toward town, to within about 5 km of the town's edge, up on the hills behind it. The longest since the 5th. The patrol will know. I wonder if she has smelled the ice. The wind turned to the north-west in the night and the bay went quiet.\n\n10:30 Photo. A hunter with an ice auger on the shore ice east of town, the hole beside his boot. He measured: ten centimetres. \"Not enough for her yet,\" he said, or I thought he said, in English that he did not need for me. Nearly.\n\n12:00 A bear can walk on about ten. But she is heavy. A big female with two yearlings at her side asks for more, and she will wait for it. Or she will not.\n\n13:10 Tagak by phone: the sun set at Pond Inlet this morning for the winter. He had stood outside and watched it go, the last rim. \"Back in February.\" Here we have two weeks more of it, low and red.\n\n19:00 Aqqaluk: the dogs are on the ice at Upernavik. Not here. The dark has come.",
+  "previously": "a calm rest day, a gull on new ice, and a family that, I have decided, spent it sliding down snowbanks.",
+  "text": "06:50 Night batch: 31.5 km, east. Land, Baffin Island near Clyde River, 70.5° N 68.5° W. -16 °C, dark, clear, aurora.\n\nThirty-one and a half kilometres, back along the coast toward town, to within about 5 km of its edge, up on the hills behind it. The wind turned north-west in the night and the bay went quiet. Has she smelled the ice? I think she has.\n\n10:30 Photo. A hunter with an ice auger on the shore ice east of town, the hole beside his boot. Ten centimetres. \"Not enough for her yet,\" he said. Nearly.\n\n12:00 One bear on her own can walk on about ten. But a big female with three young ones asks for more, and she will wait for it.\n\n12:20 Thursday, so I looked up. The eagle, low over the hills behind town, about where the fixes put the family. It circled twice and went off south. Was it looking at them? It was looking at something.\n\n13:10 Tagak: the sun set at Pond Inlet this morning, for the winter. He stood outside and watched the last rim go. \"Back in February.\" Here we have two more weeks of it, low and red.\n\n19:00 Aqqaluk: the dogs are out on the ice at Upernavik. Here, not yet. The bear patrol will be busy tonight, with a family of four on the hill.",
   "photos": [
    {
     "src": "/photos/2027-11-11-1-107b61802969f1dd.webp",
@@ -205,16 +230,11 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:40 Night batch: 16.4 km, west. Land, Baffin Island near Clyde River, 70.5° N 68.9° W. -16 °C, clear, wind 10 m/s.\n\nTurned back west after yesterday's east. Pacing. Seven fixes between the beach and the bluffs, back and forth. Looking for a way onto the ice that is not there yet?\n\n10:00 Walked the shore road to the end of the houses, then on. The bay is ice from the beach out to about 200 m in some places, grey and then white where the snow blew onto it, and the black water beyond.\n\n14:20 Spoke to the HTO about her. They have a report from a hunter: bear tracks on the beach, a female's and one smaller set beside them, about 20 km north of the airstrip, yesterday. Two sets, as on the 28th of October. I asked whether the female's prints looked doubled, deeper, as if stepped in twice. The hunter had not looked that closely; why would he. Aqqaluk said it on 3 December last year: the small ones step in her tracks. Koen walks in his mother's prints, Lisa beside them. I wrote the date in the table, and then \"two sets: three bears\" in pencil, and then sat with the pencil.\n\n17:30 Dinner: char from a freezer in the guesthouse, boiled, with potatoes. I ate everything on the plate.",
-  "notes": [
-   {
-    "after": 3,
-    "text": "Two sets, three bears. Koen walks in her prints. I am sure. Nearly."
-   }
-  ],
+  "previously": "the family came to the hills behind town in one long night walk; the shore ice is ten centimetres and growing.",
+  "text": "06:40 Night batch: 16.4 km, west. Land, Baffin Island near Clyde River, 70.5° N 68.9° W. -16 °C, clear, wind 10 m/s.\n\nBack west after yesterday's east. Seven fixes between the beach and the bluffs, back and forth, back and forth. Pacing, like someone waiting for a bus that is late.\n\n10:00 Walked the shore road past the last houses. The bay is ice out to about 200 m in places, grey, then white where snow blew onto it, then black water.\n\n14:20 The hunters' office had a report: bear tracks on the beach about 20 km north of the airstrip, yesterday. Two sets. A big one, and a middling one beside it. Two sets for four bears? The hunter came in himself to tell me, which was kind. The big prints were doubled at the heel, as if stepped in twice. And in the middling prints, small round ones, and beside them more small ones, where a short leg had missed.\n\nKoen in his mother's prints, as Aqqaluk told me a year ago. Pim in Lisa's, and not always managing it.\n\n16:00 I wrote \"two sets: four bears\" in the table, in pencil, and drew a very small bear hopping. Then I rubbed the bear out. Then I drew it again.\n\n17:30 Dinner: char from the guesthouse freezer, boiled, with potatoes. I ate everything on the plate.",
   "event": {
    "kind": "event",
-   "title": "Two sets of tracks on the beach: Koen in her prints"
+   "title": "Two sets of tracks for four bears on the beach"
   }
  },
  {
@@ -230,7 +250,18 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:30 Night batch: 4.5 km. Rest. Land, Baffin Island near Clyde River, 70.4° N 68.9° W. -17 °C, clear, wind 10 m/s.\n\nResting at the southern end of her pacing, within sight of the coast.\n\n11:00 The ice along the coast has taken. On the 11th a hunter measured ten centimetres. Today: twelve, said a boy at the shop, who had been out with his father. Then the wind came up and the boy said \"maybe not so good.\"\n\n15:00 Ida on the phone, cheerful for her. \"The whole of the north-west of the bay is frozen. Your coast is next.\" I said the bear is waiting on it. She said \"Then it will be soon.\"\n\n21:30 Read about nothing for an hour. Bed."
+  "previously": "two sets of tracks on the beach for four bears: Koen stepping in his mother's prints, Pim hopping in Lisa's.",
+  "text": "06:30 Night batch: 4.5 km. Rest. Land, Baffin Island near Clyde River, 70.4° N 68.9° W. -17 °C, clear, wind 10 m/s.\n\nResting at the south end of her pacing, within sight of the coast.\n\n11:00 A boy at the shop had been out on the ice with his father. Twelve centimetres, he said. And a bear already on it. A young male, out off the point, walking low and wide with his legs spread, the way a bear walks when the ice bends under him. In his left ear: something yellow.\n\nSam.\n\nOf course Sam. Days before anybody sensible. The ice bent and he went anyway. At a crack he waited for nobody, plunged a paw in, and came up with a seal. A small one. The boy's father said a patient bear would have had the big one that came up a minute later at the same crack.\n\n12:30 Then the wind came up, and the boy said \"maybe not so good.\" Sam, he said, went back toward land fast, with his seal, flat as a rug.\n\n15:00 Ida, cheerful for her. \"The north-west of the bay is frozen. Your coast is next.\" I said Aputsiaq was waiting on it. \"Then it will be soon.\"",
+  "notes": [
+   {
+    "after": 4,
+    "text": "Sam is on the ice. Sam has a seal. Sam is a verb."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Sam first onto the thin new ice, and gets a seal"
+  }
  },
  {
   "date": "2027-11-14",
@@ -245,10 +276,11 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:50 Night batch: 1.1 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 68.9° W. -16 °C, overcast, light snow.\n\nBarely a move: six fixes within 100 m. She is lying in a day bed in a drift, snow settling on her back, almost certainly.\n\nLife update. Condition, as far as I can tell: thin. Fat score 2, maybe lower. Nobody has seen her closer than the helicopter on 15 October, so I am guessing from the arithmetic: about 112 days at a kilogram a day, so around 110 kg gone since the swim, give or take twenty, with the nursing of two on top. She was about 190 kg at the capture in March, and heavier in July. So perhaps 100 kg now, less than that if the fat is as gone as it looks. I write \"about 100\" and know it is more like a feeling. The yearlings: Lisa nearly her size, the helicopter crew said. Koen thin since September, but walking on 15 October, and walking in her prints since. They lie down when she lies down.\n\n10:30 Called Aqqaluk about it. \"A mother keeps going,\" he said, again. \"She is the one who knows how much is left.\"\n\n15:00 Snow. The first that stays and does not blow off.",
+  "previously": "Sam was first onto the thin new ice off the point and got a small seal; the family still waits ashore.",
+  "text": "06:50 Night batch: 1.1 km. Rest. Land, Baffin Island near Clyde River, 70.5° N 68.9° W. -16 °C, overcast, light snow.\n\nSix fixes within 100 m. A day bed in a drift, snow settling on four white backs.\n\nLife update. Aputsiaq: thin. Fat score 2, maybe lower. Nobody has seen her since the helicopter on 15 October, so I am guessing from arithmetic: about 112 days at a kilogram a day, and three young ones nursing now and then. She was about 190 kg at the capture in March. Perhaps 100 kg now. I write \"about 100\" and know it is more of a feeling. Lisa: nearly her size, the helicopter crew said, and in charge. Koen: thin since September, but walking, in her prints. Pim: small, and in nobody's charge but Lisa's.\n\n10:30 Called Aqqaluk about it. \"A mother keeps going,\" he said. \"She is the one who knows how much is left.\"\n\n15:00 Snow. The first that stays. Big soft flakes, coming straight down. Koen, who likes his weather sideways, will have been confused. I think he tried to catch them. I think Pim helped. Snowflakes are not the wind, so it does not count for the tally, and I am the referee.",
   "event": {
    "kind": "update",
-   "title": "Condition: thin, fat score 2, perhaps about 100 kg"
+   "title": "Thin: fat score 2, perhaps about 100 kg"
   }
  },
  {
@@ -264,7 +296,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:40 Night batch: 4 km. Rest. Land, Baffin Island near Clyde River, 70.4° N 68.8° W. -19 °C, clear, wind 10 m/s.\n\nShe has moved about 12 km south-east since the 13th, toward the shore at the mouth of the bay near town, and is lying up at the head of a beach, I'd say. 114 days of a fast tomorrow.\n\n09:00 The monitor came by the guesthouse to tell us to keep the doors shut at night. The bear patrol had a real one at the dump again, a young male, scared off with a truck horn and a banger. \"It is the season,\" she said. \"They are all hungry.\"\n\n13:00 I asked her how it looks to her, the patrol. She said: \"You never know until it is on the ice.\"\n\n18:00 Wind from the north. Colder tomorrow."
+  "previously": "four bears asleep in a drift under the first snow that stays; off the point, the new ice is nearly holding.",
+  "text": "06:40 Night batch: 4 km. Rest. Land, Baffin Island near Clyde River, 70.4° N 68.8° W. -19 °C, clear, wind 10 m/s.\n\nShe has moved about 12 km south-east since the 13th, to the head of a beach near the mouth of the bay. Lying up, looking at the ice, I'd say.\n\n09:00 The bear-patrol monitor came by to tell us to keep the doors shut at night. They had a real one at the dump again, a young male, scared off with a truck horn and a banger. I asked if he had a yellow tag. She gave me a funny look. No tag. Sam, it seems, has better places to be, and I am a little proud of him.\n\n13:00 I asked her how the ice looks to her. She said: \"You never know until it is on the ice.\"\n\n16:00 One fix, at 12:00, is 300 m out from the others, toward the water. The next is back. She went down to look at the sea and came back. They all went, I am sure, Lisa first, the Field Marshal inspecting the front. The front was not ready.\n\n18:00 Wind from the north. Colder tomorrow. Colder is good."
  },
  {
   "date": "2027-11-16",
@@ -279,7 +312,8 @@
    "n": 5,
    "title": "The Long Wait on Land"
   },
-  "text": "06:30 Night batch: 2 km. Rest. Land, Baffin Island near Clyde River, 70.4° N 68.8° W. -18 °C, overcast, light snow.\n\nWaiting. She is on the coast, at the head of a beach I can see on the map, perhaps three or four kilometres from the edge of the ice. Six fixes, all within 200 m.\n\n10:00 The hunters say there is ice now off the point, 12 to 15 cm. The wind has dropped and it is holding.\n\n12:00 I wrote the last page of the autumn table. Did not write: tomorrow.\n\n20:00 I do not know what I expected. A bear that waits has no idea that anyone is waiting with her. I hate how well that fits me too."
+  "previously": "the family lies at the head of a beach near the mouth of the bay; the young male at the dump was not Sam.",
+  "text": "06:30 Night batch: 2 km. Rest. Land, Baffin Island near Clyde River, 70.4° N 68.8° W. -18 °C, overcast, light snow.\n\nWaiting. Six fixes, all within 200 m, at the head of a beach I can see on the map, three or four kilometres from the edge of the ice.\n\n10:00 The hunters say there is ice now off the point, 12 to 15 cm. The wind has dropped and it is holding.\n\n11:00 The activity sensor, all morning: lying, lying, lying. Then a small wriggle every few minutes. That is what a mother's collar looks like when two young bears are wrestling against her side and a third is trying to join in from the top. As far as I can tell there are no rules, and Pim wins.\n\n12:00 I wrote the last page of the autumn table. Did not write: tomorrow.\n\n20:00 One more batch before bed. Still lying. Still waiting. A bear who waits has no idea that anybody is waiting with her. I put my boots by the door anyway, and set the alarm for five."
  },
  {
   "date": "2027-11-17",
@@ -295,7 +329,8 @@
    "title": "Home on the Ice",
    "opens": true
   },
-  "text": "06:30 Night batch: 48.9 km, a long walk north. Fast ice off Clyde River, 70.9° N 68.8° W. -18 °C, clear, calm, frost smoke over the bay.\n\nDay 352. She is on the ice. 115 days ashore, since the swim on 25 July. Six fixes, all good, and the last ones about 48 km north of where she was at midnight, well out on the new ice.\n\nLife event: back on the ice, 17 November, after 115 days ashore.\n\n09:00 Went to the point with two hunters and a snowmobile before it was light. Frost smoke standing over the open water at the edge, pale pink under the first light, and the ice, grey and flat, running out from the beach into it.\n\n10:15 Photo. Her tracks going out from the beach onto the new ice: two sets, one large, one nearly as large, side by side. Two sets for three bears: the large prints doubled at the heel, where Koen stepped in his mother's, as Aqqaluk said he would. The other set is Lisa's, a little out to the side and a little ahead. Not a break in any of them. \"Heavy,\" the hunter said of the mother. \"She knew.\"\n\n13:00 Rang Aqqaluk. He said nothing for a few seconds. Then: \"Good.\"\n\n15:00 Ida: \"I told you. A week.\" I told her it was two, and she said, \"Two, then.\"",
+  "previously": "114 days ashore, a family lying at the head of a beach, and new ice off the point that was finally holding.",
+  "text": "06:30 Night batch: 48.9 km, a long walk north. Fast ice off Clyde River, 70.9° N 68.8° W. -18 °C, clear, calm, frost smoke over the bay.\n\nDay 352. They are on the ice.\n\n115 days ashore, since the swim on 25 July. Six fixes, all good, and the last ones about 48 km north of where she was at midnight, well out on the new ice. She did not stroll onto it. She went.\n\n09:00 To the point with two hunters and a snowmobile before it was light. Frost smoke stood over the open water at the edge, pale pink in the first light: sea steam, the warm sea breathing into the cold air. The ice, grey and flat, ran from the beach out into it.\n\n10:15 Photo. Their tracks going out from the beach onto the new ice. Two sets, side by side. The big prints doubled at the heel, where Koen stepped in his mother's. The other set a little ahead and to the side: Lisa's. And in Lisa's, small round prints, with little skid marks between them where somebody short-legged had slid. Pim, on his first new ice. Not a break in any of the lines. \"Heavy,\" the hunter said of the mother. \"She knew.\"\n\n13:00 Rang Aqqaluk. He said nothing for a few seconds. Then: \"Good.\"\n\n15:00 Ida: \"I told you. A week.\" I told her it was two. \"Two, then.\"\n\n17:00 Now they need a seal. Four months without one.",
   "notes": [
    {
     "after": 4,
@@ -305,7 +340,7 @@
   "photos": [
    {
     "src": "/photos/2027-11-17-1-6337f990240e0cf8.webp",
-    "caption": "Frost smoke over the bay, and her tracks going out onto the new ice."
+    "caption": "Frost smoke over the bay, and their tracks going out onto the new ice: two sets for four bears, Koen in hers, Pim in Lisa's."
    }
   ],
   "event": {
@@ -326,7 +361,8 @@
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:40 Night batch: 13.4 km, south-east. Fast ice off Clyde River, 70.8° N 68.4° W. -19 °C, overcast, light snow.\n\nShe has moved back towards the coast a little, still on the ice. Not out to the floe edge: she walks, stops, walks. Still-hunting at breathing holes, I think. The fixes stop at points, stay a while. The yearlings will be beside her, learning by watching. 13 km is nothing to a bear.\n\n10:00 The ice here is perhaps 15 cm, which a hunter said was fine for a skidoo near the shore, but he would not take it out to the edge.\n\n14:00 Did the sums on her last meal. Last seal that anyone saw her take: July, on the floe edge. Four months without. If she has made a kill today, I will know from the fixes tomorrow.\n\n19:00 Wind from the south-west. Warmer, -19. Moved the table by hand."
+  "previously": "after 115 days ashore the whole family walked out onto the new ice in one long night; now they need a seal.",
+  "text": "06:40 Night batch: 13.4 km, south-east. Fast ice off Clyde River, 70.8° N 68.4° W. -19 °C, overcast, light snow.\n\nBack toward the coast a little, still on the ice. Walk, stop, walk. The stops are long. Still-hunting, I think: waiting beside a breathing hole, a small hole a ringed seal keeps open with the claws of its front flippers, for the seal to come up for air. The young ones will be lying near her, chins on the snow, trying to be as still as she is. Aputsiaq: very still. Lisa: quite still. Koen: still, except his nose. Pim: not still.\n\n10:00 The ice here is about 15 cm. Fine for a snowmobile near the shore, a hunter said, but not out at the edge.\n\n11:45 Thursday. The eagle came in low over the new ice from the south, through the falling snow, and sat for a minute on a pressure ridge. Then it went on north, toward the fixes. Watching. It is always watching.\n\n14:00 The sums. The last seal anybody saw her take was in July. If she makes a kill, I will know from the fixes: a kill looks like a knot, six fixes in one small place.\n\n20:00 Last batch of the day. The last two fixes are 40 m apart. I am going to bed. I am not going to sleep."
  },
  {
   "date": "2027-11-19",
@@ -339,27 +375,28 @@
   "kind": "kill",
   "cubs": {
    "count": 2,
-   "how": "hunters on the new ice: the female and both yearlings at a seal she killed"
+   "how": "hunters on the new ice: all four at a seal she killed, Pim with a strip of skin"
   },
   "chapter": {
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:30 Night batch: 1.1 km. Kill. Fast ice off Clyde River, 70.8° N 68.4° W. -21 °C, ice fog.\n\nSix fixes in a circle of 60 m. That is how a kill looks from a satellite.\n\n09:30 Photo from the hunters, sent by the HTO office at breakfast: two of them on the ice since the early morning, who came across her at about 08:00, from a long way off. The female, with the collar showing, and both yearlings beside a seal carcass, a patch of red on the snow. One large, standing off a little and looking about. One smaller, eating, and lifting his nose into the wind between bites. They stayed back at about 300 m, saw them feed for a while and went home. \"Fat on the ice all round it,\" said one. She has taken a seal at last.\n\nLife event: first seal since July, 19 November, both yearlings with her.\n\n11:00 Both. I have written \"both yearlings at the kill, Koen eating\" in the table, and it is a plain sentence, and I read it four times.\n\n15:00 Rang Aqqaluk, then Ida, then Pipaluk, to tell them. Pipaluk wanted to know if the hunters could take a hair sample from the ice. I said no.",
+  "previously": "the family was still-hunting at breathing holes on the new ice, and last night the fixes stopped moving.",
+  "text": "06:30 Night batch: 1.1 km. Kill. Fast ice off Clyde River, 70.8° N 68.4° W. -21 °C, ice fog.\n\nSix fixes in a circle of 60 m. That is how a kill looks from a satellite.\n\n09:30 Photo, from two hunters who came across them at about 08:00 out of the ice fog, sent on by the hunters' office at breakfast. The mother, collar showing, at a seal she has killed. A large yearling standing off a little, looking about. A smaller one eating, and lifting his nose into the wind between bites. And, said the hunters, a little one just out of the picture, dragging a strip of seal skin backwards across the ice with all four legs braced. They stayed back about 300 m, watched them eat, and went home. She has taken a seal at last.\n\n11:00 All four. I wrote \"all four at the kill, Koen eating\" in the table. A plain sentence. I read it four times.\n\n15:00 Rang Aqqaluk, then Ida, then Pipaluk, who asked if the hunters could take a hair sample. No. Then Aqqaluk again, so Naja could hear it. Naja had one question: \"Did Pim get some?\" Yes. Pim got the skin, and fought it, and won.",
   "notes": [
    {
-    "after": 4,
+    "after": 3,
     "text": "Koen at dinner: one bite, one weather report. Repeat."
    },
    {
-    "after": 4,
+    "after": 3,
     "text": "Lisa stands guard while the troops eat. Field Marshal duties."
    }
   ],
   "photos": [
    {
     "src": "/photos/2027-11-19-1-0991c4a31a25c471.webp",
-    "caption": "Her first seal since July, photographed by the hunters from a long way off. Three bears at it.",
+    "caption": "Her first seal since July, from the hunters, a long way off. Lisa looking about, Koen eating. Pim is just out of frame, fighting the skin.",
     "notes": [
      {
       "text": "Koen, forecasting ↓",
@@ -371,7 +408,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "First seal since July; Lisa and Koen at the kill"
+   "title": "Her first seal since July; all four at the kill"
   }
  },
  {
@@ -383,17 +420,26 @@
   "tempC": -21,
   "weather": "clear, wind 10 m/s",
   "kind": "kill",
+  "cubs": {
+   "count": 2,
+   "how": "hunters on the new ice: all four at the kill, Lisa stares down a fox, Pim chasing skin"
+  },
   "chapter": {
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:40 Night batch: 0.9 km. Kill. Fast ice off Clyde River, 70.8° N 68.4° W. -21 °C, clear, wind 10 m/s.\n\nStill at the kill. Six fixes, the same 50 m. A seal is perhaps 50 to 60 kg of useful food, mostly fat, mostly blubber, and a bear takes the skin and blubber first when she is hungry. She is eating and sleeping beside it, and the yearlings too. Three bears on one seal.\n\n12:00 The hunters out again: the carcass almost gone. The mother and Lisa lying near it, watching them. Koen was up, because the wind had taken a flap of the seal's skin and was rolling it away over the ice. He ran it down and sat on it. They did not stay.\n\n15:00 Packed the field bag, then the second bag. I leave tomorrow. The room looks smaller with everything in the bags. The monitor knocked to say goodbye and handed me a bar of chocolate, which was unexpected and which I accepted.\n\n18:30 Wrote to the HTO: thanks. Hard to write something that is more than thanks.",
+  "previously": "the first seal since July, all four at the kill, Koen eating and Pim at war with a strip of skin.",
+  "text": "06:40 Night batch: 0.9 km. Kill. Fast ice off Clyde River, 70.8° N 68.4° W. -21 °C, clear, wind 10 m/s.\n\nStill at the kill. A ringed seal is mostly blubber, the thick fat under the skin, and a hungry bear eats that first. Eat, sleep, eat. Four bears on one seal.\n\n12:00 The hunters went out again and phoned the office, and the office phoned me. The carcass is almost gone. A fox had come in, a small white arctic fox, the way they follow bears all winter for scraps. It got within ten metres. Lisa stood up and looked at it. It went back to twenty.\n\nThen the wind took a flap of seal skin and rolled it away over the ice, end over end. Koen was up at once. He ran it down, pounced, missed, pounced, and sat on it. And stayed sitting on it, looking round, as if waiting for applause.\n\nPim, the hunters said, spent the next ten minutes trying to make the wind take something else, so he could catch it too.\n\n15:00 Packed the field bag, then the second bag. I leave tomorrow. The monitor knocked to say goodbye and gave me a bar of chocolate, which I accepted.\n\n18:30 The office again. The hunters will go out once more tomorrow, early. \"There is another bear about,\" they said. \"A young one.\" I asked about his ear. They will look.",
   "notes": [
    {
-    "after": 2,
+    "after": 3,
     "text": "Koen vs. wind: 2–32. His second point, seven months after the first."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Koen sits on a flap of seal skin: a point off the wind"
+  }
  },
  {
   "date": "2027-11-21",
@@ -404,11 +450,32 @@
   "tempC": -21,
   "weather": "twilight, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 2,
+   "how": "hunters on the new ice: all four at breathing holes, Koen and Pim behind, Sam waiting at a hole nearby"
+  },
   "chapter": {
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:30 Night batch: 14.1 km. Fast ice off Clyde River, 70.7° N 68.1° W. -21 °C, twilight, calm.\n\nShe left the kill in the night and went south-east along the ice, a short day for a bear who has just eaten. Heading for the next breathing holes. Where I would go, if I knew.\n\n08:00 Last coffee in the guesthouse. The cook put a bag of dried char in my coat pocket. In the car to the airstrip I could see the sun, a thin red lid on the south-east hills, for perhaps half an hour. The last week of it here.\n\n12:45 The plane up to Iqaluit. The bay from the window: white along the coast, then grey, then black with a few pale lines. Looked for tracks. Of course there was nothing to see.\n\n17:30 Iqaluit. The airport has a hundred chairs and I have a hundred things I am not carrying. Fixes on the phone, as in June. She is still there. I am the one who left."
+  "previously": "the family finished their seal, Lisa stared down a fox, Koen beat the wind, and a young bear was about.",
+  "text": "06:30 Night batch: 14.1 km. Fast ice off Clyde River, 70.7° N 68.1° W. -21 °C, twilight, calm.\n\nShe left the kill in the night and went south-east, to the next breathing holes.\n\n07:15 The hunters' office, before my taxi. The hunters were out at first light and saw the family at a row of breathing holes: Aputsiaq lying at one, chin down, Lisa at another, Koen and Pim behind them pretending to be rocks. And at a hole a hundred metres off, a young male with a yellow tag in his left ear.\n\nSam. Lying still.\n\nPhoto. The hunters' picture: a young bear stretched flat by a hole, the family small and white beyond him. He waited, they said, as long as she waited. He did not charge. He did not dig. He did not go zoom. Forty minutes. Then she struck, and a minute later so did he. Two seals, out of two holes, a hundred metres apart.\n\n08:00 Last coffee in the guesthouse. The cook put a bag of dried char in my coat pocket. From the car to the airstrip, the sun: a thin red lid on the south-east hills.\n\n12:45 The plane to Iqaluit. White along the coast, then grey, then black. I looked for tracks. Of course there was nothing.\n\n17:30 Iqaluit. Fixes on the phone. They are still there. I am the one who left.",
+  "notes": [
+   {
+    "after": 4,
+    "text": "Sam has waited. Sam has a seal. Sam is a verb, but a slower one."
+   }
+  ],
+  "photos": [
+   {
+    "src": "/photos/2027-11-21-1-ab88a898cef16004.webp",
+    "caption": "Sam, flat and still by his hole, the family small and white beyond him. He waited as long as she did. Two holes, two seals."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Sam hunts beside the family; both get a seal"
+  }
  },
  {
   "date": "2027-11-22",
@@ -423,7 +490,8 @@
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:50 Night batch: 3.7 km. Rest. Fast ice off Clyde River, 70.7° N 68.0° W. -20 °C, clear, wind 10 m/s.\n\nA rest day for her, after the walk and the meal. I read it on the phone in a hotel room in Iqaluit with a window onto a car park.\n\n11:00 Flight to Nuuk, late, with two hours' wait on the ground and a man who talked about fish. Landed after dark. The airport smells like Greenland: coffee, wet boots, fish. It is more of a relief than I expected.\n\n19:00 Nuuk, a night. Nothing on this trip went the way I planned except the flights, which were late.\n\n22:30 Fixes again: 3.7 km. Fine. Bed."
+  "previously": "Sam waited at a hole beside the family and both got a seal; then I flew away from all of them, to Iqaluit.",
+  "text": "06:50 Night batch: 3.7 km. Rest. Fast ice off Clyde River, 70.7° N 68.0° W. -20 °C, clear, wind 10 m/s.\n\nA rest day after the walk and the meal. I read it on my phone in a hotel room in Iqaluit with a window onto a car park.\n\nWhat does a family of bears do with full bellies and a wind of 10 m/s? I know what I would like them to do. Aputsiaq asleep. Lisa sitting up, on watch, pretending not to be sleepy. Koen out in the wind, nose high, taking readings. Pim stalking Koen's tail, half a metre behind, very proud of himself.\n\n11:00 Flight to Nuuk, late, two hours on the ground and a man who talked about fish. Landed after dark. The airport smells like Greenland: coffee, wet boots, fish. More of a relief than I expected.\n\n19:00 Nuuk, one night. Nothing on this trip went as planned except the flights, which were late, as planned.\n\n22:30 Fixes: still resting. Sam, wherever he is, probably isn't."
  },
  {
   "date": "2027-11-23",
@@ -438,10 +506,11 @@
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:30 Night batch: 52.1 km, east. Sea ice, 70.6° N 66.6° W. -19 °C, clear, calm.\n\nA long walk. 52 km, out from the coast of Baffin Island, farther from land than before, on the new ice. The yearlings at her heels, presumably, though I cannot see them: Lisa a step ahead, Koen in her prints. A good walk on a good day.\n\n09:00 Nuuk to Ilulissat. Over the bay again: all white. Ice from Greenland to the horizon, then a lead like a pencil line.\n\n12:30 Ilulissat. The icefjord, the sky silver. A bowl of soup in the airport, then a wait with the other passengers for the Upernavik plane. Dark by 14:30.\n\n18:40 The last leg. Small plane, very full. Arrived Upernavik at 20:10. Dark and about -12 °C. Aqqaluk was at the airstrip with the sledge, and Naja asleep in a blanket on top of it. I hadn't expected either. He took my bag and said, \"Welcome.\" The dogs barked.",
+  "previously": "a lazy day on full bellies for the family, and a long, late day of airports for me.",
+  "text": "06:30 Night batch: 52.1 km, east. Sea ice, 70.6° N 66.6° W. -19 °C, clear, calm.\n\nA big walk. 52 km east, off the fast ice and out onto the pack, the moving sea ice of the open bay, farther from land than at any time since July. Lisa a step ahead, I suppose, Koen in the big prints, Pim in Lisa's, hopping. Off to see what the winter has put out there.\n\n09:00 Nuuk to Ilulissat. Over the bay: all white. Ice from Greenland to the horizon, then a lead, a crack of open water, like a pencil line.\n\n12:30 Ilulissat. Soup at the airport, then a wait for the Upernavik plane. Dark by 14:30.\n\n18:40 The last leg. A small plane, very full. Upernavik at 20:10, dark, about -12 °C. Aqqaluk was at the airstrip with the sledge, and Naja asleep in a blanket on top of it. I had not expected either. He took my bag. \"Welcome.\" The dogs barked. Naja woke up just long enough to ask \"Did you bring Pim?\" and went back to sleep.",
   "event": {
    "kind": "event",
-   "title": "52 km east, out on the new sea ice"
+   "title": "52 km east, out onto the pack"
   }
  },
  {
@@ -457,7 +526,8 @@
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:20 Night batch: 29.3 km, north-west. Sea ice, 70.8° N 67.2° W. -20 °C, clear, calm.\n\nUp at 06:00 in the station, with the whole place dark and cold: the heater had been off for a month. I lit it. The kettle, the stove, the coffee tin, all where I left them in June.\n\n12:00 Photo. The blue noon from the station steps. The houses on the island, the lit windows, a pale pink glow on the southern horizon, no sun. Home, or the nearest thing to it. The sun went at Upernavik about ten days ago, and will be back at the end of January.\n\n15:00 Aqqaluk and Naja came for tea. Naja showed me a drawing with two small bears and one big one. The small one at the back had his nose in the air. She asked: \"Did Koen get some seal?\" I told her what the hunters saw: all three at the seal, Koen eating, and lifting his nose into the wind between bites. \"He is checking the weather,\" she said, as if that were obvious. \"Did Lisa share?\" Aqqaluk answered: \"The mother eats first. Then they eat. Then they sleep. That is how it goes.\"\n\n20:00 Naja asleep on the bench. Aqqaluk carried her home.",
+  "previously": "the family walked 52 km out onto the pack, and I came home to Upernavik on a very full little plane.",
+  "text": "06:20 Night batch: 29.3 km, north-west. Sea ice, 70.8° N 67.2° W. -20 °C, clear, calm.\n\nThe family turned north-west, back toward the fast ice. Perhaps they did not like what they found on the pack. Or Lisa wanted to see it, and Aputsiaq let her, and now everybody is coming back.\n\n06:30 The station, dark and cold: the heater had been off for months. Lit it. The kettle, the stove, the coffee tin, all where I left them.\n\n09:00 On the roof of the shed: the raven. Our raven, the thief, who robbed this step all last winter. It looked at me as if I owed it rent. I put the bread inside.\n\n12:00 Photo. The blue noon from the station steps. The houses, the lit windows, a pale pink glow on the southern horizon, and no sun. Home, or the nearest thing.\n\n15:00 Aqqaluk and Naja came for tea. Naja had a drawing: four bears. A big one, a middling one in front, a middling one at the back with his nose in the air, and a very small one riding on the back one's back. \"Did Koen get some seal?\" All four did, I said, and told her about the fox, and the skin, and Koen sitting on it. \"He beat the wind,\" she said, satisfied. Aqqaluk: \"The mother eats first. Then they eat. Then they sleep.\"",
   "photos": [
    {
     "src": "/photos/2027-11-24-1-b60d7d970845f1d1.webp",
@@ -478,7 +548,8 @@
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:40 Night batch: 2 fixes, 2.4 km. Sea ice, 70.8° N 67.2° W. -18 °C, blizzard, wind 20 m/s.\n\nBlizzard. Two fixes. Coffee.\n\n14:00 Nothing moves outside. The wind takes the snow off the roof in sheets. In the lee of the station, a drift up to the window sill.\n\n17:00 Phone off, then on: Ida's chart. The ice is all but closed in the north and west.",
+  "previously": "home at the station, the raven thief is back on the shed roof, and the family turned back toward the fast ice.",
+  "text": "06:40 Night batch: 2 fixes, 2.4 km. Sea ice, 70.8° N 67.2° W. -18 °C, blizzard, wind 20 m/s.\n\nBlizzard. Two fixes. Coffee.\n\n14:00 Nothing moves outside. The wind takes the snow off the roof in sheets. A drift up to the window sill.\n\n16:00 Thursday, and no eagle. Nobody flies in this.\n\n17:00 Ida's chart: the ice is all but closed in the north and the west. Out there, four bears lie in the lee of a ridge with their backs to the wind. Three of them, anyway.",
   "notes": [
    {
     "after": 1,
@@ -495,11 +566,26 @@
   "tempC": -15,
   "weather": "clear, wind 10 m/s",
   "kind": "normal",
+  "cubs": {
+   "count": 2,
+   "how": "hunters from Clyde River: the family at holes on the fast-ice edge, Pim at one of his own"
+  },
   "chapter": {
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:40 Night batch: 27.6 km, west. Fast ice off Clyde River, 70.8° N 67.9° W. -15 °C, clear, wind 10 m/s.\n\nBack in sight of the coast after the storm, and onto the fast ice again, west of where she was on the 24th. I think she sheltered out on the pack, out of the wind, and now she is coming back to the seals along the fast-ice edge. That is where the seals are.\n\n09:00 Station in winter mode: the stove lit, the generator tested, the water bucket brought in so that it thaws. Hung the winter charts on the wall again. The big map of the bay, with a pin for every day of the year, hardly any pins left in the box.\n\n13:00 Aqqaluk came with a haunch of something for the freezer. I did not ask.\n\n15:30 Ida by phone, from Copenhagen. \"Across from the north and the west it is closing; the south-east is still thin; the middle is next.\" She sounded pleased. It is not usual."
+  "previously": "a blizzard of 20 m/s out on the pack; two fixes, and a meteorologist who surely took another loss.",
+  "text": "06:40 Night batch: 27.6 km, west. Fast ice off Clyde River, 70.8° N 67.9° W. -15 °C, clear, wind 10 m/s.\n\nBack to the fast ice after the storm, west of where she was on the 24th. She sheltered out on the pack, I think, and now she is coming back to the seals along the fast-ice edge.\n\n09:00 Station in winter mode: stove lit, generator tested, the water bucket brought in to thaw. The big map of the bay on the wall, a pin for every day of the year. Hardly any pins left in the box.\n\n11:30 News from Clyde River, from Aqqaluk's phone friend there, through Aqqaluk, who came over to translate and drink my coffee. Hunters saw the family this morning at the edge. Aputsiaq at a breathing hole. Lisa at another. Koen at a third, a little apart, nose into the wind. And Pim, at a hole of his own, very small. He lay down exactly like his foster mother, chin on the snow. He lasted, the hunters think, about four minutes. Then he put his whole head in the hole to see if anybody was home.\n\n12:30 The eagle. Over the harbour, low, heading north. On a Friday. A whole day late, with no apology. I said so out loud. Aqqaluk said it was probably the blizzard. I said that is no excuse.\n\n15:30 Ida: \"The middle of the bay is next.\" She sounded pleased. That is not usual.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Pim's first still-hunt: four minutes. A personal best."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Pim's first try at a breathing hole: four minutes"
+  }
  },
  {
   "date": "2027-11-27",
@@ -514,7 +600,8 @@
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:30 Night batch: 2.8 km. Kill. Fast ice off Clyde River, 70.8° N 67.9° W. -16 °C, ice fog.\n\nA cluster of six fixes in 100 m. She has killed again, eight days after the last. That is good. The yearlings must have eaten too, I hope. Koen most of all.\n\n10:00 No news from the hunters. In ice fog, nobody will see anything. I looked at the fixes for a long time anyway.\n\n14:00 She is not far from the place where she fed on the 20th, a few kilometres east of it. A seal every week or so is enough to keep a bear from sliding. It does not make her fat.\n\n17:00 Bjarne wrote from Denmark to ask whether the stove still works. It does, after some coaxing.",
+  "previously": "Pim had his first try at a breathing hole, and the Thursday eagle turned up a whole day late.",
+  "text": "06:30 Night batch: 2.8 km. Kill. Fast ice off Clyde River, 70.8° N 67.9° W. -16 °C, ice fog.\n\nA knot of six fixes in 100 m. She has killed again, eight days after the last. Four bears eating. Koen most of all, I hope.\n\n10:00 No news from the hunters. In ice fog nobody sees anything. I looked at the fixes for a long time anyway, as if they might show me who was eating what.\n\n12:00 I asked Aqqaluk whose hole it was, the mother's or Pim's. \"Hers,\" he said, without even looking at the map. \"The little one's seal is still in the sea, laughing.\"\n\n14:00 She is a few kilometres east of where they fed on the 20th. A seal every week or so keeps a bear from sliding. It does not make her fat. But it is the right direction, and the winter is long, and it is full of seals.\n\n17:00 Bjarne wrote from Denmark to ask whether the station stove still works. It does, after coaxing. He sent a recipe for fish soup, for one, \"for a long winter\". I made it. It was very good.",
   "event": {
    "kind": "event",
    "title": "A second kill, eight days after the first"
@@ -533,7 +620,8 @@
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:30 Night batch: 3.5 km. Rest. Fast ice off Clyde River, 70.8° N 68.0° W. -21 °C, clear, calm.\n\nA day bed on the ice beside what is left of the kill. Digesting. Six fixes within a very small place.\n\n10:00 Spent the morning on the paperwork nobody warns you about: the shipment of the tubes from the summer, the autumn report, a form for the nine months of fixes.\n\n14:00 Walked to the harbour in the blue noon with Naja, who wanted to show me a hole in the ice by the pier where she says a seal comes up. We stood for twenty minutes. No seal. \"Maybe he knows we are here,\" she said. Perhaps.\n\n16:00 She asked how a bear knows where a hole is. I said the nose. \"Like a dog?\" \"Better than a dog.\" Naja decided that was fair."
+  "previously": "a second seal, eight days after the first, eaten in an ice fog where nobody could watch.",
+  "text": "06:30 Night batch: 3.5 km. Rest. Fast ice off Clyde River, 70.8° N 68.0° W. -21 °C, clear, calm.\n\nA day bed on the ice beside what is left of the kill. Six fixes in a very small place.\n\nThe activity sensor shows her flat out, and then, every hour or so, a heave and a roll. Somebody is wrestling against her. Last December it was two small yearlings who fell over their own feet. Now it is two bears nearly as big as she is, and one small one in the middle, and she rolls with it like a boat.\n\n10:00 The paperwork nobody warns you about: the shipment of hair tubes from the summer, the autumn report, a form for nine months of fixes.\n\n14:00 Blue noon at the harbour with Naja, who wanted to show me a hole in the ice by the pier where she says a seal comes up. We lay down on our stomachs beside it, like Pim, chins on the ice. Twenty minutes. No seal. \"Maybe he knows we are here,\" she said.\n\n16:00 She asked how a bear knows where the hole is. The nose, I said. \"Like a dog?\" \"Better than a dog.\" Naja thought that was fair. Then she pointed out that she had lasted longer than Pim. She had. By sixteen minutes. My knees lasted about as long as Pim."
  },
  {
   "date": "2027-11-29",
@@ -548,7 +636,8 @@
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:40 Night batch: 24.6 km, north. Sea ice, 71.0° N 68.1° W. -20 °C, clear, calm.\n\nNorth and out onto the sea ice again, 25 km in a day, a long walk on a good surface, then rest. The yearlings are following, I would say, because the fixes stop each time and start again as if someone were calling.\n\nLife update. This is probably the last winter with her for Lisa and Koen. They are nearly two now; next spring, at a little over two, they should leave her. Aqqaluk says it happens at the time when the seals are in their lairs and the mother has stopped nursing. Then she may mate, in a spring or the one after; den the autumn after that; cubs a winter later. Two years at least, perhaps three, before another litter. All of that is in the future of a collar that has to last for it.\n\nThe collar: the battery is made for about two years from March, then the timed drop-off releases it, if it is set as I remember. I will check the file tomorrow.\n\n20:00 Naja drew Aputsiaq again, for the wall of the station this time, with two small bears at her side: one out in front, one with his nose in the air.",
+  "previously": "a day bed beside the second seal, a wrestling heap around Aputsiaq, and Naja beat Pim's record at the harbour.",
+  "text": "06:40 Night batch: 24.6 km, north. Sea ice, 71.0° N 68.1° W. -20 °C, clear, calm.\n\nNorth and out onto the sea ice again, 25 km on a good surface. The fixes stop and start, stop and start, as if somebody keeps calling the others back. Lisa, I think, wanted to go further. Aputsiaq, I think, did not.\n\nLife update. Aputsiaq: lean, but eating again, two seals in ten days. Lisa: nearly her mother's size, bossy, brave, first onto every ridge. Koen: still the slighter one, but eating, and the only bear in Baffin Bay with his own weather service. Pim: about ten months old, small, fearless, sure he is grown. This is probably the last winter with her for Lisa and Koen. Next spring, at a little over two, they should go their own ways. Pim is younger. He should stay with her a year longer, if all goes well. So Lisa will have to hand over her recruit. Nobody has told the Field Marshal yet. Nobody dares.\n\n20:00 The collar: made for about two years from March, then a timed drop-off releases it. I checked the file. It is set as I remembered.\n\n20:30 Naja drew Aputsiaq for the station wall: one bear out in front, one with his nose in the air, one very small, and the big one looking back at all of them. Tomorrow is day 365.",
   "event": {
    "kind": "update",
    "title": "Lisa and Koen's last winter with her, likely"
@@ -565,17 +654,18 @@
   "kind": "normal",
   "cubs": {
    "count": 2,
-   "how": "hunters from Clyde River: tracks of three on the new ice"
+   "how": "hunters from Clyde River: tracks of four on the new ice, Pim's hopping in and out"
   },
   "chapter": {
    "n": 6,
    "title": "Home on the Ice"
   },
-  "text": "06:30 Night batch: 8.5 km, south-south-east. Sea ice, 70.9° N 68.0° W. -26 °C, dark, clear, calm.\n\nDay 365. A year since I opened the first page.\n\nOn 1 December last year the first fix I wrote down was about fifty kilometres north-east of Clyde River, on ice that was open water a month before. Today's last fix is 26 km from it. The same ice, more or less. Minus 26 now. Then, minus 24.\n\n10:00 The year in numbers: about 6,100 km fix to fix. 115 days ashore. Two yearlings in December, two with her now, nearly two years old. Two seals in November that we know of, and the eleven kill clusters of April to June.\n\n11:15 The HTO in Clyde River: hunters found tracks of three on the new ice this morning, spread round a breathing hole. Like 3 December, a year ago.\n\n12:00 Aqqaluk came for coffee. He did not say anything about the anniversary, and neither did I, until he looked at the screen and said, \"She is where she started.\" It is not a circle. It is a year.\n\n15:00 Photo. The year on one screen: 365 dots, and the last one almost on the first. Naja's drawing is on the wall behind it, and a mug. The last dot is a small thing, easy to miss.\n\n18:30 I wrote at the beginning that most of what I know about a bear is guesswork built on six points a day. It is still true. It is also true that I have been looking at her for a year and she has not looked back once, and I am fonder of her for it.\n\n21:00 Tomorrow is day 366. The fixes keep coming.",
+  "previously": "a year ago today I wrote down the first fix of a mother bear and two yearlings. Today there are four of them.",
+  "text": "06:30 Night batch: 8.5 km, south-south-east. Sea ice, 70.9° N 68.0° W. -26 °C, dark, clear, calm.\n\nDay 365. A year since I opened the first page.\n\nOn 1 December last year the first fix was about fifty kilometres north-east of Clyde River, on ice that had been open water a month before. Today's fix is 26 km from it. Minus 26 now. Then, minus 24.\n\n10:00 The year in numbers: about 6,100 km fix to fix. 115 days ashore. Two yearlings in December. Now two yearlings, nearly grown, one cub who joined in April, and all four together.\n\n11:15 Photo. From Clyde River, a phone call and then a picture: hunters found tracks on the new ice this morning, spread round a breathing hole. One big. Two middling. One small, hopping in and out of a middling one. Tracks of four. At the hole the snow was scraped and dug and pounced on, and there was no blood at all. Aqqaluk looked at the picture for a long time. \"Whoever that seal is,\" he said, \"it is related to the seal who always escapes.\"\n\n12:00 Aqqaluk stayed for coffee. He said nothing about the anniversary, and neither did I, until he looked at the screen and said, \"She is where she started.\" It is not a circle. It is a year.\n\n15:00 Photo. The year on one screen: 365 dots, the last almost on the first. Naja's drawing on the wall behind it, and a mug.\n\n21:00 Tomorrow is day 366. The fixes keep coming. So, I am fairly sure, does Sam.",
   "notes": [
    {
     "after": 4,
-    "text": "Koen vs. wind: 2–33. Lisa: Field Marshal. Both with her."
+    "text": "Koen vs. wind: 2–33. Lisa: Field Marshal. All four with her."
    }
   ],
   "photos": [
@@ -585,12 +675,12 @@
    },
    {
     "src": "/photos/2027-11-30-2-433b415df103aec1.webp",
-    "caption": "Sent from Clyde River, like a year ago: one big trail, two small."
+    "caption": "Sent from Clyde River, like a year ago: one big trail, two middling. Pim's small one hops in and out of them, just out of frame."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Day 365: tracks of three, 26 km from the first fix"
+   "title": "Day 365: tracks of four, 26 km from the first fix"
   }
  }
 ]

@@ -59,8 +59,9 @@ test('entries are 80 to 300 words, with a few short days', () => {
 });
 
 test('only the invented cast is named', () => {
-  // Lisa and Koen, the yearlings, are the owner's own choice (2026-12-02): the one exception to invented names.
-  const cast = ['Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak', 'Lisa', 'Koen'];
+  // Lisa and Koen, the yearlings, Sam the lone young male and Pim the adopted cub are the owner's own choice
+  // (2026-12-02): the one exception to invented names.
+  const cast = ['Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak', 'Lisa', 'Koen', 'Sam', 'Pim'];
   const ranks = ['Private', 'Corporal', 'Lieutenant', 'Captain', 'Major', 'Colonel', 'Brigadier', 'General', 'Field', 'Marshal'];
   // Capitalised words that are not at a sentence start and not places, months or common words.
   const known = new Set([...cast, ...ranks, 'BB-117', 'Upernavik', 'Clyde', 'River', 'Baffin', 'Bay', 'Island', 'Greenland', 'Copenhagen',
@@ -174,11 +175,11 @@ test('part 3: August to November ashore, a hard autumn that both yearlings survi
   // Every sighting is of both yearlings: Koen is never lost.
   for (const e of ENTRIES.filter((e) => e.cubs)) assert.equal(e.cubs.count, 2, `${e.date}: both yearlings`);
   assert.match(byDate['2027-09-14'].cubs.how, /Koen thin/, 'Koen thin and lagging in September');
-  // A worrying gap in early October, then all three on the 15th and at the anniversary.
+  // A worrying gap in early October, then all of them on the 15th and tracks of four at the anniversary.
   assert.ok(!ENTRIES.some((e) => e.date >= '2027-10-03' && e.date <= '2027-10-14' && e.cubs), 'no sighting from 3 to 14 October');
   assert.ok(byDate['2027-10-02'].cubs && byDate['2027-10-15'].cubs && byDate['2027-11-19'].cubs && byDate['2027-11-30'].cubs);
   assert.match(byDate['2027-10-15'].text, /Koen/);
-  assert.match(byDate['2027-11-30'].text, /three/);
+  assert.match(byDate['2027-11-30'].text, /tracks of four/i);
   for (const e of ENTRIES) assert.doesNotMatch(e.text, /yearling (is|was) (lost|dead|gone)|lost the (smaller|small) one|one yearling now/i, `${e.date}: no lost yearling`);
   assert.ok(km(ENTRIES.at(-1), ENTRIES[0]) < 30, 'day 365 ends near day 1');
 });
@@ -224,4 +225,38 @@ test('no entry text or position ships in the public files', () => {
     assert.ok(!s.includes(`"lat":${lat}`) && !s.includes(`${lon},${lat}`), `${f} carries a position`);
     assert.doesNotMatch(s, /\d{4}-\d{2}-\d{2}-\d+-[0-9a-f]{16}\.webp/, `${f} names a photo`);
   }
+});
+
+test('a family adventure: six chapters, a "Previously" line on every day, and no lesson spelled out', () => {
+  const chapters = [...new Map(ENTRIES.map((e) => [e.chapter?.n, e.chapter?.title])).entries()];
+  assert.deepEqual(chapters, [[1, 'The Long Night'], [2, 'The Crossing'], [3, 'The Feast'], [4, 'The Melt'],
+    [5, 'The Long Wait on Land'], [6, 'Home on the Ice']], 'the chapters, in order, each a run of days');
+  assert.deepEqual(ENTRIES.filter((e) => e.chapter.opens).map((e) => e.date),
+    ['2026-12-01', '2027-02-19', '2027-03-15', '2027-05-07', '2027-07-27', '2027-11-17'], 'a chapter opens on its first day only');
+  for (const e of ENTRIES) {
+    assert.ok(e.previously && !e.previously.includes('\n') && words(e.previously) <= 36, `${e.date}: one short "Previously" line`);
+    assert.ok(!e.text.startsWith('Previously'), `${e.date}: the Previously line is kept apart from the text`);
+    // The stories show it; the reader draws the lesson (the owner, 2026-12-02).
+    const all = [e.previously, e.text, ...(e.notes || []).map((n) => n.text), ...(e.photos || []).map((p) => p.caption)].join(' ');
+    assert.doesNotMatch(all, /\blessons?\b|\bmoral\b|lesson learned/i, `${e.date}: a lesson spelled out`);
+  }
+});
+
+test('Sam, Pim and the Thursday eagle: named on their days, on the life-events timeline, and the eagle keeps Thursdays', () => {
+  const first = (re) => ENTRIES.find((e) => re.test(e.text))?.date;
+  assert.equal(first(/\bAputsiaq\b/), '2026-12-07', 'Naja names the mother with the yearlings');
+  assert.equal(first(/\bSam\b/), '2026-12-13', 'Naja names Sam the day after the first report');
+  assert.equal(first(/\bPim\b/), '2027-04-13', 'Pim is named the day after he is first seen');
+  const titles = (re) => ENTRIES.filter((e) => re.test(e.event?.title || '')).map((e) => e.date);
+  assert.ok(titles(/^Sam\b/).length >= 15, 'Sam on the timeline through the year');
+  assert.ok(titles(/\bPim\b/).length >= 12, 'Pim on the timeline from April');
+  assert.ok(titles(/eagle/i).includes('2027-09-16'), 'the day the eagle comes close');
+  assert.match(ENTRIES.find((e) => e.date === '2027-09-16').text, /eagle/);
+  assert.match(ENTRIES.find((e) => e.date === '2027-11-21').text, /Sam/);
+  // A white-tailed eagle in the distance, once a week, on Thursdays.
+  const thursdays = ENTRIES.filter((e) => new Date(e.date).getUTCDay() === 4);
+  const seen = thursdays.filter((e) => /eagle/i.test(e.text));
+  assert.ok(seen.length >= thursdays.length * 0.75, `the eagle on ${seen.length} of ${thursdays.length} Thursdays`);
+  // After Pim joins, a sighting of the family counts him in.
+  for (const e of ENTRIES.filter((x) => x.cubs && x.date > '2027-04-12')) assert.match(e.cubs.how, /Pim|four|tracks/i, `${e.date}: ${e.cubs.how}`);
 });

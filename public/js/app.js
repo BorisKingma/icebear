@@ -358,6 +358,11 @@ async function select(i, { push = true } = {}) {
     $('e-new').hidden = !wasNew;
     $('e-place').textContent = e.place;
     $('e-weather').textContent = `${e.tempC < 0 ? '−' : ''}${Math.abs(e.tempC)} °C, ${e.weather}`;
+    // The chapter of the family's year over the date (its first day opens it), and one line on where they are.
+    $('e-chapter').textContent = e.chapter ? `Chapter ${e.chapter.n} · ${e.chapter.title}${e.chapter.opens ? ' · begins' : ''}` : 'Field note';
+    $('e-chapter').classList.toggle('opens', !!e.chapter?.opens);
+    $('e-prev').hidden = !e.previously;
+    $('e-prev').replaceChildren(...(e.previously ? [Object.assign(document.createElement('b'), { textContent: 'Previously' }), ` ${e.previously}`] : []));
     // The day's life event, if it has one, in a line above the text.
     const what = e.event?.kind === 'update' ? 'update' : 'event';
     $('e-life').hidden = !e.event;

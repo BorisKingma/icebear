@@ -126,6 +126,12 @@ a:hover { text-decoration-thickness: 2px; }
 .life-tag { display: flex; align-items: baseline; gap: 10px; font: 600 13px/1.45 var(--sans); color: var(--ink); margin: 16px 0 0; max-width: 62ch; }
 .life-tag::before, .ev::before { content: ""; flex: 0 0 auto; width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--today); transform: translateY(1px); }
 .life-tag[hidden] { display: none; }
+/* The chapter over the date, and the "Previously" line: where the family is, for a reader who opens any day. */
+.chapter.opens { color: var(--today); }
+.chapter.opens::after { content: ""; display: block; width: 48px; margin-top: 6px; border-top: 2px solid var(--today); }
+.previously { margin: 16px 0 0; max-width: 62ch; font: italic 16px/1.5 var(--serif); color: var(--ink-muted); }
+.previously b { font: 600 11px/1 var(--sans); font-style: normal; letter-spacing: .08em; text-transform: uppercase; margin-right: 4px; }
+.previously[hidden] { display: none; }
 .life-tag.ev-event::before, .ev-event::before { background: var(--today); }
 .entry h1[tabindex="-1"]:focus { outline: none; }
 .life { margin-top: 40px; max-width: 62ch; }

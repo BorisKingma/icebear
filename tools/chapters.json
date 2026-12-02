@@ -1,0 +1,11 @@
+{
+ "note": "The chapters of the family's year, by season: each runs from its date to the day before the next one. tools/build-track.js gives every day its chapter; the page shows the title and opens a chapter on its first day.",
+ "chapters": [
+  { "from": "2026-12-01", "title": "The Long Night" },
+  { "from": "2027-02-19", "title": "The Crossing" },
+  { "from": "2027-03-15", "title": "The Feast" },
+  { "from": "2027-05-07", "title": "The Melt" },
+  { "from": "2027-07-27", "title": "The Long Wait on Land" },
+  { "from": "2027-11-17", "title": "Home on the Ice" }
+ ]
+}

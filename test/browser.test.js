@@ -102,8 +102,16 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           adopt: [...document.querySelectorAll('a[data-adopt]')].map((a) => [a.href, a.target, a.rel]),
           note: document.querySelector('.entry .adopt p').textContent,
           lifeTag: getComputedStyle(document.getElementById('e-life')).display,
+          life: document.getElementById('e-life').textContent,
+          chapter: document.getElementById('e-chapter').textContent,
+          prev: document.getElementById('e-prev').textContent,
+          prevShown: getComputedStyle(document.getElementById('e-prev')).display,
         })`);
-        assert.equal(s.lifeTag, 'none', 'a day without a life event shows no event line');
+        assert.equal(s.lifeTag, 'flex', "today's life event in a line above the text");
+        assert.match(s.life, /^Life event: Sam at the leftovers/);
+        assert.equal(s.chapter, 'Chapter 1 · The Long Night');
+        assert.match(s.prev, /^Previously \S/);
+        assert.notEqual(s.prevShown, 'none', 'the Previously line shows');
         await shot(c, `today-${width}`);
         assert.match(s.day, /Day 41/);
         assert.ok(s.words > 5);
@@ -130,13 +138,14 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await c.evaluate(`document.getElementById('next').click()`);
         await until(() => c.evaluate(`document.getElementById('e-date').textContent === '21 December 2026'`), 'later');
         assert.match(await c.evaluate(`document.getElementById('e-day').textContent`), /Day 21/);
+        assert.equal(await c.evaluate(`getComputedStyle(document.getElementById('e-life')).display`), 'none', 'a day without a life event shows no event line');
 
         // The life-events timeline: newest first, nothing after today, a tap opens that day with its event line.
         const life = await c.evaluate(`({
           dates: [...document.querySelectorAll('#life-list .ev')].map((b) => b.dataset.date),
           more: document.getElementById('life-more').hidden,
         })`);
-        assert.equal(life.dates[0], '2027-01-09', 'the newest life event first');
+        assert.equal(life.dates[0], '2027-01-10', 'the newest life event first');
         assert.ok(life.dates.every((d) => d <= '2027-01-10'), 'no life event after today');
         assert.equal(life.dates.length, 8);
         assert.equal(life.more, false, 'the older ones behind "Show all"');
@@ -211,7 +220,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.deepEqual(await c.evaluate(CLIPPED_LABELS), [], `labels cut at the map's edge at ${width}`);
       }
 
-      // November: 19 November, back on the fast ice, both yearlings seen with her at her first seal, one photo.
+      // November: 19 November, back on the fast ice, all four seen at her first seal, one photo.
       for (const width of [390, 360]) {
         await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
         await c.send('Page.navigate', { url: `http://127.0.0.1:${port3}/` });
@@ -235,7 +244,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.match(n.day, /Day 354/);
         assert.match(n.place, /^(sea ice|fast ice)/);
         assert.equal(n.dots, 354);
-        assert.match(n.cubs.at(-1), /both yearlings/, "the 19th's sighting is of both yearlings");
+        assert.match(n.cubs.at(-1), /all four/, "the 19th's sighting is of the whole family");
         assert.match(n.cap, /first seal.*image: generated$/);
         // Maren's pencil: margin notes under their lines, a note over the photo, Lisa's rank beside her name.
         assert.equal(n.margin.length, 2);
@@ -253,6 +262,12 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await c.evaluate(`document.getElementById('prev').click()`);
         await until(() => c.evaluate(`document.getElementById('e-date').textContent === '18 November 2027'`), 'the 18th');
         assert.match(await c.evaluate(`document.getElementById('e-place').textContent`), /^(sea ice|fast ice)/);
+        // The 17th opens the last chapter.
+        await c.evaluate(`document.getElementById('prev').click()`);
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '17 November 2027'`), 'the 17th');
+        assert.equal(await c.evaluate(`document.getElementById('e-chapter').textContent`), 'Chapter 6 · Home on the Ice · begins');
+        await c.evaluate(`scrollTo(0, document.getElementById('entry').offsetTop - 20)`);
+        await shot(c, `chapter-${width}`);
         await c.evaluate(`history.replaceState(null, '', '/')`);
       }
     } finally {
