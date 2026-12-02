@@ -9,7 +9,7 @@
   "weather": "sunny, cold wind",
   "kind": "long",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "five weeks ashore on Baffin Island, living on their fat; Pim is back from his long hike, and Sam has chased a seal into the sea.",
@@ -29,7 +29,7 @@
   "weather": "clear, frost at night",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family walked fifty kilometres inland in one day, nobody knows why, and Maren asked Ida whether there is ice anywhere near.",
@@ -51,7 +51,7 @@
   "weather": "sunny, cold wind",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "a lazy day bed after the long walk, one jolt on the sensor that Maren blames on Pim, and the Thursday eagle on time.",
@@ -73,7 +73,7 @@
   "weather": "clear, frost at night",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family walked ten kilometres east over a wet meadow, and Maren saw the same kind of empty valley from Tagak's truck.",
@@ -89,7 +89,7 @@
   "weather": "sleet showers",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "a quiet rest day, and Naja wants to know whether Pim has his own bed.",
@@ -105,7 +105,7 @@
   "weather": "clear, frost at night",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family sat out the sleet, and Tagak promised Maren a boat trip down the coast around the 12th to look for them.",
@@ -131,7 +131,7 @@
   "weather": "gale, sleet, first snow on the hills",
   "kind": "storm",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "Clyde River hunters watched Sam chase gulls off a kelp heap for an hour and then find a fish; the family walked east.",
@@ -159,7 +159,7 @@
   "weather": "clear, frost at night",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "a gale and the first snow on the hills; the family lay up in a hollow, and Koen, Maren assumes, lost another round to the wind.",
@@ -175,7 +175,7 @@
   "weather": "sunny, cold wind",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "after the gale the family rested in clean cold air, with a burst on the sensor at dawn that looked a lot like sliding.",
@@ -191,7 +191,7 @@
   "weather": "grey, calm",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family paces the coast near Scott Inlet waiting for ice, and Maren shops for a boat trip that starts in two days.",
@@ -213,7 +213,7 @@
   "weather": "clear, frost at night",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the supply ship came with real eggs, and the family walked twenty-five kilometres east; the boat trip starts tomorrow.",
@@ -229,7 +229,7 @@
   "weather": "sleet showers",
   "kind": "long",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family rested near Scott Inlet while Maren packed; at five this morning she and Tagak set off down the coast by boat.",
@@ -249,7 +249,7 @@
   "weather": "light snow",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family walked sixty kilometres west in a day, and Maren and Tagak followed by boat to a hunters' cabin near Buchan Gulf.",
@@ -283,7 +283,7 @@
    "how": "from Tagak's boat: all four, Koen thin and lagging, Lisa waiting, Pim at his side"
   },
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "tracks of four on the beach, and Sam waited forty minutes for his walrus; the family is just inland of the boat.",
@@ -316,7 +316,7 @@
   "weather": "sunny, cold wind",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "from the boat, all four: Koen thin and lagging, Lisa waiting for him, Pim running back and forth to keep him company.",
@@ -340,7 +340,7 @@
    "how": "from Tagak's boat: all four in a day bed by the sea; Pim stalks the Thursday eagle"
   },
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "a rest day at the cabin; Tagak chose to go home along the shore, slowly, past the family's beach, on a Thursday.",
@@ -372,7 +372,7 @@
   "weather": "grey, calm",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the Thursday eagle landed near the resting family and Pim stalked it, and Maren came home from the boat trip in the dark.",
@@ -388,7 +388,7 @@
   "weather": "light snow",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family walked slowly at Koen's pace, and Naja decided that Pim was not sad about the eagle, only thinking.",
@@ -404,7 +404,7 @@
   "weather": "storm from the south-east, snow",
   "kind": "storm",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family rested under light snow, and Naja has been asked for a new drawing with Pim and the eagle in it.",
@@ -426,7 +426,7 @@
   "weather": "sleet showers",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "a storm kept the family in a gully all day and kept Maren in candlelight.",
@@ -442,7 +442,7 @@
   "weather": "sleet showers",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "after the storm the family walked twenty-four kilometres, and Ida saw the first thin ice in the far north.",
@@ -462,7 +462,7 @@
   "weather": "sunny, cold wind",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "a sleety rest day, with little jolts on the collar that Maren is sure were Pim and Koen climbing on their mother.",
@@ -490,7 +490,7 @@
   "weather": "overcast, wind 10 m/s",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family walked a long loop east to the shore, and Maren watched the first aurora of the autumn and imagined theirs.",
@@ -512,7 +512,7 @@
   "weather": "grey, calm",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family rested in a windy day bed, and the Thursday eagle did not turn up at all.",
@@ -538,7 +538,7 @@
   "weather": "sunny, cold wind",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family walked twenty-nine kilometres west along the coast, and the Thursday eagle turned up a day late.",
@@ -554,7 +554,7 @@
   "weather": "sunny, cold wind",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "two long walks in a row, thirty kilometres north-east today, and Ida says the ice will come late.",
@@ -570,7 +570,7 @@
   "weather": "clear, frost at night",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "a lazy day 300 for the family, with a short walkabout on the sensor that Maren gives to Pim.",
@@ -590,7 +590,7 @@
   "weather": "light snow",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "Maren's September life update: Aputsiaq thin, Lisa strong, Koen thin but walking, Pim never far from Koen.",
@@ -606,7 +606,7 @@
   "weather": "sunny, cold wind",
   "kind": "normal",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "a snowy rest day full of small wrestling bursts on the sensor, and Maren has booked her flight to Clyde River for October.",
@@ -628,7 +628,7 @@
   "weather": "sunny, cold wind",
   "kind": "rest",
   "chapter": {
-   "n": 5,
+   "n": 6,
    "title": "The Long Wait on Land"
   },
   "previously": "the family walked east along the coast, and Naja's new drawing of Pim and the eagle is somewhere in the post.",

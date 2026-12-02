@@ -9,7 +9,7 @@
   "weather": "sunny, light wind",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family is feasting on seal pups on the fast ice west of Upernavik, Lisa a Captain (acting), the capture a week behind them.",
@@ -37,7 +37,7 @@
   "weather": "overcast, light snow",
   "kind": "kill",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family walked 30 km towards Upernavik yesterday, and the Thursday eagle flew out over the ice to have a look at them.",
@@ -63,7 +63,7 @@
   "weather": "clear, low drifting snow",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a kill in the night, a seal pup most likely; the family is 33 km from the station, the closest all spring.",
@@ -79,7 +79,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family is drifting closer to town among the outer islands, and Pipaluk's lab says Aputsiaq's winter was mostly ringed seal.",
@@ -101,7 +101,7 @@
   "weather": "sunny, light wind",
   "kind": "kill",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Aqqaluk offered the dogs and the sledge, and this morning we went out among the islands to look at the family's world.",
@@ -133,7 +133,7 @@
   "weather": "sunny, light wind",
   "kind": "rest",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Aqqaluk found the tracks of a tiny cub yesterday, alone near the coast, no mother anywhere, heading out onto the ice.",
@@ -149,7 +149,7 @@
   "weather": "clear, low drifting snow",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the tiny cub's tracks are still a mystery, and Aputsiaq slept off a seal pup yesterday with, I suspect, two yearlings on top of her.",
@@ -175,7 +175,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the small lone tracks were seen again yesterday, heading west onto the ice, and the family is 30 km out of town, eating well.",
@@ -201,7 +201,7 @@
   "weather": "storm from the north, drifting snow, 20 m/s",
   "kind": "storm",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a storm was forecast and it came; the family is 32 km west of town, and a tiny lone cub is somewhere out there too.",
@@ -229,7 +229,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the storm blew all day yesterday; this morning it is calm and bright, and the collar is talking again.",
@@ -251,7 +251,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family came through the storm and is walking north along the islands, and the lone cub's fresh tracks lead out towards them.",
@@ -277,7 +277,7 @@
    "how": "from the sledge with Aqqaluk: all four at a lair, a tiny cub nursing with them"
   },
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "yesterday Aputsiaq stopped and turned back as if she had smelled something, and today we took the sledge out to see.",
@@ -328,7 +328,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "from the sledge yesterday we saw four bears at a lair: Aputsiaq, Lisa, Koen, and a tiny cub nursing with them.",
@@ -352,7 +352,7 @@
    "how": "from the sledge: all four walking in a line, Pim at Lisa's side, stalking a snow bunting"
   },
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Naja named the tiny cub Pim, Lisa now has a recruit, and today we went out again to watch him walk.",
@@ -384,7 +384,7 @@
   "weather": "clear, low drifting snow",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "we watched Pim stalk a snow bunting like a seal yesterday, and the family is walking north, fast, away from the islands.",
@@ -406,7 +406,7 @@
   "weather": "sunny, light wind",
   "kind": "kill",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family crossed into plain \"sea ice\" on my map, Naja has a secret, and the Thursday eagle missed its Thursday.",
@@ -432,7 +432,7 @@
   "weather": "haze, calm",
   "kind": "rest",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a fourth kill for April yesterday, and the Thursday eagle turned up on Friday, not sorry at all.",
@@ -458,7 +458,7 @@
   "weather": "sunny, light wind",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a lazy, full rest day yesterday, and Naja's new drawing of all four bears now hangs in the station hall.",
@@ -484,7 +484,7 @@
    "how": "from the survey plane: Lisa at a lair of her own, a pup caught; Koen and Pim with their mother"
   },
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "we flew today, Pipaluk at the left window, to count the family from the air for the first time since Pim joined.",
@@ -517,7 +517,7 @@
   "weather": "bright, thin cloud",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "from the air yesterday we saw Lisa catch her first seal on her own, while Pim slept on his mother like a hat.",
@@ -543,7 +543,7 @@
   "weather": "sunny, light wind",
   "kind": "kill",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Major Lisa is 125 km from town with her family, and the sensor says the young ones played chase all morning.",
@@ -573,7 +573,7 @@
    "how": "from the sledge: all four on a ridge, Koen and Pim wrestling; Sam takes a lair pup from Lisa"
   },
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Sam was seen galloping towards the family's ice, so today Aqqaluk and I took the dogs out on a long day to look.",
@@ -605,7 +605,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "yesterday Sam and Lisa came at one seal lair from two sides; Sam jumped first and got the pup, and Lisa gave him a long look.",
@@ -621,7 +621,7 @@
   "weather": "storm, wet snow, wind 18 m/s",
   "kind": "storm",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family walked south, away from Sam, and a wet April storm was on its way to all of us.",
@@ -643,7 +643,7 @@
   "weather": "clear, low drifting snow",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a wet storm kept everyone lying down yesterday; this morning the collar spoke again, and the family is moving.",
@@ -669,7 +669,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Ida promised something on her chart, and the family walked north in the snow, past the far side of the islands.",
@@ -691,7 +691,7 @@
   "weather": "overcast, light snow",
   "kind": "kill",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Ida's chart showed the first leads opening a week early, but the family keeps hunting on solid fast ice, heading north.",
@@ -717,7 +717,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a sixth kill for April yesterday, and the family has walked north onto the ice off Kullorsuaq, another village's hunting ground.",
@@ -743,7 +743,7 @@
   "weather": "clear, calm, bright",
   "kind": "long",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Kullorsuaq hunters saw Sam run past their camp and the tracks of a big lone bear, and the family is south of the village.",
@@ -769,7 +769,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Aputsiaq walked 59.6 km in one day to the edge of Melville Bay yesterday with all three young, and nobody knows why.",

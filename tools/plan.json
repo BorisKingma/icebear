@@ -1,4 +1,57 @@
 {
+ "before": {
+  "note": "The chapter before the main year (2 Sep to 30 Nov 2026), on the Baffin Island coast near Clyde River until the freeze-up: walked with its own seed, so the year from 1 December keeps its track. On land a bear waiting for the ice walks little (pace).",
+  "seed": 902,
+  "pace": 0.35,
+  "start": {
+   "date": "2026-09-02",
+   "lat": 70.33,
+   "lon": -68.95
+  },
+  "waypoints": [
+   {
+    "until": "2026-09-16",
+    "lat": 70.3,
+    "lon": -69.4,
+    "land": true
+   },
+   {
+    "until": "2026-09-30",
+    "lat": 70.5,
+    "lon": -69.6,
+    "land": true
+   },
+   {
+    "until": "2026-10-14",
+    "lat": 70.72,
+    "lon": -70.1,
+    "land": true
+   },
+   {
+    "until": "2026-10-31",
+    "lat": 70.6,
+    "lon": -69.3,
+    "land": true
+   },
+   {
+    "until": "2026-11-14",
+    "lat": 70.42,
+    "lon": -68.85,
+    "land": true
+   },
+   {
+    "until": "2026-11-25",
+    "lat": 70.55,
+    "lon": -68.62,
+    "land": true
+   },
+   {
+    "until": "2026-11-30",
+    "lat": 70.68,
+    "lon": -67.95
+   }
+  ]
+ },
  "start": {
   "date": "2026-12-01",
   "lat": 70.75,

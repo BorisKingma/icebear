@@ -2,7 +2,7 @@
 // everything else comes from public/.
 import { ENTRIES } from '../entries/index.js';
 
-export const FIRST_DAY = '2026-12-01';
+export const FIRST_DAY = '2026-09-02';
 const DAY_MS = 864e5;
 
 // The diary's date at an instant: the day turns at 06:00 UTC.

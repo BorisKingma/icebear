@@ -9,7 +9,7 @@
   "weather": "bright, midnight sun",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "April ended with the family of four feasting on seal pups off Kullorsuaq, and on Thursday a 59.6 km dash to the edge of Melville Bay.",
@@ -25,7 +25,7 @@
   "weather": "sunny, calm",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family is walking north along the fast ice towards Kullorsuaq, the village of hunters; Pim, four months old, inspects every snowdrift on the way.",
@@ -47,7 +47,7 @@
   "weather": "clear, wind 6 m/s",
   "kind": "kill",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family walked north to the islands off Kullorsuaq; last night the fixes stopped moving.",
@@ -69,7 +69,7 @@
   "weather": "clear, wind 6 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a kill yesterday on the fast ice off Kullorsuaq, a seal pup most likely; today the family walked on, full.",
@@ -95,7 +95,7 @@
   "weather": "clear, wind 6 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a week of kills and short walks off Kullorsuaq, and the family is doing well; today they turned south.",
@@ -111,7 +111,7 @@
   "weather": "overcast, light snow",
   "kind": "rest",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family walked south 20.9 km yesterday along the coast below Kullorsuaq; today, a lazy day.",
@@ -137,7 +137,7 @@
    "how": "hunters from Kullorsuaq: tracks of all four, Pim's little set, a large male's tracks on top"
   },
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt",
    "opens": true
   },
@@ -170,7 +170,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "a Kullorsuaq hunter found the family's tracks, all four, and a big male's tracks on top of them; the collar shows her moving fast.",
@@ -202,7 +202,7 @@
   "weather": "sunny, calm",
   "kind": "long",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "a big male's tracks behind the family; Sam watched from a safe ridge; the midnight sun has come to stay.",
@@ -222,7 +222,7 @@
   "weather": "grey, calm",
   "kind": "long",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "yesterday Aputsiaq walked 54 km due west into Melville Bay, away from the big male, with Lisa, Koen and little Pim, I hope.",
@@ -254,7 +254,7 @@
   "weather": "grey, calm",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "two days, about 120 km in nearly straight lines into Melville Bay; the family ran from the big male, and the collar cannot say who kept up.",
@@ -276,7 +276,7 @@
   "weather": "bright, midnight sun",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "after the long run into Melville Bay the family slowed down to hunt; Aqqaluk says they are all there, and he is rarely wrong.",
@@ -296,7 +296,7 @@
   "weather": "bright, midnight sun",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "the family is hunting in Melville Bay after the long run; Naja is sure Pim kept up, and so, nearly, am I.",
@@ -318,7 +318,7 @@
   "weather": "fog in the morning, then sun",
   "kind": "kill",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "three calm days of hunting in Melville Bay; the eagle flew north on Thursday, which I choose to read as a visit.",
@@ -350,7 +350,7 @@
   "weather": "bright, midnight sun",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "a seal yesterday in Melville Bay, the first since the 3rd; the family is eating and resting near the kill.",
@@ -370,7 +370,7 @@
   "weather": "fog in the morning, then sun",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "the family has eaten well in Melville Bay and is in no hurry; the big male has not been heard of for a week.",
@@ -392,7 +392,7 @@
   "weather": "grey, calm",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "a quiet week in Melville Bay, and a fox heading the family's way, following the smell of leftovers.",
@@ -408,7 +408,7 @@
   "weather": "clear, wind 6 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "the first warm day out in Melville Bay, 0 °C and sticky snow; Ida's charts show the first long lead south of Kullorsuaq.",
@@ -428,7 +428,7 @@
   "weather": "storm from the south, sleet",
   "kind": "storm",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "the family walked back towards Kullorsuaq yesterday in a rising wind; in the night a storm came up from the south.",
@@ -450,7 +450,7 @@
   "weather": "fog in the morning, then sun",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "a day of storm and sleet, and no fix from the collar after 04:00; this morning the wind dropped.",
@@ -476,7 +476,7 @@
    "how": "from the helicopter: all four, Koen limping, Pim tucked in at Lisa's side"
   },
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "the storm blew out and Jens arrived with the helicopter; this morning we fly north to count the family for the first time since April.",
@@ -508,7 +508,7 @@
   "weather": "overcast, light snow",
   "kind": "kill",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "from the helicopter we saw all four; Koen limps on his left foreleg but keeps up, and a seal escaped Pim.",
@@ -524,7 +524,7 @@
   "weather": "clear, wind 6 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "a seal yesterday, and a day of rest at the kill for limping Koen; today the family walked on north-west.",
@@ -546,7 +546,7 @@
   "weather": "sunny, calm",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "Koen limps but keeps pace; the family walked 28.8 km north-west yesterday, and Aqqaluk says his ears look fine.",
@@ -562,7 +562,7 @@
   "weather": "bright, midnight sun",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "the family went 22.3 km north yesterday, the farthest north this year; today, a short day of waiting.",
@@ -588,7 +588,7 @@
   "weather": "overcast, light snow",
   "kind": "long",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "Kullorsuaq hunters found Pim's tracks going off alone round an iceberg and back; yesterday the family waited.",
@@ -610,7 +610,7 @@
   "weather": "fog in the morning, then sun",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "the family walked 52.8 km west in a long bend yesterday, and a Kullorsuaq hunter saw something out there that made him laugh.",
@@ -636,7 +636,7 @@
   "weather": "clear, wind 6 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "Sam crossed rotten ice the fast, wet way, while Lisa led the family round on good ice; tonight is Bjarne's last supper.",
@@ -658,7 +658,7 @@
   "weather": "bright, midnight sun",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "Bjarne's last supper, and Naja's drawing of all four, with Koen bandaged and Sam small and wet in a corner.",
@@ -678,7 +678,7 @@
   "weather": "fog in the morning, then sun",
   "kind": "rest",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "the family walked 29.2 km north-north-east yesterday in the cold; at the station, the last night with Pipaluk and Bjarne.",
@@ -700,7 +700,7 @@
   "weather": "sunny, calm",
   "kind": "normal",
   "chapter": {
-   "n": 4,
+   "n": 5,
    "title": "The Melt"
   },
   "previously": "Pipaluk and Bjarne flew south; Maren is alone at the station, and the family rested in the fog in Melville Bay.",

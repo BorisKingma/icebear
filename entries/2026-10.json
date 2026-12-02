@@ -1,0 +1,467 @@
+[
+ {
+  "date": "2026-10-01",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 69.7° W",
+  "lat": 70.577,
+  "lon": -69.686,
+  "km": 6.1,
+  "tempC": -3,
+  "weather": "grey, calm, short day",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-02",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 69.8° W",
+  "lat": 70.666,
+  "lon": -69.804,
+  "km": 10.8,
+  "tempC": -4,
+  "weather": "light snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-03",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 70.0° W",
+  "lat": 70.688,
+  "lon": -69.986,
+  "km": 7.1,
+  "tempC": -5,
+  "weather": "light snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-04",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 70.1° W",
+  "lat": 70.738,
+  "lon": -70.133,
+  "km": 7.7,
+  "tempC": -7,
+  "weather": "overcast, wind 12 m/s",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-05",
+  "place": "land, Baffin Island near Clyde River, 70.8° N 69.9° W",
+  "lat": 70.754,
+  "lon": -69.851,
+  "km": 10.5,
+  "tempC": -7,
+  "weather": "light snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-06",
+  "place": "land, Baffin Island near Clyde River, 70.8° N 70.0° W",
+  "lat": 70.752,
+  "lon": -70.019,
+  "km": 6.2,
+  "tempC": -9,
+  "weather": "grey, calm, short day",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-07",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 70.0° W",
+  "lat": 70.721,
+  "lon": -69.965,
+  "km": 4.1,
+  "tempC": -7,
+  "weather": "overcast, wind 12 m/s",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-08",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 70.1° W",
+  "lat": 70.712,
+  "lon": -70.094,
+  "km": 4.8,
+  "tempC": -9,
+  "weather": "grey, calm, short day",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-09",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 70.0° W",
+  "lat": 70.734,
+  "lon": -70.029,
+  "km": 3.4,
+  "tempC": -10,
+  "weather": "light snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-10",
+  "place": "land, Baffin Island near Clyde River, 70.8° N 70.3° W",
+  "lat": 70.755,
+  "lon": -70.325,
+  "km": 11.1,
+  "tempC": -9,
+  "weather": "grey, calm, short day",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-11",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 70.3° W",
+  "lat": 70.678,
+  "lon": -70.256,
+  "km": 9,
+  "tempC": -7,
+  "weather": "grey, calm, short day",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-12",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 70.1° W",
+  "lat": 70.638,
+  "lon": -70.054,
+  "km": 8.6,
+  "tempC": -5,
+  "weather": "overcast, wind 12 m/s",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-13",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 70.2° W",
+  "lat": 70.642,
+  "lon": -70.234,
+  "km": 6.6,
+  "tempC": -7,
+  "weather": "light snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-14",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 70.0° W",
+  "lat": 70.576,
+  "lon": -70.01,
+  "km": 11.1,
+  "tempC": -12,
+  "weather": "clear, frost smoke on the water",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-15",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 69.9° W",
+  "lat": 70.557,
+  "lon": -69.922,
+  "km": 3.9,
+  "tempC": -9,
+  "weather": "overcast, wind 12 m/s",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-16",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 69.8° W",
+  "lat": 70.562,
+  "lon": -69.839,
+  "km": 3.1,
+  "tempC": -10,
+  "weather": "clear, frost smoke on the water",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-17",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 69.7° W",
+  "lat": 70.575,
+  "lon": -69.742,
+  "km": 3.9,
+  "tempC": -13,
+  "weather": "light snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-18",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 69.6° W",
+  "lat": 70.581,
+  "lon": -69.648,
+  "km": 3.6,
+  "tempC": -13,
+  "weather": "clear, calm",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-19",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 69.6° W",
+  "lat": 70.608,
+  "lon": -69.605,
+  "km": 3.4,
+  "tempC": -7,
+  "weather": "drifting snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-20",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 69.6° W",
+  "lat": 70.701,
+  "lon": -69.589,
+  "km": 10.3,
+  "tempC": -7,
+  "weather": "clear, calm",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-21",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 69.4° W",
+  "lat": 70.659,
+  "lon": -69.372,
+  "km": 9.2,
+  "tempC": -9,
+  "weather": "clear, frost smoke on the water",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-22",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 69.5° W",
+  "lat": 70.659,
+  "lon": -69.529,
+  "km": 5.8,
+  "tempC": -7,
+  "weather": "grey, calm, short day",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-23",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 69.4° W",
+  "lat": 70.68,
+  "lon": -69.445,
+  "km": 3.9,
+  "tempC": -6,
+  "weather": "drifting snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-24",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 69.4° W",
+  "lat": 70.731,
+  "lon": -69.407,
+  "km": 5.8,
+  "tempC": -6,
+  "weather": "clear, frost smoke on the water",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-25",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 69.3° W",
+  "lat": 70.67,
+  "lon": -69.293,
+  "km": 7.9,
+  "tempC": -6,
+  "weather": "clear, calm",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-26",
+  "place": "land, Baffin Island near Clyde River, 70.8° N 69.3° W",
+  "lat": 70.75,
+  "lon": -69.268,
+  "km": 8.9,
+  "tempC": -8,
+  "weather": "drifting snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-27",
+  "place": "land, Baffin Island near Clyde River, 70.7° N 69.3° W",
+  "lat": 70.682,
+  "lon": -69.35,
+  "km": 8.1,
+  "tempC": -9,
+  "weather": "clear, calm",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-28",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 69.4° W",
+  "lat": 70.602,
+  "lon": -69.39,
+  "km": 9,
+  "tempC": -10,
+  "weather": "overcast, wind 12 m/s",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-29",
+  "place": "land, Baffin Island near Clyde River, 70.6° N 69.5° W",
+  "lat": 70.585,
+  "lon": -69.468,
+  "km": 3.5,
+  "tempC": -8,
+  "weather": "light snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-30",
+  "place": "land, Baffin Island near Clyde River, 70.5° N 69.3° W",
+  "lat": 70.499,
+  "lon": -69.314,
+  "km": 11.2,
+  "tempC": -10,
+  "weather": "grey, calm, short day",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ },
+ {
+  "date": "2026-10-31",
+  "place": "land, Baffin Island near Clyde River, 70.5° N 69.2° W",
+  "lat": 70.465,
+  "lon": -69.157,
+  "km": 6.9,
+  "tempC": -8,
+  "weather": "light snow",
+  "kind": "normal",
+  "chapter": {
+   "n": 1,
+   "title": "The Long Wait on the Coast"
+  },
+  "text": ""
+ }
+]

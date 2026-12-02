@@ -19,7 +19,7 @@ function rng(seed) {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
-const rand = rng(117);
+let rand = rng(117);
 const gauss = () => { let s = 0; for (let i = 0; i < 6; i++) s += rand(); return (s - 3) / Math.sqrt(0.5); };
 
 const addDays = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
@@ -51,17 +51,21 @@ function dayKm(kind) {
   }
 }
 
+// One stretch of track: its first day at its start (a day's walk from where the stretch before ended), then a
+// seeded walk towards each waypoint in turn. The chapter before the main year (plan.before) has its own seed, so the
+// year from 1 December keeps the track, weather and numbers its diary was written to.
 const days = [];
-let pos = { lat: plan.start.lat, lon: plan.start.lon };
-let date = plan.start.date;
-let temp = plan.months[date.slice(5, 7)].temp;
-for (const wp of plan.waypoints) {
-  while (date <= wp.until) {
+function walk(seg, seed) {
+  rand = rng(seed);
+  let pos = days.length ? days[days.length - 1] : null;
+  let date = seg.start.date;
+  let temp = plan.months[date.slice(5, 7)].temp;
+  for (const wp of seg.waypoints) while (date <= wp.until) {
     const month = date.slice(5, 7);
     const kind = plan.days[date] || 'normal';
-    let next = pos;
-    if (days.length) {
-      const want = dayKm(kind);
+    let next = { lat: seg.start.lat, lon: seg.start.lon };
+    if (date !== seg.start.date) {
+      const want = dayKm(kind) * (wp.land ? seg.pace || 1 : 1);
       const toward = km(pos, wp);
       const aim = bearing(pos, wp);
       let found = null;
@@ -81,7 +85,7 @@ for (const wp of plan.waypoints) {
       date,
       lat: Math.round(next.lat * 1000) / 1000,
       lon: Math.round(next.lon * 1000) / 1000,
-      km: days.length ? Math.round(km(pos, next) * 10) / 10 : 0,
+      km: pos ? Math.round(km(pos, next) * 10) / 10 : 0,
       kind,
       tempC: Math.round(temp),
       weather: plan.weather[date] || pick(m.weather),
@@ -90,6 +94,8 @@ for (const wp of plan.waypoints) {
     date = addDays(date, 1);
   }
 }
+if (plan.before) walk(plan.before, plan.before.seed);
+walk(plan, 117);
 function pick(list) { return list[Math.floor(rand() * list.length)]; }
 
 function placeName(p) {

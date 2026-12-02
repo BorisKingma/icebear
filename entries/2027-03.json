@@ -9,7 +9,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "halfway across Baffin Bay, Aputsiaq, Lisa and Koen are walking east towards Greenland; the plane last saw all three on 23 February.",
@@ -35,7 +35,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "the family is about 145 km out on the pack, crossing towards Greenland; Pipaluk is due on Wednesday, if the weather lets her.",
@@ -51,7 +51,7 @@
   "weather": "storm from the south-east, wet snow",
   "kind": "storm",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "Aqqaluk's barometer promised a storm; out on the pack, the family spent yesterday napping in two tight bunches of fixes.",
@@ -77,7 +77,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "a south-east storm held the family in a snowdrift and Pipaluk on the ground in Ilulissat; overnight it blew itself out.",
@@ -99,7 +99,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "Pipaluk arrived with her sample box and met the Thursday eagle; the family, 131 km out, walked on after the storm.",
@@ -115,7 +115,7 @@
   "weather": "overcast, light snow",
   "kind": "kill",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "the family closed to 116 km; the motion sensor caught a burst in the night; the raven parked Pipaluk's mitten on the church roof.",
@@ -141,7 +141,7 @@
   "weather": "bright, thin cloud",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "a whole day on one spot out on the pack: a kill, the first in twenty days, and the family fed.",
@@ -157,7 +157,7 @@
   "weather": "clear, low drifting snow",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "the family walked 29.8 km north from the kill, a fox probably trailing them; the old collar's battery keeps sliding.",
@@ -179,7 +179,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "on the coldest day of the month the family zigzagged south-west through blowing snow; the battery's line keeps going down.",
@@ -201,7 +201,7 @@
   "weather": "sunny, wind 6 m/s",
   "kind": "long",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "a slow week of searching, 121 km out; Naja asked through Aqqaluk whether Lisa and Koen are still with their mother.",
@@ -221,7 +221,7 @@
   "weather": "clear, low drifting snow",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "Aputsiaq marched the family 63.6 km in a straight line away from something nobody saw; at last night's fix she was still going.",
@@ -241,7 +241,7 @@
   "weather": "bright, thin cloud",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "the family turned back east after the long march; the Thursday eagle did not turn up, and Maren minded.",
@@ -269,7 +269,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "Aqqaluk showed Pipaluk a seal's breathing hole on the fast ice; the eagle came a day late; the family is 114 km out.",
@@ -285,7 +285,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "the family came under 100 km from Upernavik for the first time; the capture is set for the 24th, and Jens is booked.",
@@ -301,7 +301,7 @@
   "weather": "bright, thin cloud",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast",
    "opens": true
   },
@@ -318,7 +318,7 @@
   "weather": "clear, low drifting snow",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "seal pups are being born under the snow; Bjarne the cook has arrived with a suitcase of spices; the family is 105 km out.",
@@ -344,7 +344,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the family is searching the drifts west of the islands for seal lairs; the raven stole one of Bjarne's bread rolls.",
@@ -360,7 +360,7 @@
   "weather": "haze, calm",
   "kind": "kill",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Aputsiaq spent the day testing drifts 81 km out; Bjarne now cools his rolls with the window shut.",
@@ -386,7 +386,7 @@
   "weather": "bright, thin cloud",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a whole day on one spot, probably Aputsiaq's first seal lair; and hunters saw a lone young bear with something yellow in one ear.",
@@ -412,7 +412,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Sam, the yellow-tagged young male, dug a huge empty hole, then caught a pup next door; the family is 68 km out.",
@@ -428,7 +428,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Jens and his helicopter have arrived; the family's last fix was 57 km from the station, the closest she has ever come.",
@@ -460,7 +460,7 @@
   "weather": "bright, thin cloud",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the capture team is briefed and the helicopter waits on the pad; the family drifts about 55 km off.",
@@ -476,7 +476,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the test flight went well, the forecast for Wednesday is clear and calm, and nobody dares say so.",
@@ -496,7 +496,7 @@
    "how": "from Jens's helicopter: Lisa and Koen beside their mother at the capture, then all up and off"
   },
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "four cases by the door, the helicopter fuelled, the forecast clear and calm; this morning Maren flies out to the family.",
@@ -532,7 +532,7 @@
   "weather": "clear, calm, bright",
   "kind": "rest",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "the capture went well: a new collar, all three measured and walking; Sam watched from a ridge, then vanished.",
@@ -558,7 +558,7 @@
   "weather": "bright, thin cloud",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a day of rest after the capture, for the bears and for Maren; the new collar sends six fixes out of six.",
@@ -584,7 +584,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Aputsiaq walked 30.4 km, fine after the capture; a yearling's bite mark turned up on the old collar.",
@@ -604,7 +604,7 @@
    "how": "from the sledge with Aqqaluk: fresh tracks of all three, Lisa first across a lead, a lair dug open"
   },
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Aqqaluk offered a dog-sledge trip out to the family's tracks; Maren packed goggles, mitts and three days of Bjarne's food.",
@@ -656,7 +656,7 @@
   "weather": "sunny, wind 6 m/s",
   "kind": "kill",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "from the sledge, Aqqaluk read the family's day in the snow: Lisa first across a lead, Koen's eleven slides, a lair dug open, a fox seen off.",
@@ -676,7 +676,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "a third kill this month, probably another seal pup; and the seal who always escapes may have crossed the bay too, Maren decided, without data.",
@@ -708,7 +708,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "chapter": {
-   "n": 3,
+   "n": 4,
    "title": "The Feast"
   },
   "previously": "Naja drew the whole family for Maren; the drawing now hangs above the station kettle, and the family is 73 km out.",

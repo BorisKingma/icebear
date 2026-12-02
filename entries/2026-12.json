@@ -4,12 +4,12 @@
   "place": "fast ice off Clyde River, 70.8° N 67.6° W",
   "lat": 70.75,
   "lon": -67.6,
-  "km": 0,
+  "km": 7.4,
   "tempC": -24,
   "weather": "clear, calm, blue noon",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night",
    "opens": true
   },
@@ -36,7 +36,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "day one; 117 and her two yearlings stood on the new fast ice off Clyde River, and I stood at a desk with coffee.",
@@ -62,7 +62,7 @@
    "how": "tracks of a female and two yearlings, seen by hunters from Clyde River"
   },
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "117 walked 30 km out towards the floe edge, and I still did not know whether both yearlings were with her.",
@@ -94,7 +94,7 @@
   "weather": "clear, calm, blue noon",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "hunters from Clyde River found the tracks of all three; one small trail led over a ridge, the other chased the wind.",
@@ -114,7 +114,7 @@
   "weather": "storm, north wind 25 m/s, no visibility",
   "kind": "storm",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family moved from breathing hole to breathing hole, the yearlings fidgeting, and a storm was coming.",
@@ -130,7 +130,7 @@
   "weather": "dark, light snow",
   "kind": "rest",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a storm pinned the family down for a whole day; one fix, and the collar said only \"lying still\".",
@@ -146,7 +146,7 @@
   "weather": "dark, overcast",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the storm passed; the yearlings, I suspect, spent the rest day climbing on their sleeping mother, and Naja had news.",
@@ -179,7 +179,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Naja named the family: Aputsiaq the mother, Lisa who leads, and Koen who chases the wind.",
@@ -195,7 +195,7 @@
   "weather": "dark, overcast",
   "kind": "kill",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq lay beside a breathing hole for eight hours in the dark, and I went to bed not knowing.",
@@ -215,7 +215,7 @@
   "weather": "dark, clear, calm",
   "kind": "rest",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq caught the first seal of the winter after midnight, and the family ate and slept beside it.",
@@ -235,7 +235,7 @@
   "weather": "dark, clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family rested by their seal, and a white-tailed eagle, far too far north, circled the harbour on a Thursday.",
@@ -255,7 +255,7 @@
    "how": "hunters from Clyde River: all three at a breathing hole, before a young male charged it"
   },
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family walked north off their seal, and the Clyde River hunters planned a trip to the floe edge near them.",
@@ -281,7 +281,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a young male with a yellow ear tag charged the family's seal hole, got the seal, and scared off every other seal.",
@@ -301,7 +301,7 @@
   "weather": "dark, light snow",
   "kind": "long",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Naja named the young male Sam, and the family walked towards frost smoke over a fresh lead.",
@@ -333,7 +333,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family walked 65.3 km in one day along a frozen lead, out into the pack ice of Baffin Bay.",
@@ -349,7 +349,7 @@
   "weather": "overcast, wind 10 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family went out onto the pack ice, and I decided Koen had tried to catch the aurora.",
@@ -375,7 +375,7 @@
   "weather": "clear, calm, blue noon",
   "kind": "rest",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family walked into a -33 °C wind and spent the day tucked behind ridges, Koen losing to the wind again.",
@@ -391,7 +391,7 @@
   "weather": "dark, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a rest day; three bears in one sleepy heap on the ice, and the Thursday eagle came back to the harbour on time.",
@@ -413,7 +413,7 @@
   "weather": "dark, overcast",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a seal came to Aputsiaq's hole and escaped, and I suspected a yearling with his nose in the wind.",
@@ -439,7 +439,7 @@
   "weather": "dark, clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the same clever seal escaped the same hole twice, and I put the blame, gently, on Koen.",
@@ -459,7 +459,7 @@
   "weather": "dark, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "twenty days in, the family hunted in bouts, and the yearlings sat through a three-hour wait without a fidget.",
@@ -481,7 +481,7 @@
   "weather": "storm, drifting snow, wind 20 m/s",
   "kind": "storm",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family made a long walk east on the darkest day of the year, and Aqqaluk smelled a storm coming.",
@@ -507,7 +507,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a storm pinned the family down for a day; Koen, I am sure, forecast it by sitting down in it.",
@@ -523,7 +523,7 @@
   "weather": "dark, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "after the storm the family dug out of the snow and walked into the fresh leads, the yearlings sliding, I suspect, all the way.",
@@ -545,7 +545,7 @@
   "weather": "dark, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "on Christmas Eve Aputsiaq lay at a breathing hole, and the Thursday eagle came to the harbour on time.",
@@ -567,7 +567,7 @@
   "weather": "dark, overcast",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Christmas at Aqqaluk's; Naja asked whether Aputsiaq gets a present, and the family turned back west.",
@@ -587,7 +587,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family turned west on Christmas night, back towards the ice where they had hunted two weeks earlier.",
@@ -603,7 +603,7 @@
   "weather": "clear, aurora",
   "kind": "kill",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "back on her old hunting ground, Aputsiaq lay down at a breathing hole under the aurora, very still.",
@@ -623,7 +623,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq caught her second seal of the winter, and Lisa and Koen ate under the aurora.",
@@ -639,7 +639,7 @@
   "weather": "dark, clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "something big, probably a hurrying young male, chased the family off their seal at dawn, and they walked fast to the east.",
@@ -659,7 +659,7 @@
   "weather": "dark, clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family zigzagged across the young ice of Baffin Bay, and I added up a month of seals, storms and a raven.",

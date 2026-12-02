@@ -9,7 +9,7 @@
   "weather": "clear, wind 8 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq and the yearlings walked the pack all December, probably caught a seal on 28 December, and Upernavik saw the new year in with fireworks.",
@@ -31,7 +31,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "on the first day of the year the family walked 11.5 km north, and after lunch, I suspect, both yearlings climbed on their mother.",
@@ -51,7 +51,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "two days of steady walking north for Aputsiaq and the yearlings, and the raven has stolen my bread.",
@@ -67,7 +67,7 @@
   "weather": "storm from the north, 28 m/s",
   "kind": "storm",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a storm was forecast from the north, and Aqqaluk moved his dogs to the lee side.",
@@ -93,7 +93,7 @@
   "weather": "storm easing, drifting snow",
   "kind": "storm",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a storm pinned the family down yesterday; one fix all day, Aputsiaq lying low with the yearlings somewhere in it.",
@@ -121,7 +121,7 @@
   "weather": "dark, clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "two days of storm, two fixes; this morning the collar spoke again, and the family is out of the snow and walking.",
@@ -137,7 +137,7 @@
   "weather": "clear, wind 8 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "out of the storm and walking north again, the yearlings, I suspect, sliding down every new drift on the way.",
@@ -157,7 +157,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq walked 24 km north-west yesterday, straight as a ruler, towards the leads, with Lisa and Koen keeping pace.",
@@ -173,7 +173,7 @@
   "weather": "frost smoke over the leads",
   "kind": "kill",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq stopped beside the leads last night, her last two fixes only 600 m apart, and I said I would not stay up.",
@@ -199,7 +199,7 @@
   "weather": "dark, clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a seal for the family by the leads yesterday, their first of January, and a whole night at the table.",
@@ -225,7 +225,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Sam, I am sure, tried the family's leftovers twice in the night, was chased off twice, and got the bones once they had gone.",
@@ -241,7 +241,7 @@
   "weather": "clear, wind 8 m/s",
   "kind": "long",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "an easy day after the seal, 18.9 km east under the aurora, the family fed, walking, and well rid of Sam.",
@@ -268,7 +268,7 @@
   "weather": "frost smoke over the leads",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a 60.9 km march south yesterday, every hour of it walking, and Lisa made Corporal for it, in absentia.",
@@ -288,7 +288,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family has settled by the leads after the long march, with frost smoke, thin ice, and seals somewhere underneath.",
@@ -310,7 +310,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "four hours at a breathing hole yesterday and no seal; the one that always gets away got away again.",
@@ -332,7 +332,7 @@
   "weather": "clear, wind 8 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "31.4 km north in light snow yesterday, the family in single file and Koen, I assume, eating snowflakes.",
@@ -348,7 +348,7 @@
   "weather": "clear, wind 8 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aqqaluk taught me to read snow and tracks behind the houses; out on the pack the family walked 10.6 km and, I think, wrestled.",
@@ -364,7 +364,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq has turned east two days running, a little closer to my desk, which proves nothing at all.",
@@ -390,7 +390,7 @@
   "weather": "clear, wind 8 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "three easy days east under the aurora, nine days since the family's last seal, all quiet.",
@@ -406,7 +406,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "two fixes went missing yesterday and came back in the evening, perfectly ordinary; the family had simply walked and napped.",
@@ -422,7 +422,7 @@
   "weather": "frost smoke over the leads",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq came within 265 km of the station yesterday, the closest yet, and is back hunting the leads with the yearlings.",
@@ -448,7 +448,7 @@
   "weather": "ice fog",
   "kind": "rest",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Thursday came and the eagle did not; Naja left me a drawing of the whole family, Sam running off the edge of it.",
@@ -470,7 +470,7 @@
   "weather": "frost smoke over the leads",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a rest day for the family on the pack, and the eagle turned up a day late, which I have not forgiven.",
@@ -490,7 +490,7 @@
   "weather": "dark, clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "fourteen days without a seal; the family walked the leads west, and I want a tight cluster of fixes badly.",
@@ -512,7 +512,7 @@
   "weather": "overcast, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "still no seal for the family after 19.5 km north-east; here, the raven stole the dogs' fish from beside the axe.",
@@ -528,7 +528,7 @@
   "weather": "clear, wind 8 m/s",
   "kind": "kill",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "seventeen days without a seal, and last night the family's two last fixes were only a kilometre apart.",
@@ -554,7 +554,7 @@
   "weather": "ice fog",
   "kind": "rest",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family's second seal of January, probably, after a long hungry walk; they are full and lying down beside it.",
@@ -580,7 +580,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the coldest day of the month, -36 at both ends of the line, and Sam sitting at the edge of the family's dinner, waiting.",
@@ -600,7 +600,7 @@
   "weather": "clear, wind 8 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family fed, rested and walked on, leaving Sam the remains of the seal; the eagle came on time, and the sun is due any day.",
@@ -616,7 +616,7 @@
   "weather": "gale, blowing snow",
   "kind": "storm",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the sun was due back over Upernavik today, and so was a gale, out on the pack and here.",
@@ -638,7 +638,7 @@
   "weather": "clear, aurora",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a gale hid the sun's return yesterday; out on the pack the family sat it out, two fixes in a day.",

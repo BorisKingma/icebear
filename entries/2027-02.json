@@ -9,7 +9,7 @@
   "weather": "frost smoke over the leads",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the sun came back to Upernavik yesterday, to cake and singing; far out on the pack, Aputsiaq, Lisa and Koen are still in the dark.",
@@ -25,7 +25,7 @@
   "weather": "overcast, light snow",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family is dawdling south along the leads, far out on the pack; in Upernavik the sun has just come back.",
@@ -41,7 +41,7 @@
   "weather": "frost smoke over the leads",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Ida's chart says the bay is frozen coast to coast; the family hunts slowly on the moving pack, far west of Upernavik.",
@@ -61,7 +61,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a seal got away from the family yesterday, probably at Koen's sneeze; I have booked a survey plane for late February to count them.",
@@ -81,7 +81,7 @@
   "weather": "clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "Aputsiaq's nap was spoiled by two climbing yearlings, the Thursday eagle came on time, and Aqqaluk promised a sledge trip if it stayed calm.",
@@ -103,7 +103,7 @@
   "weather": "clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family is 212 km out on the pack, the closest yet this month, and the sun has just reached their ice too.",
@@ -125,7 +125,7 @@
   "weather": "storm, wind 24 m/s, whiteout",
   "kind": "storm",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a gale was forecast for the bay and for Upernavik; Naja drew the family, with the eagle on top.",
@@ -147,7 +147,7 @@
   "weather": "storm, wind 18 m/s",
   "kind": "storm",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "a storm of 24 m/s hit the family's ice yesterday, and the collar went nearly quiet under the snow.",
@@ -173,7 +173,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "two days of storm, the family buried in a snowdrift; this morning all six fixes came back.",
@@ -189,7 +189,7 @@
   "weather": "clear, low sun",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "after the storm the family walked 30 km in a day; in Upernavik the town dug itself out and Naja built them in snow.",
@@ -205,7 +205,7 @@
   "weather": "frost smoke over the leads",
   "kind": "long",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family walked north-east in clear cold, and at the station the raven stole my lunch off the windowsill.",
@@ -225,7 +225,7 @@
   "weather": "clear, low sun",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family marched 49 km west along a lead yesterday, the wrong way, to 259 km from Upernavik.",
@@ -245,7 +245,7 @@
   "weather": "clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family rested after their long march; Aqqaluk says the bears come to the outer islands when the seals dig their lairs.",
@@ -261,7 +261,7 @@
   "weather": "overcast, light snow",
   "kind": "kill",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family spent yesterday stop-and-go at breathing holes, waiting for a seal that never came. Then, in the night, one did.",
@@ -281,7 +281,7 @@
   "weather": "clear, wind 10 m/s",
   "kind": "rest",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family caught a seal yesterday, almost certainly the first in weeks, and is lying up beside it.",
@@ -307,7 +307,7 @@
   "weather": "clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family lay up beside their seal for a day, with a fox, probably, hanging about for the scraps.",
@@ -323,7 +323,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "after the seal the family walked north-north-east; Pipaluk in Nuuk has sent her wish list for the March capture.",
@@ -339,7 +339,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 1,
+   "n": 2,
    "title": "The Long Night"
   },
   "previously": "the family drifted west again into ice fog, 243 km out, and Aqqaluk promised the coldest day yet.",
@@ -359,7 +359,7 @@
   "weather": "frost smoke over the leads",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing",
    "opens": true
   },
@@ -386,7 +386,7 @@
   "weather": "haze, calm",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "yesterday Aputsiaq turned east in a straight line, towards Greenland, with both yearlings behind her; 206 km to go.",
@@ -402,7 +402,7 @@
   "weather": "clear, calm",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "two days east in a straight line; Ida says the family is coming home, and the survey flight is two days away.",
@@ -418,7 +418,7 @@
   "weather": "clear, wind 10 m/s",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "three days east, 166 km from Upernavik; the raven stole a halibut off Aqqaluk's sledge; the survey plane arrives today.",
@@ -438,7 +438,7 @@
    "how": "from the survey plane: all three walking east, Lisa up on a ridge in front, Koen behind"
   },
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "after four days east the family is 134 km from Upernavik, and this morning the survey plane goes out to find them.",
@@ -495,7 +495,7 @@
   "weather": "frost smoke over the leads",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "yesterday the survey plane found Aputsiaq, Lisa and Koen, all three, walking east 134 km out; Lisa was made Lieutenant of the Ridge.",
@@ -525,7 +525,7 @@
    "how": "the survey crew on the way home: all three at the edge of a refrozen lead, Sam wet beyond"
   },
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "the photos showed Sam racing ahead of the family, a thin refrozen lead between them; the plane's crew promised a look on their way home.",
@@ -551,7 +551,7 @@
   "weather": "frost smoke over the leads",
   "kind": "long",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "Sam went through the thin ice of a lead and climbed out soaking on the far side; the family turned to walk along it, Lisa in front.",
@@ -571,7 +571,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "the family walked 55 km north-west along a lead to find a dry way across; Sam took the short wet way.",
@@ -591,7 +591,7 @@
   "weather": "ice fog",
   "kind": "normal",
   "chapter": {
-   "n": 2,
+   "n": 3,
    "title": "The Crossing"
   },
   "previously": "the family found the end of the lead and came round it dry, heading east again; Sam is somewhere ahead, presumably dry by now.",
