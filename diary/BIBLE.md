@@ -11,7 +11,10 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   humour, notices small things, worries about the ice. Drinks too much coffee.
 - **Aqqaluk**: hunter and guide in Upernavik, in his sixties, keeps a dog team. Knows bears better than any
   collar; his knowledge is knowledge (reading snow, wind, ice, seal behaviour), never decoration.
-- **Naja**: Aqqaluk's granddaughter, eight. On 2027-03-30 she names BB-117 **Aputsiaq** ("snowflake").
+- **Naja**: Aqqaluk's granddaughter, eight, the namer. On 2026-12-07 she names BB-117 **Aputsiaq** ("snowflake")
+  and the yearlings Lisa and Koen; on 2026-12-13 Sam ("because he goes zoom"); on 2027-04-13 Pim. On 2027-03-30
+  she brings Maren a drawing of the whole family.
+- **Tagak**: hunter and guide in Pond Inlet, owns the boat; from July.
 - **Ida**: sea-ice analyst in Copenhagen, on the phone, sends the weekly ice charts.
 - **Pipaluk**: doctoral student from Nuuk, arrives in early March; works on diet from hair and fat (stable isotopes,
   fatty acids).
@@ -34,6 +37,23 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   the lead 28 Mar, Major 19 Apr (her first seal, a pup from a lair), Colonel 9 Jun, Brigadier 27 Jul, General 14 Sep,
   Field Marshal 15 Oct. The rank rides on the day's life event (`"rank"` in tools/events.json); the page shows it as
   a badge beside her name in the timeline.
+- **The family's adventure** (the owner, 2026-12-02, project file §11 and §12): the family are the heroes; something
+  happens every day, play every few days, cliffhangers and payoffs, plain words a 10-year-old can follow. Every entry
+  opens with one line `Previously: <one sentence>` (kept apart from the text by build-track, shown above it). The
+  six chapters are in `tools/chapters.json` (The Long Night from 1 Dec, The Crossing 19 Feb, The Feast 15 Mar,
+  The Melt 7 May, The Long Wait on Land 27 Jul, Home on the Ice 17 Nov). Lessons are never stated: no "lesson", no
+  moral, no margin note that spells one out; the story shows it (check-diary and the tests fail on the words).
+- **Sam**: a young lone male, about three and a half, yellow ear tag in his left ear (tagged as a cub in 2024).
+  Always first, always in a hurry, and he succeeds, but each time he could have done more by waiting or working with
+  others. Turns up every week or two; on 2027-09-13 he waits forty minutes for the first time; on 2027-11-21 he hunts
+  beside the family and both get a seal.
+- **Pim**: an adopted cub of the year (born about January 2027 on the Greenland coast). His tracks alone on 5 Apr
+  (where his mother is, nobody knows; never told), with the family on 12 Apr, named 13 Apr. Lisa looks after him
+  ("Lisa has been given a recruit"). He thinks he is grown and explores everything; his hikes (late May, June,
+  17 Aug) always end in a warm return. After 12 Apr every sighting is of all four.
+- **The Thursday eagle**: a white-tailed eagle far north for its kind, in the distance on Thursdays (sometimes
+  "late", a Friday); comes close once, on 16 Sep, when Pim stalks it. Never interferes.
+- Side characters with small arcs: the fox who follows for scraps, the raven thief, the seal who always escapes.
 - **Margin notes**: a one-line paragraph starting with `> ` (at most 70 characters) is Maren's pencil note on the
   paragraph above it; build-track keeps it apart from the text (`notes`), and the page writes it in a second colour.
   About one entry in four. A photo's notes (`notes` with x, y in tools/photos.json) are drawn over it by the page.

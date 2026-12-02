@@ -236,7 +236,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           cap: document.querySelector('#e-photos figcaption').textContent,
           margin: [...document.querySelectorAll('#e-text .margin')].map((m) => m.textContent),
           photoNote: document.querySelector('#e-photos .photo-note')?.textContent,
-          badge: document.querySelector('#life-list .ev[data-date="2027-11-19"] .rank')?.textContent,
+          badge: (document.getElementById('life-more').click(), document.querySelector('#life-list .ev[data-date="2027-10-28"] .rank')?.textContent),
           next: document.getElementById('next').disabled,
           scrollW: document.documentElement.scrollWidth,
         })`);
