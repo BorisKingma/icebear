@@ -8,7 +8,13 @@
   "tempC": 3,
   "weather": "fog along the coast",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.6 km east. Land, Baffin Island near Buchan Gulf, 71.6° N 75.4° W. 3 °C, fog along the coast. A rest day by the look of it: six fixes, all within a few hundred metres of each other after the first.\n\n08:00 Fog at the window, then not. By nine it had lifted and Eclipse Sound lay there, flat and grey-blue, with Bylot Island across it. Photo. Not a piece of ice in sight, from the window or anywhere I can see. A month ago there were floes at the floe edge.\n\nDay 244. The fast on land is a week old. She came ashore on the 25th, we saw all three on the 27th, and since then it has been tracks in mud and dots on a screen.\n\n14:00 Tagak by the room with a bucket of char from a cousin. Not ours yet. Ours is the 3rd, if the wind holds.\n\n23:50 The sun still touches the horizon over the sound without quite leaving. Last nights of it, Tagak says.",
+  "photos": [
+   {
+    "src": "/photos/2027-08-01-1-3ef4bcd9a2b948f7.webp",
+    "caption": "Pond Inlet from my window, Bylot Island across the sound. Not a piece of ice in sight."
+   }
+  ]
  },
  {
   "date": "2027-08-02",
@@ -19,7 +25,7 @@
   "tempC": -1,
   "weather": "sunny, calm",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 2 km. Land, Baffin Island near Buchan Gulf, 71.6° N 75.4° W. -1 °C, sunny, calm.\n\nTwo kilometres in a whole day is a bed, not a walk. Frost on the car roof this morning. Frost! In August, yes, but it is August at 72° N.\n\n10:00 Went through the spring batches again for the third time this week, looking for nothing in particular. Distances by week since the swim: she walked a lot in the first days ashore, as if looking for something, and now she walks less each day. That is what fasting looks like in a column of numbers.\n\n13:00 Washed the boots. Checked the rifle case Tagak lent me for the trip, which he says is not mine to carry anyway.\n\n17:30 Phone: Aqqaluk, from Upernavik. Fog there too. He asked if the bears were still lying down. I said yes. He said that is the right thing to be doing."
  },
  {
   "date": "2027-08-03",
@@ -30,7 +36,7 @@
   "tempC": -1,
   "weather": "bright, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 11.5 km east. Land, Baffin Island near Buchan Gulf, 71.6° N 75.1° W. -1 °C, bright, calm. A real walk, for her. Then a long stop at 71.6° N 75.1° W.\n\n07:30 Out with Tagak for char, as promised. Far from the bears, I checked: she is about 150 km from where we are fishing, over the hills and the water.\n\n09:00 The net at the river mouth, six hundred metres of cold wet nylon, the first lift empty and the second heavy: about thirty char, silver with a red belly, some of them nearly the length of my forearm. Tagak talked to each of them in the old way, one word, then into the box.\n\n12:00 Boiled char on the beach, tea from the thermos, no hurry at all. I am a poor hand with the net and he let me know it with one eyebrow.\n\n15:00 Back in town. Gave half my share to the woman who rents me the room. She said she would put it by for winter.\n\nI eat; she doesn't. I notice it every time."
  },
  {
   "date": "2027-08-04",
@@ -41,7 +47,7 @@
   "tempC": -1,
   "weather": "low cloud, drizzle",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.4 km east. Land, Baffin Island near Buchan Gulf, 71.6° N 74.9° W. -1 °C, low cloud, drizzle.\n\nRest day. Drizzle on the window all morning, a low sky the colour of dishwater.\n\n09:00 Wrote up the char trip for the field log: net, catch, weather. Nothing to do with the bear, but I like the log to show what the month was actually like.\n\n11:30 Thought about the yearlings. About nineteen months old now. At this age they are near their mother's size at the shoulder and still much lighter, and they are doing exactly what she does: lying down, walking a bit, lying down again. No seal to learn on. Nothing to practise but patience.\n\n15:00 Called Ida, no answer. Left a message: the bay, when she has a minute.\n\n22:00 Still some light at ten, but the sun is dropping behind the hills now. Bed."
  },
  {
   "date": "2027-08-05",
@@ -52,7 +58,7 @@
   "tempC": 0,
   "weather": "low cloud, drizzle",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 3.8 km east. Land, Baffin Island near Buchan Gulf, 71.6° N 74.8° W. 0 °C, low cloud, drizzle. Another rest day. Fifth in six.\n\nThe drizzle is steady, with a wind from the sea that smells of kelp even here in town.\n\n10:00 Went over the batch fix by fix. Four-hour intervals, six a day. The positions wobble by about ten metres, which is the collar, not her. When all six sit inside a circle that small she has not moved at all, only breathed.\n\n13:00 Sent Pipaluk the full August file so far. She asked for it for the fat model: days ashore, distance per day. Nothing to see yet. In October there will be something.\n\n16:00 To the co-op for coffee. They had three bags. I took two and felt greedy.\n\nI wrote the date on the first bag. It is a way of counting too."
  },
  {
   "date": "2027-08-06",
@@ -63,7 +69,7 @@
   "tempC": 2,
   "weather": "sunny, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 30.4 km east-north-east. Land, Baffin Island near Buchan Gulf, 71.7° N 74.0° W. 2 °C, sunny, calm. The longest day in a week, and she did it in one go, between about 14:00 and 22:00 yesterday evening by the timestamps.\n\n07:30 The laptop at breakfast. Photo. Her fixes since the swim, clustered in the hills. A thick knot at the landfall, then a smear east, then these. Looks like a short fast in the hills, not a long one at the coast.\n\nLife update. Condition, as far as I can tell from a screen: she has been fasting about eleven days since the landfall, so perhaps ten kilos off her weight, a bit more with the nursing. Not alarming. Fat score 3 or 4, I would guess, if I could see her. The yearlings about 19 months old, I think a bit behind her in weight and no longer behind her in walking.\n\nWhat took her 30 km in one evening? A smell, I suppose. Carrion on a beach. A gull colony. Nothing I can see."
  },
  {
   "date": "2027-08-07",
@@ -74,7 +80,7 @@
   "tempC": 2,
   "weather": "bright, calm",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 1.4 km. Land, Baffin Island near Buchan Gulf, 71.7° N 74.0° W. 2 °C, bright, calm. Bed.\n\nAfter yesterday's long walk, 1.4 km. As expected: she walks, she lies down for two days.\n\n08:30 The sun comes up out of the sea, goes behind Bylot Island for a short while around midnight, and returns. That is the end of the midnight sun here, and nobody in town has mentioned it. Tagak says people notice in the fall, when it is suddenly dark at ten.\n\n12:00 Walk along the shore with the camera, no bear thinking at all. Kelp, bones of a seal on the gravel (not fresh), snow buntings in a flock on the roofs. They have the young with them and are loud.\n\n16:00 Washed the floor of the room. The drawing of Aputsiaq on the wall has curled at one corner. Put a stone on a book on it. Naja's snowflake bear, a bit lopsided and the best thing in the room."
  },
  {
   "date": "2027-08-08",
@@ -85,7 +91,7 @@
   "tempC": 0,
   "weather": "overcast, light rain",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 2.9 km. Land, Baffin Island near Buchan Gulf, 71.7° N 73.9° W. 0 °C, overcast, light rain.\n\nSame place. Rain, gentle, and the hills in the north-east just out of the cloud when I look from the harbour.\n\n10:00 Thought about what she is doing in a bed in rain. Bears on land dig a bed into the gravel or snow, out of the wind, usually on a cool slope. The collar gets wet, the fix is still good, only the yearlings press in against her. I am inventing the last part. I have no evidence of where they lie.\n\n13:00 Email from Aqqaluk with a photo from Naja: the harbour in Upernavik, the boats tied side by side, and an arrow in felt-pen: \"Aputsiaq, still there?\" I wrote back: yes, a day bed, with both of the others. I hope that is true. It is the most likely thing.\n\n20:30 Sun behind the hills at 22:30 tonight, I made a mark on the wall chart."
  },
  {
   "date": "2027-08-09",
@@ -96,7 +102,7 @@
   "tempC": 2,
   "weather": "bright, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 16.9 km west-south-west. Land, Baffin Island near Buchan Gulf, 71.6° N 74.2° W. 2 °C, bright, calm.\n\nA real walk, then. She has moved back to roughly where she was on 3 August, 15 km or so from the 6th.\n\n09:00 Ida on the phone, from Copenhagen, with the weekly chart. The bay is ice-free except for a remnant in the far north, off the Greenland coast at Melville Bay and a bit of the sound north of it. She said it twice, \"ice-free\", as if she would like someone to argue. Surface water well above freezing everywhere south of 76° N.\n\nI asked if it matters for freeze-up. She said the sea has to lose a lot of heat first, and has been gaining it. \"Late, probably. I'll tell you in September.\"\n\n13:00 Typed it into the log, with a note: ask her what late means in days.\n\n15:00 Walked to the airstrip fence with the binoculars out of habit. Nothing, of course. 150 km away.\n\nQuiet evening. Tagak has a plan for the 12th, if the wind stays."
  },
  {
   "date": "2027-08-10",
@@ -107,7 +113,7 @@
   "tempC": -1,
   "weather": "grey, wind 8 m/s",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 4.6 km west. Land, Baffin Island near Buchan Gulf, 71.6° N 74.3° W. -1 °C, grey, wind 8 m/s.\n\nRest day. Wind enough that the boat tomorrow is doubtful.\n\n10:00 Tagak by the room. He looked at the sky, then at the water and said \"The 12th. Not the 11th.\" I trust him on the water more than the forecast. Packed anyway: the long glasses, the camera, the thermos, the second jacket. Food for twelve hours.\n\n14:00 A call to the office in Nuuk about the permits, which I can't write down in detail here, only: the permit for the boat day is in order.\n\nI always check twice and he always says it is in order.\n\n18:00 Fixes today so far: three, all inside a small circle. She lies in a bed in grey wind. I lie in a bed in a rented room. We are not so far apart in method."
  },
  {
   "date": "2027-08-11",
@@ -118,7 +124,7 @@
   "tempC": 3,
   "weather": "overcast, light rain",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 4.5 km. Land, Baffin Island near Buchan Gulf, 71.6° N 74.3° W. 3 °C, overcast, light rain. She hardly moved. Tagak was right: no boat today.\n\nKept the kit by the door.\n\n09:00 Typed up the notes for the boat day. List of what to look at: the collar (is it chafing), the yearlings' condition, the colour of the coat, the length of their legs against hers, and whether they still nurse. We will not be near enough for half of it.\n\n13:00 Bought batteries, a wool hat and chocolate at the co-op. Chocolate on boat days is a rule I made up in July.\n\n16:00 Looked at the map for the best approach: from the sea to the beach where the fixes cluster, with the engine off the last 400 metres. We want to see her, not to be seen by her.\n\n21:00 Wind dropping. Bed early, alarm at 03:30."
  },
  {
   "date": "2027-08-12",
@@ -133,7 +139,13 @@
    "count": 2,
    "how": "from Tagak's boat: all three resting on a slope above the beach"
   },
-  "text": ""
+  "text": "06:40 Night batch, read on the phone in the boat at 04:40: 19.2 km south-east. Land, Baffin Island near Buchan Gulf, 71.4° N 74.0° W. 5 °C, calm, bright, low sun at midnight. She walked down to the coast in the night.\n\n05:00 Left Pond Inlet with Tagak. Flat sea, the best day of the summer so far.\n\n11:30 The coast near Buchan Gulf, a long cold run. Fixes at 08:00 put her on a slope above a beach about 400 m up from the water.\n\n12:10 Engine off. And there they were, in the last snow patch of the slope, all three, lying dug into the old snow. Photo. Nobody got up for us. She lifted her head once, looked at the boat for about ten seconds, and put it down again. Collar visible. Both yearlings flat on their sides. Bigger and smaller still distinguishable.\n\n12:20 Photo of Tagak, glasses up, the engine off. He said nothing for ten minutes. Then: \"Thin, but good.\" He means that they are thin, but she is not worried, and that is also how I read it.\n\n13:00 Left them to the slope. Home at 23:40. Sun low and red over the sound. Life event, put on the list: all three alive and ashore on day 255, in the fast.",
+  "photos": [
+   {
+    "src": "/photos/2027-08-12-1-e0adc1825cbab911.webp",
+    "caption": "All three on a day bed above the beach, dug into the last snow patch. Nobody got up for us."
+   }
+  ]
  },
  {
   "date": "2027-08-13",
@@ -144,7 +156,7 @@
   "tempC": 2,
   "weather": "grey, wind 8 m/s",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.3 km north. Land, Baffin Island near Buchan Gulf, 71.5° N 74.0° W. 2 °C, grey, wind 8 m/s.\n\nShe moved a little uphill after we left, or at dusk. We did not disturb her, I think. The fixes show no panic, no run. Four hours of nothing, then a short walk, then nothing.\n\n10:00 Wrote up yesterday properly. What I could see: the bigger yearling lay with its chin on the snow, clearly bigger than the smaller one; the smaller one was held in against the mother's flank. Coats still creamy, a bit stained from the mud and the bed. Ribs: none visible, from 300 metres, in either. The smaller one looked thin in the neck. Is it a worry? It looked thin in March too.\n\n14:00 Sent the notes and the pictures to Aqqaluk and Naja. Naja will ask whether Aputsiaq looked at the boat. Yes. She did not mind us.\n\n17:00 Asleep in a chair for an hour. Yesterday was 19 hours."
  },
  {
   "date": "2027-08-14",
@@ -155,7 +167,7 @@
   "tempC": 5,
   "weather": "grey, wind 8 m/s",
   "kind": "storm",
-  "text": ""
+  "text": "06:40 Night batch: 0.9 km. Land, Baffin Island near Buchan Gulf, 71.5° N 74.0° W. 5 °C, grey, wind 8 m/s.\n\nGale coming. Boats pulled up. Lying low, all of us."
  },
  {
   "date": "2027-08-15",
@@ -166,7 +178,7 @@
   "tempC": 9,
   "weather": "gale from the north-west, rain",
   "kind": "storm",
-  "text": ""
+  "text": "Storm. Gale from the north-west, rain, 9 °C. 1 km, two fixes, nothing to say. She will be in the lee of the slope, or under it. I have coffee and the radio and the sound of the wind through the window frame. Tagak knocked to say the boat is tied down double. Which I knew. It is what he does."
  },
  {
   "date": "2027-08-16",
@@ -177,7 +189,7 @@
   "tempC": 7,
   "weather": "fog along the coast",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 1 km. Land, Baffin Island near Buchan Gulf, 71.5° N 74.0° W. 7 °C, fog along the coast.\n\nThe gale has gone through and left fog. The sea is flat, a bit churned, brown at the river mouths.\n\n09:00 Three days of nothing for her. If I count it right, she has been ashore for 22 days and not eaten anything we know of. Aqqaluk would say that is the job: wait.\n\n11:00 Laundry list started in my head. Not yet. Tomorrow.\n\n14:00 Emailed Pipaluk about the schedule for the autumn. She is in Nuuk, working through the March tubes at the university. She says the lab is warm and the coffee is bad. I said we are even.\n\nFog is lifting at the edges. Bed at 22:00; dark enough to need a lamp."
  },
  {
   "date": "2027-08-17",
@@ -188,7 +200,7 @@
   "tempC": 7,
   "weather": "overcast, light rain",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 3.5 km south. Land, Baffin Island near Buchan Gulf, 71.4° N 74.0° W. 7 °C, overcast, light rain.\n\nBarely a shift of position: 3.5 km in a day, which for her is nothing. The wind has dropped, and the rain is soft.\n\n09:30 Spent two hours with the batches and the tides table. Nothing correlates. She doesn't go to the beach with the tides, she does not follow the weather. Her pattern is hers.\n\n12:00 A long call with Aqqaluk, the first for a week. He is back from a day on the water; the char are good there too, he says, but there are not many seals about. He thinks the ice will be late. Asked him how he knows. \"The water is too warm to be August.\" That is, in effect, what Ida says in numbers.\n\n20:00 The first evening that needs the lamp inside before ten.\n\nTomorrow I'm going to catch up on the paperwork. We will see what the bear does."
  },
  {
   "date": "2027-08-18",
@@ -199,7 +211,7 @@
   "tempC": 8,
   "weather": "fog along the coast",
   "kind": "long",
-  "text": ""
+  "text": "06:40 Night batch: 58.5 km east. Land, Baffin Island near Scott Inlet, 71.5° N 72.4° W. 8 °C, fog along the coast. Not a mistake in the batch. I checked: six fixes since yesterday, all good, a clean line east.\n\nFifty-eight kilometres in a day from a bear that was lying down on the 17th.\n\n08:00 Why? I can think of four reasons and I like none of them: a carcass smelled from far off (a whale, a walrus on a beach); a thaw on a snow patch; the yearlings or herself disturbed by something (a helicopter, a boat, a hunter); or no reason at all, which bears have as much as we do.\n\n10:00 Called Tagak. He had heard nothing from the coast. He will ask on the radio whether anyone has seen anything washed ashore along the Scott Inlet side.\n\n13:00 She went east without stopping, from the look of the fixes. No stops of more than one fix. If the yearlings were with her, it was a hard day for the smaller one. I put the question mark in the log next to \"both\".\n\n20:00 Nothing from the radio. Thirty kilometres I could have explained. Fifty-eight I cannot."
  },
  {
   "date": "2027-08-19",
@@ -210,7 +222,7 @@
   "tempC": 8,
   "weather": "bright, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 18.9 km west-north-west. Land, Baffin Island near Buchan Gulf, 71.6° N 72.7° W. 8 °C, bright, calm. She has turned back, about a third of the way home.\n\nSo the walk east was not toward a thing she stayed at. She went, she came, she did not feed: no cluster of fixes. No kill, no carcass, nothing that kept her more than a fix or two.\n\n09:00 Tagak by radio: a hunter near Scott Inlet saw nothing, no tracks, no carcass. He'll look again on his way.\n\n11:00 I do not like questions without an answer. Put it on the list for the winter, with the other ones: why 58 km on the 18th.\n\n15:00 Brought laundry to the washing machine at the hall. A woman there asked if I was the one with the bear. I said yes. She said \"My uncle saw a bear on the beach last week, a big one.\" Where? She didn't know. I will ask Tagak.\n\nStill bright at 21:00, the light low and gold. Day 262."
  },
  {
   "date": "2027-08-20",
@@ -221,7 +233,7 @@
   "tempC": 7,
   "weather": "sunny, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 21.3 km east-south-east. Land, Baffin Island near Scott Inlet, 71.5° N 72.2° W. 7 °C, sunny, calm. Back out east again. A bear who cannot make up her mind, or one who has a reason I can't see.\n\nOne fix at 04:00 stands out: 71.5° N 72.3° W, a stop of an hour.\n\n11:00 Tagak, who was out for seal along that coast, passed the beach and sent a photo as soon as his phone found the net. Kelp on the tideline, turned over, pulled apart and scattered, and in the wet sand beside it the print of a front paw wider than my hand spread. Photo. Her fixes say she was here at 04:00. She was here, in the grey light, nosing at kelp.\n\nIt tells her nothing, in terms of energy. Kelp has some salt and some minerals and not much else. Bears on land do this: nose at kelp, eggs, carrion, berries. It is more likely curiosity, or habit.\n\nTagak could not tell, from the print, how many. One big. There is no way to say if the yearlings were with her. I wrote it down: \"unknown\"."
  },
  {
   "date": "2027-08-21",
@@ -232,7 +244,7 @@
   "tempC": 12,
   "weather": "fog along the coast",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.4 km. Land, Baffin Island near Scott Inlet, 71.4° N 72.3° W. 12 °C, fog along the coast. Rest.\n\n12 °C. The warmest of the year here. Ida would find that interesting.\n\n09:00 The yearlings, in my head: I picture the bigger one grabbing the kelp and dragging it, because that is what young bears do with anything, and the smaller one looking on. I know I'm making this up. It is the way I keep the day.\n\n12:00 To the co-op with a list: eggs, bread, a tin of tomatoes, coffee. Eggs cost about what a lunch costs at home. I bought them. A teacher at the counter asked about the bear, and I said she is resting.\n\n15:00 Walked up the hill behind the school. Fog below me and clear above, the hills at the coast just visible. A notice on the board at the shop: the sealift ship is expected in a couple of weeks.\n\nQuiet evening. Bed early."
  },
  {
   "date": "2027-08-22",
@@ -243,7 +255,7 @@
   "tempC": 8,
   "weather": "sunny, calm",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 2.4 km. Land, Baffin Island near Scott Inlet, 71.4° N 72.4° W. 8 °C, sunny, calm. A day bed.\n\nLife update, on a day with nothing else. She is about 28 days ashore, and I'd put her weight, if pressed, at something like 20 to 30 kg below where she was at the landfall. A lactating female loses more than a single bear does, because the milk takes its share. I can't check any of that from here.\n\nThe yearlings: nursing now and then, if at all, as the milk dries up. They are about 19 and 20 months old; the bigger one nearly her height at the shoulder. The smaller one is the one I keep wondering about.\n\n12:00 Warm. Sat outside with the sun on the wall, and the dogs in the next yard asleep on their sides. Same posture as her, I thought. Everyone is waiting for the cold.\n\n18:00 Wrote to Naja: a postcard-sized letter about the beach, the kelp, and the fact that Aputsiaq has moved house three times this month. She likes news with places in it."
  },
  {
   "date": "2027-08-23",
@@ -254,7 +266,7 @@
   "tempC": 6,
   "weather": "grey, wind 8 m/s",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 10.6 km south-south-east. Land, Baffin Island near Scott Inlet, 71.3° N 72.3° W. 6 °C, grey, wind 8 m/s. Short and quiet. The fixes close together, then a short step.\n\nA quiet day for her, and I took one too.\n\n09:00 Laundry: two loads at the hall, dried on a line behind the room. Tomorrow's rain will ruin it, but I never learn.\n\n11:00 The co-op again. Prices, since people at home ask: a litre of milk the price of a decent bottle of wine, a cabbage that I would not call fresh, frozen berries dear and good. I bought a cabbage, which I am ashamed of. Tagak's wife, who works the till on Tuesdays, asked about the trip. I think this is the only way I am known in town: as the person with the bear on the computer.\n\n14:00 Called my sister, which I do about once a month. She asked what a fast looks like. I said it looks like a very quiet summer. She said, \"that sounds like me\", and I laughed more than the joke needed.\n\n20:00 Soup, then bed."
  },
  {
   "date": "2027-08-24",
@@ -265,7 +277,7 @@
   "tempC": 1,
   "weather": "low cloud, drizzle",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.2 km. Land, Baffin Island near Scott Inlet, 71.4° N 72.4° W. 1 °C, low cloud, drizzle. Cold.\n\nThe first August day I wore the second jacket indoors. A thin skin of ice on the bucket by the door. It was not the bucket's fault.\n\n10:00 Nothing to do for the bear, so I did the boring work: filled in the day-bed table for August (dates, fixes within a 200 m circle, hours). Nine long rests so far. By the end of the month there will be more. A bed is a metre of dug gravel with her whole weight in it.\n\n15:00 Tagak asked how many days she has left to wait. I said: the ice, 80 or 90 days, maybe more. He nodded, as if I had told him the price of fuel.\n\nRain on the roof until nine. Early to bed with a book about the Dorset people that Tagak's cousin lent. I understand about one page in three."
  },
  {
   "date": "2027-08-25",
@@ -276,7 +288,7 @@
   "tempC": 3,
   "weather": "sunny, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 31.4 km west. Land, Baffin Island near Buchan Gulf, 71.3° N 73.3° W. 3 °C, sunny, calm. Another long walk after four dull days.\n\nShe goes in bursts: a rest week, a walk, a rest week. Probably the best she can do. A bear on land spends her fat on a schedule: walk, rest, think about walking.\n\n09:00 Checked the old fixes. This is the same corridor, more or less, that she used on 18 and 19 August, at a different pace, in the other direction. It looks like a loop. I do not know what is at the loop's corner.\n\n12:00 Warm sun, the first in days, the bay dead flat. A narwhal tusk, bleached, in the window of the museum, which I have been meaning to see for a month. I went in. A boy at the desk showed me how the Inuit names for the winds run round the page like a clock face. I wrote down three, and mispronounced them to his satisfaction.\n\n18:00 Ida says she'll send the weekly chart tomorrow early. Bed at 22:30. The sky was properly dark at 23:00, the first time. Nearly."
  },
  {
   "date": "2027-08-26",
@@ -287,7 +299,7 @@
   "tempC": 0,
   "weather": "sunny, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 28.1 km north-east. Land, Baffin Island near Buchan Gulf, 71.6° N 73.0° W. 0 °C, sunny, calm. Two long walks in a row. That is not a fast in a bed. That is a bear who is restless.\n\n08:30 Ida's chart on the table, and on the screen. Photo. Open water nearly everywhere in the bay, a month before anything freezes, a tiny white patch in the far north. Sea-surface temperatures above 4 °C in the middle, and more along the coast. She worried, without raising her voice: \"If this holds through September, freeze-up will be late. I would not like to say how late.\" I asked for a guess. She said \"Two weeks. Perhaps. I'll know in a month.\"\n\n10:00 For the bears: the longer they wait, the more fat they lose. In a bad year the young are the first to go. I did not say that to Ida. She knows.\n\n13:00 Wrote down the chart's number for the day in the log. Then walked down to the beach and threw a stone into the water, which I do not recommend as a scientific method.\n\n18:00 Frost on the bucket again. 0 °C."
  },
  {
   "date": "2027-08-27",
@@ -298,7 +310,7 @@
   "tempC": -2,
   "weather": "low cloud, drizzle",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.8 km south. Land, Baffin Island near Buchan Gulf, 71.5° N 73.0° W. -2 °C, low cloud, drizzle. Rest. Cold rain, half snow by evening in the hills, I think.\n\nShe has been two days ahead of my guesses all week. Today she does what I expect, and I find it almost rude.\n\n10:00 The queue at the post office for a parcel: a box of filters for the laptop fan and a book Pipaluk lent me, with a note in pencil in the margin: \"this one is wrong, see page 41\". She is a good reader.\n\n13:00 Asked about the sealift date for the town: some time in early September, I think. Tagak says it depends on the weather in the strait, and the ice charts, and his cousin who works the barge. All of which is how I would put it in a report.\n\n17:00 Tea. A talk with the landlady about winter: she says the first snow comes with the dark, and the dark is coming. A sentence I wrote down because it sounded like a proverb and was only a forecast."
  },
  {
   "date": "2027-08-28",
@@ -309,7 +321,7 @@
   "tempC": -1,
   "weather": "fog along the coast",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 10.9 km south. Land, Baffin Island near Buchan Gulf, 71.4° N 73.0° W. -1 °C, fog along the coast.\n\nPipaluk emailed this morning, subject line \"Good news, mostly\".\n\n09:00 Her results, from the fat biopsy and the hair from the March capture: a good winter. Mostly ringed seal blubber in the fatty acids, a high place in the food chain in the isotopes, little from anything but the sea. She was well fed when she went on the ice in March, which fits the fat score of 3 and the weight we measured. Pipaluk added, in her own style, that the bear \"does not appear to be a fussy eater, which is to her credit\".\n\nGood news for the summer too: the better her winter, the more she has to burn. It does not make the waiting shorter. It makes the margin a bit wider. For the yearlings the margin is only what she gives them.\n\n12:00 Replied: thank you, and keep the tubes cold. Fog at the window. Her bed up there, I guess, in the same fog.\n\n18:00 First frost on the grass behind the room. It crunched."
  },
  {
   "date": "2027-08-29",
@@ -320,7 +332,7 @@
   "tempC": 4,
   "weather": "sunny, calm",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.7 km south-east. Land, Baffin Island near Scott Inlet, 71.4° N 72.9° W. 4 °C, sunny, calm. Rest.\n\nDay 272. Only two days to the end of the month, and I have just noticed.\n\n10:00 Went to look at the water at low tide, where the kelp comes in. Brown and slippery, still smelling of the sea. She might be at a beach like it right now, nosing at it, if she hasn't lain down yet. Picked up one blade the length of my arm and put it in the sink at the room, because I am a scientist and an idiot.\n\n13:00 Life update, a short one: she is lying a lot more than she walks, as the weeks pass. About 35 days since the landfall, by my count. She has not killed, and has not tried, as far as the fixes tell. The yearlings: I do not know. No one has seen them since the 12th.\n\n16:00 Tagak, at the door, with the plan for September if the weather allows: a four-day trip down the coast. Cabin to sleep in. I said yes before he had finished.\n\n21:00 Bed."
  },
  {
   "date": "2027-08-30",
@@ -331,7 +343,7 @@
   "tempC": 8,
   "weather": "sunny, calm",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.5 km south-east. Land, Baffin Island near Scott Inlet, 71.4° N 72.8° W. 8 °C, sunny, calm. Rest.\n\nDay 273.\n\n23:50 Out on the step with the cold tea at midnight, and for the first time since April it is dark. Not dark dark: a deep blue over the sound, Bylot Island's mountains cut out against it, a few house lights, the water flat. One star, then, after a minute, a lot. Photo. I stood there until my feet were cold. A star is a small thing to miss for four months.\n\nI did the arithmetic in my head and did not like it: the sun is gone from Pond Inlet in November. And she will be out on the ice at about that time, if she is.\n\n00:20 Went in. Two hours of sleep would do."
  },
  {
   "date": "2027-08-31",
@@ -342,6 +354,6 @@
   "tempC": 6,
   "weather": "low cloud, drizzle",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 18.8 km east. Land, Baffin Island near Scott Inlet, 71.3° N 72.3° W. 6 °C, low cloud, drizzle. Day 274, end of the month.\n\nMonth in numbers, from the screen: 348 km fix to fix over the 31 days. Seventeen days of rest or near it. One long day, 58.5 km on the 18th, still unexplained. Three days over 25 km, the 6th, the 25th and the 26th, apart from that one. No kill, no cluster, no feeding that I can see. Thirty-seven days ashore since the landfall on the 26th of July. All three seen once, on the 12th.\n\n10:00 What I know and do not know. I know she is alive and on the move and that her collar is working. I do not know about the yearlings, since the 12th.\n\n13:00 Wrote the month up for the log, and to Aqqaluk, Naja and Ida in a few lines each.\n\nSeptember begins tomorrow. Ida says: late. The days are shorter by the hour now, and the light goes long and orange.\n\nCoffee. Rain on the window."
  }
 ]

@@ -115,6 +115,19 @@ test('the year after part 2: April to July have their story beats on land and ic
   assert.ok(ENTRIES.filter((e) => e.date >= '2027-04-01' && e.cubs).length >= 6, 'the yearlings are seen through the spring');
 });
 
+test('part 3: August to November ashore, one yearling lost, back on the ice, and the circle closes', () => {
+  const byDate = Object.fromEntries(ENTRIES.map((e) => [e.date, e]));
+  for (const e of ENTRIES.filter((e) => e.date >= '2027-08-01' && e.date <= '2027-11-16')) {
+    assert.match(e.place, /^land/, `${e.date}: ashore through the fast`);
+  }
+  assert.ok(!byDate['2027-11-17'].place.startsWith('land'), 'out on the new ice on 17 November');
+  assert.ok(!byDate['2027-11-30'].place.startsWith('land'), 'on the ice on the anniversary');
+  assert.equal(byDate['2027-09-14'].cubs.count, 2, 'both yearlings still with her in September');
+  assert.equal(byDate['2027-10-15'].cubs.count, 1, 'one yearling from mid-October');
+  assert.ok(!ENTRIES.some((e) => e.date > '2027-10-15' && e.cubs?.count > 1), 'no second yearling after it is lost');
+  assert.ok(km(ENTRIES.at(-1), ENTRIES[0]) < 30, 'day 365 ends near day 1');
+});
+
 test('no entry text or position ships in the public files', () => {
   const sample = ENTRIES.at(-1).text.slice(0, 60);
   const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? walk(path.join(dir, f.name)) : [path.join(dir, f.name)]));

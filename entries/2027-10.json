@@ -8,7 +8,7 @@
   "tempC": -1,
   "weather": "grey, calm, short day",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 3.4 km. Rest. Land, Baffin Island near Scott Inlet, 71.1° N 71.4° W. -1 °C, grey, calm, short day.\n\nSix fixes inside a few hundred metres of each other. A day bed, then. Day 305, the 68th day ashore, and her fat is going the way it goes.\n\n09:30 Pond Inlet: first of the month, the co-op had its new delivery of milk, 11 dollars for two litres. I bought two. Not a complaint, a figure.\n\n11:00 Spent the morning on the September table. A 60 km day on the 1st, a storm on the 19th, the rest mostly day beds. The line on the screen is a smudge now, hardly a track.\n\n14:00 Tagak stopped by with a bag of frozen char. \"For the winter, in your freezer.\" I have no freezer. I have a shelf in the landlady's. He laughed.\n\nI keep thinking of the 14th, the smaller yearling at the back, thin, stopping to look at nothing. I haven't written about that for two weeks because there is nothing new to write."
  },
  {
   "date": "2027-10-02",
@@ -19,7 +19,13 @@
   "tempC": -2,
   "weather": "drifting snow",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 22.1 km SW. Land, Baffin Island near Scott Inlet, 71.0° N 71.8° W. -2 °C, drifting snow.\n\nSnow that stays. First morning the hills behind the town stayed white after the sun came up.\n\n10:20 Message from Clyde River, by way of the HTO office: hunters were out along a ridge above the coast and found tracks in the new snow. Photo. One big set, two smaller, side by side, the smaller ones in the big one's steps where the drift is deep. Three bears, walking together, and snow no more than two days old.\n\n10:40 It fits the fixes. 22 km in a day is more than she has been doing, but the snow is new and the tracks are crisp. Hunters say two days. I'll take their two days.\n\n11:30 I counted the little prints twice. Both sets are the same size as in the photo of 14 September, as far as I can judge from a picture without a ruler. Both there. I wrote to Ida to say so. Then I wrote it in the notebook with the date, since I may want to know exactly when I last had three.\n\n16:00 Dark by half past six now. Tea.",
+  "photos": [
+   {
+    "src": "/photos/2027-10-02-1-2719bf244cb10c5c.webp",
+    "caption": "Snow that stays. Clyde River hunters sent this: tracks along a ridge, one big set and two smaller."
+   }
+  ]
  },
  {
   "date": "2027-10-03",
@@ -30,7 +36,7 @@
   "tempC": -4,
   "weather": "overcast, wind 12 m/s",
   "kind": "rest",
-  "text": ""
+  "text": "07:00 Night batch: 1.9 km. Rest. 71.0° N 71.8° W. -4 °C, overcast, wind 12 m/s.\n\nWind across the sound all night, a whine in the window frame. She is lying up where she was yesterday, probably in the lee of something.\n\n09:00 Naja's drawing of Aputsiaq looks at me from the wall. Still taped by the lamp where I put it on 1 July. The corner has curled.\n\n13:00 Laundry, then the co-op for coffee. They had none of the good tin, so I bought the other one. Prices: still absurd, but I stopped noticing in July.\n\nNothing to report on the bear. That is the work in October: nothing to report, written down daily."
  },
  {
   "date": "2027-10-04",
@@ -41,7 +47,7 @@
   "tempC": -8,
   "weather": "clear, calm",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 4.3 km. Rest. 71.0° N 71.8° W. -8 °C, clear, calm.\n\nHer third day in the same place. Three days without a long move. A bear can do that on land; I only wish I could read what it costs her.\n\n10:00 Pond Inlet this morning: sea smoke on the sound at sunrise, thin lines of vapour on black water, and the cold smelling of metal. The first real frost in the puddles.\n\n13:30 Pipaluk phoned from Nuuk. She has finished running the last of the hair samples from the March capture, and the numbers are as before: a good winter. She asked about the yearlings. I told her what I knew, which is the 14 September picture and the tracks yesterday. She said, \"Then we keep both in the table.\" I said yes.\n\n15:00 Wrote the plan for the next two weeks. I go to Clyde River on the 13th. The Pond Inlet room is paid until the 13th, no longer.\n\n20:00 Early to bed. Cold hands, tired eyes."
  },
  {
   "date": "2027-10-05",
@@ -52,7 +58,7 @@
   "tempC": -7,
   "weather": "light snow",
   "kind": "long",
-  "text": ""
+  "text": "06:30 Night batch: 58.2 km N. Land, Baffin Island near Scott Inlet, 71.5° N 72.1° W. -7 °C, light snow.\n\nFifty-eight. I read the column twice.\n\n06:50 Six fixes, a straight line north from the day bed of the last three days, four hours apart and about ten kilometres between them. No kill cluster, no stops. A bear on land, with no food to seek, does not walk 58 km without a reason.\n\n08:00 Possible reasons. One: she is looking for something, and I think I know what. Two: a male's scent, which she would move away from; but I have no sign of a male here. Three: nothing at all, a restless bear on a long coast. I don't believe in three.\n\n10:30 Rang Ida. She had no better explanation. \"Seeing it from a screen I'd say she is on a mission.\" I said that's what I think too, and neither of us said what the mission might be.\n\n15:00 Nothing more to learn. Walked the beach in front of the town for an hour. Ice on the stones, grey sky, ravens.\n\nI wrote in the notebook: 5 Oct, 58.2 km, unexplained. Then underlined unexplained."
  },
  {
   "date": "2027-10-06",
@@ -63,7 +69,7 @@
   "tempC": -8,
   "weather": "drifting snow",
   "kind": "normal",
-  "text": ""
+  "text": "06:30 Night batch: 27.1 km SE. Land, Baffin Island near Scott Inlet, 71.3° N 71.8° W. -8 °C, drifting snow.\n\nShe has turned back the way she came, about half of it. A there-and-back walk of 85 km in two days. Searching is what I would call it, if the word weren't loaded.\n\n09:00 Ida's chart came in early. Ice forming in the far north of the bay, along the Greenland side at the head of Smith Sound, a thin band. Along the Baffin coast, nothing, open water at -8 °C and steaming. She says the surface is still too warm for the ice to take. \"Two weeks late, perhaps. Don't quote me.\"\n\nI quote her to myself anyway.\n\n11:00 The sea is losing its heat to the air at last, slowly. She will be watching the same coast, in her way, with nothing but a nose and patience.\n\n14:00 Photographed the chart on the screen. I'll show it to Tagak.\n\n22:00 She is out there in a snow squall, and I'm in a room with a heater and a book I'm not reading."
  },
  {
   "date": "2027-10-07",
@@ -74,7 +80,7 @@
   "tempC": -8,
   "weather": "overcast, wind 12 m/s",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 3.2 km. Rest. 71.3° N 71.9° W. -8 °C, overcast, wind 12 m/s.\n\nA day bed after two long ones. The wind that kept me awake will have kept her down too. Overcast, a cold wind from the north-west that has shaped the drift on the roofs here into long fins.\n\n10:00 Went to see Tagak at the boat shed. He was oiling the engine for winter and I sat on a barrel. He asked about her. I told him: the long walk, the back-and-forth. He listened and said, \"She is looking for the little one, or for a place with less wind.\"\n\nI said I did not know. He said, \"Nobody knows. Maybe both.\"\n\n13:00 Hot soup in his kitchen. His family eats at one, loudly, with the television on. I was glad of it.\n\n16:00 Wrote four pages of the autumn report, the part about methods, which doesn't need the bear at all. Good: easy work."
  },
  {
   "date": "2027-10-08",
@@ -85,7 +91,7 @@
   "tempC": -9,
   "weather": "drifting snow",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 25.3 km NNW. Land, Baffin Island near Scott Inlet, 71.5° N 72.2° W. -9 °C, drifting snow.\n\nNorth again, back to the north end of her beat. 25 km. This is the second time this week.\n\n08:30 The fixes make a loop: the day bed, north on the 5th, south on the 6th, north again today. On the map it looks like a person looking for a dropped glove along a route they don't remember.\n\n11:00 What does a mother do when a yearling is not behind her? I don't know that she does anything. I have heard it said that she goes back along her own track, and I have heard it said that bears just go on. I can't confirm either from here, and I should not assume she is searching just because I would.\n\n15:00 Called the HTO in Clyde River to book the guesthouse for 13 October. The woman who answered said yes, a room with a window, and asked if I'd come for the bear. I said yes. \"We've seen her,\" she said, \"or one like her.\" I asked where. She said she'd ask the hunters and call me back.\n\n17:30 Dark outside. Nine below at the door. I put the drawing of Aputsiaq away in a folder, flat, so it won't crease on the plane."
  },
  {
   "date": "2027-10-09",
@@ -100,7 +106,7 @@
    "count": 1,
    "how": "hunters from Clyde River: the female with one yearling"
   },
-  "text": ""
+  "text": "06:30 Night batch: 15.1 km S. Land, Baffin Island near Scott Inlet, 71.4° N 72.1° W. -14 °C, clear, calm.\n\nThe coldest morning so far. Bright, still, windows frosted at the corners.\n\n08:50 The HTO called back. Two hunters who were out by quad near Scott Inlet yesterday saw a female bear with one yearling. One. In the open, from some distance, a good look; they were sure.\n\n08:55 I asked: was the female collared? They couldn't say, too far. I asked about the size of the young one. \"Big,\" the hunter said. \"Almost as big as the mother.\"\n\n09:30 Here is my doubt, and I'll put it down fairly. There are other females on this coast. A female with one yearling is not rare. These hunters were near her position, but I only have her position to 5 or 10 km, and I can't be certain the bear they saw is the one with the collar. If it isn't, then my bear is somewhere close by with two. If it is, she has one.\n\n11:00 The fixes are all that I have. They can't count yearlings.\n\n13:00 Told Ida. Told nobody else yet. I'm not going to tell Aqqaluk or Naja a doubt.\n\n22:00 Flights are booked: the 13th, the morning plane, via Qikiqtarjuaq. Ask the HTO about a helicopter. Ask Tagak, tomorrow, what he thinks."
  },
  {
   "date": "2027-10-10",
@@ -111,7 +117,7 @@
   "tempC": -12,
   "weather": "drifting snow",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 2.7 km. Rest. 71.4° N 72.1° W. -12 °C, drifting snow.\n\nA day bed. Maybe the same one she used yesterday, since the fix is the same place within the error.\n\n10:00 Went to Tagak with the hunters' report. He read it twice, slowly. \"Big one stayed. Small one, I don't know.\" He looked at his hands. \"In September, I did not like how it walked.\"\n\nI said I hadn't either.\n\n12:00 He offered to come to Clyde River if I needed a boat. I said there is no boat there, only a helicopter and the sea at the edge of the ice. He nodded. \"Then helicopter.\"\n\n15:00 The charter company in Iqaluit says they can do the 15th, weather permitting; the pilot would fly out of Clyde River. A good price for a short flight, which I'll put on the project, and a slightly less good price for the flight back. I said yes to the 15th.\n\n17:00 Packed the field bag. The rest is boxes. I leave the two boxes of books with the landlady.\n\n20:00 Wrote down what I expect to see on the 15th: both yearlings, one weak. Or one. I wrote both, and I looked at it for a long time."
  },
  {
   "date": "2027-10-11",
@@ -122,7 +128,7 @@
   "tempC": -11,
   "weather": "clear, frost smoke on the water",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 14.7 km E. Land, Baffin Island near Scott Inlet, 71.3° N 71.7° W. -11 °C, clear, frost smoke on the water.\n\nEast now. Steady, 14.7 km, without the doubling-back of the last days. A bear going somewhere, or going on.\n\n09:00 Frost smoke on the sound at breakfast: the water warmer than the air by nearly 15 degrees, and breathing it out. It rose in columns, gold at the tops. Nothing is freezing yet.\n\n11:00 Went through the 5 to 11 October fixes again, one by one, to see if anything shows a pause: a stop of eight to twelve hours, say, in the middle of a walk, where she might have stood or lain with something. No clear pause. Only the long walk north, which didn't stop.\n\n13:00 The co-op closes early on Mondays. I forgot, and stood in front of the door like a fool. Bought nothing.\n\n16:30 Dark. Phone call with Aqqaluk, who had heard something from his cousin in Kullorsuaq about the ice there: new ice, he said, forming close to the Greenland coast. He asked about her. I told him what I had: the long walk, the hunters' report of a female with one young. I said I didn't know. \"No,\" he said. \"You don't know. Wait.\""
  },
  {
   "date": "2027-10-12",
@@ -133,7 +139,7 @@
   "tempC": -11,
   "weather": "drifting snow",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 4.1 km. Rest. 71.3° N 71.6° W. -11 °C, drifting snow.\n\nLast day in Pond Inlet. The sound is grey and quiet, with a skin of thin ice in the little bays where the water is still.\n\n10:00 Cleaned the room. Took Naja's drawing out of its folder and looked at it. I'm taking it to Clyde River. I can put it up on any wall.\n\n12:00 Tagak came with a plastic bag of dried char and a thermos. He doesn't say goodbye as such. He said, \"You'll find her. If you find two, good. If you find one, you'll have found her.\" I wrote that down on my hand and then on paper.\n\n14:00 Paid the landlady. She hugged me. She says I'm to come back in the summer, and I said I'd like to.\n\n16:00 Email from Ida: the chart for the 12th. Ice in the north grows, nothing along the Baffin coast yet. Next week, she thinks.\n\n21:00 Alarm for 05:00. The bag is by the door, heavier than it was in July. The room looks like a room again."
  },
  {
   "date": "2027-10-13",
@@ -144,7 +150,13 @@
   "tempC": -10,
   "weather": "light snow",
   "kind": "normal",
-  "text": ""
+  "text": "05:30 Night batch, read on the phone in the dark kitchen: 14.4 km S. Land, Baffin Island near Scott Inlet, 71.1° N 71.6° W. -10 °C, light snow.\n\n07:50 Tagak's truck at the door. He carried the bag to the plane himself. We shook hands. He looked at the weather and said \"Good,\" and then he went.\n\n09:10 Flight: Pond Inlet, Qikiqtarjuaq, Clyde River. A small propeller plane, 20 seats, three of them taken. The window seat on the left, which I never get.\n\nPhoto from the plane on the second leg: Clyde River under the wing, a few lines of houses on a flat coastal plain, a dusting of snow, the bay dark and open, no ice yet. Nothing at all on the water. Where a bear walks out in November, the sea is black.\n\n11:40 Landed. The HTO's guesthouse is a low blue building by the shore, two minutes from the airstrip. A room with a window facing the bay and a cot, a desk, a kettle. I put the drawing of Aputsiaq on the wall above the desk, with tape, and stood back. Good.\n\n13:00 Met no one yet; the HTO office was shut for lunch. A truck went by with a rifle rack and a dog in the back.\n\n17:00 She is about 125 km north-west of here, by the fixes. My first night on her own coast since last winter.",
+  "photos": [
+   {
+    "src": "/photos/2027-10-13-1-6e56890061a0be6e.webp",
+    "caption": "Clyde River from the plane. Grey water, no ice yet in the bay."
+   }
+  ]
  },
  {
   "date": "2027-10-14",
@@ -155,7 +167,7 @@
   "tempC": -11,
   "weather": "drifting snow",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 31.5 km S. Land, Baffin Island near Scott Inlet, 70.8° N 71.6° W. -11 °C, drifting snow.\n\n31 km south, towards the settlement: about 100 km from here now.\n\n09:30 The HTO office, on the shore road. Nobody is in a hurry; there was tea and a plate of bannock before anyone asked me why I'd come. The manager had a map of the coast on the wall with pins in it. Pins for bears this autumn. Near the head of the bay, five. Scott Inlet area, two. He said, \"Yours are the two near Scott Inlet.\" I said possibly.\n\n11:00 The bear-patrol monitor came in: a woman in her forties in a heavy parka with a radio. She has the late-night shift with the truck and the noisemakers, in case a bear comes to the dump. \"It's early yet,\" she said. \"The ones who come into town come when the ice is late. And this year it's late.\"\n\n13:00 I asked about the hunters who saw the female with one yearling. She said it was two cousins, and that they are careful people who don't say what they didn't see. \"If they said one, there was one.\"\n\n14:00 Booked the helicopter for tomorrow. 10:30 from the airstrip. Weather: clear and calm, low sun, a good day.\n\n20:00 Not sleeping well. Tomorrow I will know."
  },
  {
   "date": "2027-10-15",
@@ -170,7 +182,13 @@
    "count": 1,
    "how": "from the helicopter: the female and the bigger yearling, no third bear"
   },
-  "text": ""
+  "text": "06:30 Night batch: 23.8 km ENE. Land, Baffin Island near Scott Inlet, 70.9° N 70.9° W. -11 °C, clear, calm, low sun.\n\n08:00 The last fix was 04:00, 24 km east of yesterday's. She is walking. That is where we start.\n\n10:35 Helicopter up. The pilot, a young man who flew this coast all summer for the geologists, took the fixes and said, \"We'll go in low from the sea.\"\n\n11:10 There. Her, with the collar, walking east across a snow slope below a cliff. The bigger yearling beside her, nearly her size, dark nose. Two bears. We circled once, wide, and went on. Photo.\n\n11:15 I looked at the slope behind them for a third. Nothing.\n\n11:20 to 12:20 The valleys, the gullies, the river bed, the beaches, where the tracks were on the 2nd. An hour, slowly. A fox, two caribou. No third bear. No carcass.\n\n12:30 Landed. He said, \"I'm sorry,\" and it was kind.\n\nLife event: the smaller yearling is lost. Seen on 14 September, thin; in the tracks on the 2nd; not in the hunters' report on the 8th; not found today. When, where, why: unknown. Most likely it starved during the long fast, weakened perhaps by the limp in the spring. In a bad year a third or more of yearlings do not reach two. That is no comfort, only how it goes.\n\n15:00 Wrote to Aqqaluk: how do I tell Naja? She's eight. She named her.\n\n20:00 He rang back. \"Tell her the truth. Small and short. She knows the sea takes things.\"\n\n22:00 Letter to Naja, three sentences: The little one was too thin after the summer on land and has died. Aputsiaq is alive and walking. The big one is with her.",
+  "photos": [
+   {
+    "src": "/photos/2027-10-15-1-08bce89a167e9337.webp",
+    "caption": "From the helicopter: her and the bigger one. We flew the valleys for an hour. No third bear."
+   }
+  ]
  },
  {
   "date": "2027-10-16",
@@ -181,7 +199,7 @@
   "tempC": -11,
   "weather": "grey, calm, short day",
   "kind": "rest",
-  "text": ""
+  "text": "07:00 Night batch: 1.4 km. Rest. 70.8° N 70.9° W. -11 °C, grey, calm, short day.\n\nDay bed. Her and the yearling, I assume, there on the slope.\n\nSlept ten hours. Did very little. Walked to the shore at noon, where the water is black, and stood.\n\nNaja's answer came by phone from Aqqaluk, a short word: \"She says, poor little one.\" And then she asked if Aputsiaq was sad. I said I didn't know. Aqqaluk said, \"Neither do we.\""
  },
  {
   "date": "2027-10-17",
@@ -192,7 +210,7 @@
   "tempC": -8,
   "weather": "clear, frost smoke on the water",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 1.4 km. Rest. 70.8° N 70.9° W. -8 °C, clear, frost smoke on the water.\n\nThe same bed. Two days. Something like 1.4 km a day is a bear who is conserving, as she must.\n\n09:00 Messages: Ida, Pipaluk, Jens from the south, each a line, each kind. Pipaluk wrote, \"I'm sorry. We still have the ear-tag samples from March, from both of them.\" I had not thought of that. It is all that is left of the smaller one's record. I'll ask her to keep it safe.\n\n11:00 Walked up the road to the hill behind the town with binoculars, just in case: the whole bay in view, a grey lid of cloud over a dark sea. No ice. At the edge, the sea smoke rising like breath. The tide line white with new rime.\n\n14:00 Aqqaluk by phone again, 20 minutes. About what hunters say. A mother keeps walking, he said. She doesn't stop. She carries on, because the other one is still with her, and because that's what walking is. I said I thought that was fair, and perhaps true. \"It is true,\" he said. \"I have watched it.\"\n\n16:30 Dark. 8 below. Stew with the guesthouse cook, a quiet man who passed me the bread without a word and I appreciated it."
  },
  {
   "date": "2027-10-18",
@@ -203,7 +221,7 @@
   "tempC": -11,
   "weather": "light snow",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 21.8 km E. Land, Baffin Island near Clyde River, 70.8° N 70.3° W. -11 °C, light snow.\n\nEast again: 21.8 km. Still about 70 km from the town, but the place line now reads near Clyde River.\n\n09:00 The monitor told me over coffee that the patrol has been out twice this week, a young bear at the dump, not hers, quickly sent off. She said they know my bear's number, as if she were one of the community. \"We'll tell you if she comes,\" she said. I said I hoped she wouldn't.\n\n11:00 Spent the day with the HTO's office, going over what they keep: sighting reports back to 2015, written by hand, in careful pencil. A treasure. I took photos of the pages on my phone. Nothing about 117 by name, naturally, but dates and places, and what the hunters saw: how fat, how many young. Good dates for the same beach, each October.\n\n16:00 The guesthouse's old wall heater clanks. It has begun to feel like company."
  },
  {
   "date": "2027-10-19",
@@ -214,7 +232,7 @@
   "tempC": -12,
   "weather": "light snow",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 1.3 km. Rest. 70.8° N 70.3° W. -12 °C, light snow.\n\nResting. Her and the yearling in a gully, probably, with a white sky over them and the new snow filling in the tracks.\n\n10:00 Heavy snow outside the window. The bay is steaming at the edges.\n\n11:30 Reading the HTO's pages again: the word \"thin\" turns up more often in the later years than in the early ones. I don't want to read much into a handful of pencil notes, but the hunters here say the same aloud: the bears come off the land thinner than they used to. I'll write it down as what people say.\n\n14:00 Sat with the manager. He shared dried arctic char and told me his grandmother used to say that the first ice has a sound: a thin chime when you throw a stone on it. I said I've heard that in Upernavik. He was pleased.\n\n18:00 Wrote the afternoon down, then the day's fixes, then went to bed before 20:00 for the second night running."
  },
  {
   "date": "2027-10-20",
@@ -225,7 +243,13 @@
   "tempC": -13,
   "weather": "clear, calm",
   "kind": "long",
-  "text": ""
+  "text": "06:30 Night batch: 59.3 km W. Land, Baffin Island near Scott Inlet, 70.9° N 71.9° W. -13 °C, clear, calm.\n\nLong day, 59.3 km, west, back out along the coast the way she came. 1.6 degrees of longitude in one day. The first three fixes lie almost on a straight line.\n\n07:30 I cannot say why. She has gone back towards Scott Inlet, with the yearling presumably beside her. Either they are looking, or she is just moving. The yearling, at nearly her size, can keep up.\n\nI wrote a longer sentence about that and then crossed it out.\n\n10:00 Walked down to the shore with the monitor. Grease ice in the bay at Clyde River: a thin oily skin on the water where the wind has dropped, small discs forming and dissolving, frost smoke. Photo. A few boats pulled up on the beach, upside down. It comes and goes with the wind, she says. \"One night of north wind and it's gone.\"\n\nGrease ice is the start: then nilas, then pancakes, then young ice. A bear can walk on about 10 cm. We are a long way from that, but it is the first time this autumn the water has done anything.\n\n14:00 Ida by phone. She had the same on the chart: the coast starting, the surface at last below zero in the shallows.",
+  "photos": [
+   {
+    "src": "/photos/2027-10-20-1-dddc66dbacc26f34.webp",
+    "caption": "Grease ice in the bay at Clyde River. It comes and goes with the wind."
+   }
+  ]
  },
  {
   "date": "2027-10-21",
@@ -236,7 +260,7 @@
   "tempC": -9,
   "weather": "light snow",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 19.4 km E. Land, Baffin Island near Scott Inlet, 70.8° N 71.4° W. -9 °C, light snow.\n\nEast again, 19.4 km: she is unwinding yesterday's long walk. The fixes bend back along the same line.\n\n09:00 The grease ice went in the night, as promised: a bay of black water this morning, with some dirty slush lines along the stones.\n\n10:30 Helped the monitor mend a patrol sign on the road behind the town: a yellow board with a bear on it and the HTO's number. I held the board while she hammered. A small job, and I'd like to say I felt useful.\n\n13:00 Wrote the long email to the institute: the autumn report for the committee. Three pages: the fast, the sightings, the helicopter flight. I used the sentence \"one yearling lost between 14 September and 9 October, cause unknown\" and read it back several times. It is accurate. Cold, but accurate.\n\n18:00 Supper at the guesthouse, caribou stew, bannock. A truckload of hunters came in for the evening, and I listened to the talk about ice, snow, and the price of fuel."
  },
  {
   "date": "2027-10-22",
@@ -247,7 +271,7 @@
   "tempC": -10,
   "weather": "clear, calm",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 4.4 km. Rest. 70.8° N 71.3° W. -10 °C, clear, calm.\n\nDay bed. Clear and still, 10 below, a good morning to lie in the snow, I'd say.\n\n09:30 Tidying the notes. I added up the month so far: for a fasting animal it is a lot of walking. A big adult male would perhaps have lain still for weeks. A mother with a young one keeps going.\n\n12:00 Pipaluk's email: she had the fat biopsy from March run for the fatty-acid signature, the last of the batch. Ringed seal, mostly; a bit of bearded seal. Exactly what we thought. She added a line about the yearlings' ear tissue, which is safe in the freezer in Nuuk.\n\n14:00 Went up the hill again, in the low sun. The coast in the south-east looks like the edge of the world on a cloudless day. Nothing on the bay.\n\n15:30 Called the institute. They are sending the winter's coffee to Upernavik ahead of me. That is good news."
  },
  {
   "date": "2027-10-23",
@@ -258,7 +282,7 @@
   "tempC": -9,
   "weather": "drifting snow",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 28.9 km E. Land, Baffin Island, 70.7° N 70.6° W. -9 °C, drifting snow.\n\nEast, 28.9 km, in the snow. The place line has dropped \"near Scott Inlet\": she is between there and Clyde River, in a stretch with no name in my list.\n\n09:00 About 75 km west of the town. The gap is closing, and that makes me glad and nervous in about equal parts. Close to town means close to patrols, trucks, dogs.\n\n11:30 Told the monitor. She wrote the date on the whiteboard in the office and said she'd put the quad on the west road at night when I tell her to. I said I didn't want to be the cause of any alarms. \"Better an alarm than a bear in the garage,\" she said.\n\n14:00 Children from the school on the shore, in full parkas, running a hundred metres at a time. A girl of about ten asked if I was the bear lady. I said yes. She asked what its name was, and I told her. She said it was a nice name.\n\n17:30 Heavy snow, forecast: blizzard tomorrow, 18 m/s."
  },
  {
   "date": "2027-10-24",
@@ -269,7 +293,7 @@
   "tempC": -4,
   "weather": "blizzard, wind 18 m/s",
   "kind": "storm",
-  "text": ""
+  "text": "07:00 Night batch: 2.3 km. Storm. Land, Baffin Island, 70.7° N 70.6° W. -4 °C, blizzard, wind 18 m/s.\n\nBlizzard. Two fixes. The wind off the bay has the guesthouse humming. She is lying up in a hollow somewhere, with the yearling against her, probably.\n\nAll day indoors. Coffee, cards with the cook, who says nothing and wins."
  },
  {
   "date": "2027-10-25",
@@ -280,7 +304,7 @@
   "tempC": -2,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:30 Night batch: 8.4 km E. Land, Baffin Island near Clyde River, 70.7° N 70.4° W. -2 °C, clear, calm.\n\nAfter the blizzard, clear and calm, a day full of white. 8.4 km east, about 70 km from town.\n\n09:00 Walked out to the end of the shore road, 3 km, with the monitor. Drifts a metre deep across the track. The bay is open, black, and now the swell has pushed a little slush up the stones. A flock of long-tailed ducks, the last. The ice will not come with this temperature, -2 °C, but it will come.\n\n11:00 She said something I'll keep: \"The bears know. They come down to the shore a week before the ice does, and they wait. It's the waiting that makes them dangerous. Not the hunger. The waiting.\"\n\n13:00 I asked about this autumn. More bears near town than last year, she said. She has a truck, a radio, noisemakers, and a book of sightings.\n\n15:00 Called Aqqaluk with the day's news, which was no news. He said that in Upernavik a thin skin of ice is forming in the corners of the harbour, and the dogs are restless. They know it too.\n\n16:30 Dark. The temperature has jumped about ten degrees since the blizzard and the snow is wet."
  },
  {
   "date": "2027-10-26",
@@ -291,7 +315,7 @@
   "tempC": 1,
   "weather": "overcast, wind 12 m/s",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 3.9 km. Rest. Land, Baffin Island near Clyde River, 70.7° N 70.3° W. 1 °C, overcast, wind 12 m/s.\n\nAbove zero, for the first time in three weeks. Fog of a sort over the water, and slush on the road.\n\nCondition, as far as I can tell: I can't see her, and she's not in any picture today, so this is a reading of the fixes and the helicopter photo from the 15th. The yearling, which I'll now simply call the yearling, is nearly her size and holds its head like a male: a heavy neck and a broad nose. A male, probably, though I can't be sure from the air. It walked beside her on the 15th as if it had been walking beside her all its life, which it has.\n\nHer: thinner. In the photo the shoulder blades show and the hips. Fat score 2, I'd say, maybe less. If the kilogram a day holds, she has lost about 90 kg since the landfall, 93 days. The collar must sit looser than in March. If she still lets him nurse, that costs her too.\n\n11:00 I don't know that she does. She may have stopped weeks ago. It would be a mercy.\n\n15:00 Wrote the condition line into the table, score 2, with a question mark."
  },
  {
   "date": "2027-10-27",
@@ -302,7 +326,7 @@
   "tempC": -2,
   "weather": "drifting snow",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 5.8 km. Rest. 70.7° N 70.2° W. -2 °C, drifting snow.\n\nStill about 70 km from town. Snow on the ground, and by now it will not melt.\n\n10:00 The monitor says the patrol in Pond Inlet scared a male off the dump last week, with the truck and a rattle of cans. I like thinking of that, the noise, and the bear walking away in annoyance.\n\n12:00 Ida's chart: new ice in the north and west of the bay, growing, but along the Baffin coast only open water. She says this autumn is late, by her reckoning two weeks or so. She says it as if it were nothing.\n\n14:00 Practical: I need to be in Upernavik by 24 November for the winter work, and I'd planned to leave Clyde River on the 21st. Flights Iqaluit, Nuuk, Ilulissat, Upernavik: three days of waiting at the weather's pleasure. I booked the first leg anyway.\n\n19:00 Hunters' talk in the guesthouse kitchen. Ice, always. \"It is late.\" Every man said it, differently."
  },
  {
   "date": "2027-10-28",
@@ -313,7 +337,13 @@
   "tempC": -5,
   "weather": "clear, frost smoke on the water",
   "kind": "normal",
-  "text": ""
+  "text": "06:40 Night batch: 27.2 km E. Land, Baffin Island near Clyde River, 70.6° N 69.4° W. -5 °C, clear, frost smoke on the water.\n\nEast, 27.2 km. Frost smoke across the bay this morning, standing up from open water in the dawn like a hundred chimneys.\n\n10:20 A hunter from the HTO's list went out on his quad to a beach about 30 km west of town and sent a photo: two sets of tracks in the new snow, one large and one almost as large, going along the shore, and a thin rim of new ice at the water's edge where the swell has frozen. Photo. Prints from this morning, he said, crisp as a stamp.\n\n10:40 Two sets now. The older tracks, from 2 October on the ridge, were one big and two small. Today's are one big and one almost as big. That is the whole change in 26 days, and it's on a beach where the ice will come.\n\nI looked at the picture for a long time. Then I wrote down what it shows, nothing more: two bears, an adult and a young one, walking east along the shore, at -5 °C, on 28 October.\n\n13:00 She goes along the beach, as if looking out at the water. I know that's the sort of thing I should not write. Written.\n\n17:00 Cold, still. Walked home in the dusk with my face numb. Something in the sky, perhaps an aurora, behind the cloud. I did not see it clear.",
+  "photos": [
+   {
+    "src": "/photos/2027-10-28-1-46fb89a98df94275.webp",
+    "caption": "Two sets of tracks now, on a beach where the ice will come."
+   }
+  ]
  },
  {
   "date": "2027-10-29",
@@ -324,7 +354,7 @@
   "tempC": -5,
   "weather": "clear, frost smoke on the water",
   "kind": "rest",
-  "text": ""
+  "text": "06:50 Night batch: 3.6 km. Rest. Land, Baffin Island near Clyde River, 70.6° N 69.4° W. -5 °C, clear, frost smoke on the water.\n\nRest, on the same stretch of coast as yesterday, about 30 km west of town. Fixes within a few hundred metres.\n\n09:30 The frost smoke is thick now; from the guesthouse window it's like the sea is on fire, but cold. Sun at 08:50, gone by 16:00. A bit less than seven hours of daylight.\n\n11:00 I had breakfast with the manager and told him what we'd seen on the beach. He said something in Inuktitut to the cook, and they laughed, and he translated: \"They say the bear is a good guest, she doesn't eat our food.\" I said, no, she's the only one in the area on a diet.\n\n14:00 Practical day. Printed the track of October for the wall of the office: the long loop on the 5th and 8th, the line east after the 20th, the helicopter flight marked by a cross. The manager asked me to put 15 October in his book as \"no third bear.\" He wrote it himself, in pencil.\n\n17:00 Naja on the phone, with Aqqaluk near. She asked if the big one was a boy. I said probably. She said, \"Then he needs a name.\" I said we'd wait until he leaves her. She said that's sad. I said yes, a bit."
  },
  {
   "date": "2027-10-30",
@@ -335,7 +365,7 @@
   "tempC": -7,
   "weather": "clear, calm",
   "kind": "rest",
-  "text": ""
+  "text": "06:40 Night batch: 1.3 km. Rest. 70.5° N 69.4° W. -7 °C, clear, calm.\n\nA rest day. 1.3 km, one patch of ground.\n\nQuiet. Slept late, ate, read the manager's 2016 notebook until the light went. A hunter wrote that year: \"Bear female, two young, thin, October. First ice on the 12th November.\" He wrote it in the margin, next to a rough sketch of the bay. I looked up 12 November and wrote it on a sticky note by my desk.\n\n15:00 Tidied the desk. The October pile of notes is ten centimetres thick. I put them in order by date and put a rubber band around them.\n\n17:30 The drawing of Aputsiaq on the wall catches the lamp. Naja gave her a dark nose and a long tail, which polar bears don't have. I love that."
  },
  {
   "date": "2027-10-31",
@@ -346,6 +376,6 @@
   "tempC": -8,
   "weather": "clear, calm",
   "kind": "normal",
-  "text": ""
+  "text": "06:30 Night batch: 22.3 km E. Land, Baffin Island near Clyde River, 70.6° N 68.8° W. -8 °C, clear, calm.\n\nDay 335. The 98th day ashore. 22.3 km east, 70.6° N 68.8° W: about 12 km from the town now, and still on land. I told the monitor tonight.\n\n09:00 October in numbers, from the table. About 465 km for the month, a lot of it in six days: the 58 on the 5th and the 59 on the 20th, then 31 and 29 and 28 and 27. Fourteen rest days of under 6 km. One blizzard. Three bears in the tracks of 2 October, two on the helicopter flight of the 15th.\n\n11:00 What I know: both of them alive on the 28th, by the tracks. The yearling alive on the 15th, by the helicopter. A female with one young seen by two hunters on 8 October. A pencil note in the HTO's book. A letter to Naja.\n\nWhat I don't know: when, where, how. I think I should leave that as it is.\n\n14:00 Ida's last chart for the month: the ice in the north and west; a band of grease ice and nilas along parts of the Baffin coast, still not here. She expects it here in a week or two. We'll see.\n\n17:00 Dark by 16:30. Halloween in the settlement: children in costumes at the door of the guesthouse, asking for sweets. I had two bags of them, for this, and gave them all. A small bear in a fur hood ate two on the step and said, \"Grr.\"\n\nNovember next. The ice, if it comes."
  }
 ]

@@ -59,8 +59,12 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
 - Tools for the next writer: `node tools/skeleton.js <yyyy-mm>` prints the month's facts; `node tools/check-diary.js
   <yyyy-mm>` checks the words and the format. Land days: a waypoint with `"land": true` keeps her ashore, and the
   place reads "land, ...".
-- Aug to Nov (part 3): fasting on land on Baffin Island; maybe one yearling lost (gently); the refreeze; the
-  anniversary.
+- Aug to Nov (part 3, written; brief: bus/requests/R3500/writers-brief.md): ashore from Buchan Gulf past Scott Inlet
+  to near Clyde River; Maren in Pond Inlet to 13 Oct, Clyde River to 21 Nov, Upernavik from 23 Nov. 12 Aug all three
+  on a day bed; 14 Sep (boat trip with Tagak) the smaller yearling thin and lagging; 2 Oct the last tracks of three;
+  15 Oct (helicopter from Clyde River) the female and the bigger yearling only: the smaller one lost, cause unknown,
+  most likely the fast; 17 Nov out on the new ice after 115 days ashore; 19 Nov her first seal since July; 30 Nov
+  day 365, 26 km from the first fix. She does not den (young with her); the yearling should leave her in spring 2028.
 
 ## Facts to keep right
 - Ringed seals keep breathing holes open with their fore-claws all winter; pups born in snow lairs on the fast ice

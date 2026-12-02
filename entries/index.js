@@ -7,5 +7,10 @@ import m202704 from './2027-04.json' with { type: 'json' };
 import m202705 from './2027-05.json' with { type: 'json' };
 import m202706 from './2027-06.json' with { type: 'json' };
 import m202707 from './2027-07.json' with { type: 'json' };
+import m202708 from './2027-08.json' with { type: 'json' };
+import m202709 from './2027-09.json' with { type: 'json' };
+import m202710 from './2027-10.json' with { type: 'json' };
+import m202711 from './2027-11.json' with { type: 'json' };
 
-export const ENTRIES = [...m202612, ...m202701, ...m202702, ...m202703, ...m202704, ...m202705, ...m202706, ...m202707];
+export const ENTRIES = [...m202612, ...m202701, ...m202702, ...m202703, ...m202704, ...m202705, ...m202706, ...m202707,
+  ...m202708, ...m202709, ...m202710, ...m202711];
