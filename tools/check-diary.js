@@ -1,5 +1,6 @@
 // Checks one month of diary text against the rules the tests hold it to: one entry per day, 80 to 300 words
-// (a few short days allowed), no markdown. Usage: node tools/check-diary.js 2027-04
+// (a few short days allowed), no markdown;
+// margin notes (one-line paragraphs starting with "> ") are not text. Usage: node tools/check-diary.js 2027-04
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -13,8 +14,13 @@ const problems = [];
 let short = 0;
 let total = 0;
 for (const d of days) {
-  const t = text[d];
-  if (!t) { problems.push(`${d}: no entry`); continue; }
+  if (!text[d]) { problems.push(`${d}: no entry`); continue; }
+  // Margin notes ("> " one-liners) are not counted as text; each is one short line.
+  const paras = text[d].split(/\n\s*\n/).map((p) => p.trim());
+  for (const n of paras.filter((p) => p.startsWith('> '))) {
+    if (n.includes('\n') || n.length - 2 > 70) problems.push(`${d}: margin note too long or not one line: ${n.slice(0, 40)}`);
+  }
+  const t = paras.filter((p) => !p.startsWith('> ')).join('\n\n');
   const n = t.split(/\s+/).filter(Boolean).length;
   total += n;
   if (n < 80) short++;

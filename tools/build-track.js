@@ -110,8 +110,21 @@ function readDiary(month) {
   const out = {};
   if (!fs.existsSync(file)) return out;
   const parts = fs.readFileSync(file, 'utf8').split(/^## (\d{4}-\d{2}-\d{2})[^\n]*\n/m);
-  for (let i = 1; i < parts.length; i += 2) out[parts[i]] = parts[i + 1].trim();
+  for (let i = 1; i < parts.length; i += 2) out[parts[i]] = splitNotes(parts[i + 1].trim());
   return out;
+}
+
+// A margin note is a one-line paragraph starting with "> ": it is kept apart from the text, with the number of the
+// paragraph it comments on (counted from 0), so the page can write it in the margin beside that paragraph.
+function splitNotes(raw) {
+  const body = [];
+  const notes = [];
+  for (const para of raw.split(/\n\s*\n/)) {
+    const t = para.trim();
+    if (t.startsWith('> ')) notes.push({ after: Math.max(body.length - 1, 0), text: t.slice(2).trim() });
+    else if (t) body.push(t);
+  }
+  return { text: body.join('\n\n'), notes };
 }
 
 // A day's photographs (tools/photos.json), those whose file is in public/photos as <date>-<n>-<key>.webp
@@ -122,17 +135,18 @@ function photosOf(date) {
   const list = (photoList[date] || [])
     .map((p, i) => {
       const file = photoFiles.find((f) => new RegExp(`^${date}-${i + 1}-[0-9a-f]{16}\\.webp$`).test(f));
-      return { src: file && `/photos/${file}`, caption: p.caption };
+      return { src: file && `/photos/${file}`, caption: p.caption, ...(p.notes ? { notes: p.notes } : {}) };
     })
     .filter((p) => p.src);
   return list.length ? { photos: list } : {};
 }
 
-// A day's life event for the timeline (tools/events.json): a milestone or an update on how the bears are doing.
+// A day's life event for the timeline (tools/events.json): a milestone or an update on how the bears are doing;
+// a promotion of Lisa's carries her new rank.
 const eventList = JSON.parse(fs.readFileSync(path.join(root, 'tools/events.json'), 'utf8')).events;
 function eventOf(date) {
   const ev = eventList[date];
-  return ev ? { event: { kind: ev.kind, title: ev.title } } : {};
+  return ev ? { event: { kind: ev.kind, title: ev.title, ...(ev.rank ? { rank: ev.rank } : {}) } } : {};
 }
 
 const byMonth = {};
@@ -151,7 +165,8 @@ for (const [month, list] of Object.entries(byMonth)) {
     weather: d.weather,
     kind: d.kind,
     ...(extra[d.date] ? { cubs: extra[d.date] } : {}),
-    text: text[d.date] || '',
+    text: text[d.date]?.text || '',
+    ...(text[d.date]?.notes.length ? { notes: text[d.date].notes } : {}),
     ...photosOf(d.date),
     ...eventOf(d.date),
   }));
