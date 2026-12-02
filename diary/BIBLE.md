@@ -41,8 +41,21 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   eating of the year); Pipaluk arrives; the helicopter capture on 24 March (collar replaced, measurements, hair,
   fat biopsy, premolar not needed again; the yearlings measured and ear-tagged); 28 March by dog sledge with
   Aqqaluk to her tracks and a dug-out lair; 30 March Naja names her.
-- Apr to Jul (part 2): spring feast in the lairs; a male follows them (May–June; a female with yearlings does not
-  mate, and he is a danger to the yearlings); the ice softens; break-up in July; she swims and is pushed west.
+- Apr to Jul (part 2, written in the time-stamped field-notes voice of the project file §9; the writers' brief is
+  bus/requests/R3499/writers-brief.md): fast ice west of Upernavik, north to Kullorsuaq; seal pups; 12 Apr all three
+  seen from the sledge at a lair; 19 Apr the bigger yearling digs at a lair alone (first seen hunting alone); 29 Apr
+  into Melville Bay. 7 May a large male's tracks behind them; 9 to 10 May she runs about 100 km; 21 May (Jens's
+  helicopter) the smaller yearling limps, left foreleg; Pipaluk and Bjarne leave 30 May. 9 Jun survey plane: both
+  yearlings on a floe, the limp healed; she drifts and walks west with the ice; 21 Jun National Day; Maren flies
+  out 29 Jun, Pond Inlet from 1 Jul (a rented room; **Tagak**, hunter and guide, owns the boat). 8 Jul three bears on
+  one floe; 25 Jul the swim, fixes missing 12 hours, ashore near Buchan Gulf; 27 Jul all three seen ashore from
+  Tagak's boat; the fast on land begins. Capture numbers (24 Mar): 192 cm, about 190 kg, fat score 3; yearlings
+  about 90 and 75 kg. Naja's drawing of Aputsiaq hangs in the Pond Inlet room.
+- Photos: tools/photos.json lists each picture's caption and prompt; the images are made with autodev's designer
+  and converted with tools/convert-photos.py into public/photos/<date>-<n>.webp. Dec to Mar have none yet.
+- Tools for the next writer: `node tools/skeleton.js <yyyy-mm>` prints the month's facts; `node tools/check-diary.js
+  <yyyy-mm>` checks the words and the format. Land days: a waypoint with `"land": true` keeps her ashore, and the
+  place reads "land, ...".
 - Aug to Nov (part 3): fasting on land on Baffin Island; maybe one yearling lost (gently); the refreeze; the
   anniversary.
 

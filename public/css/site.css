@@ -84,8 +84,8 @@ a:hover { text-decoration-thickness: 2px; }
 .prose { font: 18px/1.65 var(--serif); max-width: 62ch; transition: opacity .14s; }
 .prose p { margin: 18px 0; }
 .prose.fade { opacity: 0; }
-.prose p.at-time { padding-left: 4.2em; text-indent: -4.2em; margin: 10px 0; }
-.prose .t { display: inline-block; width: 4.2em; text-indent: 0; font: 600 14px/1 var(--sans); letter-spacing: .04em; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.prose p.at-time { padding-left: 62px; text-indent: -62px; margin: 10px 0; }
+.prose .t { display: inline-block; width: 62px; text-indent: 0; font: 600 14px/1 var(--sans); letter-spacing: .04em; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
 
 /* the day's photographs */
 .photos { display: grid; gap: 22px; margin: 26px 0 8px; max-width: 720px; }
