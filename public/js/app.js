@@ -285,6 +285,12 @@ function renderStrip() {
 // The life-events timeline: the bears' milestones and Maren's updates, newest first, only of days already listed
 // (the Worker sends a day's event with its day, never before). Each opens its day; the rest wait behind "Show all".
 const LIFE_SHOWN = 8;
+// Lisa's rank on a date: her latest promotion on or before it (promotions come with their day, like every event).
+function rankOn(date) {
+  let rank = null;
+  for (const d of days) if (d.date <= date && d.event?.rank) rank = d.event.rank;
+  return rank;
+}
 function renderLife() {
   const list = days.map((d, i) => [d, i]).filter(([d]) => d.event).reverse();
   $('life').hidden = !list.length;
@@ -304,7 +310,16 @@ function renderLife() {
     title.className = 'ev-title';
     title.textContent = d.event.title;
     b.append(when, title);
-    b.setAttribute('aria-label', `${fmtDate(d.date)}, day ${d.day}, ${what}: ${d.event.title}`);
+    // Lisa's rank on that day, beside her name (filled on the day she is promoted).
+    const rank = /\bLisa\b/.test(d.event.title) || d.event.rank ? rankOn(d.date) : null;
+    if (rank) {
+      const badge = document.createElement('span');
+      badge.className = `rank${d.event.rank ? ' promoted' : ''}`;
+      badge.textContent = rank;
+      badge.title = d.event.rank ? `Lisa promoted: ${rank}` : `Lisa's rank: ${rank}`;
+      b.append(badge);
+    }
+    b.setAttribute('aria-label', `${fmtDate(d.date)}, day ${d.day}, ${what}: ${d.event.title}${rank ? `. Lisa's rank: ${rank}` : ''}`);
     if (i === index) b.setAttribute('aria-current', 'true');
     b.addEventListener('click', async () => {
       await select(i);
@@ -347,17 +362,27 @@ async function select(i, { push = true } = {}) {
     const what = e.event?.kind === 'update' ? 'update' : 'event';
     $('e-life').hidden = !e.event;
     $('e-life').className = `life-tag ev-${what}`;
-    $('e-life').textContent = e.event ? `Life ${what}: ${e.event.title}` : '';
+    $('e-life').textContent = e.event ? `Life ${what}: ${e.event.title}${e.event.rank ? `. Lisa promoted: ${e.event.rank}` : ''}` : '';
     $('e-km').textContent = e.day === 1 ? 'first fix of the diary' : `${e.km.toLocaleString('en', { maximumFractionDigits: 1 })} km since yesterday`;
-    prose.replaceChildren(...e.text.split(/\n\s*\n/).map((t) => {
+    prose.replaceChildren(...e.text.split(/\n\s*\n/).flatMap((t, n) => {
       const p = document.createElement('p');
       const m = /^(\d{2}:\d{2})\s+([\s\S]*)$/.exec(t.trim());
-      if (!m) { p.textContent = t.trim(); return p; }
-      const time = document.createElement('span');
-      time.className = 't'; time.textContent = m[1];
-      p.className = 'at-time';
-      p.append(time, m[2]);
-      return p;
+      if (!m) p.textContent = t.trim();
+      else {
+        const time = document.createElement('span');
+        time.className = 't'; time.textContent = m[1];
+        p.className = 'at-time';
+        p.append(time, m[2]);
+      }
+      // Maren's margin notes on this paragraph, in the second pencil.
+      const notes = (e.notes || []).filter((note) => note.after === n).map((note) => {
+        const aside = document.createElement('p');
+        aside.className = 'margin';
+        aside.setAttribute('role', 'note');
+        aside.textContent = note.text;
+        return aside;
+      });
+      return [p, ...notes];
     }));
     renderPhotos(e.photos || []);
     document.title = `${fmtDate(e.date)}, day ${e.day} · icebear`;
@@ -379,7 +404,18 @@ function renderPhotos(list) {
     btn.setAttribute('aria-label', `Open the photo larger: ${ph.caption}`);
     const img = document.createElement('img');
     img.src = ph.src; img.alt = ph.caption; img.loading = 'lazy'; img.width = 1200; img.height = 800;
-    btn.append(img);
+    // Maren's pencil over the picture: drawn by the page, not in the image.
+    const frame = document.createElement('span');
+    frame.className = 'ph';
+    frame.append(img, ...(ph.notes || []).map((note) => {
+      const s = document.createElement('span');
+      s.className = 'photo-note';
+      s.style.left = `${note.x * 100}%`; s.style.top = `${note.y * 100}%`;
+      s.textContent = note.text;
+      return s;
+    }));
+    if (ph.notes?.length) btn.setAttribute('aria-label', `Open the photo larger: ${ph.caption} Notes on it: ${ph.notes.map((n) => n.text).join('; ')}`);
+    btn.append(frame);
     btn.addEventListener('click', () => openPhoto(ph));
     const cap = document.createElement('figcaption');
     cap.textContent = ph.caption;

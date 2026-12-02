@@ -15,7 +15,7 @@ const CHROME = ['chromium', 'chromium-browser', 'google-chrome'].find((c) => {
 });
 const NOW = '2027-01-10T07:00:00Z'; // day 41
 const LATER = '2027-07-27T07:00:00Z'; // day 239
-const NOVEMBER = '2027-11-19T07:00:00Z'; // day 354: back on the ice, her first seal, one yearling
+const NOVEMBER = '2027-11-19T07:00:00Z'; // day 354: back on the ice, her first seal, Lisa and Koen
 
 // The whole-track view keeps every map label it shows wholly inside the map, none cut at an edge.
 const CLIPPED_LABELS = `(() => {
@@ -209,7 +209,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.deepEqual(await c.evaluate(CLIPPED_LABELS), [], `labels cut at the map's edge at ${width}`);
       }
 
-      // November: 19 November, back on the fast ice, one yearling seen with her at her first seal, one photo.
+      // November: 19 November, back on the fast ice, both yearlings seen with her at her first seal, one photo.
       for (const width of [390, 360]) {
         await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
         await c.send('Page.navigate', { url: `http://127.0.0.1:${port3}/` });
@@ -222,6 +222,9 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           dots: document.querySelectorAll('.m-dot').length,
           cubs: [...document.querySelectorAll('.m-cub title')].map((t) => t.textContent),
           cap: document.querySelector('#e-photos figcaption').textContent,
+          margin: [...document.querySelectorAll('#e-text .margin')].map((m) => m.textContent),
+          photoNote: document.querySelector('#e-photos .photo-note')?.textContent,
+          badge: document.querySelector('#life-list .ev[data-date="2027-11-19"] .rank')?.textContent,
           next: document.getElementById('next').disabled,
           scrollW: document.documentElement.scrollWidth,
         })`);
@@ -229,9 +232,13 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.match(n.day, /Day 354/);
         assert.match(n.place, /^(sea ice|fast ice)/);
         assert.equal(n.dots, 354);
-        assert.match(n.cubs.at(-1), /one yearling/, "the 19th's sighting is of one yearling");
+        assert.match(n.cubs.at(-1), /both yearlings/, "the 19th's sighting is of both yearlings");
         assert.match(n.cap, /first seal.*image: generated$/);
-        assert.equal(n.next, true, 'the 19th has no later day');
+        // Maren's pencil: margin notes under their lines, a note over the photo, Lisa's rank beside her name.
+        assert.equal(n.margin.length, 2);
+        assert.match(n.margin[0], /^Koen at dinner/);
+        assert.match(n.photoNote, /Koen/);
+        assert.equal(n.badge, 'Field Marshal', "Lisa's rank beside her name on the timeline");        assert.equal(n.next, true, 'the 19th has no later day');
         assert.ok(n.scrollW <= width, `no sideways scroll at ${width}: ${n.scrollW}`);
         assert.deepEqual(await c.evaluate(CLIPPED_LABELS), [], `labels cut at the map's edge at ${width}`);
         assert.equal(await c.evaluate(`fetch('/api/day/2027-11-20').then((r) => r.status)`), 404, 'the 20th is not served yet');

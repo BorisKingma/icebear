@@ -58,9 +58,11 @@ test('entries are 80 to 300 words, with a few short days', () => {
 });
 
 test('only the invented cast is named', () => {
-  const cast = ['Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak'];
+  // Lisa and Koen, the yearlings, are the owner's own choice (2026-12-02): the one exception to invented names.
+  const cast = ['Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak', 'Lisa', 'Koen'];
+  const ranks = ['Private', 'Corporal', 'Lieutenant', 'Captain', 'Major', 'Colonel', 'Brigadier', 'General', 'Field', 'Marshal'];
   // Capitalised words that are not at a sentence start and not places, months or common words.
-  const known = new Set([...cast, 'BB-117', 'Upernavik', 'Clyde', 'River', 'Baffin', 'Bay', 'Island', 'Greenland', 'Copenhagen',
+  const known = new Set([...cast, ...ranks, 'BB-117', 'Upernavik', 'Clyde', 'River', 'Baffin', 'Bay', 'Island', 'Greenland', 'Copenhagen',
     'Nuuk', 'Nunavut', 'Canada', 'Pond', 'Inlet', 'Melville', 'Davis', 'Strait', 'Kangiqtugaapik', 'Kullorsuaq', 'Qaanaaq',
     'Argos', 'GPS', 'Twin', 'Otter', 'North', 'Water', 'Northwater', 'Institute', 'Christmas', 'Eve', 'New', 'Year', 'Inuit',
     'Inuk', 'IUCN', 'Scott', 'Danish', 'Greenlandic', 'Canadian', 'Arctic', 'Atlantic', 'December', 'January', 'February',
@@ -68,16 +70,18 @@ test('only the invented cast is named', () => {
     'Thursday', 'Friday', 'Saturday', 'Sunday', 'I', 'UTC', 'Day', 'Disko', 'Svalbard', 'Hudson', 'Ellesmere', 'Lancaster', 'Sound']);
   const found = new Map();
   for (const e of ENTRIES) {
-    for (const m of e.text.matchAll(/(?<![.!?:"“]\s|^)\b([A-Z][a-zæøå]+)\b/gm)) {
+    for (const m of [e.text, ...(e.notes || []).map((n) => n.text)].join('\n\n').matchAll(/(?<![.!?:"“]\s|^)\b([A-Z][a-zæøå]+)\b/gm)) {
       if (!known.has(m[1])) found.set(m[1], (found.get(m[1]) || 0) + 1);
     }
   }
   const forbidden = ['Boris', 'Kingma'];
-  for (const name of forbidden) assert.ok(!ENTRIES.some((e) => e.text.includes(name)), `forbidden name ${name}`);
+  for (const name of forbidden) assert.ok(!ENTRIES.some((e) => JSON.stringify(e).includes(name)), `forbidden name ${name}`);
   const names = cast.filter((n) => ENTRIES.some((e) => e.text.includes(n)));
   console.log(`names used: ${names.join(', ')}`);
   console.log(`other capitalised words (for a human eye): ${[...found.keys()].sort().join(', ')}`);
   assert.ok(names.includes('Maren') || names.includes('Holt'));
+  assert.ok(names.includes('Lisa') && names.includes('Koen'), 'the yearlings are named');
+  assert.ok(!ENTRIES.some((e) => e.date < '2026-12-05' && /\b(Lisa|Koen)\b/.test(e.text)), 'no names before Naja names them');
 });
 
 test('days of diary left after today', () => {
@@ -129,7 +133,7 @@ test('life events: one plain line on a day, at most one a day, all year, never f
   for (const { date, event } of events) {
     assert.ok(['event', 'update'].includes(event.kind), `${date}: kind ${event.kind}`);
     assert.ok(event.title.length >= 10 && event.title.length <= 60, `${date}: "${event.title}"`);
-    assert.deepEqual(Object.keys(event).sort(), ['kind', 'title'], `${date}: only kind and title`);
+    assert.ok(Object.keys(event).every((k) => ['kind', 'title', 'rank'].includes(k)), `${date}: only kind, title and rank`);
   }
   const months = new Set(ENTRIES.map((e) => e.date.slice(0, 7)));
   for (const m of months) assert.ok(events.filter((e) => e.date.startsWith(m)).length >= 6, `${m}: at least six life events`);
@@ -146,17 +150,53 @@ test('the year after part 2: April to July have their story beats on land and ic
   assert.ok(ENTRIES.filter((e) => e.date >= '2027-04-01' && e.cubs).length >= 6, 'the yearlings are seen through the spring');
 });
 
-test('part 3: August to November ashore, one yearling lost, back on the ice, and the circle closes', () => {
+test('part 3: August to November ashore, a hard autumn that both yearlings survive, and the circle closes', () => {
   const byDate = Object.fromEntries(ENTRIES.map((e) => [e.date, e]));
   for (const e of ENTRIES.filter((e) => e.date >= '2027-08-01' && e.date <= '2027-11-16')) {
     assert.match(e.place, /^land/, `${e.date}: ashore through the fast`);
   }
   assert.ok(!byDate['2027-11-17'].place.startsWith('land'), 'out on the new ice on 17 November');
   assert.ok(!byDate['2027-11-30'].place.startsWith('land'), 'on the ice on the anniversary');
-  assert.equal(byDate['2027-09-14'].cubs.count, 2, 'both yearlings still with her in September');
-  assert.equal(byDate['2027-10-15'].cubs.count, 1, 'one yearling from mid-October');
-  assert.ok(!ENTRIES.some((e) => e.date > '2027-10-15' && e.cubs?.count > 1), 'no second yearling after it is lost');
+  // Every sighting is of both yearlings: Koen is never lost.
+  for (const e of ENTRIES.filter((e) => e.cubs)) assert.equal(e.cubs.count, 2, `${e.date}: both yearlings`);
+  assert.match(byDate['2027-09-14'].cubs.how, /Koen thin/, 'Koen thin and lagging in September');
+  // A worrying gap in early October, then all three on the 15th and at the anniversary.
+  assert.ok(!ENTRIES.some((e) => e.date >= '2027-10-03' && e.date <= '2027-10-14' && e.cubs), 'no sighting from 3 to 14 October');
+  assert.ok(byDate['2027-10-02'].cubs && byDate['2027-10-15'].cubs && byDate['2027-11-19'].cubs && byDate['2027-11-30'].cubs);
+  assert.match(byDate['2027-10-15'].text, /Koen/);
+  assert.match(byDate['2027-11-30'].text, /three/);
+  for (const e of ENTRIES) assert.doesNotMatch(e.text, /yearling (is|was) (lost|dead|gone)|lost the (smaller|small) one|one yearling now/i, `${e.date}: no lost yearling`);
   assert.ok(km(ENTRIES.at(-1), ENTRIES[0]) < 30, 'day 365 ends near day 1');
+});
+
+test('Lisa and Koen in the margin: notes, the tally against the wind, and the ranks in order', () => {
+  const notes = ENTRIES.flatMap((e) => (e.notes || []).map((n) => ({ ...n, date: e.date, paras: e.text.split(/\n\s*\n/).length })));
+  assert.ok(notes.length >= 60, `${notes.length} margin notes`);
+  assert.ok(ENTRIES.filter((e) => e.notes).length <= ENTRIES.length / 2, 'not on every entry');
+  for (const n of notes) {
+    assert.ok(n.text.length > 0 && n.text.length <= 70 && !n.text.includes('\n'), `${n.date}: "${n.text}"`);
+    assert.ok(Number.isInteger(n.after) && n.after >= 0 && n.after < n.paras, `${n.date}: note on paragraph ${n.after}`);
+  }
+  // Koen vs. wind: the score only goes up, through the whole year, and ends 2–33.
+  const tally = ENTRIES.flatMap((e) => [e.text, ...(e.notes || []).map((n) => n.text)])
+    .flatMap((t) => [...t.matchAll(/Koen vs\. wind:? (\d+)[–-](\d+)/g)].map((m) => [Number(m[1]), Number(m[2])]));
+  assert.ok(tally.length >= 20, `${tally.length} scores`);
+  for (let i = 1; i < tally.length; i++) {
+    assert.ok(tally[i][0] >= tally[i - 1][0] && tally[i][1] >= tally[i - 1][1], `the score went back: ${tally[i - 1]} to ${tally[i]}`);
+  }
+  assert.deepEqual(tally.at(-1), [2, 33]);
+  // Lisa's ranks, in order, each on its day's life event.
+  const ranks = ENTRIES.filter((e) => e.event?.rank).map((e) => [e.date, e.event.rank]);
+  assert.deepEqual(ranks.map(([, r]) => r.split(' (')[0]), ['Private', 'Corporal', 'Lieutenant of the Ridge', 'Captain', 'Major', 'Colonel', 'Brigadier', 'General', 'Field Marshal']);
+  assert.equal(Object.fromEntries(ranks)['2027-04-19'], 'Major', 'Major after her first seal on her own');
+  for (const [date, rank] of ranks) {
+    const e = ENTRIES.find((x) => x.date === date);
+    assert.ok([e.text, ...(e.notes || []).map((n) => n.text)].join(' ').includes(rank.split(' (')[0]), `${date}: the diary names the rank ${rank}`);
+  }
+  // Notes drawn over photos sit inside the picture.
+  const photoNotes = ENTRIES.flatMap((e) => (e.photos || []).flatMap((p) => p.notes || []));
+  assert.ok(photoNotes.length >= 5, `${photoNotes.length} notes over photos`);
+  for (const n of photoNotes) assert.ok(n.x >= 0 && n.x < 0.9 && n.y >= 0 && n.y < 0.95 && n.text.length <= 40, JSON.stringify(n));
 });
 
 test('no entry text or position ships in the public files', () => {

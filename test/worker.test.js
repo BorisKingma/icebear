@@ -51,7 +51,7 @@ test('only GET reaches the API; everything else goes to the assets', async () =>
 test('a day names its photos only once the day has come', async () => {
   assert.equal((await get('/api/day/2027-04-12', at('2027-04-11T07:00:00Z'))).status, 404);
   const after = await get('/api/day/2027-04-12', at('2027-04-12T07:00:00Z'));
-  assert.equal(after.body.photos.length, 2);
+  assert.equal(after.body.photos.length, 3);
   assert.match(after.body.photos[0].src, /^\/photos\/2027-04-12-1-[0-9a-f]{16}\.webp$/);
   // No other answer names a photo: the list of days carries none.
   const days = await get('/api/days', at('2027-07-31T07:00:00Z'));
