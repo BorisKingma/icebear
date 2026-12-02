@@ -101,7 +101,8 @@ function placeName(p) {
     if (d <= n.radius && (!best || d < best.d)) best = { d, n };
   }
   const coords = `${Math.abs(p.lat).toFixed(1)}° N ${Math.abs(p.lon).toFixed(1)}° W`;
-  return best ? `${best.n.prefix} ${best.n.name}, ${coords}` : `sea ice, ${coords}`;
+  if (best) return `${best.n.prefix} ${best.n.name}, ${coords}`;
+  return ashore ? `land, Baffin Island, ${coords}` : `sea ice, ${coords}`;
 }
 
 function readDiary(month) {
