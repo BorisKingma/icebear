@@ -115,8 +115,9 @@ function readDiary(month) {
   const file = path.join(root, 'diary', `${month}.md`);
   const out = {};
   if (!fs.existsSync(file)) return out;
-  const parts = fs.readFileSync(file, 'utf8').split(/^## (\d{4}-\d{2}-\d{2})[^\n]*\n/m);
-  for (let i = 1; i < parts.length; i += 2) out[parts[i]] = splitNotes(parts[i + 1].trim());
+  // "## yyyy-mm-dd Title": the words after the date are the post's title in the blog feed.
+  const parts = fs.readFileSync(file, 'utf8').split(/^## (\d{4}-\d{2}-\d{2})([^\n]*)\n/m);
+  for (let i = 1; i < parts.length; i += 3) out[parts[i]] = { title: parts[i + 1].trim(), ...splitNotes(parts[i + 2].trim()) };
   return out;
 }
 
@@ -184,6 +185,7 @@ for (const [month, list] of Object.entries(byMonth)) {
     kind: d.kind,
     ...(extra[d.date] ? { cubs: extra[d.date] } : {}),
     ...chapterOf(d.date),
+    ...(text[d.date]?.title ? { title: text[d.date].title } : {}),
     ...(text[d.date]?.previously ? { previously: text[d.date].previously } : {}),
     text: text[d.date]?.text || '',
     ...(text[d.date]?.notes.length ? { notes: text[d.date].notes } : {}),
