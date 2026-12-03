@@ -14,7 +14,11 @@ let ice = null;
 let view = null;
 let home = null;
 let lifeAll = false;
+let page = null; // 'feed', 'post', 'map' or 'family'
+let feedY = 0; // where the reader was in the feed
+let lastSize = '';
 const cache = new Map();
+const TITLE = document.title;
 
 function el(name, attrs = {}, parent) {
   const e = document.createElementNS(NS, name);
@@ -237,7 +241,7 @@ function wireMap() {
         const dist = Math.hypot(sx - e.clientX, sy - e.clientY);
         if (dist < bestD) { bestD = dist; best = i; }
       });
-      if (best >= 0) select(best);
+      if (best >= 0) { if (page === 'post') select(best); else go(`#${days[best].date}`); }
     }
   };
   svg.addEventListener('pointerup', end);
@@ -248,11 +252,13 @@ function wireMap() {
     zoomAt(e.clientX - rect.left, e.clientY - rect.top, Math.exp(e.deltaY * 0.0015));
   }, { passive: false });
   $('reset').addEventListener('click', () => animateTo(frame()));
-  let lastW = svg.clientWidth;
-  new ResizeObserver(() => {
-    if (!view || svg.clientWidth === lastW) return;
-    lastW = svg.clientWidth; home = frame(); view = { ...home }; applyView();
-  }).observe(svg);
+  new ResizeObserver(fitMap).observe(svg);
+}
+// The map is drawn once; it is framed when it is on screen (it is hidden in the feed) and whenever its width changes.
+function fitMap() {
+  const size = `${svg.clientWidth}x${svg.clientHeight}`;
+  if (!svg.clientWidth || (view && size === lastSize)) return;
+  lastSize = size; home = frame(); view = { ...home }; applyView();
 }
 
 /* ---------- entries ---------- */
@@ -293,7 +299,6 @@ function rankOn(date) {
 }
 function renderLife() {
   const list = days.map((d, i) => [d, i]).filter(([d]) => d.event).reverse();
-  $('life').hidden = !list.length;
   const shown = lifeAll ? list : list.slice(0, LIFE_SHOWN);
   $('life-list').replaceChildren(...shown.map(([d, i]) => {
     const li = document.createElement('li');
@@ -321,11 +326,7 @@ function renderLife() {
     }
     b.setAttribute('aria-label', `${fmtDate(d.date)}, day ${d.day}, ${what}: ${d.event.title}${rank ? `. Lisa's rank: ${rank}` : ''}`);
     if (i === index) b.setAttribute('aria-current', 'true');
-    b.addEventListener('click', async () => {
-      await select(i);
-      $('entry').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
-      $('e-date').focus({ preventScroll: true });
-    });
+    b.addEventListener('click', () => go(`#${d.date}`));
     li.append(b);
     return li;
   }));
@@ -340,11 +341,11 @@ async function select(i, { push = true } = {}) {
   const wasNew = !readSet().has(d.date);
   index = i;
   const month = d.date.slice(5, 7);
-  document.documentElement.dataset.season = ['11', '12', '01'].includes(month) ? 'night' : 'day';
+  setSeason(d.date);
   drawIce(month);
   const [x, y] = P(d.lon, d.lat);
   layers.sel.setAttribute('cx', x); layers.sel.setAttribute('cy', y);
-  if (push) history.replaceState(null, '', i === days.length - 1 ? location.pathname : `#${d.date}`);
+  if (push) history.replaceState(history.state, '', `#${d.date}`);
   $('prev').disabled = i === 0;
   $('next').disabled = i === days.length - 1;
   $('at').textContent = `Day ${d.day} of ${days[days.length - 1].day}`;
@@ -354,6 +355,7 @@ async function select(i, { push = true } = {}) {
     const e = await entry(d.date);
     if (index !== i) return;
     $('e-date').textContent = fmtDate(e.date);
+    $('e-title').textContent = d.title || e.title || e.place;
     $('e-day').textContent = `Day ${e.day}${i === days.length - 1 ? ' · today' : ''}`;
     $('e-new').hidden = !wasNew;
     $('e-place').textContent = e.place;
@@ -390,7 +392,7 @@ async function select(i, { push = true } = {}) {
       return [p, ...notes];
     }));
     renderPhotos(e.photos || []);
-    document.title = `${fmtDate(e.date)}, day ${e.day} · icebear`;
+    document.title = `${d.title || fmtDate(e.date)}, day ${e.day} · icebear`;
   } catch {
     prose.innerHTML = '<p class="loading">This page of the notebook did not load. Try again in a moment.</p>';
   }
@@ -462,7 +464,7 @@ function wireDays() {
   $('prev').addEventListener('click', () => select(index - 1));
   $('next').addEventListener('click', () => select(index + 1));
   document.addEventListener('keydown', (e) => {
-    if (e.target.closest && e.target.closest('input, textarea')) return;
+    if (page !== 'post' || $('viewer').open || (e.target.closest && e.target.closest('input, textarea'))) return;
     if (e.key === 'ArrowLeft') select(index - 1);
     if (e.key === 'ArrowRight') select(index + 1);
   });
@@ -475,10 +477,204 @@ function wireDays() {
     sx = null;
     if (Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) select(index + (dx < 0 ? 1 : -1));
   }, { passive: true });
-  addEventListener('hashchange', () => {
-    const i = days.findIndex((d) => `#${d.date}` === location.hash);
-    if (i >= 0 && i !== index) select(i, { push: false });
+  addEventListener('hashchange', route);
+  addEventListener('popstate', route);
+  for (const id of ['nav-map', 'nav-family']) {
+    $(id).addEventListener('click', (e) => { e.preventDefault(); go($(id).getAttribute('href')); });
+  }
+  const toFeed = (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    if (page === 'feed') { scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }); return; }
+    if (history.state?.fromFeed) history.back(); else go('');
+  };
+  $('back').addEventListener('click', toFeed);
+  $('home').addEventListener('click', toFeed);
+}
+
+/* ---------- the pages: feed, post, map, family ---------- */
+function setSeason(date) {
+  document.documentElement.dataset.season = ['11', '12', '01'].includes(date.slice(5, 7)) ? 'night' : 'day';
+}
+
+// Every move between pages goes through here. From the feed it is one step forward in the history, so the browser's
+// back (and "All posts") returns to the same place in the feed; between the other pages it replaces the step.
+function go(hash) {
+  const url = hash || location.pathname + location.search;
+  if (page === 'feed' && hash) history.pushState({ fromFeed: true }, '', url);
+  else history.replaceState(hash ? history.state : null, '', url);
+  route();
+}
+
+function show(name) {
+  if (page === 'feed' && name !== 'feed') feedY = scrollY;
+  const was = page;
+  page = name;
+  document.body.dataset.view = name;
+  $('nav-map').toggleAttribute('aria-current', name === 'map');
+  $('nav-family').toggleAttribute('aria-current', name === 'family');
+  if (name === 'map' || name === 'post') fitMap();
+  return was;
+}
+
+async function route() {
+  const h = location.hash;
+  const today = days[days.length - 1].date;
+  const i = days.findIndex((d) => `#${d.date}` === h);
+  if (i >= 0) {
+    const was = show('post');
+    if (was === 'post' && i === index) return;
+    scrollTo(0, 0);
+    await select(i, { push: false });
+    if (was !== 'post') $('e-title').focus({ preventScroll: true });
+    return;
+  }
+  if (h === '#map' || h === '#family') {
+    const name = h.slice(1);
+    if (show(name) === name) return;
+    setSeason(today);
+    scrollTo(0, 0);
+    if (name === 'map') {
+      drawIce(today.slice(5, 7));
+      document.title = 'The map · icebear';
+    } else {
+      renderLife();
+      document.title = 'The family · icebear';
+      $('life-h').focus({ preventScroll: true });
+    }
+    return;
+  }
+  if (show('feed') === 'feed') return;
+  setSeason(today);
+  document.title = TITLE;
+  const read = readSet();
+  for (const li of $('cards').children) li.querySelector('.new-tag').hidden = read.has(li.dataset.date);
+  scrollTo(0, feedY);
+  moreIfNear();
+}
+
+/* ---------- the feed ---------- */
+const BATCH = 8;
+let shown = 0;
+let thumbDefs = null;
+
+// One copy of the coastline (and of each month's ice) that every map thumbnail uses.
+function thumbBase() {
+  const s = el('svg', { width: 0, height: 0, 'aria-hidden': 'true', class: 'defs' }, document.body);
+  thumbDefs = el('defs', {}, s);
+  el('feGaussianBlur', { stdDeviation: '10' }, el('filter', { id: 't-soft', x: '-10%', y: '-10%', width: '120%', height: '120%' }, thumbDefs));
+  el('path', { id: 't-land', class: 'm-land', d: layers.land.getAttribute('d'), 'fill-rule': 'evenodd' }, thumbDefs);
+}
+function thumbIce(month) {
+  const id = `t-ice-${month}`;
+  if (document.getElementById(id)) return id;
+  let d = '';
+  (ice.months[month] || []).forEach((row, r) => {
+    for (let c = 0; c < row.length; c++) {
+      if (row[c] !== '1') continue;
+      const n0 = BOX.north - r * CELL.dLat, s0 = n0 - CELL.dLat, w0 = BOX.west + c * CELL.dLon, e0 = w0 + CELL.dLon;
+      d += `M${[P(w0, n0), P(e0, n0), P(e0, s0), P(w0, s0)].map((p) => p.map((v) => v.toFixed(0)).join(' ')).join('L')}Z`;
+    }
   });
+  el('path', { id, d }, thumbDefs);
+  return id;
+}
+
+// The site's own map at one day, small: the coast, that month's ice, the track so far and the day's dot, framed on
+// the last weeks of the walk.
+function thumb(i) {
+  const d = days[i];
+  const pts = days.slice(0, i + 1).map((x) => P(x.lon, x.lat));
+  const near = pts.slice(-30);
+  const xs = near.map((p) => p[0]), ys = near.map((p) => p[1]);
+  const bx0 = Math.min(...xs), bx1 = Math.max(...xs), by0 = Math.min(...ys), by1 = Math.max(...ys);
+  const w = Math.max((bx1 - bx0) * 1.4, (by1 - by0) * 1.5 * 1.4, 640), h = w / 1.5;
+  const [cx, cy] = pts[pts.length - 1];
+  const x0 = ((bx0 + bx1) / 2 + cx) / 2 - w / 2, y0 = ((by0 + by1) / 2 + cy) / 2 - h / 2;
+  const s = el('svg', { class: 'thumb', viewBox: `${x0.toFixed(0)} ${y0.toFixed(0)} ${w.toFixed(0)} ${h.toFixed(0)}`, preserveAspectRatio: 'xMidYMid slice',
+    role: 'img', 'aria-label': `Map of the track up to ${fmtDate(d.date)}` });
+  el('rect', { x: x0 - w, y: y0 - h, width: 3 * w, height: 3 * h, class: 't-sea' }, s);
+  el('use', { href: `#${thumbIce(d.date.slice(5, 7))}`, class: 'm-ice', filter: 'url(#t-soft)' }, s);
+  el('use', { href: '#t-land' }, s);
+  el('path', { class: 'm-track', d: pts.map(([x, y], n) => `${n ? 'L' : 'M'}${x.toFixed(0)} ${y.toFixed(0)}`).join('') }, s);
+  el('circle', { cx, cy, r: w / 60, class: 't-halo' }, s);
+  el('circle', { cx, cy, r: w / 140, class: 'm-today' }, s);
+  return s;
+}
+
+function card(d, i, read, first) {
+  const li = document.createElement('li');
+  li.className = `card${first ? ' first' : ''}`;
+  li.dataset.date = d.date;
+  const a = document.createElement('a');
+  a.href = `#${d.date}`;
+  a.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    go(`#${d.date}`);
+  });
+  const pic = document.createElement('div');
+  const note = document.createElement('span');
+  note.className = 'pic-note';
+  if (d.photo) {
+    pic.className = 'pic';
+    const img = document.createElement('img');
+    img.alt = ''; img.width = 1200; img.height = 800; img.decoding = 'async';
+    img.loading = first ? 'eager' : 'lazy';
+    if (first) img.fetchPriority = 'high';
+    img.src = d.photo;
+    note.textContent = 'image: generated';
+    pic.append(img, note);
+  } else {
+    pic.className = 'pic pic-map';
+    note.textContent = `the map, day ${d.day}`;
+    pic.append(thumb(i), note);
+  }
+  const body = document.createElement('div');
+  body.className = 'card-body';
+  const when = document.createElement('p');
+  when.className = 'card-when num';
+  when.textContent = `${fmtDate(d.date)} · Day ${d.day}`;
+  const nw = document.createElement('span');
+  nw.className = 'new-tag'; nw.textContent = 'New'; nw.hidden = read.has(d.date);
+  when.append(nw);
+  const ch = document.createElement('p');
+  ch.className = 'eyebrow card-ch';
+  ch.textContent = d.chapter ? `Chapter ${d.chapter.n} · ${d.chapter.title}` : 'Field note';
+  const t = document.createElement('h2');
+  t.textContent = d.title;
+  const ex = document.createElement('p');
+  ex.className = 'card-ex';
+  ex.textContent = d.excerpt || '';
+  ex.hidden = !d.excerpt;
+  const more = document.createElement('span');
+  more.className = 'card-go'; more.textContent = 'Read the day ›';
+  body.append(when, ch, t, ex, more);
+  a.append(pic, body);
+  li.append(a);
+  return li;
+}
+
+function renderMore() {
+  const read = readSet();
+  const frag = document.createDocumentFragment();
+  for (let k = 0; k < BATCH && shown < days.length; k++, shown++) {
+    const i = days.length - 1 - shown;
+    frag.append(card(days[i], i, read, shown === 0));
+  }
+  $('cards').append(frag);
+  const done = shown >= days.length;
+  $('feed-more').textContent = done ? `That is all of it: day 1 was ${fmtDate(days[0].date)}.` : 'Turning the pages…';
+  $('feed-more').classList.toggle('end', done);
+}
+// Older posts come a batch at a time as the end of the feed nears the screen.
+function moreIfNear() {
+  if (page !== 'feed' || shown >= days.length) return;
+  if ($('feed-more').getBoundingClientRect().top < innerHeight + 700) { renderMore(); requestAnimationFrame(moreIfNear); }
+}
+function wireFeed() {
+  renderMore();
+  new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) moreIfNear(); }, { rootMargin: '0px 0px 700px 0px' }).observe($('feed-more'));
 }
 
 async function main() {
@@ -491,11 +687,13 @@ async function main() {
   ice = iceData;
   days = list.days;
   drawBase(land);
-  if (!days.length) { $('e-text').innerHTML = '<p>The diary begins soon.</p>'; return; }
+  if (!days.length) { $('feed-more').textContent = 'The diary begins soon.'; return; }
   drawTrack();
-  home = frame(); view = { ...home }; applyView();
-  wireMap(); wireDays(); wireViewer();
-  const fromHash = days.findIndex((d) => `#${d.date}` === location.hash);
-  await select(fromHash >= 0 ? fromHash : days.length - 1, { push: false });
+  thumbBase();
+  wireMap(); wireDays(); wireViewer(); wireFeed();
+  await route();
 }
-main().catch(() => { $('e-text').innerHTML = '<p class="loading">The notebook did not open. Try again in a moment.</p>'; });
+main().catch(() => {
+  $('feed-more').textContent = 'The notebook did not open. Try again in a moment.';
+  $('e-text').innerHTML = '<p class="loading">The notebook did not open. Try again in a moment.</p>';
+});

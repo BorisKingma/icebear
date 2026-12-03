@@ -2,6 +2,96 @@
  "note": "The diary's photographs: made by an image model (Codex, via autodev's designer), as if taken by Maren in the field. public/photos/<date>-<n>.webp; tools/build-track.js adds a day's photos to its entry when the file exists.",
  "style": "Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a telephoto or wide lens; natural colour, true Arctic light for the date and latitude, no text, no logos, no watermark, no frame. The bear: an adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, a dark grey GPS radio collar with a small box under the throat. Her two yearlings (about 15 to 19 months old): no collars, each about half to two-thirds her size, the bigger one bolder, the smaller one slighter. People appear only small, from behind or at a distance, invented, faces not recognisable.",
  "photos": {
+  "2026-09-02": [
+   {
+    "caption": "BB-117 and her two cubs, the first day I had fixes to follow. Sleet, kelp, and a collar that sits right.",
+    "prompt": "On a dark grey gravel beach on the Baffin Island coast near Clyde River in early September: the adult female polar bear, lean after the summer, with the dark grey GPS collar and small box under her throat, walking along the waterline with her two cubs of the year (about 8 months old, no collars, each about a third of her size, the bigger one a step ahead, the smaller one behind); boulders and strands of kelp, low brown tundra hills behind, open grey sea, heavy overcast, sleet falling in streaks, muted cold light, telephoto. Exactly three bears."
+   }
+  ],
+  "2026-09-03": [
+   {
+    "caption": "A white-tailed eagle, who has no business at seventy degrees north. Tagak saw it first and did not believe it either.",
+    "prompt": "Far off, seen with a long telephoto lens from a small boat: a white-tailed eagle (brown body, pale head, white wedge-shaped tail) perched on a ledge of a dark cliff high above a grey fjord on Baffin Island in early September, sparse orange lichen on the rock, low cloud on the cliff tops, grey water below, the bird small in the frame, slight haze. No bears."
+   }
+  ],
+  "2026-09-09": [
+   {
+    "caption": "Koen against the gale, chasing kelp and one feather. Lisa on her boulder, keeping an eye on the whole beach.",
+    "prompt": "A gale on a dark gravel beach on the Baffin Island coast in September: a small slight polar bear cub of the year (about 8 months old, no collar) bounding after a strand of kelp and a white gull feather blowing along the stones, fur blown flat by the wind, spray; behind it a slightly bigger cub of the same age standing on a large boulder, head up, surveying the beach; grey whitecapped sea, low dark clouds. Exactly two cubs, no adult bear."
+   }
+  ],
+  "2026-09-16": [
+   {
+    "caption": "A young male with a yellow tag in his left ear, coming down the beach at full speed. He did not slow down for the photo.",
+    "prompt": "A lanky young male polar bear, about 3 years old, long-legged and thin, a small yellow ear tag clearly visible in his left ear, no collar, running along the shoreline through the shallows of a dark gravel beach on Baffin Island in mid-September, water splashing up around his legs, open grey-blue sea, low tundra hills, soft overcast light, telephoto, motion and spray. One bear only."
+   }
+  ],
+  "2026-09-24": [
+   {
+    "caption": "Three day beds dug into the gravel, and the first snow on all of them. Nobody got up to look at it.",
+    "prompt": "Late September on a gravel slope above the shore near Clyde River, Baffin Island: three shallow day beds dug into the dark gravel, the adult female polar bear with the dark grey GPS collar (small box under the throat) lying curled in one, her two cubs of the year (about 9 months old, no collars, each about a third of her size) resting in the beds beside her; the first light dusting of snow on the stones and tundra, grey sea below, pale overcast morning light, telephoto. Exactly three bears."
+   }
+  ],
+  "2026-10-09": [
+   {
+    "caption": "The small cub from Kunuk's tracks, on his own on the shore. He watched me as long as I watched him.",
+    "prompt": "A lone small polar bear cub of the year (about 8 months old, small and fluffy, no collar) standing on a snowy gravel shore on the Baffin Island coast in early October, watching from a distance towards the camera, alone, no adult bear anywhere in frame, a thin layer of snow on boulders and kelp, dark grey sea, low cloud, flat cold light, long telephoto. One bear only."
+   }
+  ],
+  "2026-10-15": [
+   {
+    "caption": "Aputsiaq, Koen, Lisa, and one more right on Lisa's heels. Four in a line, and nobody sent him away.",
+    "prompt": "Four polar bears walking in a line along a snowy gravel shore on Baffin Island in mid-October, seen side-on with a telephoto lens: in front the adult female with the dark grey GPS collar (small box under the throat); behind her a cub of the year about a third of her size; then a slightly bigger, bolder cub of the year; and right behind that one the smallest, fluffiest cub, following close at her heels; the cubs have no collars; thin snow, dark sea, grey sky, low sun breaking through a gap in the clouds. Exactly four bears."
+   }
+  ],
+  "2026-10-20": [
+   {
+    "caption": "Pim stalking a ptarmigan exactly as if it were a seal. The ptarmigan walked off at its own pace.",
+    "prompt": "A small fluffy polar bear cub of the year (about 9 months old, no collar) crouched low on snowy tundra on the Baffin Island coast in October, stalking with ears forward and belly almost on the snow; a few metres ahead a rock ptarmigan in white winter plumage walking away unconcerned; tussocks poking through thin snow, low golden afternoon light, long shadows, telephoto, shallow depth of field. One bear only."
+   }
+  ],
+  "2026-10-28": [
+   {
+    "caption": "Pim, a day into his hike, on a rise beside a grounded iceberg. Very small, very pleased with himself.",
+    "prompt": "A single small polar bear cub of the year (about 9 months old, fluffy, no collar) standing alone on a snowy rise at the shore beside a large grounded iceberg, Baffin Island coast in late October, dark grey sea with the first slush along the edge, overcast sky, soft dim light, the cub small in the frame, wide view. One bear only."
+   }
+  ],
+  "2026-10-31": [
+   {
+    "caption": "The first deep snow. Aputsiaq tried to nap in it; three cubs had other plans.",
+    "prompt": "The adult female polar bear with the dark grey GPS collar (small box under the throat) napping on her side in deep fresh snow on the Baffin Island coast at the end of October, her three cubs of the year (no collars; two about a third of her size, one smaller and fluffier) climbing on her back and shoulder, one sliding down her flank; soft snow on their fur, pale overcast light, low sun glow, telephoto. Exactly four bears."
+   }
+  ],
+  "2026-11-12": [
+   {
+    "caption": "Noon, and a fox in the family's tracks. Sea smoke on the water, and the fox in no hurry at all.",
+    "prompt": "Blue polar twilight at midday in mid-November on a snowy shore near Clyde River, Baffin Island: an arctic fox in white winter coat trotting along the tracks behind the polar bear family walking away (the adult female with the dark grey GPS collar and her three cubs of the year, no collars); sea smoke rising off the dark open water beside the shore, grease ice, faint pink-orange glow low on the southern horizon, telephoto, cold and quiet. Exactly four bears and one fox."
+   }
+  ],
+  "2026-11-20": [
+   {
+    "caption": "Sam, first onto the new ice and first through it. He climbed out and tried again.",
+    "prompt": "Sam, a lanky young male polar bear (about 3 years old, thin and long-legged, a small yellow ear tag visible in his left ear, no collar) breaking through thin new grey sea ice near the shore on Baffin Island in late November, front half in the black water, forelegs on the cracking ice edge, shards of grey nilas around him, sea smoke, low dim twilight with a faint sunrise glow, telephoto. One bear only."
+   }
+  ],
+  "2026-11-26": [
+   {
+    "caption": "Four bears walking out onto the new ice in the noon twilight. I watched until they were dots.",
+    "prompt": "Four polar bears walking out in a line onto new grey fast ice off the Baffin Island coast in blue polar twilight in late November: the adult female in front with the dark grey GPS collar (small box under the throat), her three cubs of the year behind her (no collars, two about a third of her size and one smaller), seen from behind and side, a thin snow cover on the flat grey ice, a pink glow low on the horizon, dark snowy coastal hills behind, long telephoto, wide quiet scene. Exactly four bears."
+   }
+  ],
+  "2026-11-28": [
+   {
+    "caption": "Three on their bellies on the new ice, and their mother keeping watch. Pim slid furthest and looked it.",
+    "prompt": "Three polar bear cubs of the year (about 11 months old, no collars, two a little bigger, one smaller and fluffier) sliding on their bellies across smooth new grey sea ice with a thin dusting of snow, forelegs splayed, in blue Arctic twilight off Baffin Island in late November; their mother, the adult female polar bear with the dark grey GPS collar (small box under the throat), standing a few metres behind, watching; faint pink light on the horizon, telephoto. Exactly four bears."
+   }
+  ],
+  "2026-11-30": [
+   {
+    "caption": "Upernavik at noon, which looks like this now. The family is on the far side of the bay.",
+    "prompt": "Upernavik, West Greenland, at the end of November in the blue polar night: colourful wooden houses (red, yellow, blue, green) on snowy granite slopes above a frozen harbour with a few icebergs locked in the ice, warm lit windows, street lamps, a deep blue twilight sky with a faint glow low in the south, quiet, no sun, at most one person small and far away, seen from behind. No bears."
+   }
+  ],
   "2026-12-01": [
    {
     "caption": "Noon in Upernavik. This is all the day there is until the end of January.",
@@ -16,7 +106,7 @@
   ],
   "2026-12-03": [
    {
-    "caption": "Sent from Clyde River by a hunter, by phone: one big trail, two small, one of them looping off downwind after the snow.",
+    "caption": "Sent from Clyde River by a hunter, by phone: one big trail, two small, one looping off downwind after the snow. Pim's, the smallest, is just out of frame.",
     "prompt": "Phone photograph in dim blue polar-night twilight on new sea ice near a floe edge off Baffin Island: three lines of fresh polar bear tracks in thin snow walking side by side, one set of large prints and two sets of smaller ones, dark open water and frost smoke on the horizon, a snowmobile's headlight glow at the edge of the frame, grainy."
    }
   ],
@@ -106,11 +196,11 @@
   ],
   "2027-02-23": [
    {
-    "caption": "From the survey plane: 117 and both yearlings, Lisa up on the ridge in front. Both. I said it out loud.",
+    "caption": "From the survey plane: 117 and all three young, Lisa up on the ridge in front, Pim scrambling after her. All three. I said it out loud.",
     "prompt": "Aerial photograph from a small survey aircraft at about 150 m over rough pack ice in Baffin Bay in late February: an adult female polar bear with a dark GPS collar walking, two yearling polar bears close behind her, their long shadows in low pink-gold sunlight, pressure ridges and refrozen leads."
    },
    {
-    "caption": "Lisa and Koen, closer. Lisa in front on the ridge, as usual.",
+    "caption": "Lisa and Koen, closer. Lisa in front on the ridge, as usual; Pim is sitting just out of frame behind her.",
     "prompt": "Telephoto aerial photograph over sea ice: two yearling polar bears (no collars), one clearly bigger than the other, looking up at the aircraft, standing on wind-packed snow beside a pressure ridge, low winter sun, crisp shadows, slight grain."
    },
    {
@@ -162,17 +252,17 @@
   ],
   "2027-03-24": [
    {
-    "caption": "The capture. Down for about an hour; we needed fifty minutes. Collar off, collar on.",
+    "caption": "The collar check. Down for about an hour; we needed fifty minutes. The collar fits, so it stays on.",
     "prompt": "On bright sea ice, an adult female polar bear lying sedated on her side in the snow, a new dark GPS collar on her neck, two researchers in red snowsuits kneeling beside her seen from behind, one measuring with a tape, sample kit open on the snow, a helicopter parked in the background, clear March sun, no faces visible."
    },
    {
-    "caption": "Lisa and Koen asleep beside her, ear-tagged, measured. About 90 and 75 kg.",
+    "caption": "Lisa and Koen asleep beside her, ear-tagged, measured. About 90 and 75 kg. Pim, about 60, is curled against her other side, just out of frame.",
     "prompt": "Two sedated yearling polar bears (no collars, small yellow ear tags) lying asleep side by side on the snow on sea ice, one bigger than the other, a gloved hand at the edge of the frame, bright March sunlight, blue shadows."
    }
   ],
   "2027-03-28": [
    {
-    "caption": "Her tracks, Lisa's, Koen's. Made since last night, Aqqaluk says, by the sharp edges.",
+    "caption": "Her tracks, Lisa's with Pim's inside them, Koen's. Made since last night, Aqqaluk says, by the sharp edges.",
     "prompt": "Fresh polar bear tracks crossing wind-packed snow on sea ice in March: one line of large adult prints and two lines of smaller yearling prints walking together, low sun raking across them, a dog sledge's runner marks and resting sled dogs blurred in the background, pressure ridge beyond."
    },
    {
@@ -193,7 +283,7 @@
   ],
   "2027-03-30": [
    {
-    "caption": "Naja's drawing, on the station wall: Aputsiaq, Lisa and Koen.",
+    "caption": "Naja's drawing, above the station kettle: Aputsiaq, Lisa, Pim right behind Lisa, and Koen.",
     "prompt": "A child's crayon drawing taped to a wooden wall: a big white polar bear with a dark collar and two smaller bears, blue sea ice, a yellow sun, simple and joyful, no writing on it, with the edge of a window and a mug on a shelf beside it, warm daylight."
    }
   ],
@@ -217,7 +307,7 @@
   ],
   "2027-04-12": [
    {
-    "caption": "From the sledge, at about 400 m: Aputsiaq, Lisa and Koen at the lair. A tiny fourth is pressed into her fur, out of sight.",
+    "caption": "From the sledge, at about 400 m: Aputsiaq, Lisa and Koen at the lair. Pim is right behind Lisa, just out of frame.",
     "prompt": "Telephoto photograph across flat sea ice in bright April sun: an adult female polar bear with a dark GPS collar standing at a dug-out seal lair, two yearling polar bears beside her, one eating; in the blurred foreground the back of a Greenlandic dog sledge and a few resting sled dogs; low sun, long shadows, icy haze."
    },
    {
@@ -225,7 +315,7 @@
     "prompt": "A Greenlandic dog team resting on sea ice in a fan formation, thick-coated sled dogs lying in the snow, a wooden sledge with a reindeer-skin and a rifle case, bright April sun, pressure ridges behind, no people's faces."
    },
    {
-    "caption": "Koen up on his hind legs, nose into the gust. It sat him down. The tiny one stayed tucked in behind his mother.",
+    "caption": "Koen up on his hind legs, nose into the gust. It sat him down. Pim, just out of frame, was busy with the seal.",
     "prompt": "Use case: photorealistic-natural Asset type: standalone documentary field photograph, landscape 3:2, intended final size 1536 x 1024 px Primary request: A telephoto photograph from a dog sledge across flat sea ice in bright April sun with a low ground blizzard, snow streaming along the surface, on 2027-04-12. Exactly three bears: in the foreground-middle the smaller yearling stands upright on its hind legs into the wind, nose held high, fur blown back; behind it the bigger yearling and the collared mother are at a dug-out seal lair, a broken snow hollow with no blood. Scene/backdrop: Flat Arctic sea ice with low ground blizzard and a dug-out seal lair, a broken snow hollow. Subject: An adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, wearing a dark grey GPS radio collar with a small box under the throat. Her two yearlings are about 13-17 months old, have NO collars, and each is about half to two-thirds her size; the bigger one is female and bolder, the smaller one is male and slighter. Exactly three bears. Style/medium: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and telephoto lens; natural colour, observational and unstaged. Composition/framing: Telephoto view from a dog sledge; flat ice and blowing snow establish distance. The smaller yearling is clearly upright in the foreground-middle; the other two bears remain visible behind at the lair. Lighting/mood: Bright April Arctic sun with low ground blizzard, snow streaming along the surface. Constraints: True Arctic light for Baffin Bay in April. Exactly three bears, all visible. No blood. No text, no logos, no watermark, no frame, no human faces. Avoid: Extra or duplicated bears, collars on either yearling, people or sledge visible in frame, dogs visible in frame, blood, cinematic grading, illustration, or mockup.",
     "notes": [
      {
@@ -238,7 +328,7 @@
   ],
   "2027-04-14": [
    {
-    "caption": "Pim stalking a snow bunting as if it were a seal, Lisa beside him, Aputsiaq behind. The bunting hopped one metre to the left.",
+    "caption": "Pim, still the smallest by far, stalking a snow bunting as if it were a seal, Lisa beside him, Aputsiaq behind. The bunting hopped one metre to the left.",
     "prompt": "Spring on the fast ice west of Upernavik, West Greenland, about 72.8 N, 2027-04-14. Low bright April sun with long blue shadows on the snow. Telephoto photograph from a dog sledge at a distance; no sledge, dogs, or people in frame. A tiny cub of the year, about 3 months old, very small and fluffy, only about knee-high to the yearling, crouched flat on its belly in a comic stalking pose toward a small snow bunting standing on the snow just ahead of it. Right beside the cub the bigger yearling Lisa stands watching over him. The mother lies further back on the snow."
    }
   ],

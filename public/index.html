@@ -15,12 +15,23 @@
   })();
 </script>
 </head>
-<body>
+<body data-view="feed">
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="/"><b>icebear</b><span class="eyebrow">Field diary</span></a>
-    <nav aria-label="Pages"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/disclaimer">Disclaimer</a></nav>
+    <a class="brand" href="/" id="home"><b>icebear</b><span class="eyebrow">Field diary</span></a>
+    <nav aria-label="Pages"><a href="#map" id="nav-map">Map</a><a href="#family" id="nav-family">The family</a><a href="/about">About</a></nav>
   </header>
+
+  <section class="feed" id="feed" aria-labelledby="feed-h">
+    <div class="feed-intro">
+      <h1 id="feed-h">A polar bear family's year on Baffin Bay</h1>
+      <p>Dr. Maren Holt's field diary of Aputsiaq and her cubs, a new page every morning. Newest first.</p>
+    </div>
+    <ol class="cards" id="cards"></ol>
+    <p class="feed-more loading" id="feed-more">Turning the pages…</p>
+  </section>
+
+  <p class="back-row" id="back-row"><a href="/" id="back" class="back-feed">‹ All posts</a><span class="map-hint" id="map-hint">Tap a dot to open that day.</span></p>
 
   <div class="map-wrap">
     <div class="map" id="map">
@@ -37,7 +48,8 @@
   <main id="main">
     <article class="entry" id="entry" aria-live="polite">
       <div class="eyebrow chapter" id="e-chapter">Field note</div>
-      <h1 id="e-date" class="num" tabindex="-1">&nbsp;</h1>
+      <h1 id="e-title" tabindex="-1">&nbsp;</h1>
+      <p class="e-date num" id="e-date">&nbsp;</p>
       <div class="dayno num"><span id="e-day"></span><span class="new-tag" id="e-new" hidden>New</span></div>
       <div class="meta num">
         <div><b>Place</b><span id="e-place"></span></div>
@@ -55,19 +67,19 @@
       </nav>
       <div class="strip" id="strip" role="list" aria-label="All days so far"></div>
 
-      <section class="life" id="life" aria-labelledby="life-h" aria-live="off" hidden>
-        <h2 id="life-h">Life events</h2>
-        <p class="life-note">Milestones in the bears' year, and Maren's updates on how they are doing. New ones appear with their day.</p>
-        <ol class="life-list" id="life-list"></ol>
-        <button type="button" class="life-more" id="life-more" hidden></button>
-      </section>
-
       <div class="adopt">
         <a data-adopt href="#">Adopt a polar bear with WWF <span aria-hidden="true">↗</span></a>
         <p>This takes you to WWF's own site. icebear is not part of WWF.</p>
       </div>
     </article>
   </main>
+
+  <section class="life" id="life" aria-labelledby="life-h" aria-live="off">
+    <h1 id="life-h" tabindex="-1">The family</h1>
+    <p class="life-note">Milestones in the bears' year, and Maren's updates on how they are doing, newest first. New ones appear with their day; tap one to read that day.</p>
+    <ol class="life-list" id="life-list"></ol>
+    <button type="button" class="life-more" id="life-more" hidden></button>
+  </section>
 
   <footer class="foot">
     <div class="cols">

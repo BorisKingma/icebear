@@ -24,7 +24,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Day 1: a mother and two yearlings on the new ice"
+   "title": "Day 91: the long night begins, four bears on new ice"
   }
  },
  {
@@ -60,8 +60,8 @@
   "weather": "overcast, wind 10 m/s",
   "kind": "normal",
   "cubs": {
-   "count": 2,
-   "how": "tracks of a female and two yearlings, seen by hunters from Clyde River"
+   "count": 3,
+   "how": "tracks of a female and three young, seen by hunters from Clyde River"
   },
   "chapter": {
    "n": 2,
@@ -79,12 +79,12 @@
   "photos": [
    {
     "src": "/photos/2026-12-03-1-f7100a7fa572a7fd.webp",
-    "caption": "Sent from Clyde River by a hunter, by phone: one big trail, two small, one of them looping off downwind after the snow."
+    "caption": "Sent from Clyde River by a hunter, by phone: one big trail, two small, one looping off downwind after the snow. Pim's, the smallest, is just out of frame."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Tracks of three: both yearlings alive"
+   "title": "Tracks of four: all three young alive"
   }
  },
  {
@@ -105,7 +105,7 @@
   "text": "06:40 Night batch: 13.4 km. Sea ice, 71.2° N 66.5° W. -27 °C, clear, calm, blue noon. Short moves, long stops. Hunting, I think.\n\nHow you hunt a seal in the dark: ringed seals keep little breathing holes open all winter, scratching the ice with their claws. Snow drifts over the hole and hides it. A bear smells it anyway. Then she lies beside it, downwind, perfectly still, for hours, until a seal comes up to breathe.\n\n11:00 The activity sensor shows three hours of nothing. Then a jolt, a short walk, and three hours of nothing somewhere else.\n\n16:00 Aqqaluk, asked about that jolt: young bears cannot lie still yet. They get bored, they get up, they walk round the hole, they sniff it, they sit on it. The mother gives up and goes to another hole, away from them. He laughed. She does this all winter, he said, until one day they lie still.\n\nI know who sits on it. On the coast Pim sat on everything Aputsiaq was looking at.\n\nLife update. The mother: lean after the long wait on land, not thin, I hope; perhaps 170 to 180 kg. Lisa and Koen: about 60 kg each. Pim: smaller, perhaps 45. Pattern: hunting, with three helpers who are not helping.\n\n18:00 The barometer in the hall is falling fast. Out there too, Ida says.",
   "event": {
    "kind": "update",
-   "title": "Lean after the summer; yearlings fidget at holes"
+   "title": "Lean after the wait on land; three young fidget at holes"
   }
  },
  {
@@ -172,7 +172,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Naja names them: Aputsiaq, Lisa and Koen",
+   "title": "Lisa passes out as a Private; Koen starts season two",
    "rank": "Private"
   }
  },
@@ -232,7 +232,7 @@
   "text": "06:40 Night batch: 3.1 km. Sea ice, 71.2° N 66.6° W. -23 °C, dark, clear, calm. Five fixes, all near the seal. Eat, sleep, eat.\n\n12:10 Kunuk on the phone from Clyde River. Hunters out on the ice this morning saw a big bird far out from the shore, broad square wings, gliding, not a raven. A white tail. Out where the family is. It circled once over something they could not see, and went away south.\n\nOur Thursday eagle. It saw them off the coast on the 26th, went unseen last week, and has now followed them out over the ice. It has no business being this far north in December. It does not seem to care.\n\n15:00 Ida from Copenhagen, Thursday call, the week's ice chart. Where the family is: \"A mosaic. Floes welded together by new ice. Nothing I'd stand on. Plenty for a bear.\" She asked after Aputsiaq like asking after an aunt. I told her about the seal. \"Good for her.\" I told her about the eagle. \"Of course. It's Thursday.\"\n\nLife update. Aputsiaq: fed, resting, perhaps 175 kg plus a seal. Lisa, Koen and Pim: round bellies, I hope, and a lot of sleep. Pattern: lying at a kill.\n\n16:00 Chart pinned next to last week's. The white has moved east a finger's width.",
   "event": {
    "kind": "event",
-   "title": "The Thursday eagle arrives; the family feasts"
+   "title": "The Thursday eagle follows them out over the ice"
   }
  },
  {
@@ -262,8 +262,8 @@
   "weather": "overcast, wind 10 m/s",
   "kind": "normal",
   "cubs": {
-   "count": 2,
-   "how": "hunters from Clyde River: all three at a breathing hole, before a young male charged it"
+   "count": 3,
+   "how": "hunters from Clyde River: all four at a breathing hole, before Sam charged it"
   },
   "chapter": {
    "n": 2,
@@ -280,7 +280,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sam's debut: a yellow-tagged male grabs the seal"
+   "title": "Sam on the ice at last: he charges in and grabs the seal"
   }
  },
  {
@@ -301,7 +301,7 @@
   "text": "06:40 Night batch: 16.2 km north-east. Sea ice, 71.4° N 66.2° W. -25 °C, ice fog.\n\nIce fog in this cold means open water close by. The sea is far warmer than the air, it steams, and the steam freezes into hanging crystals. Off a lead, a crack of open water in the ice, Ida calls it frost smoke.\n\n11:00 Naja at the station with her grandfather, wanting the whole story of Sam on the ice. I told it. The running, the crash, the seal, the quiet afterwards, Pim trotting after him.\n\nShe nodded like a judge. \"I said. He goes zoom.\" She named him in September for exactly this.\n\nAnd Pim? She thought Pim wanted to be Sam for a minute. Then Lisa came, so he was Pim again.\n\n14:00 Sam has arrived. Sam has charged. Sam has caught a seal. Sam has left. All in one sentence. Sam is a verb, out on the ice as on the beach.\n\n17:00 The fixes: the family walking north-east, steady, towards the frost smoke. A lead out there, open or just freezing over. Leads freeze into flat grey roads in a night or two at these temperatures.\n\nIf she finds that road, tomorrow's line will be long.",
   "event": {
    "kind": "event",
-   "title": "Sam gets his name, because he goes zoom"
+   "title": "Sam's charge told to Naja: he goes zoom, she says"
   }
  },
  {
@@ -378,7 +378,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "Coldest day: three bears tucked behind ridges"
+   "title": "Coldest day: four bears tucked behind ridges"
   }
  },
  {
@@ -440,7 +440,7 @@
   "notes": [
    {
     "after": 5,
-    "text": "The seal who always escapes, out here: 2. Koen: a fine nose for weather."
+    "text": "Seal who always escapes, out here: 2. Koen: a fine nose for weather."
    }
   ],
   "event": {

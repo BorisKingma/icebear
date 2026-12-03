@@ -125,7 +125,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Tiny cub tracks near the coast, all alone"
+   "title": "Pim takes a short hike of his own along a ridge"
   }
  },
  {
@@ -284,8 +284,8 @@
   "weather": "sunny, light wind",
   "kind": "kill",
   "cubs": {
-   "count": 2,
-   "how": "from the sledge with Aqqaluk: all four at a lair, a tiny cub nursing with them"
+   "count": 3,
+   "how": "from the sledge with Aqqaluk: all four at a lair, Pim eating at Lisa’s elbow"
   },
   "chapter": {
    "n": 4,
@@ -307,7 +307,7 @@
   "photos": [
    {
     "src": "/photos/2027-04-12-1-11446042a7d4dc92.webp",
-    "caption": "From the sledge, at about 400 m: Aputsiaq, Lisa and Koen at the lair. A tiny fourth is pressed into her fur, out of sight."
+    "caption": "From the sledge, at about 400 m: Aputsiaq, Lisa and Koen at the lair. Pim is right behind Lisa, just out of frame."
    },
    {
     "src": "/photos/2027-04-12-2-db3b73b78302a86f.webp",
@@ -315,7 +315,7 @@
    },
    {
     "src": "/photos/2027-04-12-3-b90ccef6cc57e4ed.webp",
-    "caption": "Koen up on his hind legs, nose into the gust. It sat him down. The tiny one stayed tucked in behind his mother.",
+    "caption": "Koen up on his hind legs, nose into the gust. It sat him down. Pim, just out of frame, was busy with the seal.",
     "notes": [
      {
       "text": "← the weather station",
@@ -327,7 +327,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "A fourth bear: a tiny cub joins the family"
+   "title": "All four at a lair, seen from the sledge"
   }
  },
  {
@@ -347,8 +347,8 @@
   "previously": "from the sledge yesterday we saw all four at a lair: Aputsiaq, Lisa, Koen, and Pim eating at Lisa's elbow.",
   "text": "06:30 19.9 km north-north-east. Clear, calm, bright, -13 °C. 60 km out. All four, I assume. Pim walked 19.9 km on legs like table legs. Small tables.\n\n09:00 Life update, from yesterday's pictures at full size.\n\nAputsiaq: a rounder back than at the capture. Fat score 3, perhaps a bit more. Calm about everything, including Pim climbing on her head.\n\nLisa: square in the head, heavy in the shoulders. Ate facing us, with Pim at her elbow.\n\nKoen: longer in the face, close to his mother, except when the wind called.\n\nPim: fifteen months old, like the other two, but built small. A head shorter than Koen, about half of Lisa, Aqqaluk guesses. Ears still too big. Afraid of nothing, including us.\n\n11:00 Aqqaluk came for coffee and the photos. He tapped the small one. \"He walks like he owns the ice.\" Does he, I asked. He shrugged. \"He thinks so. On the ice that is half of it.\"\n\n17:30 Naja phoned, very serious. She had counted on her fingers: on Thursday it is half a year since Pim walked in behind Lisa on the Baffin coast. Half a year with the family. \"He needs a party.\" Bears do not have parties, I said. \"Then we have it for him.\"\n\n22:10 Pale light outside. Bed. Tomorrow, if the ice allows, we go again. I want to see them walk.",
   "event": {
-   "kind": "event",
-   "title": "Naja names the tiny cub Pim; Lisa gets a recruit"
+   "kind": "update",
+   "title": "Nearly half a year with the family: Pim, small, fearless"
   }
  },
  {
@@ -361,8 +361,8 @@
   "weather": "bright, thin cloud",
   "kind": "normal",
   "cubs": {
-   "count": 2,
-   "how": "from the sledge: all four walking in a line, Pim at Lisa's side, stalking a snow bunting"
+   "count": 3,
+   "how": "from the sledge: all four walking in a line, Pim at Lisa’s side, stalking a snow bunting"
   },
   "chapter": {
    "n": 4,
@@ -380,7 +380,7 @@
   "photos": [
    {
     "src": "/photos/2027-04-14-1-5e2c8c34d5f7a291.webp",
-    "caption": "Pim stalking a snow bunting as if it were a seal, Lisa beside him, Aputsiaq behind. The bunting hopped one metre to the left."
+    "caption": "Pim, still the smallest by far, stalking a snow bunting as if it were a seal, Lisa beside him, Aputsiaq behind. The bunting hopped one metre to the left."
    }
   ],
   "event": {
@@ -435,7 +435,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Fourth kill of April; Pim still mostly on milk"
+   "title": "Fourth kill of April; Pim eats like the biggest"
   }
  },
  {
@@ -498,7 +498,7 @@
   "weather": "clear, calm, bright",
   "kind": "normal",
   "cubs": {
-   "count": 2,
+   "count": 3,
    "how": "from the survey plane: Lisa at a lair of her own, a pup caught; Koen and Pim with their mother"
   },
   "chapter": {
@@ -590,7 +590,7 @@
   "weather": "sunny, light wind",
   "kind": "normal",
   "cubs": {
-   "count": 2,
+   "count": 3,
    "how": "from the sledge: all four on a ridge, Koen and Pim wrestling; Sam takes a lair pup from Lisa"
   },
   "chapter": {

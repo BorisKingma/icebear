@@ -8,11 +8,17 @@
   "tempC": -10,
   "weather": "ice fog",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point in the fog: Lisa and Koen tunnelling into a drift, Pim burying his antler"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Tunnels in the new snow",
+  "previously": "on the last day of October the first deep snow came, and Lisa, Koen and Pim climbed all over their napping mother.",
+  "text": "06:40 Night batch: 9.1 km. Land, Baffin Island near Clyde River, 70.5° N 69.4° W. -10 °C, ice fog. The fog hangs over the bay like wet wool. I cannot see the water from my window, only hear it.\n\nNovember. The sea is still open. The family has been ashore for months, living on the fat they put on last spring, and they are waiting for the ice like children waiting for a bus that is very late.\n\n11:30 Out on the point with the scope. The fog lifted for twenty minutes, long enough. Aputsiaq lying flat in a snow bed, eyes half shut. Around her, chaos. Lisa digging a tunnel into a drift, head in, bottom out. Koen digging a second tunnel from the other side. They met in the middle, nose to nose, and both backed out looking surprised.\n\nPim had no tunnel. Pim had his caribou antler, the prize from his hike, and was burying it in the snow, then digging it up, then burying it again, very seriously. Treasure needs checking.\n\n15:00 Fog back. Kunuk stopped by the house with frozen char for my freezer, which is the porch. He had read their tracks on the way. Four bears, he said, and one of them walks in circles. I said that was Koen. He said he knew.\n\nKoen vs. wind, the tally Naja keeps: 1–13. Today's score unchanged. There was no wind. He looked disappointed."
  },
  {
   "date": "2026-11-02",
@@ -23,11 +29,21 @@
   "tempC": -14,
   "weather": "clear, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: all four on the gravel watching the sea smoke, Pim sneezing"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "The sea starts to smoke",
+  "previously": "in the ice fog Lisa and Koen dug tunnels into a drift from both ends, and Pim kept burying and digging up his caribou antler.",
+  "text": "06:40 Night batch: 8.2 km east. 70.5° N 69.2° W. -14 °C, clear, calm. Closer to the hamlet.\n\n09:50 The sun came up late and low over the hills, and the whole bay was smoking. Sea smoke: the water is warmer than the air, so it steams, like a bath in a cold room. Grey ghosts lifting off the sea all morning.\n\nThat steam means the cold is winning. Soon the water will be too cold to steam and will start to freeze.\n\n12:00 The family on the gravel by the point, the one that sticks out towards the bay a short walk from the hamlet. Aputsiaq sat at the edge of the water and watched the smoke for an hour. Not moving. Just looking out. Lisa sat beside her and copied her exactly, same angle, same nose. Koen tried for four minutes and then rolled down the beach.\n\nPim sniffed the steam rising off a rock pool and sneezed.\n\n17:30 Video call to Upernavik. Naja wanted to know one thing: when do they go on the ice? I said when the ice is ready. She said that was not an answer. Aqqaluk, behind her, laughed and said it is the only answer.",
+  "event": {
+   "kind": "update",
+   "title": "The bay starts to smoke; the family waits on the point"
+  }
  },
  {
   "date": "2026-11-03",
@@ -38,11 +54,27 @@
   "tempC": -14,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: all four in Aputsiaq's dry day bed beside Sam's wet one"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Sam digs too fast",
+  "previously": "the bay began to smoke in the cold, and the family sat on the point near the hamlet, looking out at water that was not yet ice.",
+  "text": "06:40 Night batch: 10.4 km. 70.4° N 69.1° W. -14 °C, overcast, light snow.\n\n10:15 Sam. Yellow tag, left ear, long legs, coming along the beach at a trot like a bear late for something. He went straight past the family without a look and up to the best spot on the point: a dip in the gravel out of the wind, where Aputsiaq had slept two nights ago.\n\nHe dug. Snow, gravel, snow, flying out behind him like a machine. Two minutes and he had a day bed. A good one. He lay down in it at once.\n\n10:40 Sam got up. The bottom of his bed was wet: he had dug down to where the meltwater had pooled under the snow. He shook himself, looked at the hole as if it had cheated him, and trotted off along the shore. Gone.\n\n11:30 Aputsiaq walked over, slowly. Sniffed his hole. Then dug her own, a metre to the side, on the higher gravel, taking her time. Dry. She lay down. Three young piled in on top of her.\n\nSam did have a bed. For twenty-five minutes. Nobody can say he did not.",
+  "notes": [
+   {
+    "after": 5,
+    "text": "Sam: first to the best bed. Also first out of it."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Sam digs the best day bed in two minutes, and it is wet"
+  }
  },
  {
   "date": "2026-11-04",
@@ -53,11 +85,17 @@
   "tempC": -16,
   "weather": "twilight, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: Lisa testing grease ice with a paw, Koen and Pim wrestling"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Soup on the bay",
+  "previously": "Sam dug the best day bed on the point in two minutes, found it wet and left, and Aputsiaq dug a dry one beside it.",
+  "text": "06:40 Night batch: 2.8 km. 70.4° N 69.1° W. -16 °C, twilight, calm. Hardly moved.\n\n11:00 The bay has turned to soup. Grease ice, it is called: tiny ice crystals floating on the water, so the sea looks oily and thick, and the little waves go flat. Ida's chart from Copenhagen agrees: \"new ice forming along the coast, nothing a bear can stand on.\"\n\n12:30 Lisa went down to the water's edge to inspect it. One paw in. The grease ice gave way like porridge. Paw out. Shake, shake. She looked at the soup a long time, then turned and walked back to report to her mother, very upright.\n\nKoen and Pim, meanwhile, wrestled in the snow above the beach, rolling over and over until they both slid down the slope and stopped against their mother's back. She did not open her eyes.\n\nShort day in every sense. The sun was up for a few hours and spent most of them behind the hills."
  },
  {
   "date": "2026-11-05",
@@ -68,11 +106,23 @@
   "tempC": -17,
   "weather": "clear, wind 10 m/s",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: Koen chasing blown snow, Lisa behind a boulder, Pim blown over"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Thursday wind and the eagle",
+  "previously": "the bay turned to grease ice, Lisa tested it with one paw and reported back, and Koen and Pim wrestled down the slope.",
+  "text": "06:40 Night batch: 5.9 km. 70.4° N 69.0° W. -17 °C, clear, wind 10 m/s.\n\n09:30 Wind from the north, cold and steady. The snow is moving everywhere, running along the ground in little white rivers.\n\n11:10 You know who was out in it. Koen, chasing the running snow along the beach, pouncing on it, losing it, pouncing again. Then he stood up on his hind legs into a big gust, the way he does, nose high, like a weather station. The gust pushed. He sat down. Hard.\n\nKoen vs. wind: 1–14.\n\nLisa watched from a boulder, out of the wind on its lee side, very sensible. Pim tried to copy Koen and was blown over before he even stood up. He seemed to think that was the game.\n\n12:20 Thursday, so I looked up. There, on the ridge behind the hamlet, a big dark bird sitting on a rock, broad shoulders, pale head. When it lifted off, the white tail. Our Thursday eagle, who has no business being this far north in November, sitting out a gale above a town of polar bears.\n\nIt watched the beach. Then it leaned into the wind and let it carry it away south.",
+  "notes": [
+   {
+    "after": 6,
+    "text": "The eagle and Koen, both out in the wind. One of them on purpose."
+   }
+  ]
  },
  {
   "date": "2026-11-06",
@@ -83,11 +133,17 @@
   "tempC": -19,
   "weather": "clear, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: Pim digging in a drift for a lemming, Lisa waiting beside him"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Pim digs for a lemming",
+  "previously": "Koen stood up into a Thursday gale and lost again, 1–14, and the white-tailed eagle watched from the ridge behind the hamlet.",
+  "text": "06:40 Night batch: 10 km. 70.5° N 69.0° W. -19 °C, clear, calm.\n\n10:00 Kunuk took me along the shore to read the night's tracks. He walks bent a little forward, as if the snow were a newspaper.\n\nHere, he said, the mother walked straight. Here the big young one walked beside her, then went ahead, then waited. That is Lisa. Here the other one went off in loops, downwind every time. Koen. And here, he said, pointing, the smallest one stopped and dug. Lots of digging.\n\nWe followed the small tracks to a hole in the snow, scraped down to the moss. Lemming, Kunuk said. You can smell them under the snow. Pim had dug for one.\n\nDid he get it? Kunuk looked around the hole for a long time. Then he smiled. No, he said. The lemming went out the back door. Here.\n\n13:15 From the point, the family. Pim was digging again, his whole front half in a drift, back legs kicking. Lisa sat next to the drift, waiting for him, like a big sister outside a shop.\n\nI did not see a lemming come out. I hope it did. I hope it went somewhere warm and told everyone."
  },
  {
   "date": "2026-11-07",
@@ -98,11 +154,21 @@
   "tempC": -23,
   "weather": "dark, clear, aurora",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the patrol truck at night: all four turned back from the edge of town"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "The bear patrol says no",
+  "previously": "Kunuk read the night's tracks and found where Pim had dug for a lemming, which got away out the back door.",
+  "text": "06:40 Night batch: 5.2 km. 70.4° N 68.9° W. -23 °C, dark, clear, aurora.\n\nClyde River has a bear patrol. In autumn, when bears wait on the coast, somebody keeps an eye on them day and night, and if one comes towards the houses, the patrol steers it away. Gently. Noise and a truck, never harm.\n\n19:40 Kunuk phoned. The family is walking towards the edge of town. Did I want to see the patrol work?\n\n19:55 From the back of the patrol truck. Four shapes coming along the beach in the dark, pale against the snow, towards the last houses. Aputsiaq in front. The truck drove slowly towards them, headlights on, and stopped. The driver gave one long blast on the horn.\n\nAputsiaq stopped. Lisa stopped beside her. Koen stopped behind. Pim walked into Koen.\n\nAnother blast. Aputsiaq turned round, without hurrying, and walked back the way she came, and the three young went after her in a line. No running. No fuss. As if she had only come to check that the town was still there.\n\n21:30 Aurora over the bay, green curtains folding and unfolding. I stood out on the porch and thought: she has done this before. She knows the truck. She knows the horn. She came anyway, to have a look.",
+  "event": {
+   "kind": "event",
+   "title": "The bear patrol turns the family back from town"
+  }
  },
  {
   "date": "2026-11-08",
@@ -113,11 +179,17 @@
   "tempC": -27,
   "weather": "ice fog",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point in ice fog: king of the drift, Lisa on top, Koen and Pim rolling"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Queen of the drift",
+  "previously": "the family walked towards the edge of town in the dark, and the bear patrol turned them back with headlights and a horn, no fuss at all.",
+  "text": "06:40 Night batch: 10.9 km. 70.4° N 69.2° W. -27 °C, ice fog. Coldest night yet.\n\n10:00 Ice fog again: the air is so cold that the moisture freezes into tiny crystals that hang in the air and glitter. My eyelashes froze on the walk to the point. Coffee froze on the lid of the thermos.\n\n11:20 Through the glitter, out on the slope above the beach: a game. There is a big drift there, taller than Aputsiaq. Lisa climbed to the top and stood on it.\n\nKoen ran up to knock her off. She knocked him off. He rolled down to the bottom. He came up again. She knocked him off again.\n\nPim came up the other side, very slowly, very quietly, sure nobody could see him. Lisa sat on him.\n\nThey played king of the drift for forty minutes. Lisa was queen of the drift for thirty-eight of them. Aputsiaq lay at the bottom like the referee who has seen it all.\n\nPlay-fighting is not just fun, by the way. It is practice: for pushing, for balance, for the big fights a grown bear may have to have one day. It is also fun.\n\n14:00 The fog thickened. The game ended. On the bay, the grease ice is gluing itself into little round plates."
  },
  {
   "date": "2026-11-09",
@@ -128,11 +200,23 @@
   "tempC": -20,
   "weather": "twilight, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: all four asleep in snow beds, Pim's chin on his antler"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "The raven takes the bacon",
+  "previously": "in the coldest fog yet Lisa held the top of a big drift for most of a game of king of the drift, and pancakes began forming on the bay.",
+  "text": "06:40 Night batch: 4.2 km. 70.5° N 69.2° W. -20 °C, twilight, calm. Resting day, by the look of it.\n\n08:15 Porch. In Clyde River in November the porch is the freezer. On a shelf by the door: char from Kunuk, bread, and a packet of bacon from the store, which costs more here than I want to say.\n\n08:16 A raven on the porch rail. Big, black, glossy, looking at me with one eye, then the other.\n\n08:20 I went in to put the kettle on.\n\n08:23 No bacon. Paper torn on the steps. Raven on the roof of the house next door, with the whole packet, looking at me with one eye, then the other.\n\nI said several things. The raven ate bacon.\n\n11:00 The family, at least, behaved. All four in snow beds on the point, curled up, noses tucked in, saving energy. That is the job now: lie still, burn as little fat as possible, wait for the ice. Pim lay with his chin on his antler.\n\nThe bay is pancake ice now: round plates of ice, as big as tables, each with a little raised rim from bumping into the others. It looks like someone has dropped a thousand white plates on the sea.",
+  "notes": [
+   {
+    "after": 7,
+    "text": "Raven: 1. Maren: 0. Bacon: gone."
+   }
+  ]
  },
  {
   "date": "2026-11-10",
@@ -147,7 +231,13 @@
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Ten weeks on the beach",
+  "previously": "a raven stole my bacon off the porch, and the family slept on the point while the bay filled with pancake ice.",
+  "text": "06:40 Night batch: 9.9 km north. 70.6° N 69.3° W. -19 °C, twilight, calm.\n\n10:00 Life update, ten weeks into the blog and many more weeks ashore.\n\nAputsiaq: lean, but not thin. Her back is less round than in September, her hips show a little when she walks. She has been living on her fat since summer. Perhaps 180 kg. Fine, if the ice comes soon.\n\nLisa: about two-thirds of the way up her mother's legs now. Cadet, and in charge of a recruit, which she takes very seriously.\n\nKoen: almost as tall as Lisa, a bit narrower. Still the first to stand up in any wind.\n\nPim: smallest by a head. Fast, nosy, and convinced he is in charge of something.\n\nThe young still drink their mother's milk now and then. That milk is made from her fat. It is the most important thing on this beach.\n\n14:30 Kunuk at my door. Along the family's trail this morning, a second set of small tracks, tiny ones, dainty, walking in the bear tracks. Fox, he said. Arctic fox. They follow bears for scraps all winter. This one has found our family.\n\nI have not seen it. I am going to look tomorrow, and the day after, until I do.",
+  "event": {
+   "kind": "update",
+   "title": "Ten weeks on the beach: lean, well, and waiting"
+  }
  },
  {
   "date": "2026-11-11",
@@ -158,11 +248,21 @@
   "tempC": -22,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point in falling snow: Pim hunting his antler, Lisa digging it up"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Pim's antler goes missing",
+  "previously": "in a life update the family was lean but well, and Kunuk found the tracks of an arctic fox walking in the bears' footprints.",
+  "text": "06:40 Night batch: 4.4 km. 70.6° N 69.2° W. -22 °C, overcast, light snow.\n\n11:00 On the point, no fox. Just snow falling straight down, soft, and four bears in it.\n\n11:40 Something wrong with Pim. He was walking round the day beds, sniffing, digging a bit here, a bit there, then sitting and looking about. Then more sniffing.\n\nThe antler. He had buried it again, and the new snow had covered it, and now he could not find it.\n\nHe dug under Koen. Koen moved. He dug under Lisa. Lisa moved. He dug beside his mother's head, and she lifted her head and looked at him, and he went and dug somewhere else.\n\n12:30 Lisa got up. She walked straight to a spot a few metres off, sniffed once, and dug. Out came the antler. She left it on the snow, walked back to her bed and lay down as if nothing had happened.\n\nPim fell on it. Carried it about for ten minutes, very pleased. Then buried it again.\n\n17:30 Video call. Naja listened to the whole antler story with her mouth open, and said Lisa should get a medal. I said she is a Cadet; cadets do not get medals for finding antlers. She said that is a rule I made up. It is.",
+  "event": {
+   "kind": "event",
+   "title": "Lisa digs up Pim's lost antler for him"
+  }
  },
  {
   "date": "2026-11-12",
@@ -173,11 +273,33 @@
   "tempC": -22,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "along the shore at noon: all four in a line, an arctic fox ten steps behind"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "A fox in the twilight",
+  "previously": "Pim lost his buried antler under the new snow, and Lisa found it for him and went back to bed as if nothing had happened.",
+  "text": "06:40 Night batch: 8.7 km. 70.5° N 69.0° W. -22 °C, overcast, light snow.\n\n12:10 The family on the move along the shore, the light blue and dim even at noon. Aputsiaq in front, Lisa, Koen, Pim. And then, ten steps behind Pim, a fifth one.\n\nSmall. White. Bushy tail. Trotting. The arctic fox Kunuk found the tracks of, in its winter coat, keeping exactly ten steps behind, like a very polite visitor who has not been invited. Photo.\n\nWhen the family stopped, the fox stopped and sat down. When they walked, it walked. When Pim turned round to look at it, it turned its head away, as if it had just noticed something interesting in the snow.\n\nFoxes follow bears because bears catch seals and never finish them. Right now there is nothing to finish. The fox is following anyway. Perhaps it knows the ice is coming. Perhaps it just likes the company.\n\n13:30 Thursday. I scanned the ridge, the sky, the bay. Snow, cloud, nothing. Then, just before the light went, a broad dark shape far out over the pancake ice, flapping slowly, heavy, going south. Too far for the white tail. I am counting it anyway. Our eagle, a bit late in the day.",
+  "notes": [
+   {
+    "after": 5,
+    "text": "Fox: ten steps behind Pim. Pim: suspicious of this."
+   }
+  ],
+  "photos": [
+   {
+    "src": "/photos/2026-11-12-1-c2f97ff83cd411da.webp",
+    "caption": "Noon, and a fox in the family's tracks. Sea smoke on the water, and the fox in no hurry at all."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "An arctic fox starts following the family"
+  }
  },
  {
   "date": "2026-11-13",
@@ -188,11 +310,17 @@
   "tempC": -18,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "along the shore: Lisa staring down the fox, Pim guarding, Koen chasing snow"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Lisa stares down the fox",
+  "previously": "an arctic fox began following the family at ten polite steps, and the Thursday eagle went past late, far out over the pancake ice.",
+  "text": "06:40 Night batch: 5 km. 70.5° N 69.1° W. -18 °C, overcast, light snow.\n\n10:45 The fox is still with them. Today it got bolder: eight steps. Then six.\n\n11:00 Lisa had had enough. She turned round, walked straight back past Koen and Pim, and stopped in front of the fox. Just stood there. Head low. Looking.\n\nThe fox sat down. It looked at the sky. It looked at its paws. It looked anywhere except at Lisa. Then it got up and moved back to ten steps.\n\nLisa walked back to the front. She did not look round once. A cadet who knows her job.\n\n11:30 Pim then decided he was guarding the family too. He marched back towards the fox, all bristle, stopped, and stared. The fox stared back. Pim sat down. The fox lay down. They stared at each other for a full minute, and then a gust came down off the hill and blew snow off a boulder right into Koen's face, and Koen leapt at the snow, and Pim ran off to help.\n\nKoen vs. wind: 1–15. The snow won. It always wins.\n\nThe fox lay where it was, chin on its paws, ten steps back, and watched them all."
  },
  {
   "date": "2026-11-14",
@@ -203,11 +331,27 @@
   "tempC": -18,
   "weather": "dark, clear, aurora",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: all four walking round the little bay while Sam crossed it"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Sam crosses on the pancakes",
+  "previously": "Lisa stared the fox back to ten steps, Pim tried to guard the family too, and a gust of snow beat Koen once more, 1–15.",
+  "text": "06:40 Night batch: 8.2 km. 70.6° N 68.9° W. -18 °C, dark, clear, aurora.\n\nThe pancakes are freezing together near the shore now, big ones, small ones, with grey slush in between. It looks like a floor. It is not a floor.\n\n11:15 Sam. He came over the hill behind the point at a run, down the beach, and did not stop at the water. He jumped onto the nearest pancake. It tipped. He jumped to the next. It sank a bit. He jumped to the next, and the next, across the little bay, splashing, slipping, never stopping, like someone running over stepping stones that are trying to throw him off.\n\nTwo minutes later he was on the far side. Dripping. Shaking himself like a dog. But there.\n\n11:20 Aputsiaq looked at the bay. Then she got up and walked round it, along the shore, with the young behind her, and the fox behind them. It took the family almost an hour. They arrived dry.\n\nSam was gone by then, on up the coast, wet and in a hurry.\n\nHe got there first. By a lot. He always does.\n\n21:00 Aurora, the best yet, right overhead. Kunuk rang to tell me to look up, just as I was looking up.",
+  "notes": [
+   {
+    "after": 7,
+    "text": "Sam has arrived. Sam has crossed. Sam is wet. Sam has left."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Sam crosses the bay on pancake ice, dripping"
+  }
  },
  {
   "date": "2026-11-15",
@@ -218,11 +362,17 @@
   "tempC": -21,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: Lisa, Koen and Pim asleep on top of their mother"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Everybody on Mum",
+  "previously": "Sam crossed the little bay jumping from pancake to pancake and arrived first and dripping, and the family walked round and arrived dry.",
+  "text": "06:40 Night batch: 2.8 km. 70.5° N 69.0° W. -21 °C, overcast, light snow. Barely moved.\n\n11:00 Lazy day on the point. Aputsiaq lying on her side in the snow. On top of her: Lisa, lying along her back. On top of her middle: Koen, on his back, paws in the air. On her head: Pim.\n\nShe let them. For an hour.\n\n12:15 She rolled over. All three slid off into the snow at once, and lay there where they fell, and went back to sleep.\n\nThe fox, ten steps away, curled up with its tail over its nose.\n\nNothing else happened today. Some days the best news is that."
  },
  {
   "date": "2026-11-16",
@@ -233,11 +383,17 @@
   "tempC": -20,
   "weather": "clear, wind 10 m/s",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "on the piled-up pancake ice: Koen bowled over, Lisa testing plates, Pim sliding"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "The ice starts to grind",
+  "previously": "on a lazy snowy Sunday Aputsiaq let all three young sleep on top of her for an hour, then rolled over and tipped them off.",
+  "text": "06:40 Night batch: 6.8 km. 70.6° N 68.9° W. -20 °C, clear, wind 10 m/s.\n\n10:30 The wind turned onshore in the night and pushed the pancake ice into the beach. All along the shore the plates are piled up and tilted and pressed on top of each other, grinding and squeaking as they move. Like a crowd of people all trying to get through one door.\n\n11:00 Koen at the edge of the pile-up, of course. A plate of ice tilted up in front of him, and he pounced on it, and the wind hit him side-on at exactly the same moment, and he went over in the snow with the ice plate on top of his head like a hat.\n\nKoen vs. wind: 1–16.\n\nHe wore the hat for a few seconds. It slid off. He pounced on it again.\n\n11:40 Lisa walked along the top of the pile-up, carefully, testing each plate with a front paw before she stood on it. Pim tried to follow. A plate tipped, and he slid down into the snow behind her. She did not look back. She did wait.\n\n14:00 Ida phoned from Copenhagen. Her new chart: the fjords are freezing over fast. The open bay in front of Clyde River is next. \"One week,\" she said. \"Maybe two. Tell the bears.\"\n\nI told the bears. They were asleep."
  },
  {
   "date": "2026-11-17",
@@ -248,11 +404,17 @@
   "tempC": -18,
   "weather": "twilight, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "at the ice edge: Aputsiaq testing the grey ice, the three young copying her"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Pacing at the edge",
+  "previously": "an onshore wind piled the pancake ice against the beach, Koen lost to the wind wearing an ice plate for a hat, and Ida said one week, maybe two.",
+  "text": "06:40 Night batch: 4 km. 70.6° N 68.8° W. -18 °C, twilight, calm.\n\n11:00 The bay is changing every day. Out beyond the pancakes there is now a new kind of ice: thin, dark grey, smooth as glass. Nilas, it is called. It bends when the swell runs under it. Kunuk says you could push a stick through it with one finger.\n\n12:00 Aputsiaq walked to where the beach ice meets the grey ice. She put her nose down to it. Put one big front paw on it. Leaned. Took the paw off. Walked along the edge fifty metres. Tried again. Same.\n\nThen she walked back and lay down, facing the sea.\n\nShe knows. Thin ice bends under a bear and breaks. She is waiting until it does not.\n\n12:20 The young copied her, the way they copy everything. Lisa did it properly: nose, paw, lean, back. Koen did it with too much lean and had to scramble. Pim did it on a pancake that was already resting on the gravel, so it held him, and he stood on it looking very proud, as if he had crossed the bay.\n\nThe fox watched from the beach. Foxes are light. It could have walked out there. It did not."
  },
  {
   "date": "2026-11-18",
@@ -263,11 +425,23 @@
   "tempC": -17,
   "weather": "dark, clear, aurora",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the beach road at night: all four turned back by the patrol, fox behind"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Horn, lights, and a raven",
+  "previously": "Aputsiaq tested the new grey ice with one paw, again and again, and lay down to wait; Pim stood proudly on a pancake resting on the gravel.",
+  "text": "06:40 Night batch: 6.7 km. 70.6° N 68.8° W. -17 °C, dark, clear, aurora.\n\n08:00 The raven is back on my porch rail. Same raven, I am sure of it: same look, one eye then the other. There is nothing on the shelf now except the char, frozen hard as a brick, and a note to myself. It pecked the note.\n\n20:30 Kunuk called again. The family coming along the shore towards the houses.\n\n21:00 Same as last time. The patrol truck rolled out onto the beach road and stopped, lights on. One long blast on the horn. Aputsiaq stopped, turned her head and looked at the lights for a long time.\n\nThen the bang of a cracker shell, high in the air over the beach, a loud pop and nothing else. All four turned at once and walked away along the shore, and the fox, ten steps behind, turned too.\n\nThe patrol leader, who has done this for years, said they are getting restless. The bears can feel the ice coming. So can the town.\n\n22:30 Aurora again, under a sky full of stars. Out there on the grey ice I could hear it creaking and ticking as it got colder. Ice talking. The family must hear it too.",
+  "notes": [
+   {
+    "after": 1,
+    "text": "Raven: still 1. Maren: still 0. Bacon: still gone."
+   }
+  ]
  },
  {
   "date": "2026-11-19",
@@ -278,11 +452,21 @@
   "tempC": -19,
   "weather": "twilight, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "along the ice edge: all four pacing, Pim flat with his nose to the new ice"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Grey ice to the horizon",
+  "previously": "the raven came back to an empty porch, and the bear patrol turned the restless family away from the houses again with a horn and one loud bang.",
+  "text": "06:40 Night batch: 9.9 km. 70.5° N 68.6° W. -19 °C, twilight, calm.\n\n11:00 The bay froze across in the night. From the point to as far as I can see, grey ice. Smooth, dark, a few cracks, a few lumps where old pancakes are frozen in. Ida's chart: 5 to 10 cm, the youngest ice on the coast.\n\nIs that enough for a bear? Kunuk, at my elbow with the scope: not for her. Not with three young. Wait.\n\n11:30 The family all along the edge, walking up and down. Aputsiaq sniffing the ice. Lisa sniffing the ice. Koen sniffing the air, which is what he does instead. Pim lying flat on the beach ice with his nose right up against the grey ice, as if he could see the seals through it.\n\n12:10 Thursday, and here came the eagle, low along the shore this time, closer than ever, over the family, over the town, and out across the new ice. The white tail clear in the blue light. It flew all the way out until it was a dot, and the dot was gone. A bird that weighs five kilos can cross ice a bear cannot.\n\n14:00 Kunuk, at the scope again, said: there is a young male on the far shore, walking up and down too. A tall one, in a hurry.\n\nI do not need to ask who.",
+  "event": {
+   "kind": "update",
+   "title": "The bay freezes across; too thin for a family yet"
+  }
  },
  {
   "date": "2026-11-20",
@@ -293,11 +477,33 @@
   "tempC": -17,
   "weather": "overcast, light snow",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: all four on the beach watching Sam go through the ice"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Sam goes through the ice",
+  "previously": "the bay froze across with thin grey ice, the eagle flew out over it, and Sam was pacing the far shore.",
+  "text": "06:40 Night batch: 8.9 km. 70.6° N 68.8° W. -17 °C, overcast, light snow.\n\n10:50 From the point. Sam came down the far beach at his usual speed, did not stop at the edge, and walked straight out onto the new ice.\n\nIt held. Ten metres. It bent. Twenty. Bent more, a wave in the ice under his feet. Thirty.\n\n11:02 Crack. He went through. Photo. A splash, a black hole in the grey, ice plates tipping up all round him, and a big white head in the middle of it.\n\nHe swam. Polar bears are very good swimmers, and he did not seem frightened, only annoyed. He tried to climb out in front of him, and the edge broke. Again, and it broke. Then he swam back to where the ice was thicker, laid his front legs flat on it, spread out wide like a starfish, and slid himself out on his belly.\n\n11:10 He stood up, shook, and looked at the ice. And then, of course, he went again. Not straight this time: on his belly, legs spread, half sliding, half crawling, the way you are taught to cross thin ice. And it held.\n\n11:40 Kunuk, at the scope: he is across. He is out. He is gone.\n\nOn our side, Aputsiaq and the young watched it all from the beach. Lisa stood up on her hind legs to see better. Then Aputsiaq turned and walked back to the day beds, and they followed.",
+  "notes": [
+   {
+    "after": 7,
+    "text": "Sam: through the ice, out of the ice, over the ice. Twelve minutes."
+   }
+  ],
+  "photos": [
+   {
+    "src": "/photos/2026-11-20-1-8a57970c73f6ad73.webp",
+    "caption": "Sam, first onto the new ice and first through it. He climbed out and tried again."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Sam breaks through the new ice, swims, and makes it"
+  }
  },
  {
   "date": "2026-11-21",
@@ -308,11 +514,17 @@
   "tempC": -21,
   "weather": "twilight, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "on the frost-flower ice by the shore: Pim sliding, Lisa fetching him, Koen in a breeze"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "One puff of wind",
+  "previously": "Sam ran out on the thin new ice, broke through, swam, slid out on his belly, tried again and made it, while the family watched from the beach.",
+  "text": "06:40 Night batch: 8.7 km. 70.6° N 69.0° W. -21 °C, twilight, calm.\n\n10:30 Sam's trail this morning, through the scope: a long line of belly-slides across the bay and out of sight. Kunuk thinks he is heading for open water further out, where the seals are.\n\n11:00 The family is still on the shore. The ice by the beach is thicker now, white with frost flowers: little feathery crystals that grow on new ice on cold calm days, like a field of tiny white ferns.\n\nLisa walked out onto it a few metres, where it lies over shallow water, and back. Out, and back. Pim walked out after her. He slid. He got up. He slid again, on purpose this time, and found that he liked it.\n\nLisa went and stood in front of him until he came back. A recruit is not supposed to go further out than the Cadet.\n\n13:10 The only puff of wind all day came down off the hill. It lasted about five seconds. Koen found it. Stood up into it. Fell over.\n\nKoen vs. wind: 1–17."
  },
  {
   "date": "2026-11-22",
@@ -323,11 +535,21 @@
   "tempC": -22,
   "weather": "dark, clear, aurora",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: Aputsiaq and Lisa watching the last sun, Koen and Pim wrestling"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "The sun goes, Sam has a seal",
+  "previously": "the family stayed ashore while Sam's trail ran out across the bay, Pim discovered sliding, and a five-second breeze beat Koen, 1–17.",
+  "text": "06:40 Night batch: 7.6 km. 70.6° N 68.8° W. -22 °C, dark, clear, aurora.\n\n12:05 The sun's last day. It came up just over the hills to the south, a thin orange line, looked at us all for a little while, and went down again. That was it. We will not see it again in Clyde River until the end of January. From tomorrow, the middle of the day will be a blue twilight and nothing more.\n\nOn the point, Aputsiaq lay facing the light the whole time. Lisa beside her. Koen and Pim, I am sorry to report, were wrestling and missed the whole thing.\n\n14:30 Kunuk rang. Hunters out on the new ice by snowmobile, close to land where it is thick enough, saw a bear far out near the floe edge. Young male, tall, yellow tag. On a seal. Eating. Ravens waiting their turn.\n\nSam has a seal. Two days after his swim. His first seal since September, as far as anyone knows.\n\nHe went first, and he went through, and he got out, and he got his seal. You cannot argue with that.\n\n19:00 I told Naja on the video call. She clapped. Then she asked when Aputsiaq gets hers. I said soon. She said I always say soon. Aqqaluk said that it is the same answer as before, and still the only one.",
+  "event": {
+   "kind": "event",
+   "title": "Sam has a seal; the sun's last day at Clyde River"
+  }
  },
  {
   "date": "2026-11-23",
@@ -338,11 +560,17 @@
   "tempC": -21,
   "weather": "twilight, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point in the blue noon: the three young playing chase round their mother"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Blue noon on the beach",
+  "previously": "on the sun's last day Aputsiaq and Lisa watched it go while the boys wrestled, and hunters saw Sam far out on the ice with a seal.",
+  "text": "06:40 Night batch: 8.8 km. 70.5° N 69.0° W. -21 °C, twilight, calm.\n\n12:00 First day without a sun. At noon the sky went deep blue over the hills, and the snow went blue, and the bears went blue, and that was the day.\n\nThe family is restless. Up and down the shore, up and down. Aputsiaq tested the ice four times this morning, each time a little further out, each time back.\n\n13:00 The young, bored with waiting, made up a game: chase. Lisa runs, Koen chases, Pim chases Koen, and then Lisa turns round and chases all of them. Round the day beds, round a boulder, round their mother, who did not even lift her head.\n\nThe fox played too, in its way: it ran in a little circle when they ran, and sat down when they stopped. It is ten steps behind wherever they are, even in a game.\n\n14:00 Kunuk came by for coffee. He looked at the bay a long time through my window. Three days, he said. Maybe four.\n\nI asked how he knows. He said: the colour. The ice is going from dark grey to light grey. Light grey is thicker."
  },
  {
   "date": "2026-11-24",
@@ -353,11 +581,17 @@
   "tempC": -20,
   "weather": "ice fog",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the patrol truck in fog: all four by the boats, turned back to the point"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Fog, and one last horn",
+  "previously": "on the first blue noon without a sun the young played chase round their resting mother, and Kunuk said the ice needed three days, maybe four.",
+  "text": "06:40 Night batch: 8.4 km. 70.5° N 68.9° W. -20 °C, ice fog.\n\n09:00 Ice fog over everything, glittering. I could not see the bay at all.\n\n15:30 Kunuk phoned. The patrol has the family at the edge of town again, near the boats pulled up for winter. Third time this month.\n\n15:45 Same truck, same lights. Through the fog it was like watching a dream: four pale shapes, two headlights, everything soft. One blast of the horn. Aputsiaq stopped. She stood longer this time, looking at the truck, as if to say: I know, I know.\n\nThen she turned and walked back towards the point, and Lisa, Koen and Pim and the fox went after her in a line. No bang needed.\n\nThe patrol leader said something I liked. She is not trying to come into town. She is walking along the shore looking for the best place to go out. Town happens to be in the way.\n\n17:00 Ida's chart, fresh: the bay ice 15 cm near the shore, getting thicker. She wrote one line under the picture: \"Nearly.\""
  },
  {
   "date": "2026-11-25",
@@ -368,11 +602,21 @@
   "tempC": -17,
   "weather": "clear, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "at the ice edge: all four standing, Pim leaving his antler on a rock"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Pim leaves the antler",
+  "previously": "in the fog the bear patrol turned the family back from the boats for the third time this month, and Ida's newest chart said only \"Nearly.\"",
+  "text": "06:40 Night batch: 8.3 km. 70.5° N 69.1° W. -17 °C, clear, calm.\n\n11:00 Clear and still. Everything blue. The family on the point, and something is different. Nobody is playing. Aputsiaq is standing, not lying, at the edge of the ice, facing out. The young are standing behind her. Even Pim.\n\n11:30 Pim went back to the day beds by himself. He dug, and dug, and came up with the antler. He carried it down to the beach. And there, on a flat rock just above the tide line, he put it down.\n\nHe looked at it for a while. Then he left it there and went back to Lisa.\n\nI do not know what a young bear thinks. I know what it looked like. It looked like someone packing for a trip and deciding what stays at home.\n\n14:00 Kunuk at the point with me, in the blue dark. He looked at the bear, and at the ice, and said: tomorrow.\n\nNobody slept much tonight. Not me, anyway.",
+  "event": {
+   "kind": "event",
+   "title": "Pim leaves his caribou antler on the beach"
+  }
  },
  {
   "date": "2026-11-26",
@@ -383,11 +627,27 @@
   "tempC": -17,
   "weather": "clear, wind 10 m/s",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from the point: all four walking out onto the new fast ice, the fox behind"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "The family walks out",
+  "previously": "the family stood at the ice edge without playing, Pim left his caribou antler on a rock above the beach, and Kunuk said: tomorrow.",
+  "text": "06:40 Night batch: they are still on the shore. -17 °C, clear, wind 10 m/s.\n\n10:30 On the point with Kunuk. Aputsiaq walked down onto the beach ice, then onto the new ice beyond it, and did not stop.\n\nLisa next, right behind her. Then Koen. Then Pim, who stopped once to look back at the beach, and then hurried to catch up.\n\n11:40 In a line, out across the bay, four bears on grey ice in the blue light, getting smaller. Photo. Lisa a step to the side of her mother, the way she walks when she is leading. Koen with his nose up. Pim at the end, almost running to keep up.\n\nA gust caught them out in the open, and Koen was blown sideways and sat down on the slippery new ice and slid a metre on his bottom. Koen vs. wind: 1–18.\n\n12:15 The fox stood at the edge of the beach ice. It looked at the family going. Then it trotted out after them, ten steps behind.\n\n12:30 Thursday. Over the shore, behind us, the eagle. It came along the coast from the north, circled once above the point, once, slowly, and went away south. As if it had come to see them off.\n\nKunuk took his hat off and put it back on again. That was all he said.\n\n22:40 Evening batch: 30.4 km since yesterday. Fast ice off Clyde River, 70.3° N 68.5° W. Out on the ice, after all those months on the beach.",
+  "photos": [
+   {
+    "src": "/photos/2026-11-26-1-f70d246a4142a8e8.webp",
+    "caption": "Four bears walking out onto the new ice in the noon twilight. I watched until they were dots."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "The family walks out onto the new fast ice"
+  }
  },
  {
   "date": "2026-11-27",
@@ -398,11 +658,17 @@
   "tempC": -19,
   "weather": "twilight, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "from a headland: all four on the ice, Pim sliding on his belly, Lisa after him"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Pim slides, Lisa follows",
+  "previously": "on a Thursday the family walked out across the new fast ice, the fox trotted after them, and the eagle circled once over the shore.",
+  "text": "06:40 Night batch: 28.7 km. Fast ice off Clyde River, 70.5° N 68.0° W. -19 °C, twilight, calm. Walking all night, north-east, along the coast.\n\n10:00 Kunuk took me on his snowmobile along the shore ice to a headland north of town. My last full day here. He thought they might come past.\n\n11:50 They did. Far out on the new ice, in the blue noon light, four bears walking. Through the scope I could see all of them.\n\nAputsiaq stopped at a little dark spot in the ice, put her nose down, and stood very still. A breathing hole, Kunuk said. A seal keeps it open with its claws. The first one she has found.\n\nThe young were not still. Pim had found that the new ice is slippery. He ran, threw himself down on his belly, and slid. Front paws out, back legs out, flat as a rug, sliding and spinning slowly across the ice. Lisa went after him, at a trot, to fetch him back. He got up, ran, and slid again. She went after him again.\n\nThat is the last I saw of them. Pim sliding on his belly across the new ice, and Lisa going after him.\n\n13:00 Back in town. Packed. My bag is very full and my kitchen is very empty."
  },
  {
   "date": "2026-11-28",
@@ -413,11 +679,27 @@
   "tempC": -19,
   "weather": "dark, clear, aurora",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "a hunter's picture: the young sliding on new ice, Aputsiaq at a breathing hole"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Goodbye, Clyde River",
+  "previously": "from a headland I saw the family for the last time this season, Aputsiaq at her first breathing hole and Pim sliding on his belly with Lisa going after him.",
+  "text": "06:40 Night batch: 28.4 km. Fast ice off Clyde River, 70.7° N 68.0° W. -19 °C, dark, clear, aurora.\n\n08:30 Handed back the key. Left the char for Kunuk. Left nothing on the porch. The raven sat on the rail and watched me go, one eye then the other. I think it was disappointed.\n\n10:40 At the airstrip, waiting for the plane to Iqaluit, my phone buzzed. Kunuk. Hunters out at the edge of the fast ice this morning, in the blue light, saw the family, and one of them sent a picture.\n\nThere they are. The young sliding on new ice. Photo. Pim on his belly. Koen on his back, all four paws in the air, spinning. Lisa standing at the end of the slide, waiting for them, like a teacher at the bottom of the playground slide. Aputsiaq in the background, beside a breathing hole, lying flat.\n\nThe hunters said: a gust came off a ridge and took Koen round in a full circle on his back, and he lay there looking at the sky. Koen vs. wind: 1–19.\n\nAnd: a seal came up in Aputsiaq's hole, right in front of her nose. And ducked. Gone.\n\n13:00 Up. Clyde River small and blue under the wing, the bay white, the coast dark. Somewhere down there, four bears and a fox.\n\nIqaluit tonight. Nuuk tomorrow. Then north.",
+  "photos": [
+   {
+    "src": "/photos/2026-11-28-1-8d22ea2ec239bc9e.webp",
+    "caption": "Three on their bellies on the new ice, and their mother keeping watch. Pim slid furthest and looked it."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "The young slide on new ice; first breathing holes"
+  }
  },
  {
   "date": "2026-11-29",
@@ -428,11 +710,27 @@
   "tempC": -20,
   "weather": "clear, calm",
   "kind": "normal",
+  "cubs": {
+   "count": 3,
+   "how": "by Clyde River hunters: all four at a breathing hole when the seal escaped"
+  },
   "chapter": {
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "The seal who always escapes",
+  "previously": "I flew out of Clyde River, and a hunter's picture showed the young sliding on new ice while a seal ducked away from Aputsiaq's breathing hole.",
+  "text": "06:40 Night batch, read on my phone in a hotel in Iqaluit: 8.1 km. Fast ice off Clyde River, 70.7° N 67.8° W. -20 °C, clear, calm. A short move. She has stayed near that hole.\n\n14:00 Nuuk. Waiting room. Coffee from a machine.\n\n15:20 Kunuk phoned. The hunters went back out to the edge today and saw the family again. Aputsiaq lying at the same breathing hole as yesterday, flat on the ice, perfectly still. The young lying behind her, almost still. Almost.\n\nThe seal came up. Its whiskers, its nose, a breath. Aputsiaq's paw came down like a hammer.\n\nAnd at the same moment, behind her, Pim sat up to see. Or Koen sneezed. The hunters were not sure which. Something moved, and the seal heard it, and it was gone, and her paw hit the water.\n\nTwice now, at the same hole. A clever seal. A lucky seal. From now on, in this notebook, he is the seal who always escapes. I do not know if he is a he. I have decided.\n\nAputsiaq got up, shook her paw, and walked off to look for another hole. The young went after her. The fox went and sniffed the hole, in case.",
+  "notes": [
+   {
+    "after": 6,
+    "text": "The seal who always escapes: 2. Bears: 0. Fox: hopeful."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "The seal who always escapes, escapes"
+  }
  },
  {
   "date": "2026-11-30",
@@ -447,6 +745,14 @@
    "n": 1,
    "title": "The Long Wait on the Coast"
   },
-  "text": ""
+  "title": "Upernavik in the blue night",
+  "previously": "from Nuuk I heard that the seal at Aputsiaq's hole escaped a second time, and he became, in this notebook, the seal who always escapes.",
+  "text": "06:40 Night batch: 13.4 km. Fast ice off Clyde River, 70.8° N 67.6° W. -19 °C, ice fog. Walking north. All well, as far as a collar can say.\n\n12:30 The little plane came down onto the island in a deep blue noon. Upernavik. The sun left here two weeks ago; at midday there is only this blue, and the houses, red and yellow and green, with lights in every window, stepping down the rock to the frozen harbour. Photo.\n\n12:45 Two people at the airstrip, waving. Aqqaluk, in his big coat. Naja, eight, in a bigger one. After three months of a phone screen, she is taller than I thought. She ran at me and asked, first thing, before hello: is Pim all right?\n\nHe is, I said. He is sliding.\n\n15:00 The institute's station above the harbour, two rooms, a desk, a heater. Aqqaluk carried my bag up the steps. Naja carried the scope. Out of the window: the harbour, the islands, and beyond them the dark. Somewhere over there, about 450 km away across the bay, four bears on new ice, and a fox ten steps behind.\n\n16:30 Naja made me open the notebook at the tally page. She read it out like a referee. Koen vs. wind. Season one: 1–19. New page tomorrow.\n\nThen she went home for dinner, and I made coffee, and the blue went to black.\n\nTomorrow: the long night.",
+  "photos": [
+   {
+    "src": "/photos/2026-11-30-1-63604c7fe7c90cf0.webp",
+    "caption": "Upernavik at noon, which looks like this now. The family is on the far side of the bay."
+   }
+  ]
  }
 ]

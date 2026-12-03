@@ -40,7 +40,7 @@
   "text": "06:40 Night batch: 22.4 km, nearly due north again. Sea ice, 72.3° N 65.4° W. -31 °C, overcast, light snow. All six fixes. The last one arrived about five hours after it was taken. For the satellites, punctual.\n\nBeads today, not knots. When she hunts, the fixes knot together; when she travels, they string out like beads. Today all of them close to 65.4° W, as if she were following a ruler.\n\nLife update. Aputsiaq: lean but walking well, fed on 28 December, probably. My guess, 160 to 180 kg and rising; I would not bet the coffee on it. Lisa: a year old about now, give or take a week, born in a den inland of Clyde River. In front, I assume. Koen: a year old too, still nursing now and then, still sure the wind owes him a rematch. Pim: a few weeks younger and a head shorter, ours since October, sure he is grown. Real evidence of all four: the hunters' tracks of 3 December, one big trail and three small.\n\n14:00 Went for milk and bread. Came back with milk, bread and a tin of butter cookies, on offer because the holidays are over. Put the bag down on the porch to find my key. The raven was on the rail before I had the door open. He did not get the cookies. He got the bread.\n\nOut there the ice is thicker and more settled than ours. Tonight I am glad of it.",
   "event": {
    "kind": "update",
-   "title": "A year old: lean, walking well, fed on 28 December"
+   "title": "Lisa and Koen turn one, Pim a few weeks behind"
   }
  },
  {
@@ -395,7 +395,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "Easy days east; three bears on faith"
+   "title": "Easy days east; four bears on faith"
   }
  },
  {
@@ -480,7 +480,11 @@
     "after": 2,
     "text": "Eagle: Friday. No apology. No note. Same as Pim."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Pim wanders off; the family waits for him"
+  }
  },
  {
   "date": "2027-01-23",

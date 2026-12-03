@@ -12,8 +12,9 @@ const get = async (p, now) => {
 test('a new day starts at 06:00 UTC', () => {
   assert.equal(diaryToday(at('2026-12-02T05:59:59Z')), '2026-12-01');
   assert.equal(diaryToday(at('2026-12-02T06:00:00Z')), '2026-12-02');
-  assert.equal(dayNumber('2026-12-01'), 1);
-  assert.equal(dayNumber('2027-01-01'), 32);
+  assert.equal(dayNumber('2026-09-02'), 1);
+  assert.equal(dayNumber('2026-12-01'), 91);
+  assert.equal(dayNumber('2027-01-01'), 122);
 });
 
 test('the Worker refuses future days and serves today from 06:00 UTC', async () => {
@@ -22,21 +23,21 @@ test('the Worker refuses future days and serves today from 06:00 UTC', async () 
   const after = await get('/api/day/2027-01-10', at('2027-01-10T06:00:00Z'));
   assert.equal(after.status, 200);
   assert.equal(after.body.date, '2027-01-10');
-  assert.equal(after.body.day, 41);
+  assert.equal(after.body.day, 131);
   assert.ok(after.body.text.length > 20);
   assert.equal(after.body.kind, undefined);
   assert.equal((await get('/api/day/2027-03-31', at('2027-01-10T12:00:00Z'))).status, 404);
-  assert.equal((await get('/api/day/2026-11-30', at('2027-01-10T12:00:00Z'))).status, 404);
+  assert.equal((await get('/api/day/2026-09-01', at('2027-01-10T12:00:00Z'))).status, 404);
   assert.equal((await get('/api/day/../../x', at('2027-01-10T12:00:00Z'))).status, 404);
 });
 
 test('the track ends today, and today is the last day listed', async () => {
   const { body } = await get('/api/days', at('2027-01-10T07:00:00Z'));
   assert.equal(body.today, '2027-01-10');
-  assert.equal(body.days.length, 41);
+  assert.equal(body.days.length, 131);
   assert.equal(body.days.at(-1).date, '2027-01-10');
-  assert.ok(body.days.every((d) => d.date <= '2027-01-10' && !('text' in d)));
-  const early = await get('/api/days', at('2026-12-01T05:00:00Z'));
+  assert.ok(body.days.every((d) => d.date <= '2027-01-10' && !('text' in d) && !('notes' in d) && !('photos' in d)));
+  const early = await get('/api/days', at('2026-09-02T05:00:00Z'));
   assert.equal(early.body.days.length, 0);
 });
 
@@ -53,9 +54,38 @@ test('a day names its photos only once the day has come', async () => {
   const after = await get('/api/day/2027-04-12', at('2027-04-12T07:00:00Z'));
   assert.equal(after.body.photos.length, 3);
   assert.match(after.body.photos[0].src, /^\/photos\/2027-04-12-1-[0-9a-f]{16}\.webp$/);
-  // No other answer names a photo: the list of days carries none.
+  // The list of days names only each published day's first photo, for its card in the feed.
   const days = await get('/api/days', at('2027-07-31T07:00:00Z'));
-  assert.doesNotMatch(JSON.stringify(days.body), /photos\//);
+  for (const m of JSON.stringify(days.body).matchAll(/photos\/(\d{4}-\d{2}-\d{2})-(\d)-/g)) {
+    assert.ok(m[1] <= '2027-07-31', `a later photo named: ${m[0]}`);
+    assert.equal(m[2], '1', 'only the first photo of a day');
+  }
+});
+
+test('the feed gets a title, chapter, first photo and first lines per day, only for days that have come', async () => {
+  const { body } = await get('/api/days', at('2026-12-02T07:00:00Z'));
+  assert.equal(body.days.length, 92);
+  const dec2 = body.days.at(-1);
+  assert.equal(dec2.date, '2026-12-02');
+  assert.equal(dec2.title, 'Same aurora, four bears');
+  assert.deepEqual(dec2.chapter, { n: 2, title: 'The Long Night' });
+  assert.match(dec2.photo, /^\/photos\/2026-12-02-1-[0-9a-f]{16}\.webp$/);
+  assert.ok(dec2.excerpt.length > 20 && dec2.excerpt.length <= 161, dec2.excerpt);
+  assert.ok(body.days.every((d) => typeof d.title === 'string' && d.title.length > 0 && typeof d.excerpt === 'string'));
+  assert.ok(body.days.every((d) => d.excerpt.length <= 161));
+  // A title or photo of a day still to come is never sent: not the 3rd's, and nothing of later days at all.
+  const { ENTRIES } = await import('../entries/index.js');
+  const text = JSON.stringify(body);
+  for (const e of ENTRIES.filter((x) => x.date > '2026-12-02')) {
+    if (e.title && e.title.length > 12) assert.ok(!text.includes(JSON.stringify(e.title)), `a later title sent: ${e.title}`);
+    for (const ph of e.photos || []) assert.ok(!text.includes(ph.src), `a later photo sent: ${ph.src}`);
+  }
+  assert.ok(!text.includes('2026-12-03'));
+  const before = (await get('/api/days', at('2026-12-03T05:59:00Z'))).body.days;
+  assert.ok(!before.some((d) => d.date === '2026-12-03'));
+  const dec3 = (await get('/api/days', at('2026-12-03T06:00:00Z'))).body.days.at(-1);
+  assert.equal(dec3.date, '2026-12-03');
+  assert.match(dec3.photo, /^\/photos\/2026-12-03-1-/);
 });
 
 test('a life event is listed with its day and never before', async () => {

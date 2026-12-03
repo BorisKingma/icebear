@@ -29,6 +29,24 @@ function json(body, status = 200) {
   });
 }
 
+// A post's title: its diary heading, or (while a month is still being written) the place without its coordinates.
+export function postTitle(e) {
+  if (e.title) return e.title;
+  const p = String(e.place || '').replace(/,?\s*\d+(\.\d+)?° [NS] \d+(\.\d+)?° [EW]\s*$/, '').trim();
+  return p ? p[0].toUpperCase() + p.slice(1) : 'Field note';
+}
+
+// The first lines of a post for the feed: the first paragraph that is story rather than the night's numbers (the
+// collar's batch, with its kilometres and coordinates), its time stamp dropped; else the Previously line.
+export function excerpt(e, max = 160) {
+  const story = String(e.text || '').split(/\n\s*\n/).map((t) => t.trim().replace(/^\d{2}:\d{2}\s+/, ''))
+    .find((t) => t && !/\bbatch\b|\d+(\.\d+)?° [NS]|^\d+(\.\d+)? km\b/i.test(t));
+  let s = story || (e.previously ? `Previously ${e.previously}` : '');
+  s = s.replace(/\s+/g, ' ').trim();
+  if (s.length > max) s = `${s.slice(0, max).replace(/[\s,;:.]+\S*$/, '')}…`;
+  return s;
+}
+
 export function handleApi(url, now = Date.now(), entries = ENTRIES) {
   const days = published(now, entries);
   if (url.pathname === '/api/days') {
@@ -36,6 +54,11 @@ export function handleApi(url, now = Date.now(), entries = ENTRIES) {
       today: days.length ? days[days.length - 1].date : null,
       days: days.map((e) => ({
         date: e.date, day: dayNumber(e.date), lat: e.lat, lon: e.lon, km: e.km,
+        // What the feed's card shows: only of a day that has come, like everything else here.
+        title: postTitle(e),
+        ...(e.chapter ? { chapter: { n: e.chapter.n, title: e.chapter.title } } : {}),
+        ...(e.photos?.length ? { photo: e.photos[0].src } : {}),
+        excerpt: excerpt(e),
         ...(e.cubs ? { cubs: e.cubs } : {}),
         // A life event is listed with its day, so one still to come is never sent.
         ...(e.event ? { event: e.event } : {}),
@@ -53,7 +76,7 @@ export function handleApi(url, now = Date.now(), entries = ENTRIES) {
 }
 
 // A diary photo is public/photos/<date>-<n>-<key>.webp, the key a hash of the file: its name is given out only
-// in its day's entry, so a later day's photo cannot be found on the site before its day.
+// with its day (the day's entry, and the day's card in /api/days), so a later day's photo cannot be found before its day.
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);

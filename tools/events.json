@@ -1,21 +1,190 @@
 {
  "note": "Life events of the bears for the timeline: a milestone (event) or an update on how they are doing (update), at most one a day; a promotion of Lisa's carries her new rank. tools/build-track.js adds each to its day; the Worker sends it only with its day.",
  "events": {
+  "2026-09-02": {
+   "kind": "event",
+   "title": "Day 1: a new collar, a mother and two cubs"
+  },
+  "2026-09-03": {
+   "kind": "event",
+   "title": "The eagle's first visit, a long way from home"
+  },
+  "2026-09-06": {
+   "kind": "event",
+   "title": "Naja names them: Aputsiaq, Lisa and Koen",
+   "rank": "Cadet"
+  },
+  "2026-09-09": {
+   "kind": "event",
+   "title": "Koen chases kelp and a feather through a gale"
+  },
+  "2026-09-11": {
+   "kind": "update",
+   "title": "Living on her fat: a lean mother, two busy cubs"
+  },
+  "2026-09-16": {
+   "kind": "event",
+   "title": "Sam's debut: first to everything, and a seal"
+  },
+  "2026-09-17": {
+   "kind": "event",
+   "title": "Sam gets his name, because he goes zoom"
+  },
+  "2026-09-18": {
+   "kind": "event",
+   "title": "First ice on the ponds: Lisa tests it, Koen slides"
+  },
+  "2026-09-23": {
+   "kind": "update",
+   "title": "Three weeks in: all three well, ten weeks without a seal"
+  },
+  "2026-09-24": {
+   "kind": "event",
+   "title": "Day beds in the gravel under the first snow"
+  },
+  "2026-09-25": {
+   "kind": "event",
+   "title": "The cubs' first snow slide, fourteen runs"
+  },
+  "2026-09-26": {
+   "kind": "event",
+   "title": "Sam first to a narwhal carcass, gone again"
+  },
+  "2026-09-29": {
+   "kind": "event",
+   "title": "All three swim across a calm bay together"
+  },
+  "2026-09-30": {
+   "kind": "update",
+   "title": "A month on the coast: all three well, no sea ice yet"
+  },
+  "2026-10-03": {
+   "kind": "event",
+   "title": "Tagak goes home; surveys now on foot from town"
+  },
+  "2026-10-05": {
+   "kind": "update",
+   "title": "First ice chart: the freeze-up starts far north"
+  },
+  "2026-10-06": {
+   "kind": "update",
+   "title": "All three well, living on their fat; sliding begins"
+  },
+  "2026-10-07": {
+   "kind": "event",
+   "title": "Sam digs the fastest day bed, below the tide line"
+  },
+  "2026-10-08": {
+   "kind": "event",
+   "title": "Kunuk finds a small cub's tracks, all alone"
+  },
+  "2026-10-09": {
+   "kind": "event",
+   "title": "A lone small cub watches the family from afar"
+  },
+  "2026-10-15": {
+   "kind": "event",
+   "title": "Adopted: the small cub walks behind Lisa"
+  },
+  "2026-10-16": {
+   "kind": "event",
+   "title": "Naja names the new cub Pim"
+  },
+  "2026-10-19": {
+   "kind": "event",
+   "title": "Koen beats the wind for the first time: 1–10"
+  },
+  "2026-10-20": {
+   "kind": "update",
+   "title": "Pim stalks a rock ptarmigan like a seal"
+  },
+  "2026-10-21": {
+   "kind": "event",
+   "title": "Sam meets Pim, and sits down politely"
+  },
+  "2026-10-27": {
+   "kind": "event",
+   "title": "Pim's first hike: off alone along the shore"
+  },
+  "2026-10-29": {
+   "kind": "event",
+   "title": "Pim comes home dragging a caribou antler"
+  },
+  "2026-10-31": {
+   "kind": "update",
+   "title": "First deep snow: three young climb on mother"
+  },
+  "2026-11-02": {
+   "kind": "update",
+   "title": "The bay starts to smoke; the family waits on the point"
+  },
+  "2026-11-03": {
+   "kind": "event",
+   "title": "Sam digs the best day bed in two minutes, and it is wet"
+  },
+  "2026-11-07": {
+   "kind": "event",
+   "title": "The bear patrol turns the family back from town"
+  },
+  "2026-11-10": {
+   "kind": "update",
+   "title": "Ten weeks on the beach: lean, well, and waiting"
+  },
+  "2026-11-11": {
+   "kind": "event",
+   "title": "Lisa digs up Pim's lost antler for him"
+  },
+  "2026-11-12": {
+   "kind": "event",
+   "title": "An arctic fox starts following the family"
+  },
+  "2026-11-14": {
+   "kind": "event",
+   "title": "Sam crosses the bay on pancake ice, dripping"
+  },
+  "2026-11-19": {
+   "kind": "update",
+   "title": "The bay freezes across; too thin for a family yet"
+  },
+  "2026-11-20": {
+   "kind": "event",
+   "title": "Sam breaks through the new ice, swims, and makes it"
+  },
+  "2026-11-22": {
+   "kind": "event",
+   "title": "Sam has a seal; the sun's last day at Clyde River"
+  },
+  "2026-11-25": {
+   "kind": "event",
+   "title": "Pim leaves his caribou antler on the beach"
+  },
+  "2026-11-26": {
+   "kind": "event",
+   "title": "The family walks out onto the new fast ice"
+  },
+  "2026-11-28": {
+   "kind": "event",
+   "title": "The young slide on new ice; first breathing holes"
+  },
+  "2026-11-29": {
+   "kind": "event",
+   "title": "The seal who always escapes, escapes"
+  },
   "2026-12-01": {
    "kind": "event",
-   "title": "Day 1: a mother and two yearlings on the new ice"
+   "title": "Day 91: the long night begins, four bears on new ice"
   },
   "2026-12-03": {
    "kind": "event",
-   "title": "Tracks of three: both yearlings alive"
+   "title": "Tracks of four: all three young alive"
   },
   "2026-12-04": {
    "kind": "update",
-   "title": "Lean after the summer; yearlings fidget at holes"
+   "title": "Lean after the wait on land; three young fidget at holes"
   },
   "2026-12-07": {
    "kind": "event",
-   "title": "Naja names them: Aputsiaq, Lisa and Koen",
+   "title": "Lisa passes out as a Private; Koen starts season two",
    "rank": "Private"
   },
   "2026-12-09": {
@@ -24,15 +193,15 @@
   },
   "2026-12-10": {
    "kind": "event",
-   "title": "The Thursday eagle arrives; the family feasts"
+   "title": "The Thursday eagle follows them out over the ice"
   },
   "2026-12-12": {
    "kind": "event",
-   "title": "Sam's debut: a yellow-tagged male grabs the seal"
+   "title": "Sam on the ice at last: he charges in and grabs the seal"
   },
   "2026-12-13": {
    "kind": "event",
-   "title": "Sam gets his name, because he goes zoom"
+   "title": "Sam's charge told to Naja: he goes zoom, she says"
   },
   "2026-12-14": {
    "kind": "event",
@@ -40,7 +209,7 @@
   },
   "2026-12-16": {
    "kind": "update",
-   "title": "Coldest day: three bears tucked behind ridges"
+   "title": "Coldest day: four bears tucked behind ridges"
   },
   "2026-12-19": {
    "kind": "event",
@@ -68,7 +237,7 @@
   },
   "2027-01-02": {
    "kind": "update",
-   "title": "A year old: lean, walking well, fed on 28 December"
+   "title": "Lisa and Koen turn one, Pim a few weeks behind"
   },
   "2027-01-04": {
    "kind": "event",
@@ -97,11 +266,15 @@
   },
   "2027-01-18": {
    "kind": "update",
-   "title": "Easy days east; three bears on faith"
+   "title": "Easy days east; four bears on faith"
   },
   "2027-01-21": {
    "kind": "event",
    "title": "Naja draws the family, Sam and the missing eagle"
+  },
+  "2027-01-22": {
+   "kind": "event",
+   "title": "Pim wanders off; the family waits for him"
   },
   "2027-01-23": {
    "kind": "update",
@@ -129,7 +302,7 @@
   },
   "2027-02-04": {
    "kind": "event",
-   "title": "Two yearlings climb all over their napping mother"
+   "title": "Three young climb all over their napping mother"
   },
   "2027-02-08": {
    "kind": "update",
@@ -161,7 +334,7 @@
   },
   "2027-02-23": {
    "kind": "event",
-   "title": "From the air: all three; Lisa Lieutenant of the Ridge",
+   "title": "From the air: all four; Lisa Lieutenant of the Ridge",
    "rank": "Lieutenant of the Ridge"
   },
   "2027-02-24": {
@@ -178,15 +351,15 @@
   },
   "2027-02-27": {
    "kind": "event",
-   "title": "Round the end of the lead, all three dry"
+   "title": "Round the end of the lead, all four dry"
   },
   "2027-02-28": {
    "kind": "update",
-   "title": "Month done: 70 km closer, all three walking"
+   "title": "Month done: 70 km closer, all four walking"
   },
   "2027-03-01": {
    "kind": "update",
-   "title": "Walking east; all three last seen 23 February"
+   "title": "Walking east; all four last seen 23 February"
   },
   "2027-03-03": {
    "kind": "event",
@@ -194,7 +367,7 @@
   },
   "2027-03-06": {
    "kind": "event",
-   "title": "A kill, the first in twenty days: supper for three"
+   "title": "A kill, the first in twenty days: supper for four"
   },
   "2027-03-10": {
    "kind": "event",
@@ -222,19 +395,19 @@
   },
   "2027-03-24": {
    "kind": "event",
-   "title": "Captured: 190 kg, fat score 3; Lisa 90, Koen 75 kg"
+   "title": "Collar check: 190 kg, fat score 3; Lisa 90, Koen 75, Pim 60"
   },
   "2027-03-25": {
    "kind": "event",
-   "title": "Sam watched the capture from a ridge, then ran off"
+   "title": "Sam watched the collar check from a ridge, then ran off"
   },
   "2027-03-26": {
    "kind": "update",
-   "title": "Fine after the capture: 30 km in a day"
+   "title": "Fine after the collar check: 30 km in a day"
   },
   "2027-03-28": {
    "kind": "event",
-   "title": "Lisa first across a refrozen lead; Koen slides",
+   "title": "Lisa first across a lead, Pim in her prints; Koen slides",
    "rank": "Captain (acting) of the lead"
   },
   "2027-03-29": {
@@ -247,7 +420,7 @@
   },
   "2027-03-31": {
    "kind": "update",
-   "title": "The winter in sum: eight kills, all three together"
+   "title": "The winter in sum: eight kills, all four together"
   },
   "2027-04-02": {
    "kind": "event",
@@ -255,7 +428,7 @@
   },
   "2027-04-05": {
    "kind": "event",
-   "title": "Tiny cub tracks near the coast, all alone"
+   "title": "Pim takes a short hike of his own along a ridge"
   },
   "2027-04-07": {
    "kind": "update",
@@ -267,11 +440,11 @@
   },
   "2027-04-12": {
    "kind": "event",
-   "title": "A fourth bear: a tiny cub joins the family"
+   "title": "All four at a lair, seen from the sledge"
   },
   "2027-04-13": {
-   "kind": "event",
-   "title": "Naja names the tiny cub Pim; Lisa gets a recruit"
+   "kind": "update",
+   "title": "Nearly half a year with the family: Pim, small, fearless"
   },
   "2027-04-14": {
    "kind": "event",
@@ -279,7 +452,7 @@
   },
   "2027-04-16": {
    "kind": "event",
-   "title": "Fourth kill of April; Pim still mostly on milk"
+   "title": "Fourth kill of April; Pim eats like the biggest"
   },
   "2027-04-17": {
    "kind": "event",

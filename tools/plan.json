@@ -337,44 +337,368 @@
   "2027-11-28": "rest"
  },
  "sightings": {
-  "2026-12-03": {
+  "2026-09-02": {
    "count": 2,
-   "how": "tracks of a female and two yearlings, seen by hunters from Clyde River"
+   "how": "from a ridge with Kunuk: the mother on a gravel beach, one cub on her back, one inspecting a rock"
+  },
+  "2026-09-03": {
+   "count": 2,
+   "how": "from Tagak's boat: all three on the shore, the bigger cub up on every boulder"
+  },
+  "2026-09-05": {
+   "count": 2,
+   "how": "through the scope from the ridge: both cubs nursing, then pulling at kelp"
+  },
+  "2026-09-06": {
+   "count": 2,
+   "how": "from the ridge between sleet showers: all three on the gravel, wet and unbothered"
+  },
+  "2026-09-07": {
+   "count": 2,
+   "how": "from Tagak's boat: on a rocky point, Koen standing up into a gust, Lisa on watch"
+  },
+  "2026-09-08": {
+   "count": 2,
+   "how": "with Kunuk past the end of the road: in the first snow, Koen snapping at flakes"
+  },
+  "2026-09-09": {
+   "count": 2,
+   "how": "with Kunuk in a gale: Koen chasing kelp and a feather, Lisa on a boulder"
+  },
+  "2026-09-10": {
+   "count": 2,
+   "how": "from Tagak's boat: Lisa and Koen playing chase with the waves, mother in the shallows"
+  },
+  "2026-09-12": {
+   "count": 2,
+   "how": "from Tagak's boat: Lisa and Koen wrestling on a gravel bank, mother watching"
+  },
+  "2026-09-13": {
+   "count": 2,
+   "how": "through the scope, far off: Koen flattened by gusts, Lisa digging, mother asleep"
+  },
+  "2026-09-15": {
+   "count": 2,
+   "how": "with Kunuk: all three plodding west along the beach, Lisa in front"
+  },
+  "2026-09-16": {
+   "count": 2,
+   "how": "from Tagak's boat: all three resting on a beach while a young male ran past and caught a seal"
+  },
+  "2026-09-17": {
+   "count": 2,
+   "how": "from Tagak's boat: all three lying in a row, the Thursday eagle above them"
+  },
+  "2026-09-18": {
+   "count": 2,
+   "how": "through the scope: at a frozen pond, Lisa testing the ice, Koen sliding and sinking"
+  },
+  "2026-09-19": {
+   "count": 2,
+   "how": "with Kunuk: on a ridge, Koen blown over backwards, Lisa leading round the side"
+  },
+  "2026-09-20": {
+   "count": 2,
+   "how": "with Kunuk: on a crowberry slope, then napping, Koen on his mother's back"
+  },
+  "2026-09-21": {
+   "count": 2,
+   "how": "from Tagak's boat: walking north-west in a line, Koen chasing snow buntings"
+  },
+  "2026-09-24": {
+   "count": 2,
+   "how": "with Kunuk: three day beds in a gravel slope under the first snow"
+  },
+  "2026-09-25": {
+   "count": 2,
+   "how": "with Kunuk: Lisa and Koen sliding down a snowy slope, mother at the bottom"
+  },
+  "2026-09-26": {
+   "count": 2,
+   "how": "from Tagak's boat: at an old narwhal carcass after Sam had left, Koen finding skin"
+  },
+  "2026-09-28": {
+   "count": 2,
+   "how": "from Tagak's boat: in a sandy bay, Koen pouncing on sea foam, Lisa on a rock"
+  },
+  "2026-09-29": {
+   "count": 2,
+   "how": "from Tagak's boat: all three swimming across a calm bay to a rock island and back"
+  },
+  "2026-09-30": {
+   "count": 2,
+   "how": "with Kunuk: on a gravel beach, Lisa in front, Koen behind, a short wrestle"
+  },
+  "2026-10-01": {
+   "count": 2,
+   "how": "From Tagak's boat: all three by the creek mouth, Koen waiting for wind"
+  },
+  "2026-10-02": {
+   "count": 2,
+   "how": "From the boat: all three on a gravel slope, Lisa hauling kelp"
+  },
+  "2026-10-03": {
+   "count": 2,
+   "how": "From the hill north of town: Lisa and Koen wrestling down a snowy bank"
+  },
+  "2026-10-04": {
+   "count": 2,
+   "how": "With Kunuk from the hill: all three in the lee of a boulder"
+  },
+  "2026-10-05": {
+   "count": 2,
+   "how": "Kunuk from the shore track: all three in their gravel day beds"
+  },
+  "2026-10-06": {
+   "count": 2,
+   "how": "On foot: Lisa and Koen sliding down a snowy slope, mother watching"
+  },
+  "2026-10-07": {
+   "count": 2,
+   "how": "From the hill: all three in day beds on the slope, Sam below on the beach"
+  },
+  "2026-10-09": {
+   "count": 2,
+   "how": "On foot: all three on their slope, a lone small cub 300 m off"
+  },
+  "2026-10-10": {
+   "count": 2,
+   "how": "On foot: all three under a cliff, the small cub 400 m behind"
+  },
+  "2026-10-11": {
+   "count": 2,
+   "how": "From a hill: Lisa walks down the beach to inspect the small cub"
+  },
+  "2026-10-12": {
+   "count": 2,
+   "how": "From the hill: all three dug in, the small cub in its own bed 200 m off"
+  },
+  "2026-10-13": {
+   "count": 2,
+   "how": "On the beach: all three at the kelp line, the small cub 100 m along"
+  },
+  "2026-10-14": {
+   "count": 2,
+   "how": "From the hill: all three walking east, the small cub following, 80 m by afternoon"
+  },
+  "2026-10-15": {
+   "count": 3,
+   "how": "With Kunuk: four bears in a line, the small one behind Lisa"
+  },
+  "2026-10-16": {
+   "count": 3,
+   "how": "All four in the same hollow on the slope"
+  },
+  "2026-10-17": {
+   "count": 3,
+   "how": "From the hill: all four on the slope, the three young nursing"
+  },
+  "2026-10-18": {
+   "count": 3,
+   "how": "On the beach: all four, Pim guarding them from a log"
+  },
+  "2026-10-19": {
+   "count": 3,
+   "how": "From the hill: all four in drifting snow, Koen catches a feather"
+  },
+  "2026-10-20": {
+   "count": 3,
+   "how": "With the scope: all four walking north, Pim stalking a ptarmigan"
+  },
+  "2026-10-21": {
+   "count": 3,
+   "how": "All four round a point, meeting Sam on the beach"
+  },
+  "2026-10-22": {
+   "count": 3,
+   "how": "With Kunuk: all four on the beach below the eagle's cliff"
+  },
+  "2026-10-23": {
+   "count": 3,
+   "how": "From the hill: all four dug into day beds in drifting snow"
+  },
+  "2026-10-24": {
+   "count": 3,
+   "how": "On the beach: all four playing king of the boulder"
+  },
+  "2026-10-25": {
+   "count": 3,
+   "how": "From the hill: all four, Pim up the slope looking at a valley"
+  },
+  "2026-10-26": {
+   "count": 3,
+   "how": "All four walking north in drifting snow, Pim up a wrong gully"
+  },
+  "2026-10-27": {
+   "count": 3,
+   "how": "All four napping on the beach until Pim walks off south alone"
+  },
+  "2026-10-28": {
+   "count": 3,
+   "how": "Pim alone beside a grounded iceberg; the other three 5 km north"
+  },
+  "2026-10-29": {
+   "count": 3,
+   "how": "Pim walks back to the family dragging a caribou antler; all four"
+  },
+  "2026-10-30": {
+   "count": 3,
+   "how": "All four on a slope round the antler"
+  },
+  "2026-10-31": {
+   "count": 3,
+   "how": "All three young climbing on their sleeping mother in deep snow"
+  },
+  "2026-11-01": {
+   "count": 3,
+   "how": "from the point in the fog: Lisa and Koen tunnelling into a drift, Pim burying his antler"
+  },
+  "2026-11-02": {
+   "count": 3,
+   "how": "from the point: all four on the gravel watching the sea smoke, Pim sneezing"
+  },
+  "2026-11-03": {
+   "count": 3,
+   "how": "from the point: all four in Aputsiaq's dry day bed beside Sam's wet one"
+  },
+  "2026-11-04": {
+   "count": 3,
+   "how": "from the point: Lisa testing grease ice with a paw, Koen and Pim wrestling"
+  },
+  "2026-11-05": {
+   "count": 3,
+   "how": "from the point: Koen chasing blown snow, Lisa behind a boulder, Pim blown over"
+  },
+  "2026-11-06": {
+   "count": 3,
+   "how": "from the point: Pim digging in a drift for a lemming, Lisa waiting beside him"
+  },
+  "2026-11-07": {
+   "count": 3,
+   "how": "from the patrol truck at night: all four turned back from the edge of town"
+  },
+  "2026-11-08": {
+   "count": 3,
+   "how": "from the point in ice fog: king of the drift, Lisa on top, Koen and Pim rolling"
+  },
+  "2026-11-09": {
+   "count": 3,
+   "how": "from the point: all four asleep in snow beds, Pim's chin on his antler"
+  },
+  "2026-11-11": {
+   "count": 3,
+   "how": "from the point in falling snow: Pim hunting his antler, Lisa digging it up"
+  },
+  "2026-11-12": {
+   "count": 3,
+   "how": "along the shore at noon: all four in a line, an arctic fox ten steps behind"
+  },
+  "2026-11-13": {
+   "count": 3,
+   "how": "along the shore: Lisa staring down the fox, Pim guarding, Koen chasing snow"
+  },
+  "2026-11-14": {
+   "count": 3,
+   "how": "from the point: all four walking round the little bay while Sam crossed it"
+  },
+  "2026-11-15": {
+   "count": 3,
+   "how": "from the point: Lisa, Koen and Pim asleep on top of their mother"
+  },
+  "2026-11-16": {
+   "count": 3,
+   "how": "on the piled-up pancake ice: Koen bowled over, Lisa testing plates, Pim sliding"
+  },
+  "2026-11-17": {
+   "count": 3,
+   "how": "at the ice edge: Aputsiaq testing the grey ice, the three young copying her"
+  },
+  "2026-11-18": {
+   "count": 3,
+   "how": "from the beach road at night: all four turned back by the patrol, fox behind"
+  },
+  "2026-11-19": {
+   "count": 3,
+   "how": "along the ice edge: all four pacing, Pim flat with his nose to the new ice"
+  },
+  "2026-11-20": {
+   "count": 3,
+   "how": "from the point: all four on the beach watching Sam go through the ice"
+  },
+  "2026-11-21": {
+   "count": 3,
+   "how": "on the frost-flower ice by the shore: Pim sliding, Lisa fetching him, Koen in a breeze"
+  },
+  "2026-11-22": {
+   "count": 3,
+   "how": "from the point: Aputsiaq and Lisa watching the last sun, Koen and Pim wrestling"
+  },
+  "2026-11-23": {
+   "count": 3,
+   "how": "from the point in the blue noon: the three young playing chase round their mother"
+  },
+  "2026-11-24": {
+   "count": 3,
+   "how": "from the patrol truck in fog: all four by the boats, turned back to the point"
+  },
+  "2026-11-25": {
+   "count": 3,
+   "how": "at the ice edge: all four standing, Pim leaving his antler on a rock"
+  },
+  "2026-11-26": {
+   "count": 3,
+   "how": "from the point: all four walking out onto the new fast ice, the fox behind"
+  },
+  "2026-11-27": {
+   "count": 3,
+   "how": "from a headland: all four on the ice, Pim sliding on his belly, Lisa after him"
+  },
+  "2026-11-28": {
+   "count": 3,
+   "how": "a hunter's picture: the young sliding on new ice, Aputsiaq at a breathing hole"
+  },
+  "2026-11-29": {
+   "count": 3,
+   "how": "by Clyde River hunters: all four at a breathing hole when the seal escaped"
+  },
+  "2026-12-03": {
+   "count": 3,
+   "how": "tracks of a female and three young, seen by hunters from Clyde River"
   },
   "2026-12-12": {
-   "count": 2,
-   "how": "hunters from Clyde River: all three at a breathing hole, before a young male charged it"
+   "count": 3,
+   "how": "hunters from Clyde River: all four at a breathing hole, before Sam charged it"
   },
   "2027-02-23": {
-   "count": 2,
-   "how": "from the survey plane: all three walking east, Lisa up on a ridge in front, Koen behind"
+   "count": 3,
+   "how": "from the survey plane: all four walking east, Lisa up on a ridge in front, Pim behind her, Koen at the back"
   },
   "2027-02-25": {
-   "count": 2,
-   "how": "the survey crew on the way home: all three at the edge of a refrozen lead, Sam wet beyond"
+   "count": 3,
+   "how": "the survey crew on the way home: all four at the edge of a refrozen lead, Sam wet beyond"
   },
   "2027-03-24": {
-   "count": 2,
-   "how": "from Jens's helicopter: Lisa and Koen beside their mother at the capture, then all up and off"
+   "count": 3,
+   "how": "from Jens's helicopter: Lisa, Koen and Pim beside their mother at the collar check, then all up and off"
   },
   "2027-03-28": {
-   "count": 2,
-   "how": "from the sledge with Aqqaluk: fresh tracks of all three, Lisa first across a lead, a lair dug open"
+   "count": 3,
+   "how": "from the sledge with Aqqaluk: fresh tracks of all four, Lisa first across a lead, Pim in her prints, a lair dug open"
   },
   "2027-04-12": {
-   "count": 2,
-   "how": "from the sledge with Aqqaluk: all four at a lair, a tiny cub nursing with them"
+   "count": 3,
+   "how": "from the sledge with Aqqaluk: all four at a lair, Pim eating at Lisa’s elbow"
   },
   "2027-04-14": {
-   "count": 2,
-   "how": "from the sledge: all four walking in a line, Pim at Lisa's side, stalking a snow bunting"
+   "count": 3,
+   "how": "from the sledge: all four walking in a line, Pim at Lisa’s side, stalking a snow bunting"
   },
   "2027-04-19": {
-   "count": 2,
+   "count": 3,
    "how": "from the survey plane: Lisa at a lair of her own, a pup caught; Koen and Pim with their mother"
   },
   "2027-04-22": {
-   "count": 2,
+   "count": 3,
    "how": "from the sledge: all four on a ridge, Koen and Pim wrestling; Sam takes a lair pup from Lisa"
   },
   "2027-05-07": {

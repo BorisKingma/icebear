@@ -23,7 +23,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "Walking east; all three last seen 23 February"
+   "title": "Walking east; all four last seen 23 February"
   }
  },
  {
@@ -134,7 +134,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "A kill, the first in twenty days: supper for three"
+   "title": "A kill, the first in twenty days: supper for four"
   }
  },
  {
@@ -515,8 +515,8 @@
   "weather": "clear, calm, bright sun",
   "kind": "rest",
   "cubs": {
-   "count": 2,
-   "how": "from Jens's helicopter: Lisa and Koen beside their mother at the capture, then all up and off"
+   "count": 3,
+   "how": "from Jens's helicopter: Lisa, Koen and Pim beside their mother at the collar check, then all up and off"
   },
   "chapter": {
    "n": 4,
@@ -534,16 +534,16 @@
   "photos": [
    {
     "src": "/photos/2027-03-24-1-3cf225ecdb59607d.webp",
-    "caption": "The capture. Down for about an hour; we needed fifty minutes. Collar off, collar on."
+    "caption": "The collar check. Down for about an hour; we needed fifty minutes. The collar fits, so it stays on."
    },
    {
     "src": "/photos/2027-03-24-2-0877c964c745ee7c.webp",
-    "caption": "Lisa and Koen asleep beside her, ear-tagged, measured. About 90 and 75 kg."
+    "caption": "Lisa and Koen asleep beside her, ear-tagged, measured. About 90 and 75 kg. Pim, about 60, is curled against her other side, just out of frame."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Captured: 190 kg, fat score 3; Lisa 90, Koen 75 kg"
+   "title": "Collar check: 190 kg, fat score 3; Lisa 90, Koen 75, Pim 60"
   }
  },
  {
@@ -570,7 +570,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sam watched the capture from a ridge, then ran off"
+   "title": "Sam watched the collar check from a ridge, then ran off"
   }
  },
  {
@@ -592,12 +592,12 @@
   "notes": [
    {
     "after": 5,
-    "text": "Suspects: Lisa (inspecting), Koen (bored in a storm), Pim (everything)."
+    "text": "Suspects: Lisa (inspecting), Koen (bored), Pim (everything)."
    }
   ],
   "event": {
    "kind": "update",
-   "title": "Fine after the capture: 30 km in a day"
+   "title": "Fine after the collar check: 30 km in a day"
   }
  },
  {
@@ -627,8 +627,8 @@
   "weather": "clear, light wind from the north",
   "kind": "normal",
   "cubs": {
-   "count": 2,
-   "how": "from the sledge with Aqqaluk: fresh tracks of all three, Lisa first across a lead, a lair dug open"
+   "count": 3,
+   "how": "from the sledge with Aqqaluk: fresh tracks of all four, Lisa first across a lead, Pim in her prints, a lair dug open"
   },
   "chapter": {
    "n": 4,
@@ -636,7 +636,7 @@
   },
   "title": "Reading the family in the snow",
   "previously": "Aqqaluk offered a dog-sledge trip out to the family's tracks; Maren packed goggles, mitts and three days of Bjarne's food.",
-  "text": "06:00 Out with Aqqaluk and the dogs. Clear, light wind from the north, -24 °C. The fast ice so bright I wore goggles all day. Her batch: 14.2 km.\n\n10:30 About forty kilometres out, among the outer islands, a line of tracks crossed ours. One large set, three smaller. The small ones sometimes stepped in hers, sometimes wandered off and back. Aqqaluk stopped the dogs well short and walked over.\n\n10:45 He read them. The wind turned north last evening; these have sharp edges, no drift on the downwind side. Made since. Photo of the tracks.\n\n11:00 At a refrozen lead, a grey seam of new ice, the biggest of the small sets went over first. Lisa. Then the smallest, right in her prints: Pim. Then her mother's, then Koen's. Aqqaluk tested the new ice with his harpoon shaft before the dogs crossed. Lisa had tested it with her nose.\n\n11:10 On the far side, a drift under a ridge with a smooth groove down it, belly-wide. Small prints climbing back up beside it. Then another groove, and another. Aqqaluk counted eleven. He did not need to say whose. Photo of the grooves.\n\n11:12 Pim's prints leave the drift, go two hundred metres to a lump of old ice, walk all the way round it, climb it, and come back at a run. Explored. Claimed.\n\n11:15 Along a drift by a pressure ridge: a broken roof of snow, a hollow under it, the seal's hole at the bottom skinned with new ice. Blood, a few white hairs. A lair, dug open from above. Here she came down with both forelegs; there the young waited. Photo.\n\n11:30 All round it, small neat prints: the fox. Lisa's tracks go straight at them, stop, and stand. Pim's stand right behind hers. The fox's go away.\n\n20:15 Home. About 90 km on the runners. The collar tells me where she was. Aqqaluk told me what she did.",
+  "text": "06:00 Out with Aqqaluk and the dogs. Clear, light wind from the north, -24 °C. Goggles all day. Her batch: 14.2 km.\n\n10:30 About forty kilometres out, among the outer islands, a line of tracks crossed ours. One large set, three smaller. Aqqaluk stopped the dogs well short.\n\n10:45 He read them. The wind turned north last evening; these have sharp edges, no drift on the downwind side. Made since. Photo of the tracks.\n\n11:00 At a refrozen lead, the biggest of the small sets went over first. Lisa. Then the smallest, right in her prints: Pim. Then her mother's, then Koen's. Aqqaluk tested the new ice with his harpoon shaft before the dogs crossed. Lisa had tested it with her nose.\n\n11:10 On the far side, a drift under a ridge with a smooth groove down it, belly-wide. Small prints climbing back up beside it. Then another groove, and another. Aqqaluk counted eleven. He did not need to say whose. Photo of the grooves.\n\n11:12 Pim's prints leave the drift, go two hundred metres to a lump of old ice, walk round it, climb it, and come back at a run. Claimed.\n\n11:15 Along a drift by a pressure ridge: a broken roof of snow, a hollow under it, the seal's hole at the bottom skinned with new ice. Blood, a few white hairs. A lair, dug open from above. Here she came down with both forelegs; there the young waited. Photo.\n\n11:30 All round it, small neat prints: the fox. Lisa's tracks go straight at them, stop, and stand. Pim's stand right behind hers. The fox's go away.\n\n20:15 Home. About 90 km on the runners. The collar tells me where she was. Aqqaluk told me what she did.",
   "notes": [
    {
     "after": 3,
@@ -650,7 +650,7 @@
   "photos": [
    {
     "src": "/photos/2027-03-28-1-e674b865a0f444ba.webp",
-    "caption": "Her tracks, Lisa's, Koen's. Made since last night, Aqqaluk says, by the sharp edges."
+    "caption": "Her tracks, Lisa's with Pim's inside them, Koen's. Made since last night, Aqqaluk says, by the sharp edges."
    },
    {
     "src": "/photos/2027-03-28-2-008c5086ad914267.webp",
@@ -670,7 +670,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Lisa first across a refrozen lead; Koen slides",
+   "title": "Lisa first across a lead, Pim in her prints; Koen slides",
    "rank": "Captain (acting) of the lead"
   }
  },
@@ -720,7 +720,7 @@
   "photos": [
    {
     "src": "/photos/2027-03-30-1-3870d423bce5ff85.webp",
-    "caption": "Naja's drawing, on the station wall: Aputsiaq, Lisa and Koen."
+    "caption": "Naja's drawing, above the station kettle: Aputsiaq, Lisa, Pim right behind Lisa, and Koen."
    }
   ],
   "event": {
@@ -752,7 +752,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "The winter in sum: eight kills, all three together"
+   "title": "The winter in sum: eight kills, all four together"
   }
  }
 ]
