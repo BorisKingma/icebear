@@ -183,6 +183,17 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           await sleep(200);
           await shot(c, `feed-maps-${width}`);
         }
+        // The first chapter's friends in the feed, each with a photo that loads when scrolled into view: the
+        // Thursday eagle (3 September), Sam's debut (16 September) and Pim walking behind Lisa (15 October).
+        for (const [date, who] of [['2026-09-03', /eagle/i], ['2026-09-16', /yellow tag|Sam/i], ['2026-10-15', /Lisa|recruit|small/i]]) {
+          await c.evaluate(`document.querySelector('.card[data-date="${date}"]').scrollIntoView({ block: 'center' })`);
+          await imagesIn(c, `the ${date} photo`);
+          const k = await c.evaluate(`(() => { const k = document.querySelector('.card[data-date="${date}"]');
+            return { img: !!k.querySelector('.pic img[src^="/photos/${date}-1-"]'), text: k.innerText }; })()`);
+          assert.ok(k.img, `${date}: the card shows its photo`);
+          assert.match(k.text, who, `${date}: the card says who`);
+          await shot(c, `feed-${date}-${width}`);
+        }
         // An older lazy photo: scrolled into view, it loads.
         await c.evaluate(`document.querySelector('.card[data-date="2026-12-01"]').scrollIntoView()`);
         await imagesIn(c, 'the 1 December photo');
@@ -397,6 +408,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
             await c.send('Page.navigate', { url: `http://127.0.0.1:${p}/` });
             await until(() => c.evaluate(`document.querySelectorAll('#cards .card').length >= 8`), 'the desktop feed');
             await imagesIn(c, 'the desktop photos');
+            await sleep(600); // the photo and the season's light fade in
             await shot(c, `desktop-feed-${name}-${scheme}`);
           }
         }
