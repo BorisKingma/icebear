@@ -157,7 +157,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
 
         // Scrolling loads older posts, a batch at a time, down to day 1; every card on screen has a picture.
         const seen = new Set();
-        for (let n = 0; n < 60; n++) {
+        for (let n = 0; n < 160; n++) {
           await c.evaluate(`scrollBy(0, innerHeight * 0.9)`);
           await sleep(60);
           for (const k of await c.evaluate(CARDS_IN_VIEW)) {

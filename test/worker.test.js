@@ -91,8 +91,8 @@ test('the feed gets a title, chapter, first photo and first lines per day, only 
 test('a life event is listed with its day and never before', async () => {
   // 3 December's tracks of three: not on the 2nd, there from 06:00 UTC on the 3rd, and on the day itself.
   const titles = async (iso) => (await get('/api/days', at(iso))).body.days.filter((d) => d.event).map((d) => d.event.title);
-  assert.ok(!(await titles('2026-12-03T05:59:00Z')).includes('Tracks of three: both yearlings alive'));
-  assert.ok((await titles('2026-12-03T06:00:00Z')).includes('Tracks of three: both yearlings alive'));
+  assert.ok(!(await titles('2026-12-03T05:59:00Z')).includes('Tracks of four: all three young alive'));
+  assert.ok((await titles('2026-12-03T06:00:00Z')).includes('Tracks of four: all three young alive'));
   assert.equal((await get('/api/day/2026-12-03', at('2026-12-03T06:00:00Z'))).body.event.kind, 'event');
   const jan = (await get('/api/days', at('2027-01-10T07:00:00Z'))).body.days;
   assert.ok(jan.filter((d) => d.event).length >= 10);

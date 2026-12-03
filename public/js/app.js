@@ -122,7 +122,7 @@ function drawTrack() {
     if (d.cubs) {
       const g = el('g', { class: 'm-cub', 'data-cx': x, 'data-cy': y }, layers.cubs);
       el('path', {}, g);
-      el('title', {}, g).textContent = `Yearlings seen: ${d.cubs.how}`;
+      el('title', {}, g).textContent = `The young seen: ${d.cubs.how}`;
     }
   });
   const last = pts[pts.length - 1];
