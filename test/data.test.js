@@ -12,8 +12,6 @@ const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const land = JSON.parse(fs.readFileSync(path.join(root, 'public/data/land.json'), 'utf8')).polygons;
 const ice = JSON.parse(fs.readFileSync(path.join(root, 'public/data/ice.json'), 'utf8'));
 const next = (d) => new Date(Date.parse(d) + 864e5).toISOString().slice(0, 10);
-// The posts before this date are told by Tilly Snowgrass (§15); the rest follow in the next request.
-const TOLD_BY_TILLY_UNTIL = '2027-01-01';
 const words = (t) => t.split(/\s+/).filter(Boolean).length;
 
 test('every date from day 1 to the end of the data has exactly one entry and one position', () => {
@@ -55,13 +53,12 @@ test('each month file ends where the next begins', () => {
   }
 });
 
-test('every post is one small story: 40 to 130 words, short paragraphs, no markdown, no field-log numbers', () => {
+test('every post is one small story: 40 to 90 words, short paragraphs, no markdown, no field-log numbers', () => {
   // §14 (the owner, 2026-12-04): light, funny stories, easily told; the day's numbers sit in the facts strip.
   for (const e of ENTRIES) {
     const n = words(e.text);
-    // §15: retold by Tilly Snowgrass for kids, 40 to 90 words; the months not yet retold keep §14's 130.
-    const most = e.date < TOLD_BY_TILLY_UNTIL ? 90 : 130;
-    assert.ok(n >= 40 && n <= most, `${e.date}: ${n} words (at most ${most})`);
+    // §15: told by Tilly Snowgrass for kids, 40 to 90 words, every post of the year.
+    assert.ok(n >= 40 && n <= 90, `${e.date}: ${n} words (40 to 90)`);
     assert.ok(e.text.split(/\n\s*\n/).length <= 5, `${e.date}: at most five paragraphs`);
     assert.ok(!/^#|\*\*|^- /m.test(e.text), `${e.date} carries markdown`);
     // No times, coordinates, km, °C, kg or totals: no digit at all, except in the collar's name.
@@ -71,12 +68,11 @@ test('every post is one small story: 40 to 130 words, short paragraphs, no markd
   }
   // Tilly introduces herself on day 1, and Maren stays in the story as the scientist.
   assert.match(ENTRIES[0].text, /Tilly Snowgrass/);
-  const told = ENTRIES.filter((e) => e.date < TOLD_BY_TILLY_UNTIL);
-  const toldAvg = told.reduce((s, e) => s + words(e.text), 0) / told.length;
-  assert.ok(toldAvg >= 50 && toldAvg <= 85, `${Math.round(toldAvg)} words a day in Tilly's months`);
-  assert.ok(!told.some((e) => /\bI am Maren\b|\bmy (notebook|coffee)\b/.test(e.text)), 'Tilly tells it, not Maren');
   const avg = ENTRIES.reduce((s, e) => s + words(e.text), 0) / ENTRIES.length;
-  assert.ok(avg >= 60 && avg <= 120, `${Math.round(avg)} words a day on average`);
+  assert.ok(avg >= 50 && avg <= 85, `${Math.round(avg)} words a day on average`);
+  // Maren's old first-person diary lines do not come back: "I have decided", "my coffee", "my notebook".
+  const maren = ENTRIES.filter((e) => /\bI am Maren\b|\bmy (notebook|coffee)\b|\bI have decided\b/.test(e.text)).map((e) => e.date);
+  assert.deepEqual(maren, [], 'Tilly tells it, not Maren');
   // The numbers are still there, beside the story: every day has its place, distance and weather.
   for (const e of ENTRIES) assert.ok(e.place && Number.isFinite(e.km) && Number.isFinite(e.tempC) && e.weather, `${e.date}: its facts`);
 });

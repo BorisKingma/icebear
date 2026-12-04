@@ -1,5 +1,5 @@
 // Checks one month of diary text against the rules the tests hold it to (§14: one small funny story a day):
-// one entry per day, 40 to 130 words of story (aim 60 to 120), short paragraphs, no markdown, and no field-log
+// one entry per day, 40 to 90 words of story (aim 55 to 75, §15), short paragraphs, no markdown, and no field-log
 // numbers in the story (no times, coordinates, km, °C, kg, totals: those live in the facts strip and on the map).
 // An optional first paragraph "Previously: ..." is one short sentence. Margin notes (one-line paragraphs
 // starting with "> ") are not story text; the "Koen vs. wind" tally lives there.
@@ -19,10 +19,8 @@ for (let i = 1; i < parts.length; i += 3) { text[parts[i]] = parts[i + 2].trim()
 const LOG = /\d|°|\bkm\b|\bkg\b|m\/s|\bper ?cent\b/;
 const storyText = (t) => t.replace(/\bBB-117\b|\b117\b/g, '');
 
-// §15 (the owner, 2026-12-04): told by Tilly Snowgrass for kids, 40 to 90 words a post. The months before
-// TOLD_BY_TILLY_UNTIL are retold; the later ones still carry §14's limit until their retelling (R3510's continuation).
-const TOLD_BY_TILLY_UNTIL = '2027-01';
-const most = month < TOLD_BY_TILLY_UNTIL ? 90 : 130;
+// §15 (the owner, 2026-12-04): told by Tilly Snowgrass for kids, 40 to 90 words a post, every month.
+const most = 90;
 const problems = [];
 let total = 0;
 for (const d of days) {
