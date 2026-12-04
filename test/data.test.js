@@ -12,6 +12,8 @@ const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const land = JSON.parse(fs.readFileSync(path.join(root, 'public/data/land.json'), 'utf8')).polygons;
 const ice = JSON.parse(fs.readFileSync(path.join(root, 'public/data/ice.json'), 'utf8'));
 const next = (d) => new Date(Date.parse(d) + 864e5).toISOString().slice(0, 10);
+// The posts before this date are told by Tilly Snowgrass (§15); the rest follow in the next request.
+const TOLD_BY_TILLY_UNTIL = '2027-01-01';
 const words = (t) => t.split(/\s+/).filter(Boolean).length;
 
 test('every date from day 1 to the end of the data has exactly one entry and one position', () => {
@@ -57,7 +59,9 @@ test('every post is one small story: 40 to 130 words, short paragraphs, no markd
   // §14 (the owner, 2026-12-04): light, funny stories, easily told; the day's numbers sit in the facts strip.
   for (const e of ENTRIES) {
     const n = words(e.text);
-    assert.ok(n >= 40 && n <= 130, `${e.date}: ${n} words`);
+    // §15: retold by Tilly Snowgrass for kids, 40 to 90 words; the months not yet retold keep §14's 130.
+    const most = e.date < TOLD_BY_TILLY_UNTIL ? 90 : 130;
+    assert.ok(n >= 40 && n <= most, `${e.date}: ${n} words (at most ${most})`);
     assert.ok(e.text.split(/\n\s*\n/).length <= 5, `${e.date}: at most five paragraphs`);
     assert.ok(!/^#|\*\*|^- /m.test(e.text), `${e.date} carries markdown`);
     // No times, coordinates, km, °C, kg or totals: no digit at all, except in the collar's name.
@@ -65,6 +69,12 @@ test('every post is one small story: 40 to 130 words, short paragraphs, no markd
     assert.ok(e.title && e.title.length <= 60, `${e.date}: a title, the hook`);
     for (const p of e.photos || []) assert.ok(p.caption.length <= 140 && !/\d/.test(p.caption), `${e.date}: a light caption`);
   }
+  // Tilly introduces herself on day 1, and Maren stays in the story as the scientist.
+  assert.match(ENTRIES[0].text, /Tilly Snowgrass/);
+  const told = ENTRIES.filter((e) => e.date < TOLD_BY_TILLY_UNTIL);
+  const toldAvg = told.reduce((s, e) => s + words(e.text), 0) / told.length;
+  assert.ok(toldAvg >= 50 && toldAvg <= 85, `${Math.round(toldAvg)} words a day in Tilly's months`);
+  assert.ok(!told.some((e) => /\bI am Maren\b|\bmy (notebook|coffee)\b/.test(e.text)), 'Tilly tells it, not Maren');
   const avg = ENTRIES.reduce((s, e) => s + words(e.text), 0) / ENTRIES.length;
   assert.ok(avg >= 60 && avg <= 120, `${Math.round(avg)} words a day on average`);
   // The numbers are still there, beside the story: every day has its place, distance and weather.
@@ -74,7 +84,7 @@ test('every post is one small story: 40 to 130 words, short paragraphs, no markd
 test('only the invented cast is named', () => {
   // Lisa and Koen, the yearlings, Sam the lone young male and Pim the adopted cub are the owner's own choice
   // (2026-12-02): the one exception to invented names.
-  const cast = ['Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak', 'Kunuk', 'Lisa', 'Koen', 'Sam', 'Pim'];
+  const cast = ['Tilly', 'Snowgrass', 'Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak', 'Kunuk', 'Lisa', 'Koen', 'Sam', 'Pim'];
   const ranks = ['Private', 'Corporal', 'Lieutenant', 'Captain', 'Major', 'Colonel', 'Brigadier', 'General', 'Field', 'Marshal'];
   // Capitalised words that are not at a sentence start and not places, months or common words.
   const known = new Set([...cast, ...ranks, 'BB-117', 'Upernavik', 'Clyde', 'River', 'Baffin', 'Bay', 'Island', 'Greenland', 'Copenhagen',

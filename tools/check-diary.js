@@ -19,6 +19,10 @@ for (let i = 1; i < parts.length; i += 3) { text[parts[i]] = parts[i + 2].trim()
 const LOG = /\d|°|\bkm\b|\bkg\b|m\/s|\bper ?cent\b/;
 const storyText = (t) => t.replace(/\bBB-117\b|\b117\b/g, '');
 
+// §15 (the owner, 2026-12-04): told by Tilly Snowgrass for kids, 40 to 90 words a post. The months before
+// TOLD_BY_TILLY_UNTIL are retold; the later ones still carry §14's limit until their retelling (R3510's continuation).
+const TOLD_BY_TILLY_UNTIL = '2027-01';
+const most = month < TOLD_BY_TILLY_UNTIL ? 90 : 130;
 const problems = [];
 let total = 0;
 for (const d of days) {
@@ -35,7 +39,7 @@ for (const d of days) {
   const t = body.join('\n\n');
   const n = t.split(/\s+/).filter(Boolean).length;
   total += n;
-  if (n < 40 || n > 130) problems.push(`${d}: ${n} words (40 to 130, aim 60 to 120)`);
+  if (n < 40 || n > most) problems.push(`${d}: ${n} words (40 to ${most})`);
   if (body.length > 5) problems.push(`${d}: ${body.length} paragraphs (at most 5)`);
   if (LOG.test(storyText(t))) problems.push(`${d}: a number or unit in the story: ${storyText(t).match(new RegExp(`.{0,20}(${LOG.source}).{0,20}`))?.[0]}`);
   if (/^#|\*\*|^- /m.test(t)) problems.push(`${d}: carries markdown`);
