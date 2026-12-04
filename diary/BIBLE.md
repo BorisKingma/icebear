@@ -1,6 +1,10 @@
 # The diary's bible (for whoever writes the next months)
 
-Fiction, but true to the animal, the ice, the places and the science. English, first person, Dr. Maren Holt.
+Fiction, but true to the animal, the ice, the places and the science. Since §15 (2026-12-04) every post is told
+by **Tilly Snowgrass**, an invented science communicator for kids: 40 to 90 words (aim 55 to 75), words an
+8 to 10-year-old knows, one true fact hidden in the joke, no digits or units, no stated lessons. Maren Holt is
+the scientist in the story, in the third person, quoted now and then. Margin notes ("> " lines) keep the tallies
+and ranks. `node tools/check-diary.js <yyyy-mm>` checks a month.
 One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, plain paragraphs under it
 (no markdown beyond blank lines between paragraphs). `node tools/build-track.js` merges the text into
 `entries/<yyyy-mm>.json` beside the day's fix, distance, temperature and weather (from `tools/plan.json`).
