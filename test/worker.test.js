@@ -67,7 +67,7 @@ test('the feed gets a title, chapter, first photo and first lines per day, only 
   assert.equal(body.days.length, 92);
   const dec2 = body.days.at(-1);
   assert.equal(dec2.date, '2026-12-02');
-  assert.equal(dec2.title, 'Same aurora, four bears');
+  assert.equal(dec2.title, "Who bit Mum's ear in the night?");
   assert.deepEqual(dec2.chapter, { n: 2, title: 'The Long Night' });
   assert.match(dec2.photo, /^\/photos\/2026-12-02-1-[0-9a-f]{16}\.webp$/);
   assert.ok(dec2.excerpt.length > 20 && dec2.excerpt.length <= 161, dec2.excerpt);

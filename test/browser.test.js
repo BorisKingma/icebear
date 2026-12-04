@@ -143,7 +143,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.equal(f.date, '2026-12-02', 'the newest post first');
         assert.match(f.when, /^2 December 2026 · Day 92/);
         assert.equal(f.chapter, 'Chapter 2 · The Long Night');
-        assert.equal(f.title, 'Same aurora, four bears');
+        assert.equal(f.title, "Who bit Mum's ear in the night?");
         assert.ok(f.excerpt.length > 20, 'its first lines');
         if (width === 390) assert.ok(f.isNew, 'an unread post is marked New'); // (read at 390, it is no longer New at 360)
         assert.equal(f.mapShown, 'none', 'the feed comes without the big map');
@@ -218,17 +218,22 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           adopt: [...document.querySelectorAll('a[data-adopt]')].map((a) => [a.href, a.target, a.rel]),
           note: document.querySelector('.entry .adopt p').textContent,
           chapter: document.getElementById('e-chapter').textContent,
-          prev: document.getElementById('e-prev').textContent,
           prevShown: getComputedStyle(document.getElementById('e-prev')).display,
+          facts: document.getElementById('e-facts').innerText,
+          factsAfter: !!(document.getElementById('e-text').compareDocumentPosition(document.getElementById('e-facts')) & Node.DOCUMENT_POSITION_FOLLOWING),
+          stamps: /\\d\\d:\\d\\d|°|\\bkm\\b/.test(document.getElementById('e-text').innerText),
           photos: document.querySelectorAll('#e-photos img').length,
         })`);
         assert.equal(s.hash, '#2026-12-02');
-        assert.equal(s.title, 'Same aurora, four bears');
+        assert.equal(s.title, "Who bit Mum's ear in the night?");
         assert.match(s.day, /Day 92 · today/);
-        assert.ok(s.words > 5);
+        assert.ok(s.words > 40 && s.words < 160, `a short story: ${s.words} words`);
         assert.equal(s.chapter, 'Chapter 2 · The Long Night');
-        assert.match(s.prev, /^Previously \S/);
-        assert.notEqual(s.prevShown, 'none', 'the Previously line shows');
+        assert.equal(s.prevShown, 'none', 'a story that stands on its own has no Previously line');
+        // The day's numbers sit in a small strip under the story, never in it (§14).
+        assert.equal(s.stamps, false, 'no times, degrees or km in the story');
+        assert.ok(s.factsAfter, 'the facts strip comes after the story');
+        assert.match(s.facts, /sea ice, 70\.9° N 66\.8° W[\s\S]*30 km since yesterday[\s\S]*−29 °C, clear, aurora/i);
         assert.equal(s.photos, 1, 'the day has its photo');
         assert.equal(s.track, 92, 'track has one point a day');
         assert.equal(s.dots, 92);
@@ -369,7 +374,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.match(n.place, /^(sea ice|fast ice)/);
         assert.equal(n.dots, 444);
         assert.match(n.cubs.at(-1), /all four/, "the 19th's sighting is of the whole family");
-        assert.match(n.cap, /first seal.*image: generated$/);
+        assert.match(n.cap, /A seal at last.*image: generated$/);
         // Maren's pencil: margin notes under their lines, a note over the photo.
         assert.equal(n.margin.length, 2);
         assert.match(n.margin[0], /^Koen at dinner/);

@@ -36,11 +36,10 @@ export function postTitle(e) {
   return p ? p[0].toUpperCase() + p.slice(1) : 'Field note';
 }
 
-// The first lines of a post for the feed: the first paragraph that is story rather than the night's numbers (the
-// collar's batch, with its kilometres and coordinates), its time stamp dropped; else the Previously line.
+// The first lines of a post for the feed: its first paragraph of story (a time stamp, if any, dropped); else the
+// Previously line.
 export function excerpt(e, max = 160) {
-  const story = String(e.text || '').split(/\n\s*\n/).map((t) => t.trim().replace(/^\d{2}:\d{2}\s+/, ''))
-    .find((t) => t && !/\bbatch\b|\d+(\.\d+)?° [NS]|^\d+(\.\d+)? km\b/i.test(t));
+  const story = String(e.text || '').split(/\n\s*\n/).map((t) => t.trim().replace(/^\d{2}:\d{2}\s+/, '')).find(Boolean);
   let s = story || (e.previously ? `Previously ${e.previously}` : '');
   s = s.replace(/\s+/g, ' ').trim();
   if (s.length > max) s = `${s.slice(0, max).replace(/[\s,;:.]+\S*$/, '')}…`;

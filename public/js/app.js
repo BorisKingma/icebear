@@ -370,7 +370,7 @@ async function select(i, { push = true } = {}) {
     $('e-life').hidden = !e.event;
     $('e-life').className = `life-tag ev-${what}`;
     $('e-life').textContent = e.event ? `Life ${what}: ${e.event.title}${e.event.rank ? `. Lisa promoted: ${e.event.rank}` : ''}` : '';
-    $('e-km').textContent = e.day === 1 ? 'first fix of the diary' : `${e.km.toLocaleString('en', { maximumFractionDigits: 1 })} km since yesterday`;
+    $('e-km').textContent = e.day === 1 ? 'the first day' : `${e.km.toLocaleString('en', { maximumFractionDigits: 1 })} km since yesterday`;
     prose.replaceChildren(...e.text.split(/\n\s*\n/).flatMap((t, n) => {
       const p = document.createElement('p');
       const m = /^(\d{2}:\d{2})\s+([\s\S]*)$/.exec(t.trim());

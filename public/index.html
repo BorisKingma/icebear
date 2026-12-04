@@ -51,14 +51,15 @@
       <h1 id="e-title" tabindex="-1">&nbsp;</h1>
       <p class="e-date num" id="e-date">&nbsp;</p>
       <div class="dayno num"><span id="e-day"></span><span class="new-tag" id="e-new" hidden>New</span></div>
-      <div class="meta num">
-        <div><b>Place</b><span id="e-place"></span></div>
-        <div><b>Weather</b><span id="e-weather"></span><br><span id="e-km"></span></div>
-      </div>
       <p class="previously" id="e-prev" hidden></p>
       <p class="life-tag" id="e-life" hidden></p>
       <div class="prose" id="e-text"><p class="loading">Opening the notebook…</p></div>
       <div class="photos" id="e-photos"></div>
+      <dl class="meta facts num" id="e-facts" aria-label="The day in numbers">
+        <div><dt>Where</dt><dd id="e-place"></dd></div>
+        <div><dt>Walked</dt><dd id="e-km"></dd></div>
+        <div><dt>Weather</dt><dd id="e-weather"></dd></div>
+      </dl>
 
       <nav class="daynav" aria-label="Diary days">
         <button type="button" id="prev">‹ Earlier</button>
