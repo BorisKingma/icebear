@@ -291,9 +291,9 @@ a { color: var(--sky-700); }
     radial-gradient(1.5px 1.5px at 82% 26%, #fff 99%, transparent), radial-gradient(1px 1px at 91% 70%, #fff 99%, transparent),
     radial-gradient(1px 1px at 6% 80%, #fff 99%, transparent), radial-gradient(1px 1px at 38% 90%, #fff 99%, transparent),
     radial-gradient(1.5px 1.5px at 72% 84%, #fff 99%, transparent),
-    radial-gradient(120% 60% at 75% 0%, rgba(118, 230, 190, .5), transparent 60%),
-    radial-gradient(90% 55% at 15% 5%, rgba(150, 175, 255, .38), transparent 65%),
-    linear-gradient(180deg, #12364d, #1d4f6e); }
+    radial-gradient(120% 60% at 75% 0%, rgba(140, 240, 200, .55), transparent 60%),
+    radial-gradient(90% 55% at 15% 5%, rgba(190, 170, 255, .45), transparent 65%),
+    linear-gradient(180deg, #2a6f98, #2f7aa6); }
 :root[data-season="night"] .feed-intro p, :root[data-season="night"] .feed-intro .eyebrow { color: #eaf7ff; }
 @media (min-width: 900px) { :root[data-season="night"] .feed-intro { margin: 0; padding: 32px 36px 28px; border-radius: 28px; } }
 
