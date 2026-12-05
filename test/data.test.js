@@ -246,8 +246,8 @@ test('no entry text or position ships in the public files', () => {
 
 test('a family adventure: seven chapters, a short "Previously" line or none, and no lesson spelled out', () => {
   const chapters = [...new Map(ENTRIES.map((e) => [e.chapter?.n, e.chapter?.title])).entries()];
-  assert.deepEqual(chapters, [[1, 'The Long Wait on the Coast'], [2, 'The Long Night'], [3, 'The Crossing'], [4, 'The Feast'],
-    [5, 'The Melt'], [6, 'The Long Wait on Land'], [7, 'Home on the Ice']], 'the chapters, in order, each a run of days');
+  assert.deepEqual(chapters, [[1, 'Camping on the Coast'], [2, 'Sleepover on the Ice'], [3, 'The Big Walk to Greenland'], [4, 'The Seal Buffet'],
+    [5, 'Splash Season'], [6, 'Summer Camp on the Beach'], [7, 'Hello Again, Ice!']], 'the chapters, in order, each a run of days');
   assert.deepEqual(ENTRIES.filter((e) => e.chapter.opens).map((e) => e.date),
     ['2026-09-02', '2026-12-01', '2027-02-19', '2027-03-15', '2027-05-07', '2027-07-27', '2027-11-17'], 'a chapter opens on its first day only');
   for (const e of ENTRIES) {

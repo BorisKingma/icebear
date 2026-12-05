@@ -648,7 +648,7 @@ function card(d, i, read, first) {
   ex.textContent = d.excerpt || '';
   ex.hidden = !d.excerpt;
   const more = document.createElement('span');
-  more.className = 'card-go'; more.textContent = 'Read the day ›';
+  more.className = 'card-go'; more.textContent = first ? 'Read the story →' : 'Read ›';
   body.append(when, ch, t, ex, more);
   a.append(pic, body);
   li.append(a);
@@ -661,6 +661,11 @@ function renderMore() {
   for (let k = 0; k < BATCH && shown < days.length; k++, shown++) {
     const i = days.length - 1 - shown;
     frag.append(card(days[i], i, read, shown === 0));
+    if (shown === 0 && days.length > 1) {
+      const h = document.createElement('li');
+      h.className = 'cards-h'; h.setAttribute('role', 'presentation'); h.textContent = 'More stories from the ice';
+      frag.append(h);
+    }
   }
   $('cards').append(frag);
   const done = shown >= days.length;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>icebear: a field diary from Baffin Bay</title>
+<title>icebear: a polar bear family on the ice</title>
 <meta name="description" content="A daily field diary, fiction true to the science: an ecologist follows polar bear BB-117 and her young across Baffin Bay, a new post every morning since 2 September 2026, with the map of her track.">
 <link rel="stylesheet" href="/css/site.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -18,32 +18,33 @@
 <body data-view="feed">
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="/" id="home"><b>icebear</b><span class="eyebrow">Field diary</span></a>
+    <a class="brand" href="/" id="home"><b>icebear</b><span class="eyebrow">a family on the ice</span></a>
     <nav aria-label="Pages"><a href="#map" id="nav-map">Map</a><a href="#family" id="nav-family">The family</a><a href="/about">About</a></nav>
   </header>
 
   <section class="feed" id="feed" aria-labelledby="feed-h">
     <div class="feed-intro">
-      <h1 id="feed-h">A polar bear family's year on Baffin Bay</h1>
-      <p>Tilly Snowgrass tells you one short, funny, true-to-life story about Aputsiaq and her cubs every morning, from scientist Maren Holt's collar data. Newest first.</p>
+      <p class="eyebrow hello-eyebrow">A polar bear family's year in the Arctic</p>
+      <h1 id="feed-h">Good morning from the ice!</h1>
+      <p>Meet Mum, Lisa, Koen and little Pim. Every morning Tilly Snowgrass tells you one short, funny, true story about their big year. Today's is right below.</p>
     </div>
+    <section class="family" aria-labelledby="fam-h">
+      <h2 id="fam-h">Meet the family</h2>
+      <ul class="faces" tabindex="0" aria-label="The family, swipe for more">
+        <li><img src="/family/mum.webp" alt="Mum, a big polar bear with a collar, resting in the snow" width="480" height="480"><b>Mum</b><span>Tired, patient, secretly the funniest. Has not had a lie-in since January.</span></li>
+        <li><img src="/family/lisa.webp" alt="Lisa, a young bear standing on an ice ridge" width="480" height="480"><b>Lisa</b><span>The little boss. Holds an army rank. Checks every ridge first.</span></li>
+        <li><img src="/family/koen.webp" alt="Koen, a young bear rolling in blowing snow" width="480" height="480"><b>Koen</b><span>The clown. Loses to the wind every week. Never gives up.</span></li>
+        <li><img src="/family/pim.webp" alt="Pim, a small cub sniffing a feather" width="480" height="480"><b>Pim</b><span>The dreamer. Adopted, smallest, sure he is grown up. Finds treasures.</span></li>
+        <li><img src="/family/sam.webp" alt="Sam, a young bear with a yellow ear tag, striding over the ice" width="480" height="480"><b>Sam</b><span>The neighbour in a hurry. Always first. Sometimes first and alone.</span></li>
+        <li><svg class="eagle" viewBox="0 0 120 120" role="img" aria-label="A drawing of an eagle"><circle cx="60" cy="60" r="60" class="e-sky"/><path class="e-wing" d="M14 58c14-6 28-8 40-4l6 6 6-6c12-4 26-2 40 4-12 2-24 8-34 16H48C38 66 26 60 14 58z"/><path class="e-body" d="M50 74h20l-4 22H54z"/><path class="e-tail" d="M54 96h12l4 10H50z"/><circle cx="60" cy="54" r="8" class="e-head"/><path class="e-beak" d="M66 52l9 3-8 3z"/><circle cx="62" cy="52" r="1.5" class="e-eye"/></svg><b>The eagle</b><span>Visits every Thursday. Never late. Quietly judges everyone.</span></li>
+      </ul>
+    </section>
+    <h2 class="today-h">Today's story</h2>
     <ol class="cards" id="cards"></ol>
-    <p class="feed-more loading" id="feed-more">Turning the pages…</p>
+    <p class="feed-more loading" id="feed-more">Finding more stories…</p>
   </section>
 
   <p class="back-row" id="back-row"><a href="/" id="back" class="back-feed">‹ All posts</a><span class="map-hint" id="map-hint">Tap a dot to open that day.</span></p>
-
-  <div class="map-wrap">
-    <div class="map" id="map">
-      <svg id="mapsvg" role="img" aria-label="Map of Baffin Bay with BB-117's track"></svg>
-      <div class="chip where eyebrow">Baffin Bay</div>
-      <div class="chip key" aria-label="Map key">
-        <span><i class="k-track"></i>track, <i class="k-day"></i>one dot a day</span>
-        <span><i class="k-cub">×</i>the young seen <i class="k-ice"></i>sea ice, approximate</span>
-      </div>
-      <button class="reset" id="reset" type="button">Whole track</button>
-    </div>
-  </div>
 
   <main id="main">
     <article class="entry" id="entry" aria-live="polite">
@@ -74,6 +75,18 @@
       </div>
     </article>
   </main>
+
+  <div class="map-wrap">
+    <div class="map" id="map">
+      <svg id="mapsvg" role="img" aria-label="Map of Baffin Bay with BB-117's track"></svg>
+      <div class="chip where eyebrow">Baffin Bay</div>
+      <div class="chip key" aria-label="Map key">
+        <span><i class="k-track"></i>track, <i class="k-day"></i>one dot a day</span>
+        <span><i class="k-cub">×</i>the young seen <i class="k-ice"></i>sea ice, approximate</span>
+      </div>
+      <button class="reset" id="reset" type="button">Whole track</button>
+    </div>
+  </div>
 
   <section class="life" id="life" aria-labelledby="life-h" aria-live="off">
     <h1 id="life-h" tabindex="-1">The family</h1>

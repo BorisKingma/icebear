@@ -1,25 +1,15 @@
 :root {
-  --paper: #f3f0e7; --paper-raised: #faf8f1; --ink: #333b3d; --ink-muted: #5f6a6d; --rule: #c9cec9;
-  --sea: #afc6cc; --sea-deep: #7399a4; --land: #d8d6c9; --coast: #87999a; --ice: #eef1ec;
-  --route: #34484d; --today: #a35d42; --focus: #245b68; --glow: transparent;
-  --serif: Georgia, "Times New Roman", serif;
-  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  /* sunny Arctic (the designer's palette, R3512): light all year; the polar night is a starry band over the greeting */
+  --paper: #f7fcff; --paper-raised: #ffffff; --ink: #163b50; --ink-muted: #496777; --rule: #d6e8f0;
+  --sky-50: #eaf7ff; --sky-500: #1685b5; --sky-700: #126184; --sun: #ffd166; --coral: #c84f43; --coral-ink: #9e382f;
+  --shadow: rgba(22, 59, 80, .08);
+  --sea: #bfe3f5; --sea-deep: #8fcbe8; --land: #fffdf6; --coast: #7fa9bd; --ice: #ffffff;
+  --route: #163b50; --today: #c84f43; --focus: #1685b5; --glow: transparent;
+  --round: "Nunito", "Nunito Sans", ui-rounded, "SF Pro Rounded", "Varela Round", "Quicksand", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: var(--round);
+  --sans: var(--round);
   --gutter: 32px;
   color-scheme: light;
-}
-:root[data-season="night"] {
-  --paper: #20292d; --paper-raised: #2a3539; --ink: #e4e2d9; --ink-muted: #aab6b7; --rule: #455257;
-  --sea: #243b48; --sea-deep: #172d39; --land: #38464a; --coast: #82999a; --ice: #6f8790;
-  --route: #daded5; --today: #d18b68; --focus: #a9d4dd; --glow: #3b4d5a;
-  color-scheme: dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #20292d; --paper-raised: #2a3539; --ink: #e4e2d9; --ink-muted: #aab6b7; --rule: #455257;
-    --sea: #243b48; --sea-deep: #172d39; --land: #38464a; --coast: #82999a; --ice: #6f8790;
-    --route: #daded5; --today: #d18b68; --focus: #a9d4dd; --glow: #3b4d5a;
-    color-scheme: dark;
-  }
 }
 * { box-sizing: border-box; }
 html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
@@ -114,7 +104,6 @@ a:hover { text-decoration-thickness: 2px; }
 .m-cub { stroke: var(--route); stroke-width: 1.6; vector-effect: non-scaling-stroke; }
 .m-label { fill: var(--ink); fill-opacity: .7; font-family: var(--sans); letter-spacing: .08em; text-transform: uppercase; pointer-events: none; }
 .m-label.sea { fill: var(--paper); fill-opacity: .75; font-style: italic; text-transform: none; font-family: var(--serif); letter-spacing: .02em; }
-:root[data-season="night"] .m-label.sea { fill: var(--ink); fill-opacity: .55; }
 .m-label.town { text-transform: none; letter-spacing: 0; fill-opacity: .85; }
 .m-town { fill: var(--ink); }
 .m-iceword { fill: var(--ink); fill-opacity: .7; font-family: var(--sans); font-style: italic; pointer-events: none; }
@@ -266,9 +255,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 /* Margin notes: Maren's one-liners in a second pencil, squeezed in under the line they comment on, and over a photo. Lisa's rank badge in the life-events timeline. */
-:root { --pencil: #a3372b; --hand: "Segoe Print", "Bradley Hand", Noteworthy, "Chalkboard SE", "Comic Neue", "Patrick Hand", cursive; }
-:root[data-season="night"] { --pencil: #f0a08a; }
-@media (prefers-color-scheme: dark) { :root { --pencil: #f0a08a; } }
+:root { --pencil: #9e382f; --hand: "Segoe Print", "Bradley Hand", Noteworthy, "Chalkboard SE", "Comic Neue", "Patrick Hand", cursive; }
 .prose .margin { margin: -6px 0 16px 62px; max-width: 34ch; padding: 0 0 0 10px; border-left: 2px solid var(--pencil);
   font: 15px/1.35 var(--hand); color: var(--pencil); transform: rotate(-1deg); transform-origin: left top; }
 @media (max-width: 720px) { .prose .margin { margin-left: 24px; } }
@@ -279,3 +266,113 @@ a:hover { text-decoration-thickness: 2px; }
 .rank { flex: 0 0 auto; align-self: center; display: inline-flex; align-items: center; gap: 5px; padding: 0 7px 0 6px;
   border: 1px solid var(--pencil); border-radius: 9px; font: 600 11px/1.6 var(--sans); color: var(--pencil); white-space: nowrap; }
 .rank.promoted { background: var(--pencil); color: var(--paper); }
+
+/* ---------- bright and friendly (R3512): big rounded type, rounded cards, the family first ---------- */
+a { color: var(--sky-700); }
+.top { height: 68px; }
+.brand { align-items: center; }
+.brand b { font: 800 28px/1 var(--round); color: var(--sky-700); letter-spacing: -.01em; }
+.brand b::after { content: ""; display: inline-block; width: 9px; height: 9px; margin-left: 3px; border-radius: 50%; background: var(--sun); vertical-align: super; }
+.top nav { font: 700 15px/1.4 var(--round); }
+.top nav a { color: var(--ink); padding: 12px 2px; }
+.eyebrow { font: 800 12px/1.3 var(--round); letter-spacing: .1em; color: var(--ink-muted); }
+
+/* the greeting; in the polar night a cosy starry band with a ribbon of northern lights behind it */
+.feed { max-width: 860px; padding-top: 20px; }
+.feed-intro { position: relative; padding: 24px 0 8px; }
+.feed-intro h1 { font: 800 clamp(34px, 5vw, 48px)/1.08 var(--round); margin: 6px 0 10px; letter-spacing: -.015em; }
+.feed-intro h1::after { content: ""; display: inline-block; width: .3em; height: .3em; margin-left: .2em; border-radius: 50%; background: var(--sun);
+  box-shadow: 0 0 0 6px rgba(255, 209, 102, .3); vertical-align: middle; }
+.feed-intro p { font: 18px/1.5 var(--round); color: var(--ink); max-width: 46ch; margin: 0; }
+:root[data-season="night"] .feed-intro { margin: 0 calc(-1 * var(--gutter)); padding: 28px var(--gutter) 26px; color: #eaf7ff; border-radius: 0 0 28px 28px;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 22%, #fff 99%, transparent), radial-gradient(1px 1px at 28% 64%, #fff 99%, transparent),
+    radial-gradient(2px 2px at 47% 14%, #ffd166 99%, transparent), radial-gradient(1px 1px at 63% 42%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 82% 26%, #fff 99%, transparent), radial-gradient(1px 1px at 91% 70%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 6% 80%, #fff 99%, transparent), radial-gradient(1px 1px at 38% 90%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 72% 84%, #fff 99%, transparent),
+    radial-gradient(120% 60% at 75% 0%, rgba(118, 230, 190, .5), transparent 60%),
+    radial-gradient(90% 55% at 15% 5%, rgba(150, 175, 255, .38), transparent 65%),
+    linear-gradient(180deg, #12364d, #1d4f6e); }
+:root[data-season="night"] .feed-intro p, :root[data-season="night"] .feed-intro .eyebrow { color: #eaf7ff; }
+@media (min-width: 900px) { :root[data-season="night"] .feed-intro { margin: 0; padding: 32px 36px 28px; border-radius: 28px; } }
+
+/* the family row: six friendly portraits, a swipe row on a phone */
+.family { margin: 28px 0 0; }
+.family h2, .today-h, .cards-h { font: 800 22px/1.2 var(--round); margin: 0 0 12px; color: var(--ink); }
+.today-h { margin: 32px 0 0; }
+.cards-h { list-style: none; margin: 26px 0 -6px; }
+.faces { list-style: none; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 16px; display: grid; grid-auto-flow: column; grid-auto-columns: 142px; gap: 12px;
+  overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); scrollbar-width: none; overscroll-behavior-x: contain; }
+.faces::-webkit-scrollbar { display: none; }
+.faces:focus-visible { outline-offset: -2px; }
+.faces li { scroll-snap-align: start; background: var(--paper-raised); border-radius: 18px; overflow: hidden; box-shadow: 0 4px 16px var(--shadow);
+  transition: transform .18s ease-out, box-shadow .18s ease-out; }
+.faces li:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(22, 59, 80, .14); }
+.faces img, .faces svg { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--sky-50); }
+.faces b { display: block; padding: 10px 12px 2px; font: 800 17px/1.2 var(--round); color: var(--ink); }
+.faces span { display: block; padding: 0 12px 14px; font: 600 13px/1.4 var(--round); color: var(--ink-muted); }
+.eagle .e-sky { fill: #d8f0fd; } .eagle .e-wing { fill: #7b5a3c; } .eagle .e-body { fill: #8a6646; } .eagle .e-tail { fill: #fff; stroke: #c9dbe5; }
+.eagle .e-head { fill: #f4ecdc; } .eagle .e-beak { fill: #ffc93c; } .eagle .e-eye { fill: #163b50; }
+@media (min-width: 960px) { .faces { margin: 0; padding: 4px 0 16px; grid-auto-flow: row; grid-template-columns: repeat(6, 1fr); overflow: visible; } }
+
+/* the feed: rounded story cards; today's big, the older ones quieter */
+.cards { display: grid; gap: 20px; margin-top: 14px; }
+.card, .card:first-child { position: relative; border: 0; padding: 0; background: var(--paper-raised); border-radius: 22px; overflow: hidden; box-shadow: 0 2px 10px var(--shadow); }
+.card.first { border-radius: 24px; box-shadow: 0 8px 28px var(--shadow); }
+.pic { aspect-ratio: 16 / 9; background: var(--sky-50); }
+.pic-note { border-radius: 8px; font-weight: 700; }
+.card-body { padding: 16px 20px 20px; }
+.card-when { font: 600 14px/1.4 var(--round); }
+.card h2, .card.first h2 { font: 800 clamp(22px, 2.8vw, 28px)/1.2 var(--round); }
+.card.first h2 { font-size: clamp(26px, 3.6vw, 34px); }
+.card-ex { font: 17px/1.55 var(--round); opacity: 1; }
+.card-go { margin-top: 12px; padding: 8px 16px; border-radius: 999px; font: 800 14px/1.3 var(--round); color: var(--sky-700); background: var(--sky-50); }
+.card.first .card-go { color: #fff; background: var(--sky-700); }
+.card > a:hover .card-go { text-decoration: underline; }
+.feed-more, .feed-more.end { border: 0; font: 600 15px/1.5 var(--round); color: var(--ink-muted); }
+.new-tag { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: var(--sun); color: var(--ink); font: 800 11px/1.4 var(--round); }
+
+/* a post */
+.entry { padding-top: 24px; }
+.entry h1 { font: 800 clamp(34px, 4.6vw, 44px)/1.12 var(--round); }
+.e-date { font: 600 17px/1.3 var(--round); color: var(--ink-muted); }
+.dayno { font: 700 13px/1.4 var(--round); }
+.prose { font: 19px/1.7 var(--round); }
+.prose .margin { font-size: 16px; }
+.photos button { border-radius: 20px; overflow: hidden; background: var(--sky-50); }
+.photos figcaption, .viewer .v-cap { font: 15px/1.5 var(--round); }
+.facts { background: var(--sky-50); border: 0; border-radius: 20px; padding: 14px 18px; color: var(--ink); }
+.facts dt { font: 800 11px/1.3 var(--round); color: var(--sky-700); }
+.daynav button, .life-more, .map .reset { border-radius: 999px; border: 0; background: var(--sky-50); color: var(--sky-700); font: 800 15px var(--round); }
+.daynav button:hover:not(:disabled), .life-more:hover, .map .reset:hover { background: #d6eefc; }
+.strip button { border-radius: 12px; }
+.strip button[aria-current="true"] { background: var(--sky-50); border-bottom-color: var(--coral); }
+.chapter.opens { color: var(--coral-ink); }
+.adopt { border-top: 0; }
+.adopt a { border: 0; border-radius: 999px; background: var(--coral-ink); color: #fff; font: 800 16px var(--round); padding: 0 22px; }
+.adopt a:hover { background: #7f2c25; color: #fff; }
+.map-wrap { margin-top: 40px; }
+.map { border-radius: 24px; }
+.map .chip { border-radius: 10px; }
+[data-view="post"] .map-wrap::before { content: "Where they are on the map"; display: block; margin: 0 0 12px; font: 800 22px/1.2 var(--round); color: var(--ink); }
+.life h1, .page h1 { font: 800 clamp(32px, 4vw, 44px)/1.1 var(--round); }
+.ev-title { font: 600 16px/1.4 var(--round); }
+.page p, .page li { font: 18px/1.65 var(--round); }
+.page h2 { font: 800 14px/1.3 var(--round); color: var(--sky-700); }
+.foot { border-top: 0; background: var(--sky-50); border-radius: 28px 28px 0 0; padding: 36px 28px; margin-top: 64px; }
+.foot nav a { color: var(--ink); font-weight: 700; }
+@media (max-width: 720px) {
+  .map-wrap { margin: 36px 0 0; }
+  [data-view="map"] .map-wrap { margin-top: 0; }
+  .map { border-radius: 20px; }
+  .card, .card:first-child { margin: 0; }
+  .card-body { padding: 14px 18px 18px; }
+  .prose { font-size: 18px; }
+  .feed-intro p { font-size: 17px; }
+  .foot { margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); padding: 32px var(--gutter); }
+  .top nav { gap: 14px; font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .faces li, .faces li:hover { transition: none; transform: none; }
+}
