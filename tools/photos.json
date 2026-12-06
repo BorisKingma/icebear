@@ -63,9 +63,9 @@
     "prompt": "Designer brief of R3515 (bus/requests/R3515/design): a cub sitting in a shallow gully on a snowy stony beach in mid-October with a white gull feather in his mouth; the collared mother lying behind; a bigger cub on a boulder.",
     "notes": [
      {
-      "text": "← exactly where he said",
-      "x": 0.66,
-      "y": 0.5
+      "text": "exactly where he said →",
+      "x": 0.02,
+      "y": 0.6
      }
     ]
    }
@@ -472,9 +472,9 @@
     "prompt": "Designer brief of R3515 (bus/requests/R3515/design): early July melting sea ice with turquoise melt ponds; a young bear sitting in a pond looking down at it; the collared mother and another young bear walking behind.",
     "notes": [
      {
-      "text": "Result: wet ↓",
-      "x": 0.5,
-      "y": 0.4
+      "text": "← Result: wet",
+      "x": 0.62,
+      "y": 0.72
      }
     ]
    }
