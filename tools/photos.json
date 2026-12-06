@@ -32,6 +32,19 @@
     "prompt": "Late September on a gravel slope above the shore near Clyde River, Baffin Island: three shallow day beds dug into the dark gravel, the adult female polar bear with the dark grey GPS collar (small box under the throat) lying curled in one, her two cubs of the year (about 9 months old, no collars, each about a third of her size) resting in the beds beside her; the first light dusting of snow on the stones and tundra, grey sea below, pale overcast morning light, telephoto. Exactly three bears."
    }
   ],
+  "2026-09-25": [
+   {
+    "caption": "Koen's belly test: smooth fur, less grip, more speed. Lisa watches from the top. Mum pretends not to.",
+    "prompt": "Designer brief of R3515 (bus/requests/R3515/design): a cub sliding head first on his belly down the first snow of late September towards the sea, a bigger cub sitting at the top, the collared mother lying at the side.",
+    "notes": [
+     {
+      "text": "Belly: faster. Confirmed ↓",
+      "x": 0.5,
+      "y": 0.3
+     }
+    ]
+   }
+  ],
   "2026-10-09": [
    {
     "caption": "A little cub, all alone on the shore. He stared at the camera exactly as long as the camera stared at him. New kid, very brave.",
@@ -42,6 +55,19 @@
    {
     "caption": "Mum, Koen, Lisa, and one more right on Lisa's heels. Four in a line, and nobody sent him away.",
     "prompt": "Four polar bears walking in a line along a snowy gravel shore on Baffin Island in mid-October, seen side-on with a telephoto lens: in front the adult female with the dark grey GPS collar (small box under the throat); behind her a cub of the year about a third of her size; then a slightly bigger, bolder cub of the year; and right behind that one the smallest, fluffiest cub, following close at her heels; the cubs have no collars; thin snow, dark sea, grey sky, low sun breaking through a gap in the clouds. Exactly four bears."
+   }
+  ],
+  "2026-10-19": [
+   {
+    "caption": "Koen in the gully, where the wind sends every feather. Feather four: caught. Pim is just out of view, wanting it.",
+    "prompt": "Designer brief of R3515 (bus/requests/R3515/design): a cub sitting in a shallow gully on a snowy stony beach in mid-October with a white gull feather in his mouth; the collared mother lying behind; a bigger cub on a boulder.",
+    "notes": [
+     {
+      "text": "← exactly where he said",
+      "x": 0.66,
+      "y": 0.5
+     }
+    ]
    }
   ],
   "2026-10-20": [
@@ -438,6 +464,19 @@
    {
     "caption": "Pond Inlet, with Bylot Island across the water, still white. Nobody has told it about summer.",
     "prompt": "The hamlet of Pond Inlet, Nunavut, in early July: low wooden houses on a gravel slope, Eclipse Sound still covered with rotting sea ice and meltwater, the snowy mountains and glaciers of Bylot Island across the sound, midnight-sun light, no readable signs."
+   }
+  ],
+  "2027-07-04": [
+   {
+    "caption": "Koen studies a melt pond from the inside. Dark water soaks up the sun, so puddles grow. Mum and Lisa walk on.",
+    "prompt": "Designer brief of R3515 (bus/requests/R3515/design): early July melting sea ice with turquoise melt ponds; a young bear sitting in a pond looking down at it; the collared mother and another young bear walking behind.",
+    "notes": [
+     {
+      "text": "Result: wet ↓",
+      "x": 0.5,
+      "y": 0.4
+     }
+    ]
    }
   ],
   "2027-07-06": [
