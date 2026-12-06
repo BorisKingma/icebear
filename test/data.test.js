@@ -7,6 +7,7 @@ import { km, onLand, iceAt } from '../public/js/geo.js';
 import { ENTRIES } from '../entries/index.js';
 import { FIRST_DAY, diaryToday } from '../src/worker.js';
 import { photoKey, refresh } from '../tools/key-photos.js';
+import { STORYBOOK_MONTHS, storyShape } from '../tools/storybook.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const land = JSON.parse(fs.readFileSync(path.join(root, 'public/data/land.json'), 'utf8')).polygons;
@@ -341,4 +342,18 @@ test('Lisa and Koen are twins with two methods, Pim the youngest (§18)', () => 
   for (const [season, months] of Object.entries(seasons)) {
     assert.ok(both.filter((e) => months.includes(e.date.slice(5, 7))).length >= 2, `${season}: both methods`);
   }
+});
+
+test('adventures like a funny children\'s book (§19): the animals talk, one thread, humans only as cameos', () => {
+  const retold = ENTRIES.filter((e) => STORYBOOK_MONTHS.includes(e.date.slice(0, 7)));
+  assert.ok(retold.length >= 28 * STORYBOOK_MONTHS.length, `${retold.length} posts in ${STORYBOOK_MONTHS.join(', ')}`);
+  for (const e of retold) {
+    assert.deepEqual(storyShape(e.text), [], `${e.date} "${e.title}"`);
+    assert.ok(words(e.text) >= 40 && words(e.text) <= 90, `${e.date}: ${words(e.text)} words`);
+  }
+  // The months the owner can read live are retold first.
+  assert.ok(STORYBOOK_MONTHS.includes('2026-09'), 'September is retold');
+  // The check itself: a field report with a human explaining and no animal speaking fails it.
+  assert.deepEqual(storyShape('Kunuk read the tracks. Kunuk said the cub had jumped.\n\nThe sea, the eagle and Sam were there too.'),
+    ['no animal speaks', 'humans named 2 times (Kunuk): a cameo at most', 'three threads or more: Sam, eagle, human']);
 });

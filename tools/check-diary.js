@@ -6,6 +6,7 @@
 // Usage: node tools/check-diary.js 2027-04
 import fs from 'node:fs';
 import path from 'node:path';
+import { STORYBOOK_MONTHS, storyShape } from './storybook.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const month = process.argv[2];
@@ -41,6 +42,8 @@ for (const d of days) {
   if (body.length > 5) problems.push(`${d}: ${body.length} paragraphs (at most 5)`);
   if (LOG.test(storyText(t))) problems.push(`${d}: a number or unit in the story: ${storyText(t).match(new RegExp(`.{0,20}(${LOG.source}).{0,20}`))?.[0]}`);
   if (/^#|\*\*|^- /m.test(t)) problems.push(`${d}: carries markdown`);
+  // §19: a month retold as children's-book adventures keeps their shape.
+  if (STORYBOOK_MONTHS.includes(month)) for (const p of storyShape(t)) problems.push(`${d}: ${p}`);
 }
 for (const d of Object.keys(text)) if (!days.includes(d)) problems.push(`${d}: not a day of ${month}`);
 console.log(`${month}: ${Object.keys(text).length} entries, ${total} words, ${Math.round(total / Math.max(days.length, 1))} a day`);
