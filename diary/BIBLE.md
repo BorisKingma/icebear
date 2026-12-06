@@ -54,11 +54,12 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   from 2 Sep, Sleepover on the Ice 1 Dec, The Big Walk to Greenland 19 Feb, The Seal Buffet 15 Mar, Splash Season
   7 May, Summer Camp on the Beach 27 Jul, Hello Again, Ice! 17 Nov). §16 also asks: "Mum" in titles and text (her
   name Aputsiaq only where Naja names her or a child asks), each animal a character readers know from home (Lisa the
-  little boss, Koen the clown, Pim the dreamer, Sam the go-getter, tired funny Mum, the judging eagle), a joke for
-  kids with a wink for grown-ups, storms and hunger told cosy or brave. Retold in this voice so far: September 2026
-  to March 2027 (all days, captions too), and 5 Jun, 19 Sep, 14 Oct 2027; April to November 2027 still read in the
-  earlier Tilly voice. Every title is used once in the year (a test holds it). The polar-night photos of 30 Nov,
-  1, 2, 21 and 31 Dec were redone cosy and starry (R3514). Lessons are never stated: no "lesson", no
+  little boss, Koen the professor since §17, Pim the dreamer, Sam the go-getter, tired funny Mum, the judging
+  eagle), a joke for kids with a wink for grown-ups, storms and hunger told cosy or brave. The whole year, September
+  2026 to November 2027, is retold in this voice, captions too (R3514 to March, R3516 April to November; 5 Jun,
+  19 Sep and 14 Oct 2027 were already). Every title is used once in the year (a test holds it). The polar-night
+  photos of 30 Nov, 1, 2, 21 and 31 Dec were redone cosy and starry (R3514); 14 Dec (lamp-lit desk) and 24 Dec
+  (Christmas stars in the windows) were judged warm enough and kept (R3516). Lessons are never stated: no "lesson", no
   moral, no margin note that spells one out; the story shows it (check-diary and the tests fail on the words).
 - **Sam**: a young lone male, about three and a half, yellow ear tag in his left ear (tagged as a cub in 2024).
   Always first, always in a hurry, and he succeeds, but each time he could have done more by waiting or working with
