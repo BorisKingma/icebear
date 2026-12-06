@@ -298,3 +298,19 @@ test('the first chapter: on the Baffin Island coast until the freeze-up, then ou
   assert.match(coast.find((e) => e.date === '2026-10-15').text, /recruit/);
   assert.ok(coast.filter((e) => e.photos?.length).length >= 15, 'the chapter has its photos');
 });
+
+test('Koen the professor (§17): his card says so, and his science runs through every season', () => {
+  const html = fs.readFileSync(path.join(root, 'public/index.html'), 'utf8');
+  assert.match(html, /<b>Koen<\/b><span>The professor\./, "Koen's family card");
+  // A post shows him smart when he works something out: an experiment, a theory, a result, a report.
+  const smart = /\bKoen\b[^]*\b(experiment|theory|result|data|research|worked out|works out|knew why|knows|explained|Professor|scientist|measur\w+|control|evidence)\b/i;
+  const posts = ENTRIES.filter((e) => smart.test(e.text));
+  assert.ok(posts.length >= 30, `${posts.length} posts show Koen smart`);
+  const seasons = { autumn: ['09', '10', '11'], winter: ['12', '01', '02'], spring: ['03', '04', '05'], summer: ['06', '07', '08'] };
+  for (const [season, months] of Object.entries(seasons)) {
+    const n = posts.filter((e) => months.includes(e.date.slice(5, 7))).length;
+    assert.ok(n >= 5, `${season}: ${n} posts show Koen smart`);
+  }
+  // The family asks him: Lisa's "Report, Professor?" turns up more than once.
+  assert.ok(ENTRIES.filter((e) => /Report, Professor\?/.test(e.text)).length >= 3, 'Lisa asks the professor');
+});
