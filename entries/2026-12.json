@@ -354,8 +354,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Who tried to catch the aurora?",
-  "text": "The northern lights were bright tonight: green, with a red edge. At that exact moment, Mum's collar showed a scramble.\n\nMaren has decided Koen tried to catch the aurora and landed on his mother. Pim copied Koen and landed on Koen. Both got told off.\n\nThe aurora is really far up, much higher than planes fly. Koen would need a very long jump.",
+  "title": "Koen tries to catch the sky",
+  "text": "The northern lights came out tonight, green with a pink edge, like a disco nobody invited Maren to. At that exact moment, Mum's collar showed a scramble.\n\nMaren's theory: Koen jumped to catch the lights and landed on Mum. Pim copied Koen and landed on Koen.\n\nBad news for Koen: the lights glow far above where planes fly. He'll need a bigger jump. He is working on it.",
   "notes": [
    {
     "after": 2,
@@ -376,8 +376,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Taking turns in the shelter",
-  "text": "The coldest day yet, with a wind that bites.\n\nFunny thing: a grown polar bear is so well wrapped that it overheats if it runs. But cubs are small, with less fat, and small bodies cool down fast.\n\nSo on days like this they tuck in behind an ice ridge, press against Mum, and drink her rich milk. Built-in hot chocolate, basically.",
+  "title": "Hot chocolate, bear style",
+  "text": "The coldest day yet. The kind of wind that sneaks inside your sleeves.\n\nHere's a funny thing: a grown polar bear is wrapped so well that running makes her too hot. But cubs are smaller, with less fat, and small bodies cool down fast.\n\nSo the cubs tucked in behind an ice wall, squashed against Mum, and drank her rich, warm milk. Mum lay there like a radiator with a fan club.",
   "notes": [
    {
     "after": 2,
@@ -402,8 +402,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "The eagle visits Maren",
-  "text": "Some collar messages went missing today. That happens when the antenna is buried in fur. Four bears curled into one heap, probably.\n\nAt noon, over Upernavik's harbour: broad wings, slow circles, a white tail flashing. The Thursday eagle! A week ago it was over the family's ice.\n\nSame bird? Who knows. It looked down at the town, the dogs, and Maren, then drifted south."
+  "title": "The eagle checks on Maren too",
+  "text": "Some collar messages went missing today. That happens when the antenna gets buried in fur. Picture four bears curled into one big furry heap.\n\nAt noon, over Upernavik's harbour: slow circles, broad wings, a flash of white tail. The Thursday eagle!\n\nIt looked down at the town, the sled dogs and Maren, the way a teacher looks at homework. Then it drifted off. Maren felt marked. Possibly a B."
  },
  {
   "date": "2026-12-18",
@@ -419,7 +419,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Raven three, Maren nothing",
-  "text": "A parcel arrived for Maren: wool socks and licorice. She opened the window for some air.\n\nLicorice on the desk. Raven on the windowsill. You can guess the rest.\n\nOut on the ice, a seal came to Mum's hole, and something spooked it. A sneeze, probably. Seals have excellent hearing underwater. Maren knows who keeps his nose in the wind. Starts with K.",
+  "text": "A parcel came for Maren: woolly socks and licorice. She opened the window for some air. Licorice on the desk. Raven on the windowsill. You can guess the rest.\n\nOut on the ice, a seal swam up to Mum's hole and then shot away. Seals hear brilliantly underwater, so even a tiny sneeze is a doorbell.\n\nWho keeps his nose in the wind and sneezes into it? Starts with K.",
   "notes": [
    {
     "after": 2,
@@ -440,11 +440,11 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Same hole, same sneeze",
-  "text": "Mum went back to the very same hole. Same burst on the collar. Same slow walk away. No seal.\n\n\"Young bears at a hole are like children in church,\" said Aqqaluk. \"They fidget. They scratch. They look around.\"\n\nSo the seal under that hole has escaped twice. Some seals, Aqqaluk says, owe their long lives to other bears' kids.\n\nMaren's money is on Koen. Some of it on Pim.",
+  "title": "The seal who got away (again)",
+  "text": "Mum went back to the very same hole. Same quick pounce. Same slow walk away. No seal.\n\n\"Young bears at a hole are like children in church,\" said Aqqaluk. \"They fidget. They scratch. They look around to see who's looking.\"\n\nSo this lucky seal has escaped twice, thanks to Mum's helpers. It should send them a thank-you card. Maren's money is on Koen, with some on Pim.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "The seal who always escapes, out here: two. Koen: a fine nose."
    }
   ],
@@ -466,8 +466,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Nobody sneezed",
-  "text": "A new hole. Mum lay beside it for hours. And the collar didn't jolt once.\n\nNobody sneezed. Nobody sat up. Nobody sat on the hole.\n\nNo seal either. But it was a beautiful wait. The cubs are learning that hunting is mostly waiting. Lots and lots of waiting.\n\nMaren made a rule: no checking the collar late at night. She checked it right before bed. That's not late. Not quite.",
+  "title": "The great sitting-still contest",
+  "text": "A new hole. Mum lay beside it for hours, and the collar did not twitch once.\n\nNobody sneezed. Nobody scratched. Nobody sat on the hole. Pim managed this by falling asleep, which counts.\n\nNo seal came. But Lisa looked very proud, like a girl who has sat through a whole wedding speech. Hunting is mostly waiting, and the cubs are getting good at it.\n\nMaren, meanwhile, checked the collar before bed. Just once. Or four times.",
   "event": {
    "kind": "update",
    "title": "Twenty days: hunting in bouts, learning to wait"
@@ -535,7 +535,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Pim digs the wrong way",
-  "text": "After the storm, Mum stood up and shook: a big wobble on the collar. Then she waited, a long time.\n\nWaiting for what? Three cubs digging out of a snowdrift. Lisa out first. Then back in to fetch Pim, who had dug the wrong way. Koen out last, sliding back down on his bottom.\n\nThen off into new cracks the storm had opened. Cracks mean seals."
+  "text": "After the storm, Mum stood up and shook herself like a wet dog. Then she waited. And waited.\n\nFor what? Three cubs digging out of a snowdrift. Lisa popped out first and inspected the weather, as bosses do. Then she dived back in to fetch Pim, who had been happily digging deeper. Koen came out last and slid straight back down on his bottom. On purpose, he says.\n\nThen off they went to new cracks, where seals come up to breathe."
  },
  {
   "date": "2026-12-24",
@@ -550,8 +550,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "The eagle keeps Christmas Eve",
-  "text": "Even on Christmas Eve, the Thursday eagle came: one slow circle over the harbour, then away.\n\nPaper stars glowed orange in every window in town. Maren brought licorice to Aqqaluk's grandchildren. The bit the raven left.\n\nLate that night she checked the collar. She'd promised not to. Mum was lying at a hole, very still.\n\nEven a seal deserves a quiet night. Even more, a family deserves a seal.",
+  "title": "The eagle's Christmas round",
+  "text": "Even on Christmas Eve, the Thursday eagle showed up: one slow circle over the harbour, then off. Like a relative who pops in, says \"lovely\" and leaves before the washing-up.\n\nPaper stars glowed in every window in town. Maren brought licorice to Aqqaluk's grandchildren. The bit the raven left.\n\nOut on the ice, Mum lay still at a breathing hole, the three cubs curled behind her. Santa doesn't do seals. Mum will have to.",
   "photos": [
    {
     "src": "/photos/2026-12-24-1-69f62552dbc5c1f1.webp",
@@ -572,8 +572,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Christmas questions",
-  "text": "Christmas at Aqqaluk's: seal soup, cake, and a dog let in for the occasion.\n\nNaja had questions. Does Mum get a present? \"A seal, I hope.\" Does Sam? \"He's already caught one, eaten it, and run off for another.\"\n\n\"Sam is fast. Mum is slow. Who gets more seals?\" Maren promised to tell her in spring.\n\n\"Can Grandad smell seals?\" \"No,\" said Aqqaluk, \"but I can smell who took the last cake.\"",
+  "title": "Naja's Christmas quiz",
+  "text": "Christmas at Aqqaluk's: seal soup, cake, and a sled dog let in for the party.\n\nNaja had questions. Does Mum get a present? \"A seal, I hope.\" Does Sam? \"He's caught one, eaten it, and run off for another.\"\n\n\"Sam is fast. Mum is slow. Who gets more seals?\" Maren promised to tell her in spring.\n\n\"Can Grandad smell seals?\" \"No,\" said Aqqaluk, \"but I can smell who took the last cake.\"",
   "notes": [
    {
     "after": 3,
@@ -594,8 +594,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "One kind of patience",
-  "text": "How does a mother teach her cubs to hunt? \"Not like a school,\" said Aqqaluk. \"They watch. They copy. They get it wrong. They get hungry. Next time they lie still a bit longer.\"\n\nCubs stay with their mum for over two years, watching her the whole time. That's a long apprenticeship.\n\nAnd a cub who isn't hers, like Pim? \"Same,\" said Aqqaluk. \"She doesn't have two kinds of patience.\"",
+  "title": "School without a school",
+  "text": "How does Mum teach three cubs to hunt? No classroom, no homework, no tests. \"They watch,\" said Aqqaluk. \"They copy. They get it wrong. Next time they lie still a bit longer.\"\n\nCubs stay with their mum for over two years, watching her every move. That's a lot of school. Mum would like a staff room.\n\nAnd Pim, who isn't hers? \"Same school,\" said Aqqaluk. \"She hasn't got a second kind of patience. She barely has the first.\"",
   "event": {
    "kind": "update",
    "title": "First winter on the ice; heading back west"
@@ -614,8 +614,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Three against one",
-  "text": "At the midday rest, the collar jiggled and rolled for ages. That's a mother being wrestled. Three against one.\n\nLisa at her neck. Koen at her legs. Pim on her head, shouting orders nobody follows.\n\nThen one big shove, and quiet. Mum won.\n\nBears really do return to good hunting spots they remember, sometimes year after year. Mum walked back towards her first seal of the winter."
+  "title": "Three against Mum",
+  "text": "At the midday rest, the collar jiggled and rolled for ages. That's a mother being wrestled.\n\nLisa at her neck, very serious, as if it were a training exercise. Koen at her legs, giggling in bear. Pim on her head, shouting orders nobody follows.\n\nThen one big, gentle shove, and quiet. Mum wins. She always wins. She lets them think it was close.\n\nAfterwards she walked back towards a spot where she caught a seal before. Bears remember the best tables."
  },
  {
   "date": "2026-12-28",
@@ -630,8 +630,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "A seal under the aurora",
-  "text": "The big burst on the collar again, under the northern lights. Another seal!\n\nA ringed seal is a polar bear's favourite meal, and Mum eats mostly the blubber, the fat layer, which has loads of energy.\n\nSo tonight: three cubs eating under a green sky. Koen looking up between bites to check the weather. Pim with his whole head in it.\n\nThe fox waits nearby. Its turn comes later.",
+  "title": "Dinner under the green lights",
+  "text": "The pounce on the collar again, under the northern lights. Another seal! Hooray!\n\nMum mostly eats the blubber, the thick fat under a seal's skin. It's packed with energy, like the bear version of a chocolate bar.\n\nPicture it: dinner under a glowing green sky. Lisa eating neatly, Pim with his whole head in, Koen looking up between bites to check the weather.\n\nThe fox waits nearby, napkin on, for the second sitting.",
   "event": {
    "kind": "event",
    "title": "A second seal, nineteen days after the first"
@@ -650,8 +650,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Someone arrives too late",
-  "text": "Mum was lying by her seal, full and happy. Then a sudden burst, and she walked away fast without stopping.\n\n\"Something bigger,\" said Aqqaluk. \"A young male, smelling the seal.\" Mothers with cubs don't argue with males. They leave.\n\nSomeone young, in a hurry, arriving just after dinner. Maren has decided it was Sam. He got a fine breakfast. He could have had dinner if he'd come politely."
+  "title": "Sam arrives just after dinner",
+  "text": "Mum was lying by her seal, full and happy. Then suddenly up, and away, fast, without a backward glance.\n\n\"Something bigger,\" said Aqqaluk. \"A young male, smelling dinner.\" Mothers with cubs don't argue with males. They pack up the picnic and go.\n\nSomeone young, in a big hurry, arriving just too late? Maren has decided it was Sam. He got a lovely breakfast. Had he come politely, he might have been asked to dinner."
  },
  {
   "date": "2026-12-30",
@@ -666,8 +666,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Report card",
-  "text": "End-of-year report card!\n\nMum: lean but hunting. Good work. Lisa: Private, keen, always in front. Koen: three storms, three defeats, nose still up. Pim: smallest, busiest, still sure he's grown up. Sam: fast, fed, slightly less fed than he could be. The eagle: perfect attendance.\n\nIda, the ice expert, says the family is in the nicest ice in the bay. \"Tell them I said so.\"",
+  "title": "The family's report card",
+  "text": "End-of-year report card!\n\nMum: a bit thin, still hunting, still patient. Gold star. Lisa: always in front, takes everything seriously, would like a clipboard. Koen: three storms, three defeats, nose still up. Pim: smallest, busiest, sure he's a grown-up. Sam: fast, fed, could be more fed. The eagle: perfect attendance, many opinions.\n\nIda, the ice expert, says the family has the nicest ice in the whole bay. \"Tell them I said so.\"",
   "event": {
    "kind": "update",
    "title": "Lean but working; about 175 kg, give or take"
@@ -687,7 +687,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Fireworks and grumpy dogs",
-  "text": "The Thursday eagle came over the harbour at noon to see the old year out. Maren waved. She's not proud of it.\n\nA year ago, Mum was in a snow den having two cubs the size of guinea pigs. Newborn polar bears are tiny, blind and almost bald. Look at them now!\n\nAt midnight rockets went up over the harbour. The dogs howled for ages, more complaining than celebrating.\n\nHappy New Year, everybody. Even Sam.",
+  "text": "The Thursday eagle flew over the harbour at noon to see the old year out. Maren waved. She is not proud of it.\n\nA year ago, Mum was in a snow den having two cubs the size of guinea pigs. Newborn polar bears are tiny, blind and almost bald. Look at them now: loud, fluffy and in charge.\n\nAt midnight rockets went up. The sled dogs howled for ages, like grumpy uncles who wanted an early night.\n\nHappy New Year, everybody. Even Sam.",
   "notes": [
    {
     "after": 3,
