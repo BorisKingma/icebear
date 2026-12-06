@@ -77,6 +77,14 @@ test('every post is one small story: 40 to 90 words, short paragraphs, no markdo
   for (const e of ENTRIES) assert.ok(e.place && Number.isFinite(e.km) && Number.isFinite(e.tempC) && e.weather, `${e.date}: its facts`);
 });
 
+test('every post has its own title (the feed must not show a later day\'s title early)', () => {
+  const seen = new Map();
+  for (const e of ENTRIES) {
+    assert.ok(!seen.has(e.title), `${e.date}: "${e.title}" is already the title of ${seen.get(e.title)}`);
+    seen.set(e.title, e.date);
+  }
+});
+
 test('only the invented cast is named', () => {
   // Lisa and Koen, the yearlings, Sam the lone young male and Pim the adopted cub are the owner's own choice
   // (2026-12-02): the one exception to invented names.
