@@ -35,8 +35,14 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   summer 2026 on land on Baffin Island; walked out on the new fast ice off Clyde River in late November 2026.
 - The **two yearlings** are not collared; known only by sightings. They still nurse sometimes. On 7 Dec 2026 Naja
   names them **Lisa** (the bigger, a female) and **Koen** (the smaller, a male): the owner's choice of names
-  (2026-12-02), the one exception to invented names. Koen plays with the wind (the expedition's unofficial
-  meteorologist; the tally "Koen vs. wind" runs from 0–0 on 7 Dec to 2–33 on 30 Nov). Lisa leads and explores and
+  (2026-12-02), the one exception to invented names. Since §17 (2026-12-06) **Koen is the professor**: the smallest
+  cub and the cleverest bear. His wind games are experiments (stand tall and you become a sail; the wind is slower
+  near the ground; feathers follow the gully; a control day with no wind); his theories are true and the fun is in
+  the landing (right about thin ice, then he stands up to bow: crack). The post's one fact often comes from him in
+  kid words. Lisa asks "Report, Professor?", Pim brings him things to study (and eats them), Sam rushes off before
+  he finishes, the eagle is unimpressed, Mum is quietly proud. Curious, never smug. Retold so far (R3515): his posts
+  on 6, 7, 9, 13, 18, 25, 28 to 30 Sep, 1, 4, 19 Oct, 5, 16, 26 Nov, 15, 22 Dec, 4, 13, 15 Jan, 7, 23 Feb, 3, 17 Mar,
+  12 Apr, 3, 19, 22 May, 4, 13, 25 Jun, 4, 11 Jul, 10, 14, 27 Aug, 3, 21 Oct, 2, 6, 20 Nov. The tally "Koen vs. wind" runs from 0–0 on 7 Dec to 2–33 on 30 Nov). Lisa leads and explores and
   rises in rank: Private 7 Dec, Corporal (in absentia) 12 Jan, Lieutenant of the Ridge 23 Feb, Captain (acting) of
   the lead 28 Mar, Major 19 Apr (her first seal, a pup from a lair), Colonel 9 Jun, Brigadier 27 Jul, General 14 Sep,
   Field Marshal 15 Oct. The rank rides on the day's life event (`"rank"` in tools/events.json); the page shows it as

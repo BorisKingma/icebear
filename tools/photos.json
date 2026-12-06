@@ -16,7 +16,7 @@
   ],
   "2026-09-09": [
    {
-    "caption": "Koen versus the gale, chasing seaweed and one feather. Lisa on her boulder, in charge of the whole beach.",
+    "caption": "Koen's gale experiment: one pebble, one feather, one very long chase. Lisa on her boulder, in charge of the beach.",
     "prompt": "A gale on a dark gravel beach on the Baffin Island coast in September: a small slight polar bear cub of the year (about 8 months old, no collar) bounding after a strand of kelp and a white gull feather blowing along the stones, fur blown flat by the wind, spray; behind it a slightly bigger cub of the same age standing on a large boulder, head up, surveying the beach; grey whitecapped sea, low dark clouds. Exactly two cubs, no adult bear."
    }
   ],
@@ -204,11 +204,11 @@
     "prompt": "Telephoto aerial photograph over sea ice: two yearling polar bears (no collars), one clearly bigger than the other, looking up at the aircraft, standing on wind-packed snow beside a pressure ridge, low winter sun, crisp shadows, slight grain."
    },
    {
-    "caption": "Snow blowing off the ridge. Koen stood up into the gust and got bowled over. Lisa did not budge.",
+    "caption": "Snow blowing off the ridge. Koen stood up to study the plane, and the gust studied him. Lisa did not budge.",
     "prompt": "Use case: photorealistic-natural Asset type: standalone documentary field photograph, landscape 3:2, intended final size 1536 x 1024 px Primary request: A telephoto aerial photograph from a small survey aircraft at about 150 m over rough sea ice in Baffin Bay on 2027-02-23. Exactly three bears, all clearly visible: the smaller yearling tumbling on its back in a gust of blowing snow, paws in the air; the bigger yearling standing on top of a pressure ridge a little ahead; the collared mother a little way off. Preserve readable spacing between all three animals and show enough rough ice to establish the aerial viewpoint. Scene/backdrop: Rough Arctic sea ice with pressure ridges and blowing snow across the surface. Subject: An adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, wearing a dark grey GPS radio collar with a small box under the throat. Her two yearlings are about 13-17 months old, have NO collars, and each is about half to two-thirds her size; the bigger one is female and bolder, the smaller one is male and slighter. Exactly three bears. Style/medium: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and telephoto lens; natural colour, observational and unstaged. Composition/framing: Telephoto aerial view from about 150 m; all three bears fully in frame and individually identifiable against the snow and ice. Lighting/mood: Low pink-gold late-February Arctic sun with long shadows; spindrift blowing across the snow. Constraints: True Arctic light for Baffin Bay in late February. Exactly three bears, all visible. No text, no logos, no watermark, no frame, no human faces. Avoid: Extra or duplicated bears, collars on either yearling, people, aircraft parts in frame, cinematic grading, illustration, or mockup.",
     "notes": [
      {
-      "text": "← Koen, losing to the wind again",
+      "text": "← Koen, collecting data, upside down",
       "x": 0.31,
       "y": 0.8
      },
@@ -270,7 +270,7 @@
     "prompt": "A ringed seal birth lair dug open from above by a polar bear in a snowdrift beside a pressure ridge on fast ice: a broken snow roof, a hollow chamber, a little blood and fur at the bottom around a small breathing hole, large paw prints around the edge, bright March sun."
    },
    {
-    "caption": "Koen's slide. Up, down, up, down. Aqqaluk counted the grooves and didn't need to say whose.",
+    "caption": "Koen's slide. Up, down, up, down: belly versus paws, tested again and again. Aqqaluk didn't need to say whose.",
     "prompt": "Use case: photorealistic-natural Asset type: standalone documentary field photograph, landscape 3:2, intended final size 1536 x 1024 px Primary request: Looking down a wind-packed snowdrift beside a pressure ridge on sea ice in bright March sun, on 2027-03-28. NO bears in the picture, no people. Show a smooth belly-slide groove made by a young bear sliding down the drift, with small yearling paw prints climbing back up beside it. The slide and climb have been repeated many times, so the drift is grooved over and over. A line of big adult polar bear prints passes by at the foot of the drift. Scene/backdrop: Wind-packed snowdrift beside a pressure ridge on Arctic sea ice. Subject: Repeated belly-slide grooves and small yearling paw prints climbing back up; one line of large adult polar bear prints at the foot of the drift. No animals present. Style/medium: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a wide lens; natural colour, observational and unstaged. Composition/framing: Looking down the length of the snowdrift; show the repeated parallel slide-and-climb marks and adult track line clearly, landscape 3:2. Lighting/mood: Bright March Arctic sun with natural snow detail and crisp but realistic shadows. Constraints: True Arctic light for Baffin Bay in March. Exactly the described track evidence; no bears and no people. No text, no logos, no watermark, no frame, no human faces. Avoid: Any bears, people, dogs, sledges, additional animals, blood, cinematic grading, illustration, or mockup.",
     "notes": [
      {
@@ -283,7 +283,7 @@
   ],
   "2027-03-30": [
    {
-    "caption": "Naja's drawing above the kettle: Mum, Lisa, Pim right behind Lisa, and Koen sniffing the wind.",
+    "caption": "Naja's drawing above the kettle: Mum, Lisa, Pim right behind Lisa, and Koen measuring the wind with his nose.",
     "prompt": "A child's crayon drawing taped to a wooden wall: a big white polar bear with a dark collar and two smaller bears, blue sea ice, a yellow sun, simple and joyful, no writing on it, with the edge of a window and a mug on a shelf beside it, warm daylight."
    }
   ],
@@ -315,7 +315,7 @@
     "prompt": "A Greenlandic dog team resting on sea ice in a fan formation, thick-coated sled dogs lying in the snow, a wooden sledge with a reindeer-skin and a rifle case, bright April sun, pressure ridges behind, no people's faces."
    },
    {
-    "caption": "Koen up on his back legs, nose into the gust. The gust sat him down. Pim was busy with the seal.",
+    "caption": "Koen up on his back legs, nose into the gust, working out where it will carry the seal skin. Pim was busy with the seal.",
     "prompt": "Use case: photorealistic-natural Asset type: standalone documentary field photograph, landscape 3:2, intended final size 1536 x 1024 px Primary request: A telephoto photograph from a dog sledge across flat sea ice in bright April sun with a low ground blizzard, snow streaming along the surface, on 2027-04-12. Exactly three bears: in the foreground-middle the smaller yearling stands upright on its hind legs into the wind, nose held high, fur blown back; behind it the bigger yearling and the collared mother are at a dug-out seal lair, a broken snow hollow with no blood. Scene/backdrop: Flat Arctic sea ice with low ground blizzard and a dug-out seal lair, a broken snow hollow. Subject: An adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, wearing a dark grey GPS radio collar with a small box under the throat. Her two yearlings are about 13-17 months old, have NO collars, and each is about half to two-thirds her size; the bigger one is female and bolder, the smaller one is male and slighter. Exactly three bears. Style/medium: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and telephoto lens; natural colour, observational and unstaged. Composition/framing: Telephoto view from a dog sledge; flat ice and blowing snow establish distance. The smaller yearling is clearly upright in the foreground-middle; the other two bears remain visible behind at the lair. Lighting/mood: Bright April Arctic sun with low ground blizzard, snow streaming along the surface. Constraints: True Arctic light for Baffin Bay in April. Exactly three bears, all visible. No blood. No text, no logos, no watermark, no frame, no human faces. Avoid: Extra or duplicated bears, collars on either yearling, people or sledge visible in frame, dogs visible in frame, blood, cinematic grading, illustration, or mockup.",
     "notes": [
      {

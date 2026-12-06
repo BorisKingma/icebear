@@ -71,7 +71,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Koen goes to meet the storm",
-  "text": "The storm arrived in the night and rattled every window in town. Out on the ice, Mum lay down with her back to the wind, cubs tucked behind her. Pim in the middle, warmest seat in the house.\n\nAnd Koen? Nose out. Into the storm. To see who was making all that noise and have a word with them.\n\nUnder thick fur and a layer of fat, a polar bear stays so warm that a storm is mostly just loud. Like a toddler.",
+  "text": "The storm arrived in the night and rattled every window in town. Out on the ice, Mum lay down with her back to the wind, cubs tucked behind her. Pim in the middle, warmest seat in the house.\n\nAnd Koen? Nose out, into the storm, measuring it.\n\nHis finding: wind feels colder because it blows away the warm air next to your skin. Thick fur keeps that warm air in place. So for a bear, a storm is mostly just loud. Like a toddler.",
   "notes": [
    {
     "after": 2,
@@ -278,10 +278,10 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Koen tries to eat the steam",
-  "text": "So that's why they marched: open water! Where the ice cracks, seals come up to breathe. Bears know that.\n\nSteam curled off the water, and Koen spent all morning trying to catch it in his mouth. Bites: zero. Enthusiasm: enormous.\n\nCorporal Lisa patrolled the whole edge, to meet the neighbours. Pim sat down and growled at the water until it stopped steaming. It didn't. He's still sure it was about to.",
+  "text": "So that's why they marched: open water! Where the ice cracks, seals come up to breathe.\n\nSteam curled off the water. Koen knew why: the sea is warmer than the freezing air above it, so it steams, like your breath on a cold morning. Sea smoke, it's called.\n\nThen he spent all morning trying to catch some in his mouth, to see if it was warm. Bites: zero. Theory: still correct.\n\nCorporal Lisa patrolled the edge. Pim growled at the steam. It kept steaming.",
   "event": {
    "kind": "update",
-   "title": "Fair to good; Koen versus the frost smoke"
+   "title": "Fair to good; Koen explains the sea smoke"
   }
  },
  {
@@ -320,11 +320,11 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Snowflakes on a snowflake",
-  "text": "A whole day of walking in soft falling snow. Mum in front, Lisa at her shoulder, Pim at Lisa's heels, Koen at the back with his nose up.\n\nMum's real name, Aputsiaq, means \"little snowflake\". So snowflakes fell all day on a snowflake. Koen tried to eat every one. Pim tried to eat Koen's.\n\nCubs stay with Mum for about two and a half years. Learning to catch a seal takes that long. Learning to share snowflakes takes longer.",
+  "text": "A whole day of walking in soft falling snow. Mum's real name, Aputsiaq, means \"little snowflake\". So snowflakes fell all day on a snowflake.\n\nKoen caught one on his nose and went cross-eyed counting. Six arms. Another one: six. Every snow crystal has six sides, because that's the shape frozen water likes to make.\n\nHe was about to announce this when Pim ate the snowflake off his nose. The data is gone. The result stands.",
   "notes": [
    {
     "after": 2,
-    "text": "Weather by Koen: light snow. Correct, I assume."
+    "text": "Weather by Koen: light snow, six-sided. Correct."
    }
   ]
  },

@@ -355,10 +355,10 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Koen tries to catch the sky",
-  "text": "The northern lights came out tonight, green with a pink edge, like a disco nobody invited Maren to. At that exact moment, Mum's collar showed a scramble.\n\nMaren's theory: Koen jumped to catch the lights and landed on Mum. Pim copied Koen and landed on Koen.\n\nBad news for Koen: the lights glow far above where planes fly. He'll need a bigger jump. He is working on it.",
+  "text": "The northern lights came out tonight, green with a pink edge. At that exact moment, Mum's collar showed a scramble.\n\nMaren's theory: Koen jumped at the lights. Odd, because Koen knows they glow far above where planes fly, where tiny bits from the Sun hit the air.\n\nSo why jump? To check. A good scientist checks.\n\nHe landed on Mum. Pim copied him and landed on Koen. Result: lights still up there.",
   "notes": [
    {
-    "after": 2,
+    "after": 3,
     "text": "The raven took a mitten off my radiator. What does it do with one?"
    }
   ]
@@ -509,16 +509,16 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Koen forecasts the storm",
-  "text": "Aqqaluk was right: a big storm. The collar said: lying still.\n\nAqqaluk says young bears can smell weather coming. So Maren imagines Koen standing up in the night, nose high, like a furry weather station. Then the wind sat him down. Hard.\n\nPolar bears are great at storms. They curl up and let the snow cover them like a blanket, and snow keeps the heat in. A snow day, bear style.",
+  "text": "Koen forecast the storm before anyone. He sat down, facing the open sea, nose working hard: the wind had turned and smelled of salt water.\n\n\"Report, Professor?\" asked Lisa. Koen lay down. Report received.\n\nHours later the storm came, and the family let the snow cover them like a duvet. Snow is full of tiny air pockets, and trapped air keeps the heat in.",
   "notes": [
    {
     "after": 2,
-    "text": "Koen vs. wind: 0–3, I assume. Forecast by Koen: sit down. Correct."
+    "text": "Koen vs. wind: 0–3, I assume. Forecast by Koen: lie down. Correct."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Koen forecasts the storm by sitting in it"
+   "title": "Koen forecasts the storm by the smell of the sea"
   }
  },
  {
