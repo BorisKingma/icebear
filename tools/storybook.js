@@ -1,7 +1,7 @@
 // §19 (the owner, 2026-12-06): every post is one small adventure from a funny children's book. The bears are the
 // heroes and talk; humans are cameos, never the one who explains the day; one thread, not four.
 // The months already retold in this shape; the next writer adds a month here when it is done.
-export const STORYBOOK_MONTHS = ['2026-09', '2026-10', '2026-11', '2026-12', '2027-01', '2027-02', '2027-03', '2027-04'];
+export const STORYBOOK_MONTHS = ['2026-09', '2026-10', '2026-11', '2026-12', '2027-01', '2027-02', '2027-03', '2027-04', '2027-05'];
 
 const HUMANS = /\b(Maren|Holt|Kunuk|Tagak|Naja|Aqqaluk|Ida|Pipaluk|Jens|Bjarne)\b/g;
 const BEARS = /\b(Lisa|Koen|Pim|Mum|Sam|cubs?|bears?|eagle|fox|raven|seal)\b/i;
