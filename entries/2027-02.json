@@ -91,7 +91,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Every team has one",
-  "text": "Maren rode out on the frozen fjord with Aqqaluk and his sled dogs. The dogs run in a fan, each on its own line, so their weight is spread out over the ice.\n\nOne young dog spent the whole trip trying to bite the wind. \"Every team has one,\" said Aqqaluk. \"Every family has one,\" said Maren. They both thought of Koen.\n\nOut on the ice, the sun peeked over the family for the first time this year. Pim walked straight towards it. Lisa went after him, sighing.",
+  "text": "Maren rode out on the frozen fjord with Aqqaluk and his sled dogs. The dogs run in a fan, each on its own line, so their weight is spread out over the ice.\n\nOne young dog kept its nose high the whole trip, reading the wind before every turn. \"Every team has one,\" said Aqqaluk. \"The one who thinks ahead.\" Maren thought of Koen.\n\nOut on the ice, the sun peeked over the family for the first time this year. Pim walked straight towards it. Lisa went after him, sighing.",
   "photos": [
    {
     "src": "/photos/2027-02-05-1-1718b043237a7f2c.webp",
@@ -448,14 +448,14 @@
    "title": "The Big Walk to Greenland"
   },
   "title": "All three! Seen from the air",
-  "text": "A beep in the headphones, and there she was: a pale yellow shape on the white ice. Polar bears often look a bit yellow next to snow. Then three smaller shapes. ALL THREE!\n\nLisa stood on a pressure ridge before Mum got there, inspecting the plane. Pim scrambled after her. Koen stood up on his back legs to study the plane, probably working out how it stays up.\n\nA gust knocked him over. He got up and carried on studying. That's our professor.",
+  "text": "A beep in the headphones, and there she was: a pale yellow shape on the white ice. Polar bears often look a bit yellow next to snow. Then three smaller shapes. ALL THREE!\n\nLisa stood on a pressure ridge before Mum got there, inspecting the plane. Pim scrambled after her. Koen sat low, out of the gusts, and studied the plane, probably working out how it stays up. Lisa counted its passes. That's our professor, and our lieutenant.",
   "notes": [
    {
-    "after": 2,
+    "after": 1,
     "text": "Lisa promoted: Lieutenant of the Ridge. In person, this time."
    },
    {
-    "after": 2,
+    "after": 1,
     "text": "Koen vs. wind: 0–10. Witnessed from the air."
    }
   ],
@@ -466,14 +466,14 @@
    },
    {
     "src": "/photos/2027-02-23-2-9d4d224676a54b96.webp",
-    "caption": "Lisa and Koen up close. Lisa in front on the ridge, as usual. Pim is just out of the picture behind her."
+    "caption": "Lisa and Pim up close, looking up at the plane. Koen is just out of the picture, working out how it stays up."
    },
    {
     "src": "/photos/2027-02-23-3-ce256233ed8a18c6.webp",
-    "caption": "Snow blowing off the ridge. Koen stood up to study the plane, and the gust studied him. Lisa did not budge.",
+    "caption": "Snow blowing off the ridge. Pim stood up to see the plane, and the gust sat him down. Koen had said so. Lisa did not budge.",
     "notes": [
      {
-      "text": "← Koen, collecting data, upside down",
+      "text": "← Pim, sat down by the gust",
       "x": 0.31,
       "y": 0.8
      },
@@ -561,7 +561,7 @@
    "title": "The Big Walk to Greenland"
   },
   "title": "Lisa takes the long dry way",
-  "text": "The family walked along the crack all day, looking for its end, or for ice thick enough to hold them.\n\nSam took one wet minute. Mum is taking one long dry day.\n\nLieutenant Lisa walked in front, testing the edge with a paw, like Aqqaluk with his chisel. She nudged Pim away from it. Twice. Koen came behind, nose in the sea smoke.\n\nWet fur gets cold fast, so a dry detour is worth every step. Even the boring ones.",
+  "text": "The family walked along the crack all day, looking for its end. Sam took one wet minute. Mum is taking one long dry day.\n\nLisa's way: walk in front, test the edge with a paw, nudge Pim away from it. Twice. Koen's way: open water steams in the cold, so where the sea smoke stops, the crack stops. He walked towards the end of the smoke.\n\nWet fur gets cold fast, so a dry detour is worth every step. Even the boring ones.",
   "event": {
    "kind": "event",
    "title": "55 km along the lead behind Lisa: the long way"

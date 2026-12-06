@@ -314,3 +314,31 @@ test('Koen the professor (§17): his card says so, and his science runs through 
   // The family asks him: Lisa's "Report, Professor?" turns up more than once.
   assert.ok(ENTRIES.filter((e) => /Report, Professor\?/.test(e.text)).length >= 3, 'Lisa asks the professor');
 });
+
+test('Lisa and Koen are twins with two methods, Pim the youngest (§18)', () => {
+  const html = fs.readFileSync(path.join(root, 'public/index.html'), 'utf8');
+  const about = fs.readFileSync(path.join(root, 'public/about.html'), 'utf8');
+  const card = (name) => html.match(new RegExp(`<b>${name}</b><span>([^<]*)</span>`))[1];
+  assert.match(card('Koen'), /twin/i, "Koen's card");
+  assert.match(card('Lisa'), /twin/i, "Lisa's card");
+  assert.match(card('Pim'), /youngest/i, "Pim's card");
+  // Nothing calls Koen smaller or clumsy: no sentence names him and then makes him small, a clown or a tumbler, or
+  // calls a cub small and then names him (what a sentence says about Pim, up to the next comma, does not count).
+  const words = String.raw`smaller|smallest|small (?:bear|cub|one|yearling)|little (?:bear|cub|one|professor)|tiny (?:bear|cub)|runt|clums\w*|clown\w*|fell over|falls over|fell off|tumbl\w*|upside down|rolled all the way|silly`;
+  const unkind = new RegExp(String.raw`\bKoen\b[^.!?]*\b(${words})\b|\b(small|smaller|smallest|little|tiny) (cub|one|bear|yearling)\b[^.!?]*\bKoen\b`, 'i');
+  const texts = [card('Koen'), ...about.replace(/<[^>]+>/g, ' ').split(/(?<=[.!?])\s+/)];
+  for (const e of ENTRIES) {
+    texts.push(e.title || '', e.event?.title || '', ...(e.notes || []).map((n) => n.text));
+    for (const p of e.photos || []) texts.push(p.caption, ...(p.notes || []).map((n) => n.text));
+    texts.push(...e.text.split(/(?<=[.!?])\s+|\n+/));
+  }
+  const found = texts.filter((s) => unkind.test(s.replace(/\bPim\b[^,.;]*/g, '')));
+  assert.deepEqual(found, [], 'sentences that make Koen small or clumsy');
+  // The same problem solved two ways: Lisa tries and counts, Koen reasons it out, in every season.
+  const both = ENTRIES.filter((e) => /Lisa's way/.test(e.text) && /Koen's way/.test(e.text));
+  assert.ok(both.length >= 12, `${both.length} posts show both methods`);
+  const seasons = { autumn: ['09', '10', '11'], winter: ['12', '01', '02'], spring: ['03', '04', '05'], summer: ['06', '07', '08'] };
+  for (const [season, months] of Object.entries(seasons)) {
+    assert.ok(both.filter((e) => months.includes(e.date.slice(5, 7))).length >= 2, `${season}: both methods`);
+  }
+});

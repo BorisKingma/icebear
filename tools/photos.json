@@ -1,6 +1,6 @@
 {
  "note": "The diary's photographs: made by an image model (Codex, via autodev's designer), as if taken by Maren in the field. public/photos/<date>-<n>.webp; tools/build-track.js adds a day's photos to its entry when the file exists.",
- "style": "Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a telephoto or wide lens; natural colour, true Arctic light for the date and latitude, no text, no logos, no watermark, no frame. The bear: an adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, a dark grey GPS radio collar with a small box under the throat. Her two yearlings (about 15 to 19 months old): no collars, each about half to two-thirds her size, the bigger one bolder, the smaller one slighter. People appear only small, from behind or at a distance, invented, faces not recognisable.",
+ "style": "Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a telephoto or wide lens; natural colour, true Arctic light for the date and latitude, no text, no logos, no watermark, no frame. The bear: an adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, a dark grey GPS radio collar with a small box under the throat. Her two yearlings, twins (about 15 to 19 months old): no collars, each about half to two-thirds her size, the same size as each other. The adopted cub Pim is younger and clearly smaller. People appear only small, from behind or at a distance, invented, faces not recognisable.",
  "photos": {
   "2026-09-02": [
    {
@@ -226,15 +226,15 @@
     "prompt": "Aerial photograph from a small survey aircraft at about 150 m over rough pack ice in Baffin Bay in late February: an adult female polar bear with a dark GPS collar walking, two yearling polar bears close behind her, their long shadows in low pink-gold sunlight, pressure ridges and refrozen leads."
    },
    {
-    "caption": "Lisa and Koen up close. Lisa in front on the ridge, as usual. Pim is just out of the picture behind her.",
+    "caption": "Lisa and Pim up close, looking up at the plane. Koen is just out of the picture, working out how it stays up.",
     "prompt": "Telephoto aerial photograph over sea ice: two yearling polar bears (no collars), one clearly bigger than the other, looking up at the aircraft, standing on wind-packed snow beside a pressure ridge, low winter sun, crisp shadows, slight grain."
    },
    {
-    "caption": "Snow blowing off the ridge. Koen stood up to study the plane, and the gust studied him. Lisa did not budge.",
+    "caption": "Snow blowing off the ridge. Pim stood up to see the plane, and the gust sat him down. Koen had said so. Lisa did not budge.",
     "prompt": "Use case: photorealistic-natural Asset type: standalone documentary field photograph, landscape 3:2, intended final size 1536 x 1024 px Primary request: A telephoto aerial photograph from a small survey aircraft at about 150 m over rough sea ice in Baffin Bay on 2027-02-23. Exactly three bears, all clearly visible: the smaller yearling tumbling on its back in a gust of blowing snow, paws in the air; the bigger yearling standing on top of a pressure ridge a little ahead; the collared mother a little way off. Preserve readable spacing between all three animals and show enough rough ice to establish the aerial viewpoint. Scene/backdrop: Rough Arctic sea ice with pressure ridges and blowing snow across the surface. Subject: An adult female polar bear, about 11 years old, lean but well-built, creamy-white coat slightly yellowish on the flanks, wearing a dark grey GPS radio collar with a small box under the throat. Her two yearlings are about 13-17 months old, have NO collars, and each is about half to two-thirds her size; the bigger one is female and bolder, the smaller one is male and slighter. Exactly three bears. Style/medium: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and telephoto lens; natural colour, observational and unstaged. Composition/framing: Telephoto aerial view from about 150 m; all three bears fully in frame and individually identifiable against the snow and ice. Lighting/mood: Low pink-gold late-February Arctic sun with long shadows; spindrift blowing across the snow. Constraints: True Arctic light for Baffin Bay in late February. Exactly three bears, all visible. No text, no logos, no watermark, no frame, no human faces. Avoid: Extra or duplicated bears, collars on either yearling, people, aircraft parts in frame, cinematic grading, illustration, or mockup.",
     "notes": [
      {
-      "text": "← Koen, collecting data, upside down",
+      "text": "← Pim, sat down by the gust",
       "x": 0.31,
       "y": 0.8
      },
