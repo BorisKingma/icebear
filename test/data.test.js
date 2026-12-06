@@ -351,8 +351,10 @@ test('adventures like a funny children\'s book (§19): the animals talk, one thr
     assert.deepEqual(storyShape(e.text), [], `${e.date} "${e.title}"`);
     assert.ok(words(e.text) >= 40 && words(e.text) <= 90, `${e.date}: ${words(e.text)} words`);
   }
-  // The months the owner can read live are retold first.
-  assert.ok(STORYBOOK_MONTHS.includes('2026-09'), 'September is retold');
+  // Every written month is retold in this shape.
+  const months = [...new Set(ENTRIES.map((e) => e.date.slice(0, 7)))];
+  assert.deepEqual(months.filter((m) => !STORYBOOK_MONTHS.includes(m)), [], 'months not yet retold');
+  assert.equal(retold.length, ENTRIES.length, 'every post is retold');
   // The check itself: a field report with a human explaining and no animal speaking fails it.
   assert.deepEqual(storyShape('Kunuk read the tracks. Kunuk said the cub had jumped.\n\nThe sea, the eagle and Sam were there too.'),
     ['no animal speaks', 'humans named 2 times (Kunuk): a cameo at most', 'three threads or more: Sam, eagle, human']);
