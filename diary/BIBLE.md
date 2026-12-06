@@ -49,7 +49,9 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   7 May, Summer Camp on the Beach 27 Jul, Hello Again, Ice! 17 Nov). §16 also asks: "Mum" in titles and text (her
   name Aputsiaq only where Naja names her or a child asks), each animal a character readers know from home (Lisa the
   little boss, Koen the clown, Pim the dreamer, Sam the go-getter, tired funny Mum, the judging eagle), a joke for
-  kids with a wink for grown-ups, storms and hunger told cosy or brave. Lessons are never stated: no "lesson", no
+  kids with a wink for grown-ups, storms and hunger told cosy or brave. Retold in this voice so far: September to
+  December 2026 (all days), and 10 Mar, 5 Jun, 19 Sep, 14 Oct 2027; the rest of 2027 still reads in the earlier
+  Tilly voice. Lessons are never stated: no "lesson", no
   moral, no margin note that spells one out; the story shows it (check-diary and the tests fail on the words).
 - **Sam**: a young lone male, about three and a half, yellow ear tag in his left ear (tagged as a cub in 2024).
   Always first, always in a hurry, and he succeeds, but each time he could have done more by waiting or working with
