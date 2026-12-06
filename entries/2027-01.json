@@ -13,10 +13,10 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Happy New Year from the bear pile",
-  "text": "Happy New Year! In town, fireworks. Out on the ice, Mum lay down for a nap. Big mistake.\n\nThree cubs climbed on at once. Koen slid off the far side. Lisa climbed back up, very dignified, like a queen onto a throne. Pim held on longest and announced he had won the new year.\n\nA mother polar bear is a mountain, a bed and a playground, all in one. Nobody asked the mountain.",
+  "text": "Mum lay down for a New Year nap. Big mistake.\n\nThree cubs climbed on at once. \"Mountain!\" Koen slid down the far side on purpose. \"Testing the slope.\" Lisa climbed back up like a queen onto a throne. Pim held on longest. \"I won the new year!\"\n\n\"Nobody asked the mountain,\" sighed Mum.\n\nA mother polar bear is a mountain, a bed and a playground, all in one. This mountain went back to sleep.",
   "notes": [
    {
-    "after": 2,
+    "after": 3,
     "text": "Koen vs. wind, season two: 0–3. Carried over from December."
    }
   ]
@@ -34,8 +34,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Birthday cake? Raven took the bread",
-  "text": "Lisa and Koen turn one about now! When they were born in a snow den, each was as small as a guinea pig. Blind, almost bald, tiny. Now they stomp across the frozen sea like they own it.\n\nPim is a little younger and a head shorter. He has decided he is the oldest. Nobody argues with Pim on his birthday. It isn't his birthday.\n\nIn town, Maren put her shopping down to find her key. The raven took the bread. Happy birthday, raven.",
+  "title": "Happy birthday, twins!",
+  "text": "\"Lisa and Koen are one!\" said Mum. \"Born in a snow den, the size of guinea pigs.\"\n\n\"Now we stomp across the sea,\" said Lisa. Stomp, stomp. \"Like we own it.\"\n\n\"Is it my birthday too?\" asked Pim. \"No,\" said Koen. \"You're a bit younger.\" Pim thought about it. \"Then I'm the oldest. Because I've waited longest for my birthday.\"\n\nNobody could follow that sum. So nobody argued. Pim had a lovely not-birthday.",
   "event": {
    "kind": "update",
    "title": "Lisa and Koen turn one, Pim a few weeks behind"
@@ -55,7 +55,13 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Guess who started it",
-  "text": "The collar showed a long stop full of little wiggles, then a dead straight line north.\n\nMaren read it out to Aqqaluk, who knows bears better than any computer. He didn't even look up.\n\n\"They stopped to play. Then she got bored and walked.\" And who started it? \"The small one. The small one always starts it.\" Every grandparent knows this.\n\nThen he moved his dogs out of the wind. A storm is coming. Koen has been waiting his whole life for this."
+  "text": "Mum stopped for a rest. Three cubs started to play. Tag! Wrestle! Roll!\n\n\"Who started it?\" asked Mum. \"Pim,\" said Lisa. \"Pim,\" said Koen. \"Lisa,\" said Pim. \"Pim,\" said everyone.\n\nMum got bored and walked on. Straight north. Three cubs ran after her, still arguing.\n\nKoen stopped and sniffed. The wind smelled heavy. \"Storm tomorrow,\" he said, and his ears went up. He'd been waiting his whole life for this.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Who started it: Pim. Who finished it: Mum."
+   }
+  ]
  },
  {
   "date": "2027-01-04",
@@ -71,11 +77,12 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Koen goes to meet the storm",
-  "text": "The storm arrived in the night and rattled every window in town. Out on the ice, Mum lay down with her back to the wind, cubs tucked behind her. Pim in the middle, warmest seat in the house.\n\nAnd Koen? Nose out, into the storm, measuring it.\n\nHis finding: wind feels colder because it blows away the warm air next to your skin. Thick fur keeps that warm air in place. So for a bear, a storm is mostly just loud. Like a toddler.",
+  "previously": "Koen smelled a storm coming.",
+  "text": "The storm arrived in the night. Whoooo! Mum lay down with her back to the wind. \"Everybody in!\" Lisa and Pim tucked in behind her.\n\nKoen? Nose out, into the storm. \"Measuring.\"\n\n\"Why does wind feel so cold?\" shouted Lisa. \"It blows away the warm air next to your skin,\" shouted Koen. \"Thick fur keeps that warm air in!\"\n\n\"So for us the storm is just...\" \"LOUD,\" said Koen, and tucked in too.",
   "notes": [
    {
-    "after": 2,
-    "text": "Koen vs. wind: 0–4, I assume. He was outnumbered."
+    "after": 3,
+    "text": "Koen vs. wind: 0–4. He was outnumbered."
    }
   ],
   "event": {
@@ -96,12 +103,12 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Maren climbs out the window",
-  "text": "In the morning, Maren couldn't open her front door. Snow was piled up to the handle, smooth as icing on a cake. She climbed out through the kitchen window, like a very polite burglar.\n\nOut on the ice, the bears let the snow cover them like a duvet. Snow is full of trapped air, so it keeps the warmth in.\n\nFour bears in a snowy duvet. One scientist in a window. Guess who was cosier.",
+  "title": "Four bears in a duvet",
+  "text": "All night the snow piled up. By morning the family was a smooth white hump. Like icing on a cake.\n\n\"Is it morning?\" asked Pim, from somewhere inside. \"Can't tell,\" said Lisa. \"It's cosy,\" said Koen. \"Snow is full of trapped air. It keeps the warmth in.\"\n\n\"Then I'm staying,\" said Pim. \"Me too,\" said Lisa. Mum didn't say anything. Mum was asleep.\n\nFour bears in a snowy duvet. The cosiest place on the whole frozen sea.",
   "notes": [
    {
-    "after": 2,
-    "text": "Drift to the door handle. Koen vs. wind: 0–5, I assume."
+    "after": 3,
+    "text": "Koen vs. wind: 0–5. The snow sided with the wind."
    }
   ],
   "photos": [
@@ -125,7 +132,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Free slides for everyone",
-  "text": "The storm is over! Mum stood up and shook off her roof of snow. The wind had left new drifts everywhere, steep and soft. Free slides!\n\nLisa's way: try every drift once and keep score. The fourth drift won. Koen's way: wind packs snow hard and fast, so pick the drift on the windy side. Also the fourth drift.\n\nThey met at the top, nodded, and slid. Pim went down the steepest one head first, which was neither method."
+  "text": "The storm was over. Mum shook off her roof of snow. Fwump! New drifts everywhere, steep and soft. \"SLIDES!\"\n\nLisa's way: try every drift once and keep score. \"Drift four wins.\" Koen's way: \"Wind packs snow hard on the windy side. So: the windy drift.\" Also drift four.\n\nThey met at the top, nodded, and slid. Whoosh!\n\nPim went down the steepest drift head first, shouting \"WHEEE!\" That was neither method. It was the fastest."
  },
  {
   "date": "2027-01-07",
@@ -141,11 +148,11 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Follow that nose",
-  "text": "No seal for a week, and tummies are rumbling. So the family walks like bears on a mission: long, steady steps, noses up.\n\nA polar bear can smell a seal from very far away, even under snow. Its nose is its map, its menu and its alarm clock.\n\nLisa marches in front. Koen sniffs the wind. Pim trots double time, because his legs are shorter. No complaints. Well, a few.\n\nThursday: the eagle circled the harbour, right on time. The town stared at him. He stared back.",
+  "text": "No seal for a week. Tummies rumbled. Grrrumble.\n\n\"Which way is dinner?\" asked Pim. Mum lifted her nose. Sniff. Sniff. \"That way.\"\n\n\"A polar bear can smell a seal from very far away, even under the snow,\" said Koen. \"Our nose is a map, a menu and an alarm clock.\"\n\nOff they marched. Lisa in front. Koen sniffing. Pim trotting double time on short legs. Above them, the Thursday eagle circled, right on time.",
   "notes": [
    {
     "after": 3,
-    "text": "Pim's legs: half the length, twice the steps, no complaints."
+    "text": "Pim's legs: shorter, twice the steps, a few complaints."
    }
   ],
   "event": {
@@ -167,7 +174,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "The hardest job in the world",
-  "text": "Mum stands beside a seal's breathing hole. A seal keeps the hole open by scratching the ice with its claws, then pops up there for air. So Mum waits. Totally still.\n\nThe cubs have to wait too. When you're one, that's the hardest job in the world.\n\nLisa lies down exactly like Mum, very serious. Koen lasts a minute, then pounces on a snowflake. Pim goes off to find the end of the ice.\n\nThe seal swims off to another hole. Of course it does."
+  "text": "Mum stood beside a breathing hole. Totally still. \"Wait,\" she said.\n\nLisa lay down exactly like Mum. Very serious. Koen lay down too. He lasted one minute. Then a snowflake floated past. Pounce!\n\nPim didn't lie down at all. \"I'm going to find the end of the ice.\" \"There isn't one,\" said Lisa. \"I'll check.\"\n\nWaiting is the hardest job in the world when you're one. Under the ice, the seal swam off to another hole. Of course it did."
  },
  {
   "date": "2027-01-09",
@@ -183,7 +190,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Dinner with a pink steam show",
-  "text": "All the dots stayed in one spot for hours. From far away, that's what a seal dinner looks like. Yes!\n\nNearby, steam rose off a crack in the ice, glowing pink. That's sea smoke: the water is much warmer than the freezing air, so it steams like a bowl of soup.\n\nAt the table, blubber first, the bear's favourite pudding. Three cubs push in at once. Pim crawls under everyone's chin. A fox sits nearby, very politely, pretending not to be hungry.",
+  "text": "Splash! Crunch! A seal at last! \"DINNER!\"\n\nNearby, a crack in the ice steamed pink in the morning glow. \"Sea smoke,\" said Koen. \"The water is warmer than the air, so it steams. Like soup.\"\n\n\"I'd rather have the seal,\" said Pim, and crawled under Mum's chin. His favourite seat.\n\nA fox sat nearby, very politely, pretending not to be hungry. \"Are you hungry?\" asked Pim. \"Me? No,\" said the fox. His tummy rumbled.",
   "photos": [
    {
     "src": "/photos/2027-01-09-1-a5b701b301d67d9f.webp",
@@ -209,7 +216,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Sam asks for seconds. Twice.",
-  "text": "In the night, Mum's collar showed two sudden sprints away from her seal, and back.\n\nAqqaluk read it like a letter. \"A young one came for the leftovers. She said no. He came back. She said no, louder.\"\n\nThen she let him have the bones. She was finished anyway. Mums always are, eventually.\n\nA young bear who charges a dinner table twice and leaves with bones and a big grin? That's our Sam. Pim watched him go like a fan watching a rock star.",
+  "text": "Zoom! Sam charged at the family's seal. \"Leftovers? Mine?\" Mum stood up. \"HUFF.\" Sam zoomed off.\n\nZoom! Sam charged again. \"Now?\" Mum stood up. \"HUFF!\" Louder. Off he went.\n\nThen Mum finished, stretched and walked away. \"Now,\" she said.\n\nSam got the bones and a big grin. \"I'm so good at this,\" he said, chewing. Pim watched him like a fan watching a rock star. \"He's so good at this,\" said Pim. Lisa rolled her eyes.",
   "notes": [
    {
     "after": 3,
@@ -235,7 +242,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Does a ridge have a far side?",
-  "text": "Full tummies, slow walk, green northern lights dancing overhead. Lovely.\n\nThey stopped at a pressure ridge: a wall of broken ice blocks, made when two big sheets of ice bump into each other and pile up, like a traffic jam in slow motion.\n\nLisa's way: try three ways up, remember the solid one. Koen's way: see how the blocks lean, and reason it out. Same route. Pim was already over the other side, checking whether ridges have one. They do."
+  "text": "A wall of broken ice blocks stood in the way. A pressure ridge! \"Two sheets of ice bump and pile up,\" said Koen. \"Like a traffic jam in slow motion.\"\n\nLisa's way: try three ways up and remember the solid one. Koen's way: see how the blocks lean, and reason it out. Same route. Again.\n\nThey climbed to the top together. \"We're good,\" said Lisa. \"We're very good,\" said Koen.\n\nPim was already on the far side. \"Hello! Ridges DO have a far side!\""
  },
  {
   "date": "2027-01-12",
@@ -251,11 +258,11 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Corporal Lisa, reporting for duty",
-  "text": "The family walked all day and half the night without stopping once. The longest march of the month!\n\nWhy? Maybe a better smell. Polar bears are champion walkers: their wide paws spread their weight like snowshoes.\n\nLisa led the whole way, chin up. Koen read the wind like a newspaper. Pim said the march was nothing and fell asleep standing up.\n\nAfter a march like that, an army promotes somebody. So Maren did.",
+  "text": "The family walked all day and half the night. The longest march of the month!\n\nLisa led the whole way, chin up. \"Left, right, left, right!\" Koen read the wind like a newspaper. Pim said the march was nothing and fell asleep standing up.\n\nAt last Mum stopped. Koen stood on a block of ice. \"For leading the long march, Lisa is now a Corporal!\"\n\nLisa saluted. Pim saluted, half asleep. Mum was already snoring.",
   "notes": [
    {
     "after": 3,
-    "text": "Lisa promoted: Corporal (in absentia). For the long march."
+    "text": "Lisa promoted: Corporal. For the long march."
    }
   ],
   "event": {
@@ -278,7 +285,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Koen tries to eat the steam",
-  "text": "So that's why they marched: open water! Where the ice cracks, seals come up to breathe.\n\nSteam curled off the water. Koen knew why: the sea is warmer than the freezing air above it, so it steams, like your breath on a cold morning. Sea smoke, it's called.\n\nThen he spent all morning trying to catch some in his mouth, to see if it was warm. Bites: zero. Theory: still correct.\n\nCorporal Lisa patrolled the edge. Pim growled at the steam. It kept steaming.",
+  "text": "Open water! Steam curled off the sea. \"Sea smoke,\" said Koen. \"The sea is warmer than the air above it.\"\n\n\"Is it warm?\" asked Pim. \"Let's find out.\" Koen opened his mouth. Chomp. Nothing. Chomp. Nothing.\n\n\"Result?\" asked Corporal Lisa. \"Bites: zero,\" said Koen. \"Theory: still correct.\"\n\nPim growled at the steam. Grrr. The steam kept steaming. \"It's not scared of me,\" said Pim. \"It's not scared of anything,\" said Koen. \"It's steam.\"",
   "event": {
    "kind": "update",
    "title": "Fair to good; Koen explains the sea smoke"
@@ -297,8 +304,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Achoo! The seal hears a sneeze",
-  "text": "Mum waited at a breathing hole for ages, perfectly still. Then a sudden jump. Then walking. No dinner.\n\nMost hunts go wrong, even for grown-up bears. Somebody probably sneezed. Koen, probably. Or Pim decided to help, which is worse.\n\nIda phoned from Copenhagen with her ice chart. \"Your bears are standing next to one of my dark lines.\" Dark lines are cracks.\n\nThursday, so the eagle sat on the radio mast and watched Maren work. He did not look impressed.",
+  "title": "The eagle on the ice block",
+  "text": "Mum waited at a breathing hole for ages. Then: pounce! Splash. No seal.\n\n\"Most hunts go wrong,\" said Mum, \"even for grown-ups.\" \"Did I sneeze?\" asked Koen. \"No.\" \"Did I help?\" asked Pim. \"No.\" \"Good,\" said Lisa.\n\nHigh on an ice block sat the Thursday eagle, watching. He did not look impressed.\n\n\"He thinks he could do better,\" whispered Pim. \"He'd need much bigger feet,\" whispered Koen.",
   "photos": [
    {
     "src": "/photos/2027-01-14-1-d17e56ddb90f371d.webp",
@@ -320,10 +327,10 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Snowflakes on a snowflake",
-  "text": "A whole day of walking in soft falling snow. Mum's real name, Aputsiaq, means \"little snowflake\". So snowflakes fell all day on a snowflake.\n\nKoen caught one on his nose and went cross-eyed counting. Six arms. Another one: six. Every snow crystal has six sides, because that's the shape frozen water likes to make.\n\nHe was about to announce this when Pim ate the snowflake off his nose. The data is gone. The result stands.",
+  "text": "Snow fell all day. \"Mum's name, Aputsiaq, means little snowflake,\" said Lisa. \"So it's snowing on a snowflake!\"\n\nKoen caught a flake on his nose and went cross-eyed. \"Six arms.\" Another one. \"Six arms. Every snow crystal has six sides. That's the shape frozen water likes.\"\n\nHe was about to announce it properly when Pim leaned over and ate the snowflake off his nose. Slurp.\n\n\"The data is gone,\" said Koen. \"The result stands.\"",
   "notes": [
    {
-    "after": 2,
+    "after": 3,
     "text": "Weather by Koen: light snow, six-sided. Correct."
    }
   ]
@@ -341,8 +348,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Reading the snow like a book",
-  "text": "Aqqaluk took Maren behind the houses to read the snow.\n\n\"The wind writes on it,\" he said. Strong wind carves snow into hard ridges that all point the same way. Hunters can find their way by them, even without stars.\n\n\"And small tracks that go sideways and come back?\" Maren asked.\n\n\"Play,\" he said. \"Or a fox. Mostly play.\"\n\n\"And one small set that goes off alone, far?\" He smiled. \"It comes back. They always come back hungry.\""
+  "title": "The wind writes on the snow",
+  "text": "\"Look,\" said Koen. \"The wind has written on the snow.\" Hard ridges, all pointing the same way.\n\n\"What does it say?\" asked Pim. \"Which way it blew. You could find your way by these, even without stars.\"\n\nLisa followed the ridges in a perfect straight line. \"Like a map!\" Pim followed them sideways, then back, then sideways. \"What does my line say?\" Koen looked at it. \"It says: play.\""
  },
  {
   "date": "2027-01-17",
@@ -357,8 +364,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Maren needs a play pencil",
-  "text": "Maren colours the family's dots on a big map. One pencil for walking, one for hunting, one for napping.\n\nShe needs a fourth pencil, for play. A collar can't tell play from anything else.\n\nToday's track wobbles all over the place. Of course it does. One cub thinks the wind is a game, another thinks everything is a game, and one thinks she's the referee.\n\nAt noon, an orange glow in the south. The sun is nearly back. Everyone is pretending not to be excited."
+  "title": "A pencil for play",
+  "text": "\"What are we doing today?\" asked Pim. \"Walking,\" said Mum.\n\nLisa walked. Koen walked, then chased a gust. Pim walked, ran, rolled, skidded and walked again. Wobble, wobble, zigzag.\n\n\"If someone drew our path,\" said Koen, \"they'd need a special pencil. One for play.\" \"Then we need lots of pencils,\" said Lisa.\n\nAt noon an orange glow lit up the south. \"The sun's coming back!\" whispered Pim. Everyone pretended not to be excited."
  },
  {
   "date": "2027-01-18",
@@ -374,13 +381,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Tap, tap, not yet",
-  "text": "Aqqaluk tested the ice in the fjord with his chisel. Tap, tap, look. Tap. \"Not yet.\" He says it like a dad at the cookie jar.\n\nSea ice has to be thick enough before it's safe. Thin ice bends and cracks. Bears know this too: on thin bits they spread their legs wide, or slide on their tummies like a sled.\n\nOut there, the family walks on good thick ice. Nobody has seen them for weeks, but the dots tell the story.",
-  "notes": [
-   {
-    "after": 2,
-    "text": "Four bears on faith. Faith is holding up well."
-   }
-  ],
+  "text": "Thin new ice lay across a crack. Dark and shiny. \"Can we cross?\" asked Pim.\n\nTap, tap. Lisa tested it with one paw. \"Not yet.\" Koen looked at its colour. \"Dark is thin. Thin bends. Not yet.\"\n\n\"When?\" \"When it's thicker.\"\n\nPim tapped it too. Tap. \"Not yet,\" he said, very wisely, and walked round with everyone else. Then he looked back, just once. \"Next time, ice.\"",
   "photos": [
    {
     "src": "/photos/2027-01-18-1-dcf8f910af6c300a.webp",
@@ -405,8 +406,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "The bears nap, Maren panics",
-  "text": "Two collar messages went missing this morning. Maren's first thought: the battery! Her second thought: everything else!\n\nShe worked. She drank coffee. She did not count the cups. The cups counted themselves.\n\nIn the evening, the messages arrived. They were just late, waiting for the satellite to pass overhead, like a letter stuck in the post.\n\nAnd what had the family been doing all that time? A nice walk. Then a long, lazy nap. Typical."
+  "title": "The long lazy nap",
+  "text": "The family walked a nice walk. Then they had a long, lazy nap. A very long nap.\n\n\"Are you awake?\" whispered Pim. \"No,\" said Lisa. \"Are you awake?\" Pim asked Koen. \"Scientifically, no.\"\n\n\"Is Mum awake?\" Mum snored. Zzzz.\n\nPim lay down on Mum's tummy. It went up and down. Up and down. \"Like a boat,\" said Pim. Then Pim was asleep too. Four snoring bears."
  },
  {
   "date": "2027-01-20",
@@ -422,7 +423,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Mum's lunchbox is filling up",
-  "text": "Tonight the family is closer to Maren than ever. She keeps peeking out of the window, as if she might wave.\n\nLast summer Mum lived for months on land, eating almost nothing, while making milk for the cubs. Now every seal goes into her blubber, her built-in fat coat and lunchbox in one.\n\nLisa, Koen and Pim don't worry about any of that. Dinner is sometimes late. Mum always finds it. That's what Mums are for, they think."
+  "text": "\"Mum, why do you eat the fat first?\" asked Lisa.\n\n\"Blubber goes into my own fat,\" said Mum. \"My lunchbox. Last summer I lived on it for months.\"\n\n\"So you're a lunchbox,\" said Pim. \"And a bed,\" said Lisa. \"And a mountain,\" said Koen. \"And a radiator,\" said Pim.\n\nMum looked at the three of them. \"And tired,\" she said. Three cubs cuddled up close. \"And loved,\" said Pim. Mum didn't say anything. She just smiled."
  },
  {
   "date": "2027-01-21",
@@ -437,12 +438,12 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Naja draws the eagle a present",
-  "text": "Thursday, and no eagle. Maren stood outside looking up until her coffee froze.\n\nThen Naja came over in a hat with a bobble the size of a grapefruit. Is Lisa still the boss? Yes. Is Koen beating the wind? No. Is Sam being good? Doubtful.\n\nShe drew them all: Pim holding Lisa's tail, Koen with a pencil behind his ear, Sam running off the page. And in the corner, a bird. \"For the eagle. So he doesn't feel left out.\"",
+  "title": "Waiting for the eagle",
+  "text": "Thursday. Pim sat with his nose up. \"Where's the eagle?\"\n\nHe looked left. He looked right. No eagle. \"Maybe he's sick,\" worried Pim. \"Maybe he's busy,\" said Lisa. \"Maybe he's late,\" said Koen.\n\nPim waited all afternoon. Still no eagle.\n\n\"He'll come,\" said Mum. Pim lay down, nose to the sky, just in case. \"I'll save him a spot,\" he said.",
   "notes": [
    {
-    "after": 2,
-    "text": "Naja's drawing: Koen with a pencil. Accurate, I would bet."
+    "after": 3,
+    "text": "Eagle: absent. Pim: on lookout duty, all day."
    }
   ],
   "event": {
@@ -464,10 +465,11 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Pim goes to see the end of the world",
-  "text": "All day the family stayed in one small circle in the fog. A mother who does that is often waiting for someone.\n\nPim had wandered off alone to see the far side of something. A ridge. A crack. The end of the world. Then, at noon, a fast burst: Pim racing back, full of news, and all three cubs piling on Mum.\n\nThe eagle turned up too. A day late. Friday. No apology. Exactly like Pim.",
+  "previously": "Pim waited all day for the eagle.",
+  "text": "Pim wandered off alone in the fog. \"I'm going to find the end of the world.\"\n\nMum circled in one small spot. Waiting. Lisa paced. Koen listened.\n\nThen: thump, thump, thump! Pim came racing back. \"There's no end! It just keeps going! And look!\" A big brown bird glided over. The eagle! A day late. Friday. No apology.\n\n\"Exactly like Pim,\" said Lisa.",
   "notes": [
    {
-    "after": 2,
+    "after": 3,
     "text": "Eagle: Friday. No apology. No note. Same as Pim."
    }
   ],
@@ -490,7 +492,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Mum's milk bar is open",
-  "text": "Two weeks now without a seal. Everyone would really like a dinner.\n\nThe family walks along the cracks in the ice, sniffing, stopping, walking on. In between, the cubs still have a drink of Mum's milk. Polar bear milk is super rich, creamier than whipped cream, so it keeps them going.\n\nHungry cubs are loud cubs. Pim is the loudest. Mum just keeps walking. She knows where dinner lives. Probably.",
+  "text": "Two weeks without a seal. Everybody was hungry. \"I'm SO hungry,\" said Pim. \"I could eat a whole iceberg.\"\n\n\"Milk bar's open,\" said Mum, and lay down.\n\n\"Polar bear milk is super rich,\" said Koen. \"Creamier than whipped cream.\" \"Less talking,\" said Lisa. \"More drinking.\"\n\nSlurp, slurp, slurp. Pim was the loudest. Then Mum got up and walked on. She knows where dinner lives. Probably.",
   "event": {
    "kind": "update",
    "title": "Fourteen days without a seal; holding on"
@@ -509,8 +511,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "The raven's takeaway",
-  "text": "Maren helped Aqqaluk feed his sled dogs. Each one sleeps curled up in the snow, nose under its tail, like a cinnamon roll.\n\nWhile Aqqaluk chopped frozen fish, the raven strolled in from the side, took a chunk and flew off. The dogs didn't even bark. They've seen this show before.\n\nRavens are clever birds. They watch who has food and wait for their moment.\n\nOut on the ice tonight, four bears sleep like cinnamon rolls too.",
+  "title": "Cinnamon rolls",
+  "text": "Bedtime on the ice. Mum curled up, nose under her paw. Lisa curled up. Koen curled up.\n\n\"Why do we curl?\" asked Pim. \"A round bear loses less heat,\" said Koen. \"Less outside, more inside.\"\n\nPim curled up, tail tucked, nose under his paw. \"Like this?\" \"Like a cinnamon roll,\" said Lisa.\n\nFour cinnamon rolls on the ice. Ten steps away, the fox curled up too, tail over his nose. Five.",
   "photos": [
    {
     "src": "/photos/2027-01-24-1-c00796e9cf3b2aad.webp",
@@ -532,7 +534,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Are we nearly there yet?",
-  "text": "A calm day on the ice, without a breath of wind. Koen doesn't know what to do with himself on a calm day. He sniffs. Nothing. He sighs.\n\nLisa does know. She walks in front, a very long way. Pim walks right behind her, telling her it's the wrong way. The whole time. Like a little brother in the back seat.\n\nIn town, frost ferns grew on the inside of the windows: frozen breath making feathery patterns on the cold glass."
+  "text": "Not a breath of wind. Koen sniffed. Nothing. He sighed. \"Boring weather.\"\n\nLisa walked in front. A long way. Pim walked right behind her.\n\n\"Wrong way,\" said Pim. \"It's the right way.\" \"Wrong way.\" \"Right way.\" \"Are we nearly there?\" \"No.\" \"Wrong way, then.\"\n\nLisa stopped. She turned. She looked at Pim. Pim looked at the sky and whistled. Like a little brother in the back seat."
  },
  {
   "date": "2027-01-26",
@@ -548,11 +550,11 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Dinner is served, Corporal first",
-  "text": "Morning, and every dot sits in one tight knot. A seal, at last! Hooray!\n\nLisa pushes in first. Koen sits where the wind blows the smell of dinner straight up his nose. Pim squeezes in under Mum's chin, his favourite seat.\n\nAnd at a polite distance, the fox, a little closer than last time. Arctic foxes often follow polar bears in winter, hoping for scraps. Like a very patient dog that isn't yours.",
+  "text": "Crunch! A seal at last! \"Corporal first,\" said Lisa, and pushed in.\n\nKoen sat where the wind blew the smell straight up his nose. \"Mmm, data.\" Pim squeezed in under Mum's chin.\n\nAnd at a polite distance: the fox. A bit closer than last time. \"Arctic foxes follow polar bears in winter,\" said Koen, \"for scraps.\"\n\n\"Like a very patient dog that isn't ours,\" said Lisa. The fox wagged. Just a little.",
   "notes": [
    {
-    "after": 2,
-    "text": "Corporal Lisa first at the table, I assume. Rank has privileges."
+    "after": 3,
+    "text": "Corporal Lisa first at the table. Rank has privileges."
    }
   ],
   "event": {
@@ -574,7 +576,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Sam tries the same trick",
-  "text": "So cold today that the harbour filled with ice fog: fog made of tiny floating ice crystals instead of water drops. Sparkly, and very chilly.\n\nThe family is resting beside their seal, full and happy. Twice in the night, Mum jumped up and ran a little way out.\n\n\"Same young one,\" said Aqqaluk. \"Same trick.\" Sam again! This time Mum didn't budge.\n\nSo Sam sat in the cold, watching a family eat. Pim watched Sam right back, chewing very slowly.",
+  "text": "Zoom! Sam again, in the night. \"Leftovers? Now?\" Mum stood up. \"HUFF.\" Back he went.\n\nZoom! \"Now?\" \"HUFF.\"\n\nThis time, Mum didn't budge. So Sam sat down in the cold and watched the family eat.\n\nPim watched Sam right back. He chewed very, very slowly. Chomp. Chomp. Chomp. \"Pim,\" said Lisa. \"That's not kind.\" Pim chewed a little faster. Just a little.",
   "photos": [
    {
     "src": "/photos/2027-01-27-1-a9aa00c839f1270a.webp",
@@ -600,7 +602,8 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Sam finally gets his dinner",
-  "text": "This morning the family strolled away from the seal, full. Whatever was left is Sam's.\n\nHe was there in about a second. And this time he got a proper meal, not just bones. All it took was sitting still for one night. The fox got the bits Sam dropped in his hurry.\n\nPolar bears often leave food behind once they've had the fat, so other animals eat too. Everybody wins.\n\nThursday. The eagle flew high over the harbour. On time, and smug about it.",
+  "previously": "Sam sat all night, waiting.",
+  "text": "In the morning, the family strolled away. Full and happy. \"Your turn, Sam,\" said Mum.\n\nHe was there in a second. Zoom! And this time he got a proper meal, not just bones. All it took was sitting still for one night. \"Huh,\" said Sam, mouth full. \"Waiting works.\"\n\nHigh above, the Thursday eagle flew past. On time, and smug about it.",
   "event": {
    "kind": "update",
    "title": "Fed and rested; Sam gets the remains"
@@ -619,8 +622,8 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "The dogs know first",
-  "text": "A gale is on its way. How do we know? The dogs moved to the sheltered side of the hill. Dogs are the best weather forecast in town, and they don't even need a computer.\n\nThe sun is due back any day now. This far north it stays below the horizon for weeks in winter. That's called the polar night.\n\nTomorrow the wind comes back. Koen, this is your big chance. Get some sleep."
+  "title": "Koen's weather report",
+  "text": "Koen sat facing the wind. Sniff. Sniff. His ears went back. \"Gale tomorrow.\"\n\n\"How do you know?\" asked Pim. \"The air is getting heavy. The clouds are racing. And look: the fox has moved behind a ridge.\" \"The fox knows too?\" \"Animals are the best weather forecast.\"\n\nLisa looked at Koen. \"Rematch?\" Koen nodded. \"Rematch.\" He lay down early. Big day tomorrow."
  },
  {
   "date": "2027-01-30",
@@ -635,12 +638,13 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "A snow day for everyone",
-  "text": "The gale won. Snow flew sideways all day, in town and on the ice. The family snuggled down in a heap and let it blow.\n\nThe sun was supposed to come back today. Maybe it did. Nobody could see a thing.\n\nKoen, we suspect, stood up in the storm to say hello to it. Polar bears can stand on their back legs. It doesn't help against wind. It does look brave.",
+  "title": "The rematch",
+  "previously": "Koen predicted a gale and planned a rematch.",
+  "text": "The gale came. Snow flew sideways. Whooo!\n\nKoen stood up on his back legs. \"Hello, wind! It's me!\" Whoosh! He leaned in. The wind leaned harder. He sat down. \"Data collected.\"\n\nLisa watched from the family heap. \"Score?\" \"Wind six, Koen zero.\" \"Coming in?\" \"Coming in.\" He tucked in beside Pim. \"Next year,\" he whispered, \"I'll be bigger.\"",
   "notes": [
    {
     "after": 2,
-    "text": "Gale. Koen vs. wind: 0–6, I assume. He will want a rematch."
+    "text": "Gale. Koen vs. wind: 0–6. He will want a rematch."
    }
   ]
  },
@@ -658,7 +662,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Hello, sun! Welcome back!",
-  "text": "Half the town climbed the hill: children, grandparents, dogs and flasks of hot chocolate. Naja brought a drawing of the sun, just in case the real one didn't show.\n\nIt showed! The sky turned orange, then gold, and between two icebergs a tiny red rim of sun peeked out. Just a fingernail. Everyone cheered. The dogs sang along.\n\nOut on the ice, the family will see it soon. Pim will think he arranged it.",
+  "text": "The sky turned orange. Then gold. Then, between two icebergs, a tiny red rim of sun peeked out. Just a fingernail.\n\n\"THE SUN!\" shouted Pim. \"It's back! It's BACK!\"\n\nLisa stood tall and saluted. Koen did a sum. \"Weeks below the horizon. And now, there.\" Mum lifted her face to it and closed her eyes.\n\n\"I made it come back,\" said Pim. \"I waved it goodbye, and it missed me.\" Nobody argued. Maybe he did.",
   "photos": [
    {
     "src": "/photos/2027-01-31-1-ba93e8f84cd44929.webp",
