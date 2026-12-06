@@ -134,3 +134,12 @@ calls him small, smaller, a clown, or has him fall over or tumble.
   January; the sun's return is celebrated.
 - Capture: darted from a helicopter (tiletamine–zolazepam), down for about an hour; length, girth, mass from girth,
   fat score 1 to 5, hair, blood, fat biopsy; the team leaves when she lifts her head and watches from a distance.
+
+## §19 A funny children's book (the owner, 2026-12-06)
+- Each post is one adventure: a problem or wish, a plan (Lisa's way, Koen's way), something funny, a happy end with a
+  twist. The bears talk in short lines; Tilly tells it; humans are cameos (named once at most), never the explainer.
+- Read-aloud rhythm: short sentences, repetition ("Lisa counted. Koen calculated. Pim jumped."), sound words.
+- Two to four paragraphs, 40 to 90 words; a mini-arc over two or three days now and then, picked up by "Previously".
+- Retold so far: September 2026 to January 2027 (tools/storybook.js, STORYBOOK_MONTHS). Retell a month, add it there,
+  run `node tools/merge-paras.js <month>` and `node tools/check-diary.js <month>`, then `node tools/build-track.js`.
+- Titles pinned by tests stay (2 December: "Who bit Mum's ear in the night?").
