@@ -9,6 +9,15 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
 (no markdown beyond blank lines between paragraphs). `node tools/build-track.js` merges the text into
 `entries/<yyyy-mm>.json` beside the day's fix, distance, temperature and weather (from `tools/plan.json`).
 
+## Lisa and Koen, twins with two methods (§18, R3517)
+Lisa and Koen are twins, the same age and size; Pim is the youngest. Both are organised and efficient; neither is
+the clown. Lisa is empirical (she tries it, counts, keeps records, trusts what worked last time); Koen reasons from
+first principles (how the world works, therefore what to do) and runs careful experiments. The fun is the same
+problem solved both ways, often the same answer by different roads, written as "Lisa's way: ..." and "Koen's way: ..."
+(14 posts so far: 18, 24 Sep, 6 Oct, 17 Nov, 6, 11 Jan, 26 Feb, 17 Mar, 24 May, 25 Jun, 4 Jul, 14 Aug, 6, 20 Nov).
+Pim brings the chaos; a smaller cub or a tumble in a photo is Pim. A test fails on any sentence that names Koen and
+calls him small, smaller, a clown, or has him fall over or tumble.
+
 ## People (all invented; first names only, except Maren)
 - **Dr. Maren Holt**: polar bear ecologist at the (invented) Northwater Institute; winter and spring at the
   institute's small field station in Upernavik, West Greenland; summer and autumn in Pond Inlet. Careful, dry
@@ -34,9 +43,8 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
 - Denned inland of Clyde River in autumn 2025; **two cubs born around New Year 2026**; left the den in March 2026;
   summer 2026 on land on Baffin Island; walked out on the new fast ice off Clyde River in late November 2026.
 - The **two yearlings** are not collared; known only by sightings. They still nurse sometimes. On 7 Dec 2026 Naja
-  names them **Lisa** (the bigger, a female) and **Koen** (the smaller, a male): the owner's choice of names
-  (2026-12-02), the one exception to invented names. Since §17 (2026-12-06) **Koen is the professor**: the smallest
-  cub and the cleverest bear. His wind games are experiments (stand tall and you become a sail; the wind is slower
+  names them **Lisa** (a female) and **Koen** (a male), twins of the same age and size since §18: the owner's choice of names
+  (2026-12-02), the one exception to invented names. Since §17 (2026-12-06) **Koen is the professor**, never smaller, never clumsy (§18). His wind games are experiments (stand tall and you become a sail; the wind is slower
   near the ground; feathers follow the gully; a control day with no wind); his theories are true and the fun is in
   the landing (right about thin ice, then he stands up to bow: crack). The post's one fact often comes from him in
   kid words. Lisa asks "Report, Professor?", Pim brings him things to study (and eats them), Sam rushes off before
@@ -97,7 +105,7 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
   out 29 Jun, Pond Inlet from 1 Jul (a rented room; **Tagak**, hunter and guide, owns the boat). 8 Jul three bears on
   one floe; 25 Jul the swim, fixes missing 12 hours, ashore near Buchan Gulf; 27 Jul all three seen ashore from
   Tagak's boat; the fast on land begins. Capture numbers (24 Mar): 192 cm, about 190 kg, fat score 3; yearlings
-  about 90 and 75 kg. Naja's drawing of Aputsiaq hangs in the Pond Inlet room.
+  about 85 kg each (twins). Naja's drawing of Aputsiaq hangs in the Pond Inlet room.
 - Photos: tools/photos.json lists each picture's caption and prompt; the images are made with autodev's designer
   and converted with tools/convert-photos.py into public/photos/<date>-<n>.webp, then tools/key-photos.js renames
   each to <date>-<n>-<key>.webp (a hash of the file). Only the day's entry names the file, which keeps a later
