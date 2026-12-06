@@ -126,6 +126,8 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* the day's photographs */
 .photos { display: grid; gap: 22px; margin: 26px 0 8px; max-width: 720px; }
+.photos:empty { display: none; }
+.photos.lead { margin: 18px 0 4px; }
 .photos figure { margin: 0; }
 .photos button { display: block; width: 100%; padding: 0; border: 0; background: var(--rule); cursor: zoom-in; }
 .photos img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }

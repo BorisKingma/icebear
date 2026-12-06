@@ -403,14 +403,15 @@ async function select(i, { push = true } = {}) {
 }
 
 // The day's photographs: each a button that opens it large; a tap on the large one zooms in and out.
+// The first sits on top of the story, as in a picture book (§19); the others follow the story.
 function renderPhotos(list) {
-  $('e-photos').replaceChildren(...list.map((ph) => {
+  const figs = list.map((ph, n) => {
     const fig = document.createElement('figure');
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.setAttribute('aria-label', `Open the photo larger: ${ph.caption}`);
     const img = document.createElement('img');
-    img.src = ph.src; img.alt = ph.caption; img.loading = 'lazy'; img.width = 1200; img.height = 800;
+    img.src = ph.src; img.alt = ph.caption; img.loading = n ? 'lazy' : 'eager'; img.width = 1200; img.height = 800;
     // Maren's pencil over the picture: drawn by the page, not in the image.
     const frame = document.createElement('span');
     frame.className = 'ph';
@@ -431,7 +432,9 @@ function renderPhotos(list) {
     cap.append(' ', gen);
     fig.append(btn, cap);
     return fig;
-  }));
+  });
+  $('e-lead').replaceChildren(...figs.slice(0, 1));
+  $('e-photos').replaceChildren(...figs.slice(1));
 }
 
 function openPhoto(ph) {

@@ -236,7 +236,8 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           facts: document.getElementById('e-facts').innerText,
           factsAfter: !!(document.getElementById('e-text').compareDocumentPosition(document.getElementById('e-facts')) & Node.DOCUMENT_POSITION_FOLLOWING),
           stamps: /\\d\\d:\\d\\d|°|\\bkm\\b/.test(document.getElementById('e-text').innerText),
-          photos: document.querySelectorAll('#e-photos img').length,
+          photos: document.querySelectorAll('#entry .photos img').length,
+          photoOnTop: document.querySelectorAll('#e-lead img').length === 1 && !!(document.getElementById('e-lead').compareDocumentPosition(document.getElementById('e-text')) & Node.DOCUMENT_POSITION_FOLLOWING),
         })`);
         assert.equal(s.hash, '#2026-12-02');
         assert.equal(s.title, "Who bit Mum's ear in the night?");
@@ -249,6 +250,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.ok(s.factsAfter, 'the facts strip comes after the story');
         assert.match(s.facts, /sea ice, 70\.9° N 66\.8° W[\s\S]*30 km since yesterday[\s\S]*−29 °C, clear, aurora/i);
         assert.equal(s.photos, 1, 'the day has its photo');
+        assert.ok(s.photoOnTop, 'the photo sits above the story, as in a picture book (§19)');
         assert.equal(s.track, 92, 'track has one point a day');
         assert.equal(s.dots, 92);
         assert.ok(s.land > 1000, 'coastline drawn');
@@ -332,12 +334,12 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('27 July 2027')`), 'the July day');
         // The photos load lazily: bring them near the screen first (a longer entry puts them further down).
         await c.evaluate(`document.getElementById('e-photos').scrollIntoView()`);
-        await until(() => c.evaluate(`[...document.querySelectorAll('#e-photos img')].length === 2
-          && [...document.querySelectorAll('#e-photos img')].every((i) => i.complete && i.naturalWidth === 1200)`), 'the photos to load', 10000);
+        await until(() => c.evaluate(`[...document.querySelectorAll('#entry .photos img')].length === 2
+          && [...document.querySelectorAll('#entry .photos img')].every((i) => i.complete && i.naturalWidth === 1200)`), 'the photos to load', 10000);
         const p = await c.evaluate(`({
           dots: document.querySelectorAll('.m-dot').length,
           place: document.getElementById('e-place').textContent,
-          caps: [...document.querySelectorAll('#e-photos figcaption')].map((f) => f.textContent),
+          caps: [...document.querySelectorAll('#entry .photos figcaption')].map((f) => f.textContent),
           scrollW: document.documentElement.scrollWidth,
         })`);
         assert.equal(p.dots, 329);
@@ -349,9 +351,9 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.equal(await c.evaluate(`fetch('/photos/2027-07-30-1.webp').then((r) => r.status)`), 404, 'a later photo is not served');
         assert.equal(await c.evaluate(`fetch('/api/day/2027-07-30').then((r) => r.status)`), 404, 'a later day is not served');
         assert.equal(await c.evaluate(`fetch('/api/day/2027-04-12').then((r) => r.json()).then((d) => fetch(d.photos[1].src)).then((r) => r.status)`), 200);
-        await c.evaluate(`document.querySelector('#e-photos')?.scrollIntoView()`);
+        await c.evaluate(`document.querySelector('#e-lead')?.scrollIntoView()`);
         await shot(c, `july-photos-${width}`);
-        await c.evaluate(`document.querySelector('#e-photos button').click()`);
+        await c.evaluate(`document.querySelector('#entry .photos button').click()`);
         await until(() => c.evaluate(`document.getElementById('viewer').open`), 'the photo viewer');
         assert.match(await c.evaluate(`document.querySelector('.viewer .v-cap').textContent`), /Ashore.*image: generated/);
         await shot(c, `viewer-${width}`);
@@ -369,17 +371,17 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
         await c.send('Page.navigate', { url: `http://127.0.0.1:${port3}/?w=${width}#2027-11-19` });
         await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('19 November 2027')`), 'the November day');
-        await c.evaluate(`document.getElementById('e-photos').scrollIntoView()`);
-        await until(() => c.evaluate(`[...document.querySelectorAll('#e-photos img')].length === 1
-          && document.querySelector('#e-photos img').complete && document.querySelector('#e-photos img').naturalWidth === 1200`), 'the November photo to load', 10000);
+        await c.evaluate(`document.getElementById('e-lead').scrollIntoView()`);
+        await until(() => c.evaluate(`[...document.querySelectorAll('#entry .photos img')].length === 1
+          && document.querySelector('#entry .photos img').complete && document.querySelector('#entry .photos img').naturalWidth === 1200`), 'the November photo to load', 10000);
         const n = await c.evaluate(`({
           day: document.getElementById('e-day').textContent,
           place: document.getElementById('e-place').textContent,
           dots: document.querySelectorAll('.m-dot').length,
           cubs: [...document.querySelectorAll('.m-cub title')].map((t) => t.textContent),
-          cap: document.querySelector('#e-photos figcaption').textContent,
+          cap: document.querySelector('#entry .photos figcaption').textContent,
           margin: [...document.querySelectorAll('#e-text .margin')].map((m) => m.textContent),
-          photoNote: document.querySelector('#e-photos .photo-note')?.textContent,
+          photoNote: document.querySelector('#entry .photos .photo-note')?.textContent,
           next: document.getElementById('next').disabled,
           scrollW: document.documentElement.scrollWidth,
         })`);
