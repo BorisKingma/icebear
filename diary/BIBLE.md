@@ -44,8 +44,12 @@ One file per month, `diary/<yyyy-mm>.md`, one `## yyyy-mm-dd` heading per day, p
 - **The family's adventure** (the owner, 2026-12-02, project file §11 and §12): the family are the heroes; something
   happens every day, play every few days, cliffhangers and payoffs, plain words a 10-year-old can follow. Every entry
   opens with one line `Previously: <one sentence>` (kept apart from the text by build-track, shown above it). The
-  six chapters are in `tools/chapters.json` (The Long Night from 1 Dec, The Crossing 19 Feb, The Feast 15 Mar,
-  The Melt 7 May, The Long Wait on Land 27 Jul, Home on the Ice 17 Nov). Lessons are never stated: no "lesson", no
+  seven chapters are in `tools/chapters.json`; since §16 (2026-12-06) their names are upbeat (Camping on the Coast
+  from 2 Sep, Sleepover on the Ice 1 Dec, The Big Walk to Greenland 19 Feb, The Seal Buffet 15 Mar, Splash Season
+  7 May, Summer Camp on the Beach 27 Jul, Hello Again, Ice! 17 Nov). §16 also asks: "Mum" in titles and text (her
+  name Aputsiaq only where Naja names her or a child asks), each animal a character readers know from home (Lisa the
+  little boss, Koen the clown, Pim the dreamer, Sam the go-getter, tired funny Mum, the judging eagle), a joke for
+  kids with a wink for grown-ups, storms and hunger told cosy or brave. Lessons are never stated: no "lesson", no
   moral, no margin note that spells one out; the story shows it (check-diary and the tests fail on the words).
 - **Sam**: a young lone male, about three and a half, yellow ear tag in his left ear (tagged as a cub in 2024).
   Always first, always in a hurry, and he succeeds, but each time he could have done more by waiting or working with
