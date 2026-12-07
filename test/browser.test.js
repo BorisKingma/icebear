@@ -156,7 +156,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
             facesTop: top('.faces'), cardTop: top('#cards .card'), bg: getComputedStyle(document.body).backgroundColor,
             pics: [...document.querySelectorAll('.faces img')].every((i) => i.complete && i.naturalWidth > 0) }; })()`);
         assert.match(g.h, /Good morning/);
-        assert.deepEqual(g.names, ['Mum', 'Lisa', 'Koen', 'Pim', 'Sam', 'The eagle']);
+        assert.deepEqual(g.names, ['Mum', 'Cadet Lisa', 'Koen', 'Pim', 'Sam', 'The eagle']);
         assert.ok(g.facesTop < 800 && g.facesTop < g.cardTop, 'the family first, then the story');
         assert.ok(g.pics, 'the portraits load');
         assert.equal(g.bg, 'rgb(247, 252, 255)', 'a bright page, also in the polar night');
@@ -399,6 +399,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.ok(n.scrollW <= width, `no sideways scroll at ${width}: ${n.scrollW}`);
         assert.deepEqual(await c.evaluate(CLIPPED_LABELS), [], `labels cut at the map's edge at ${width}`);
         assert.equal(await c.evaluate(`fetch('/api/day/2027-11-20').then((r) => r.status)`), 404, 'the 20th is not served yet');
+        assert.equal(await c.evaluate(`document.getElementById('lisa-name').textContent`), 'Colonel Lisa', "Lisa's card carries her rank of today");
         // Earlier from the 19th is the 18th, still on the ice.
         await c.evaluate(`document.getElementById('prev').click()`);
         await until(() => c.evaluate(`document.getElementById('e-date').textContent === '18 November 2027'`), 'the 18th');

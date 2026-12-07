@@ -696,6 +696,9 @@ async function main() {
   days = list.days;
   drawBase(land);
   if (!days.length) { $('feed-more').textContent = 'The diary begins soon.'; return; }
+  // Lisa's card carries her rank of today (the page ships with Major, her rank from 7 December 2026).
+  const rank = rankOn(days.at(-1).date);
+  if (rank) $('lisa-name').textContent = `${rank} Lisa`;
   drawTrack();
   thumbBase();
   wireMap(); wireDays(); wireViewer(); wireFeed();

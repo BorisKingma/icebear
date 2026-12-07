@@ -51,9 +51,12 @@ calls him small, smaller, a clown, or has him fall over or tumble.
   he finishes, the eagle is unimpressed, Mum is quietly proud. Curious, never smug. Retold so far (R3515): his posts
   on 6, 7, 9, 13, 18, 25, 28 to 30 Sep, 1, 4, 19 Oct, 5, 16, 26 Nov, 15, 22 Dec, 4, 13, 15 Jan, 7, 23 Feb, 3, 17 Mar,
   12 Apr, 3, 19, 22 May, 4, 13, 25 Jun, 4, 11 Jul, 10, 14, 27 Aug, 3, 21 Oct, 2, 6, 20 Nov. The tally "Koen vs. wind" runs from 0–0 on 7 Dec to 2–33 on 30 Nov). Lisa leads and explores and
-  rises in rank: Private 7 Dec, Corporal (in absentia) 12 Jan, Lieutenant of the Ridge 23 Feb, Captain (acting) of
-  the lead 28 Mar, Major 19 Apr (her first seal, a pup from a lair), Colonel 9 Jun, Brigadier 27 Jul, General 14 Sep,
-  Field Marshal 15 Oct. The rank rides on the day's life event (`"rank"` in tools/events.json); the page shows it as
+  rises in rank (§20, the owner, 2026-12-07): Cadet 6 Sep, then straight to **Major on 7 Dec** (the ceremony: Koen
+  computes the odds, Pim salutes with the wrong paw, Sam runs off before the answer, Mum sleeps, the eagle inspects as
+  "head office" on Thursday 10 Dec), Lieutenant Colonel 23 Feb, Colonel 9 Jun, General 30 Nov (the year's end).
+  Between ranks she wins medals, not promotions (Ribbon of the Lead 28 Mar, the Golden Seal 19 Apr); no post after
+  a promotion gives her a lower rank (`lowerRanks` in tools/storybook.js, held by test/data.test.js). Posts with a
+  joke for every age (a sound word, the twins, a grown-up wink) are listed in `FOR_EVERYBODY`. The rank rides on the day's life event (`"rank"` in tools/events.json); the page shows it as
   a badge beside her name in the timeline.
 - **The family's adventure** (the owner, 2026-12-02, project file §11 and §12): the family are the heroes; something
   happens every day, play every few days, cliffhangers and payoffs, plain words a 10-year-old can follow. Every entry

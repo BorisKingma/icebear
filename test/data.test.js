@@ -318,7 +318,7 @@ test('Koen the professor (§17): his card says so, and his science runs through 
 test('Lisa and Koen are twins with two methods, Pim the youngest (§18)', () => {
   const html = fs.readFileSync(path.join(root, 'public/index.html'), 'utf8');
   const about = fs.readFileSync(path.join(root, 'public/about.html'), 'utf8');
-  const card = (name) => html.match(new RegExp(`<b>${name}</b><span>([^<]*)</span>`))[1];
+  const card = (name) => html.match(new RegExp(`<b(?: id="[^"]*")?>(?:\\w+ )?${name}</b><span>([^<]*)</span>`))[1];
   assert.match(card('Koen'), /twin/i, "Koen's card");
   assert.match(card('Lisa'), /twin/i, "Lisa's card");
   assert.match(card('Pim'), /youngest/i, "Pim's card");

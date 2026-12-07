@@ -1,5 +1,5 @@
 // Photographs posts as a phone shows them, each served by the Worker's own code on its own day (so only days that
-// have come are there). Usage: node tools/post-shots.js <folder> <width> <yyyy-mm-dd>...
+// have come are there). Usage: node tools/post-shots.js <folder> <width> <yyyy-mm-dd>... (home:<yyyy-mm-dd> for the front page that day)
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -28,12 +28,13 @@ try {
   ws.onmessage = (m) => { const msg = JSON.parse(m.data); if (waiting.has(msg.id)) { waiting.get(msg.id)(msg.result); waiting.delete(msg.id); } };
   const send = (method, params = {}) => new Promise((ok) => { waiting.set(++id, ok); ws.send(JSON.stringify({ id, method, params })); });
   await send('Emulation.setDeviceMetricsOverride', { width: Number(width), height: 1100, deviceScaleFactor: 2, mobile: true });
-  for (const date of dates) {
+  for (const arg of dates) {
+    const [date, home] = [arg.replace(/^home:/, ''), arg.startsWith('home:')];
     const server = await serve(0, `${date}T07:00:00Z`);
-    await send('Page.navigate', { url: `http://127.0.0.1:${server.address().port}/#${date}` });
+    await send('Page.navigate', { url: `http://127.0.0.1:${server.address().port}/${home ? '' : `#${date}`}` });
     await sleep(2500);
     const shot = await send('Page.captureScreenshot', { format: 'png' });
-    fs.writeFileSync(path.join(folder, `post-${date}-${width}.png`), Buffer.from(shot.data, 'base64'));
+    fs.writeFileSync(path.join(folder, `${home ? 'home' : 'post'}-${date}-${width}.png`), Buffer.from(shot.data, 'base64'));
     server.close();
   }
   ws.close();
