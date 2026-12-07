@@ -362,9 +362,10 @@ async function select(i, { push = true } = {}) {
     $('e-new').hidden = !wasNew;
     $('e-place').textContent = e.place;
     $('e-weather').textContent = `${e.tempC < 0 ? '−' : ''}${Math.abs(e.tempC)} °C, ${e.weather}`;
-    // The chapter of the family's year over the date (its first day opens it), and one line on where they are.
-    $('e-chapter').textContent = e.chapter ? `Hoofdstuk ${e.chapter.n} · ${e.chapter.title}${e.chapter.opens ? ' · begint' : ''}` : 'Veldnotitie';
-    $('e-chapter').classList.toggle('opens', !!e.chapter?.opens);
+    // The album (§24) over the date and the post's page in it (its first day opens it), and one line on where they are.
+    const al = e.album;
+    $('e-chapter').textContent = al ? `Album ${al.n} · ${al.title} · ${al.opens ? 'begint' : `dag ${al.day} van ${al.of}`}` : 'Veldnotitie';
+    $('e-chapter').classList.toggle('opens', !!al?.opens);
     $('e-prev').hidden = !e.previously;
     $('e-prev').replaceChildren(...(e.previously ? [Object.assign(document.createElement('b'), { textContent: 'Eerder' }), ` ${e.previously}`] : []));
     // The day's life event, if it has one, in a line above the text.
@@ -607,6 +608,25 @@ function thumb(i) {
   return s;
 }
 
+function albumRun(al) {
+  const p = document.createElement('p');
+  p.className = 'album-run';
+  const beads = document.createElement('span');
+  beads.className = 'beads';
+  beads.setAttribute('aria-hidden', 'true');
+  for (let k = 1; k <= al.of; k++) {
+    const b = document.createElement('i');
+    if (k < al.day) b.className = 'done';
+    if (k === al.day) b.className = 'now';
+    beads.append(b);
+  }
+  const t = document.createElement('span');
+  t.className = 'num';
+  t.textContent = al.day === al.of ? `Laatste dag van het avontuur: feest!` : `Dag ${al.day} van ${al.of} van dit avontuur`;
+  p.append(beads, t);
+  return p;
+}
+
 function card(d, i, read, first) {
   const li = document.createElement('li');
   li.className = `card${first ? ' first' : ''}`;
@@ -645,7 +665,9 @@ function card(d, i, read, first) {
   when.append(nw);
   const ch = document.createElement('p');
   ch.className = 'eyebrow card-ch';
-  ch.textContent = d.chapter ? `Hoofdstuk ${d.chapter.n} · ${d.chapter.title}` : 'Veldnotitie';
+  ch.textContent = d.album ? `Album ${d.album.n} · ${d.album.title}` : 'Veldnotitie';
+  // The newest post shows where today is in its album (§24): one bead a day, today's filled in.
+  if (first && d.album) ch.after(albumRun(d.album));
   const t = document.createElement('h2');
   t.textContent = d.title;
   const ex = document.createElement('p');

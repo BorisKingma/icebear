@@ -78,3 +78,27 @@ export const FOR_EVERYBODY = ['2026-12-07', '2026-12-10', '2027-01-12', '2027-01
   '2027-04-20', '2027-06-09', '2027-07-27', '2027-09-14', '2027-10-15', '2027-11-30'];
 export const SOUNDS = /\b(bonk|thud|plonk|squish|crunch|whoosh|wheee+|bump|flump|boing|splash|splat|pop|plof|plons|boem|bam|krak|kraak|knars|zoef|joehoe|woesj|roetsj|pats|pets|klets|floep|hatsjoe|knak|boink|flats|snurk)\b/i;
 export const WINKS = /\b(head office|actually|paperwork|stamped|in triplicate|filed|meeting|minutes|in writing|statistically|hoofdkantoor|eigenlijk|papierwerk|formulier|gestempeld|in drievoud|vergadering|notulen|op papier|statistisch|dossier|agendapunt)\b/i;
+
+// §24 (the owner, 2026-12-08: "maak het echtere verhalen, zoals asterix en obelix, echte avonturen"): the year as
+// albums of a comic, each a quest that ends with a feast on the ice. Inspiration only: our own rivals and side
+// characters, and never a name, place or catchphrase of an existing comic. ALBUM_CAST is our own recurring crowd;
+// COMIC_NAMES is the checker's list of what must never appear (names, places and catchphrases of well-known comics,
+// in Dutch and the original), matched as whole words, case-insensitive.
+export const ALBUM_CAST = {
+  rivals: /\bPochpo(ot|ten)\b/, // the boastful rival bear clan from up the coast
+  foxes: /\bSluipstaartjes\b/, // the sly fox gang
+  walrus: /\bSnorrebaas\b/, // the grumpy walrus who rules a beach
+  raven: /\bRoddelraaf\b/, // the gossiping raven
+  narwhal: /\bDraaitand\b/, // the narwhal who knows the sea routes
+};
+export const COMIC_NAMES = ['Asterix', 'Astérix', 'Obelix', 'Obélix', 'Idefix', 'Idéfix', 'Panoramix', 'Abraracourcix', 'Heroix',
+  'Majestix', 'Assurancetourix', 'Kakofonix', 'Kostunrix', 'Automatix', 'Ordralfabetix', 'Hoefnix', 'Edelmetalix', 'Gallië',
+  'Galliërs', 'Galliër', 'Romeinen', 'toverdrank', 'menhir', 'menhirs', 'druïde', 'everzwijn', 'everzwijnen', 'Rare jongens',
+  'Kuifje', 'Tintin', 'Bobbie', 'Haddock', 'Professor Zonnebloem', 'Jansen en Janssen', 'Suske', 'Wiske', 'Lambik', 'Jerom', 'Sidonia',
+  'Smurf', 'Smurfen', 'Robbedoes', 'Kwabbernoot', 'Marsupilami', 'Guust Flater', 'Lucky Luke', 'Daltons', 'Rataplan',
+  'Jommeke', 'Nero en Madam', 'Bommel', 'Tom Poes', 'Donald Duck', 'Dagobert', 'Guus Geluk', 'Kwik, Kwek en Kwak',
+  'Calvin', 'Hobbes', 'Garfield', 'Snoopy', 'Charlie Brown', 'Dommel', 'Agent 327', 'Douwe Dabbert', 'Thorgal',
+  'Blake en Mortimer', 'Blueberry', 'Iznogoud', 'Ernst, Bobbie en de rest', 'Paulus de boskabouter'];
+const COMIC_RE = new RegExp(`(?<![\\p{L}])(${COMIC_NAMES.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\p{L}])`, 'giu');
+// The names from existing comics in a text; none means it holds.
+export const comicNames = (text) => [...text.matchAll(COMIC_RE)].map((m) => m[1]);

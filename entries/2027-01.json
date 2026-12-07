@@ -8,9 +8,11 @@
   "tempC": -33,
   "weather": "helder, wind 8 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 11,
+   "title": "Feest onder het noorderlicht",
+   "day": 7,
+   "of": 12
   },
   "title": "Gelukkig nieuwjaar vanaf de berenstapel",
   "text": "Mama ging liggen voor een nieuwjaarsdutje. Grote vergissing.\n\nDrie welpen klommen er tegelijk op. \"Berg!\" Koen gleed expres aan de andere kant naar beneden. \"Ik test de helling.\" Lisa klom weer omhoog als een koningin op haar troon. Pim hield het langst vol. \"Ik heb het nieuwe jaar gewonnen!\"\n\n\"Niemand heeft het de berg gevraagd,\" zuchtte Mama.\n\nEen ijsberenmoeder is een berg, een bed en een speeltuin in één. Deze berg viel weer in slaap.",
@@ -30,9 +32,11 @@
   "tempC": -31,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 11,
+   "title": "Feest onder het noorderlicht",
+   "day": 8,
+   "of": 12
   },
   "title": "Gefeliciteerd, tweeling!",
   "text": "\"Lisa en Koen zijn één!\" zei Mama. \"Geboren in een sneeuwhol, zo groot als cavia's.\"\n\n\"Nu stampen we over de zee,\" zei Lisa. Stamp, stamp. \"Alsof hij van ons is.\"\n\n\"Ben ik ook jarig?\" vroeg Pim. \"Nee,\" zei Koen. \"Jij bent wat jonger.\" Pim dacht erover na. \"Dan ben ik de oudste. Want ik wacht al het langst op mijn verjaardag.\"\n\nNiemand kon die som volgen. Dus niemand sprak hem tegen. Pim had een heerlijke niet-verjaardag.",
@@ -50,9 +54,11 @@
   "tempC": -28,
   "weather": "ijsmist",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 11,
+   "title": "Feest onder het noorderlicht",
+   "day": 9,
+   "of": 12
   },
   "title": "Raad eens wie er begon",
   "text": "Mama stopte om te rusten. Drie welpen begonnen te spelen. Tikkertje! Stoeien! Rollen!\n\n\"Wie is er begonnen?\" vroeg Mama. \"Pim,\" zei Lisa. \"Pim,\" zei Koen. \"Lisa,\" zei Pim. \"Pim,\" zei iedereen.\n\nMama kreeg er genoeg van en liep verder. Recht naar het noorden. Drie welpen renden haar achterna, nog steeds ruziënd.\n\nKoen bleef staan en snoof. De wind rook zwaar. \"Morgen storm,\" zei hij, en zijn oren gingen omhoog. Hier had hij zijn hele leven op gewacht.",
@@ -72,9 +78,11 @@
   "tempC": -24,
   "weather": "storm uit het noorden, 28 m/s",
   "kind": "storm",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 11,
+   "title": "Feest onder het noorderlicht",
+   "day": 10,
+   "of": 12
   },
   "title": "Koen gaat de storm tegemoet",
   "previously": "Koen rook dat er storm aankwam.",
@@ -99,9 +107,11 @@
   "tempC": -17,
   "weather": "storm neemt af, stuifsneeuw",
   "kind": "storm",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 11,
+   "title": "Feest onder het noorderlicht",
+   "day": 11,
+   "of": 12
   },
   "title": "Vier beren onder een dekbed",
   "text": "De hele nacht hoopte de sneeuw zich op. 's Ochtends was de familie een gladde witte bult. Als glazuur op een taart.\n\n\"Is het al ochtend?\" vroeg Pim, ergens van binnenuit. \"Geen idee,\" zei Lisa. \"Het is knus,\" zei Koen. \"Sneeuw zit vol opgesloten lucht. Die houdt de warmte binnen.\"\n\n\"Dan blijf ik hier,\" zei Pim. \"Ik ook,\" zei Lisa. Mama zei niks. Mama sliep.\n\nVier beren onder een dekbed van sneeuw. Het knusste plekje van de hele bevroren zee.",
@@ -127,9 +137,11 @@
   "tempC": -25,
   "weather": "donker, helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 11,
+   "title": "Feest onder het noorderlicht",
+   "day": 12,
+   "of": 12
   },
   "title": "Gratis glijbanen voor iedereen",
   "text": "De storm was voorbij. Mama schudde haar dak van sneeuw af. Floep! Overal nieuwe sneeuwhopen, steil en zacht. \"GLIJBANEN!\"\n\nLisa's manier: elke hoop één keer proberen en de score bijhouden. \"Hoop vier wint.\" Koens manier: \"De wind drukt de sneeuw hard aan de windkant. Dus: de hoop aan de windkant.\" Ook hoop vier.\n\nZe kwamen elkaar boven tegen, knikten, en gleden. Zoef!\n\nPim ging met zijn kop vooruit de steilste hoop af en riep \"JOEHOE!\" Dat was geen van beide methodes. Het was wel de snelste."
@@ -143,9 +155,12 @@
   "tempC": -26,
   "weather": "helder, wind 8 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 1,
+   "of": 12,
+   "opens": true
   },
   "title": "Volg die neus",
   "text": "Al een week geen zeehond. Buiken rommelden. Grrrommel.\n\n\"Welke kant is het eten op?\" vroeg Pim. Mama stak haar neus omhoog. Snuf. Snuf. \"Die kant.\"\n\n\"Een ijsbeer kan een zeehond van heel ver ruiken, zelfs onder de sneeuw,\" zei Koen. \"Onze neus is een kaart, een menukaart en een wekker.\"\n\nDaar marcheerden ze. Lisa voorop. Koen snuffelend. Pim op een drafje met zijn korte pootjes. Boven hen cirkelde de donderdagarend, precies op tijd.",
@@ -169,9 +184,11 @@
   "tempC": -29,
   "weather": "ijsmist",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 2,
+   "of": 12
   },
   "title": "Stil zijn, met een plan",
   "text": "Mama stond naast een ademgat. Doodstil. Pim hield het één minuut vol. Toen zweefde er een sneeuwvlok voorbij. Sprong! Plons, weg zeehond.\n\n\"Ik heb het gezien,\" zei Lisa. \"Drie keer gesprongen, drie keer weg.\" Koen dacht na. \"Geluid gaat onder water heel goed. Elke sprong klinkt daar als een trom.\"\n\nDus oefenden ze samen. Lisa telde zachtjes tot honderd. Koen leerde Pim plat liggen, buik op de sneeuw: dan kraakt er niks.\n\nTweede poging. Stil. Stiller. KRAK! Mama had haar zeehond. \"Honderd tellen lang,\" fluisterde Lisa trots. Pim fluisterde mee."
@@ -185,9 +202,11 @@
   "tempC": -24,
   "weather": "zeerook boven de wakken",
   "kind": "kill",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 3,
+   "of": 12
   },
   "title": "Eten met een roze stoomshow",
   "text": "Plons! Krak! Eindelijk een zeehond! \"ETEN!\"\n\nVlakbij dampte een scheur in het ijs roze in het ochtendlicht. \"Zeerook,\" zei Koen. \"Het water is warmer dan de lucht, dus het dampt. Net soep.\"\n\n\"Ik heb liever de zeehond,\" zei Pim, en hij kroop onder Mama's kin. Zijn lievelingsplekje.\n\nEen vosje zat vlakbij, heel beleefd, en deed alsof hij geen honger had. \"Heb jij honger?\" vroeg Pim. \"Ik? Nee hoor,\" zei de vos. Zijn buik rommelde.",
@@ -211,9 +230,11 @@
   "tempC": -25,
   "weather": "donker, helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 4,
+   "of": 12
   },
   "title": "Sam wil nog een keer opscheppen. Twee keer.",
   "text": "Zoef! Sam stormde op de zeehond van de familie af. \"Restjes? Van mij?\" Mama ging staan. \"HMPF.\" Sam zoefde weg.\n\nZoef! Sam stormde weer. \"Nu?\" Mama ging staan. \"HMPF!\" Harder. Weg was hij.\n\nToen was Mama klaar, rekte zich uit en liep weg. \"Nu,\" zei ze.\n\nSam kreeg de botten en een grote grijns. \"Ik ben hier zo goed in,\" zei hij kauwend. Pim keek naar hem als een fan naar een popster. \"Hij is hier zo goed in,\" zei Pim. Lisa rolde met haar ogen.",
@@ -237,9 +258,11 @@
   "tempC": -24,
   "weather": "helder, noorderlicht",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 5,
+   "of": 12
   },
   "title": "Heeft een ijsrug een achterkant?",
   "text": "Een muur van gebroken ijsblokken stond in de weg. Een kruiende ijsrug! \"Twee ijsplaten botsen en stapelen op,\" zei Koen. \"Een file in slow motion.\"\n\nLisa's manier: drie wegen omhoog proberen en de stevige onthouden. Koens manier: kijken hoe de blokken hellen, en het uitredeneren. Zelfde route. Alweer.\n\nSamen klommen ze naar de top. \"Wij zijn goed,\" zei Lisa. \"Wij zijn heel goed,\" zei Koen.\n\nPim stond al aan de andere kant. \"Hallo! IJsruggen HEBBEN een achterkant!\""
@@ -253,9 +276,11 @@
   "tempC": -23,
   "weather": "helder, wind 8 m/s",
   "kind": "long",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 6,
+   "of": 12
   },
   "title": "De heel lange mars van Majoor Lisa",
   "text": "De familie liep de hele dag en de halve nacht. De langste mars van de maand! \"Links, rechts, links, rechts!\" riep Majoor Lisa.\n\n\"Links,\" zei Pim. \"Weer links.\" Plof. Pim viel staand in slaap, en Koen hield hem overeind.\n\nLisa telde de stappen. Koen rekende het liever uit. \"Onze grote poten verdelen ons gewicht als sneeuwschoenen, dus we zakken niet weg. Geen stap verspild.\"\n\nEindelijk stopte Mama. Lisa vulde het marsformulier in. Koen stempelde het met een sneeuwpoot. Mama snurkte al.",
@@ -279,9 +304,11 @@
   "tempC": -25,
   "weather": "zeerook boven de wakken",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 7,
+   "of": 12
   },
   "title": "Koen probeert de damp op te eten",
   "text": "Open water! Damp krulde van de zee omhoog. \"Zeerook,\" zei Koen. \"De zee is warmer dan de lucht erboven.\"\n\n\"Is het warm?\" vroeg Pim. \"Dat gaan we uitzoeken.\" Koen deed zijn bek open. Hap. Niks. Hap. Niks.\n\n\"Uitkomst?\" vroeg Majoor Lisa. \"Happen: nul,\" zei Koen. \"Theorie: klopt nog steeds.\"\n\nPim gromde naar de damp. Grrr. De damp bleef dampen. \"Hij is niet bang voor me,\" zei Pim. \"Hij is nergens bang voor,\" zei Koen. \"Het is damp.\"",
@@ -299,9 +326,11 @@
   "tempC": -23,
   "weather": "ijsmist",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 8,
+   "of": 12
   },
   "title": "De zeearend op het ijsblok",
   "text": "Mama wachtte eeuwen bij een ademgat. Toen: sprong! Plons. Geen zeehond.\n\n\"De meeste jachten mislukken,\" zei Mama, \"zelfs bij grote beren.\" \"Heb ik geniesd?\" vroeg Koen. \"Nee.\" \"Heb ik geholpen?\" vroeg Pim. \"Nee.\" \"Mooi,\" zei Lisa.\n\nHoog op een ijsblok zat de donderdagarend te kijken. Hij keek niet erg onder de indruk.\n\n\"Hij denkt dat hij het beter kan,\" fluisterde Pim. \"Dan had hij veel grotere voeten nodig,\" fluisterde Koen.",
@@ -321,9 +350,11 @@
   "tempC": -22,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 9,
+   "of": 12
   },
   "title": "Sneeuwvlokken op een sneeuwvlok",
   "text": "Het sneeuwde de hele dag. \"Mama's naam, Aputsiaq, betekent sneeuwvlokje,\" zei Lisa. \"Dus het sneeuwt op een sneeuwvlok!\"\n\nKoen ving een vlok op zijn neus en ging scheel kijken. \"Zes armen.\" Nog een. \"Zes armen. Elk sneeuwkristal heeft zes kanten. Dat is de vorm waar bevroren water van houdt.\"\n\nHij wilde het net plechtig bekendmaken, toen Pim voorover boog en de sneeuwvlok van zijn neus at. Slurp.\n\n\"De gegevens zijn weg,\" zei Koen. \"De uitkomst blijft staan.\"",
@@ -343,9 +374,11 @@
   "tempC": -25,
   "weather": "helder, wind 8 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 10,
+   "of": 12
   },
   "title": "De wind schrijft op de sneeuw",
   "text": "\"Kijk,\" zei Koen. \"De wind heeft op de sneeuw geschreven.\" Harde ribbels, allemaal dezelfde kant op.\n\n\"Wat staat er?\" vroeg Pim. \"Welke kant hij op waaide. Hiermee kun je de weg vinden, zelfs zonder sterren.\"\n\nLisa volgde de ribbels in een kaarsrechte lijn. \"Net een kaart!\" Pim volgde ze zijwaarts, en terug, en weer zijwaarts. \"Wat zegt mijn lijn?\" Koen keek ernaar. \"Er staat: spelen.\""
@@ -359,9 +392,11 @@
   "tempC": -28,
   "weather": "helder, wind 8 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 11,
+   "of": 12
   },
   "title": "Een potlood voor spelen",
   "text": "\"Wat doen we vandaag?\" vroeg Pim. \"Lopen,\" zei Mama.\n\nLisa liep. Koen liep, en joeg toen een windvlaag na. Pim liep, rende, rolde, slipte en liep weer. Wiebel, wiebel, zigzag.\n\n\"Als iemand onze route zou tekenen,\" zei Koen, \"had hij een speciaal potlood nodig. Eentje voor spelen.\" \"Dan hebben we heel veel potloden nodig,\" zei Lisa.\n\nOm twaalf uur gloeide het zuiden oranje op. \"De zon komt terug!\" fluisterde Pim. Iedereen deed alsof hij niet opgewonden was."
@@ -375,9 +410,11 @@
   "tempC": -28,
   "weather": "helder, noorderlicht",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 12,
+   "title": "Volg die neus!",
+   "day": 12,
+   "of": 12
   },
   "title": "Tik, tik, nog niet",
   "text": "Dun nieuw ijs lag over een scheur. Donker en glimmend. \"Kunnen we erover?\" vroeg Pim.\n\nTik, tik. Lisa testte het met één poot. \"Nog niet.\" Koen keek naar de kleur. \"Donker is dun. Dun buigt. Nog niet.\"\n\n\"Wanneer dan?\" \"Als het dikker is.\"\n\nPim tikte er ook op. Tik. \"Nog niet,\" zei hij, heel wijs, en liep met de rest om. Toen keek hij nog één keer achterom. \"Volgende keer, ijs.\"",
@@ -401,9 +438,12 @@
   "tempC": -32,
   "weather": "helder, wind 8 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 1,
+   "of": 13,
+   "opens": true
   },
   "title": "Het lange luie dutje",
   "text": "De familie maakte een fijne wandeling. Toen deden ze een lang, lui dutje. Een heel lang dutje.\n\n\"Ben je wakker?\" fluisterde Pim. \"Nee,\" zei Lisa. \"Ben jij wakker?\" vroeg Pim aan Koen. \"Wetenschappelijk gezien niet.\"\n\n\"Is Mama wakker?\" Mama snurkte. Zzzz.\n\nPim ging op Mama's buik liggen. Die ging op en neer. Op en neer. \"Net een bootje,\" zei Pim. Toen sliep Pim ook. Vier snurkende beren."
@@ -417,9 +457,11 @@
   "tempC": -29,
   "weather": "helder, noorderlicht",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 2,
+   "of": 13
   },
   "title": "Mama's broodtrommel raakt vol",
   "text": "\"Mama, waarom eet je eerst het vet?\" vroeg Lisa.\n\n\"Blubber wordt mijn eigen vet,\" zei Mama. \"Mijn broodtrommel. Vorige zomer heb ik er maanden op geleefd.\"\n\n\"Dus jij bent een broodtrommel,\" zei Pim. \"En een bed,\" zei Lisa. \"En een berg,\" zei Koen. \"En een kachel,\" zei Pim.\n\nMama keek naar hen alle drie. \"En moe,\" zei ze. Drie welpen kropen dicht tegen haar aan. \"En lief,\" zei Pim. Mama zei niks. Ze glimlachte alleen."
@@ -433,9 +475,11 @@
   "tempC": -29,
   "weather": "zeerook boven de wakken",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 3,
+   "of": 13
   },
   "title": "Wachten op de zeearend",
   "text": "Donderdag. Pim zat met zijn neus omhoog. \"Waar is de zeearend?\"\n\nHij keek links. Hij keek rechts. Geen arend. \"Misschien is hij ziek,\" zei Pim bezorgd. \"Misschien heeft hij het druk,\" zei Lisa. \"Misschien is hij te laat,\" zei Koen.\n\nPim wachtte de hele middag. Nog steeds geen arend.\n\n\"Hij komt wel,\" zei Mama. Pim ging liggen, neus naar de lucht, voor het geval dat. \"Ik houd een plekje voor hem vrij,\" zei hij.",
@@ -459,9 +503,11 @@
   "tempC": -31,
   "weather": "ijsmist",
   "kind": "rest",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 4,
+   "of": 13
   },
   "title": "Pim gaat het einde van de wereld bekijken",
   "previously": "Pim wachtte de hele dag op de zeearend.",
@@ -486,9 +532,11 @@
   "tempC": -30,
   "weather": "zeerook boven de wakken",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 5,
+   "of": 13
   },
   "title": "Mama's melkbar is open",
   "text": "Twee weken zonder zeehond. Iedereen had honger. \"Ik heb ZO'N honger,\" zei Pim. \"Ik kan een hele ijsberg op.\"\n\n\"De melkbar is open,\" zei Mama, en ze ging liggen.\n\n\"IJsberenmelk is superromig,\" zei Koen. \"Romiger dan slagroom.\" \"Minder praten,\" zei Lisa. \"Meer drinken.\"\n\nSlurp, slurp, slurp. Pim was de luidste. Toen stond Mama op en liep verder. Zij weet waar het eten woont. Waarschijnlijk.",
@@ -506,9 +554,11 @@
   "tempC": -29,
   "weather": "donker, helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 6,
+   "of": 13
   },
   "title": "Kaneelbroodjes",
   "text": "Bedtijd op het ijs. Mama rolde zich op, neus onder haar poot. Lisa rolde zich op. Koen rolde zich op.\n\n\"Waarom rollen we ons op?\" vroeg Pim. \"Een ronde beer verliest minder warmte,\" zei Koen. \"Minder buitenkant, meer binnenkant.\"\n\nPim rolde zich op, staartje ingestopt, neus onder zijn poot. \"Zo?\" \"Als een kaneelbroodje,\" zei Lisa.\n\nVier kaneelbroodjes op het ijs. Tien stappen verderop rolde het vosje zich ook op, staart over zijn neus. Vijf.",
@@ -528,9 +578,11 @@
   "tempC": -32,
   "weather": "bewolkt, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 7,
+   "of": 13
   },
   "title": "Zijn we er bijna?",
   "text": "Geen zuchtje wind. Koen snoof. Niks. Hij zuchtte. \"Saai weer.\"\n\nLisa liep voorop. Een heel eind. Pim liep vlak achter haar.\n\n\"Verkeerde kant,\" zei Pim. \"Het is de goede kant.\" \"Verkeerde kant.\" \"Goede kant.\" \"Zijn we er bijna?\" \"Nee.\" \"Dan is het de verkeerde kant.\"\n\nLisa stopte. Ze draaide zich om. Ze keek naar Pim. Pim keek naar de lucht en floot. Als een klein broertje op de achterbank."
@@ -544,9 +596,11 @@
   "tempC": -30,
   "weather": "helder, wind 8 m/s",
   "kind": "kill",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 8,
+   "of": 13
   },
   "title": "Aan tafel, de Majoor eerst",
   "text": "Krak! Eindelijk een zeehond! \"Majoors eerst,\" zei Lisa, en ze drong voor. \"Eigenlijk,\" zei Koen, \"zet de wind mij eerst. Die blaast de geur recht mijn neus in. Mmm, gegevens.\"\n\nPim wurmde zich onder Mama's kin. Prop.\n\nEn op beleefde afstand: het vosje. Een beetje dichterbij dan vorige keer. \"Poolvossen volgen ijsberen in de winter,\" zei Koen, \"voor de kliekjes.\"\n\n\"Net een heel geduldige hond die niet van ons is,\" zei Lisa. Het vosje kwispelde. Een klein beetje.",
@@ -570,9 +624,11 @@
   "tempC": -36,
   "weather": "ijsmist",
   "kind": "rest",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 9,
+   "of": 13
   },
   "title": "Sam probeert dezelfde truc",
   "text": "Zoef! Weer Sam, midden in de nacht. \"Restjes? Nu?\" Mama ging staan. \"HMPF.\" Terug ging hij.\n\nZoef! \"Nu?\" \"HMPF.\"\n\nDeze keer bleef Mama gewoon liggen. Dus ging Sam in de kou zitten kijken hoe de familie at.\n\nPim keek recht terug naar Sam. Hij kauwde heel, heel langzaam. Smak. Smak. Smak. \"Pim,\" zei Lisa. \"Dat is niet aardig.\" Pim kauwde iets sneller. Een heel klein beetje.",
@@ -596,9 +652,11 @@
   "tempC": -32,
   "weather": "ijsmist",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 10,
+   "of": 13
   },
   "title": "Sam krijgt eindelijk zijn eten",
   "previously": "Sam zat de hele nacht te wachten.",
@@ -617,9 +675,11 @@
   "tempC": -31,
   "weather": "helder, wind 8 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 11,
+   "of": 13
   },
   "title": "Koens weerbericht",
   "text": "Koen ging met zijn gezicht naar de wind zitten. Snuf. Snuf. Zijn oren gingen naar achteren. \"Morgen storm.\"\n\n\"Hoe weet je dat?\" vroeg Pim. \"De lucht wordt zwaar. De wolken jagen. En kijk: het vosje is achter een ijsrug gaan zitten.\" \"Weet de vos het ook?\" \"Dieren zijn het beste weerbericht.\"\n\nLisa keek naar Koen. \"Revanche?\" Koen knikte. \"Revanche.\" Hij ging vroeg liggen. Morgen een grote dag."
@@ -633,9 +693,11 @@
   "tempC": -27,
   "weather": "harde wind, jagende sneeuw",
   "kind": "storm",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 12,
+   "of": 13
   },
   "title": "De revanche",
   "previously": "Koen voorspelde storm en plande een revanche.",
@@ -656,9 +718,11 @@
   "tempC": -28,
   "weather": "helder, noorderlicht",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 13,
+   "title": "Wachten op de zon",
+   "day": 13,
+   "of": 13
   },
   "title": "Hallo zon! Welkom terug!",
   "text": "De lucht werd oranje. Toen goud. Toen gluurde er tussen twee ijsbergen een piepklein rood randje zon tevoorschijn. Zo groot als een nagel.\n\n\"DE ZON!\" riep Pim. \"Hij is terug! Hij is TERUG!\"\n\nLisa ging kaarsrecht staan en salueerde. Koen maakte een som. \"Weken onder de horizon. En nu, daar.\" Mama hief haar gezicht ernaar op en deed haar ogen dicht.\n\n\"Ik heb hem laten terugkomen,\" zei Pim. \"Ik zwaaide hem gedag, en hij miste me.\" Niemand sprak hem tegen. Misschien was het ook zo.",

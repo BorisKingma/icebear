@@ -378,3 +378,10 @@ a { color: var(--sky-700); }
 @media (prefers-reduced-motion: reduce) {
   .faces li, .faces li:hover { transition: none; transform: none; }
 }
+
+/* §24: where today is in its album, on the newest card: one bead a day, the days gone filled, today ringed. */
+.album-run { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 8px 0 0; font: 700 13px/1.3 var(--round, var(--sans)); color: var(--ink-muted); }
+.album-run .beads { display: inline-flex; gap: 4px; }
+.album-run i { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--sky-500); background: transparent; }
+.album-run i.done { background: var(--sky-500); }
+.album-run i.now { background: var(--sun); border-color: var(--coral); transform: scale(1.25); }

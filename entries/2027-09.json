@@ -8,9 +8,11 @@
   "tempC": 2,
   "weather": "zonnig, koude wind",
   "kind": "long",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 32,
+   "title": "Een naam voor elke wind",
+   "day": 11,
+   "of": 12
   },
   "title": "De langste wandeling, zonder snacks",
   "text": "Mama stond op, snoof de lucht op en liep het land in. Over de heuvels. Door een rivier. Door nog een rivier.\n\n\"Waar gaan we heen?\" vroeg Pim, druipend.\n\n\"Ergens heen,\" zei Mama. \"Is het ver?\" \"Ja.\"\n\nLisa koos voorop de weg. Koen liep achteraan, neus in de lucht. Pim bekeek elke rivier van binnenuit. Ze liepen de hele dag zonder één snack. \"Ik ben nog nooit zo ver geweest,\" zei Pim trots, en hij viel staand in slaap.",
@@ -28,9 +30,11 @@
   "tempC": 1,
   "weather": "helder, 's nachts vorst",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 32,
+   "title": "Een naam voor elke wind",
+   "day": 12,
+   "of": 12
   },
   "title": "Gefeliciteerd, blog!",
   "text": "Een luie dag in het bed. Vier beren, plat als pannenkoeken. Toen: BOEM. Er landde iets op Mama. \"Wie was dat?\" vroeg Mama, ogen dicht.\n\n\"Ik niet,\" zei Koen. \"Ik had de sprong eerst uitgerekend.\"\n\n\"Ik niet,\" zei Lisa. \"Ik had eerst toestemming gevraagd.\" \"Ik!\" zei Pim blij, van bovenaf.\n\nDe donderdagarend vloog over, precies op tijd. Vandaag een jaar geleden begon dit verhaal met twee welpen. Nu zijn het er drie.",
@@ -50,9 +54,12 @@
   "tempC": 3,
   "weather": "zonnig, koude wind",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 1,
+   "of": 12,
+   "opens": true
   },
   "title": "Een tuin voor muizen",
   "text": "De familie liep door een breed bruin dal. Een kronkelende rivier. Lage grijze heuvels. Niks te eten.\n\n\"Waarom zijn alle plantjes zo klein?\" vroeg Pim. \"Dit is toendra,\" zei Koen. \"Land dat te koud is voor bomen. Alles groeit laag en klein.\"\n\n\"Net een tuin voor muizen,\" zei Pim. \"Vooral voor lemmingen,\" zei Koen.\n\nPim ging liggen en keek naar een bloemetje zo groot als zijn klauw. \"Het is een heel mooie tuin,\" zei hij beleefd.",
@@ -72,9 +79,11 @@
   "tempC": 4,
   "weather": "helder, 's nachts vorst",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 2,
+   "of": 12
   },
   "title": "Waar slaapt Pim?",
   "text": "Beren op het land krabben ondiepe bedden in de grond. Dat van Lisa was netjes en vierkant. Dat van Koen keek naar de wind.\n\nPim begon te graven. Krab, krab. Toen verveelde hij zich halverwege en ging er toch in liggen. \"Klaar.\"\n\n\"Dat is geen bed, dat is een krasje,\" zei Lisa. \"Het is een bed-achtig,\" zei Pim.\n\nDie nacht sliep Pim waar hij neerplofte. Lisa verschoof hem als hij in de weg lag. Twee keer."
@@ -88,9 +97,11 @@
   "tempC": 0,
   "weather": "natte sneeuwbuien",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 3,
+   "of": 12
   },
   "title": "Neus onder het dekbed",
   "text": "Natte sneeuw voor zonsopgang. De familie kroop tegen elkaar aan: Mama met haar neus onder een poot, Lisa en Pim tegen haar aan gedrukt.\n\n\"Waarom verstop je je neus, Mama?\" vroeg Pim.\n\n\"De neus is een van de weinige stukjes zonder dikke vacht,\" zei Koen. \"Dus die wordt het eerst koud.\"\n\nPim stopte zijn neus onder zijn poot. Toen zag hij niks meer. \"Mama? Waar is iedereen?\" \"Op dezelfde plek,\" zei Mama."
@@ -104,9 +115,11 @@
   "tempC": 1,
   "weather": "helder, 's nachts vorst",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 4,
+   "of": 12
   },
   "title": "Sam tegen de meeuwen",
   "text": "Verderop op het strand vond Sam een hoop zeewier vol meeuwen.\n\nSam rende op ze af. De meeuwen gingen omhoog. Sam stopte. De meeuwen kwamen naar beneden. Sam rende weer. Omhoog. Stop. Omlaag. Rennen. Bijna een uur lang.\n\n\"Wat doet hij?\" vroeg Pim. \"Sporten, denk ik,\" zei Koen.\n\nEindelijk vond Sam een oude vis in het zeewier en keek heel tevreden. De meeuwen hadden zitten wachten tot hij hem met rust zou laten.",
@@ -130,9 +143,11 @@
   "tempC": 4,
   "weather": "harde wind, natte sneeuw, eerste sneeuw op de heuvels",
   "kind": "storm",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 5,
+   "of": 12
   },
   "title": "De heuvels zetten een muts op",
   "text": "De familie werd wakker en de heuvels waren wit. Daaronder was de zee donker en open.\n\n\"Sneeuw op de heuvels maar geen ijs op de zee?\" vroeg Lisa.\n\n\"Land koelt veel sneller af dan de oceaan,\" zei Koen. \"Dus de sneeuw komt weken eerder op de heuvels dan het ijs op de zee.\"\n\nToen waaide er storm binnen. Ze lagen in een kuil, sneeuw op hun rug als glazuur. Koen stak één keer zijn neus naar buiten, om te controleren.",
@@ -158,9 +173,11 @@
   "tempC": 0,
   "weather": "helder, 's nachts vorst",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 6,
+   "of": 12
   },
   "title": "Eerste sneeuw, eerste glijpartij",
   "text": "De ochtend na de storm was helder en sprankelend. Verse sneeuw op een steile helling!\n\nPim ging als eerste naar beneden. Joehoe! Koen was het snelst. \"Buiken glijden beter dan poten,\" zei hij. \"Minder wrijving.\"\n\nLisa stond boven. \"Iemand moet controleren of de helling veilig is,\" zei ze. Ze controleerde het. Joehoe!\n\nToen controleerde ze het nog een keer. En nog een keer. En nog een keer. \"Heel veilig,\" zei ze uiteindelijk, onder de sneeuw."
@@ -174,9 +191,11 @@
   "tempC": 0,
   "weather": "zonnig, koude wind",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 7,
+   "of": 12
   },
   "title": "Heen en weer door de gang",
   "text": "De familie liep de ene kant op langs de kust, en toen weer terug. \"Zijn we verdwaald?\" vroeg Pim. \"We wachten,\" zei Lisa. \"Op het ijs.\"\n\n\"IJsberen kunnen vanaf het land geen zeehonden vangen,\" zei Koen. \"We hebben zee-ijs nodig om op te staan.\"\n\n\"Waarom lopen we dan?\" \"Omdat wachten makkelijker gaat als je loopt,\" zei Lisa.\n\nHoog boven het strand kwam en ging de donderdagarend, precies op tijd. Hij wachtte nergens op."
@@ -190,9 +209,11 @@
   "tempC": 5,
   "weather": "grijs, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 8,
+   "of": 12
   },
   "title": "Koens minst favoriete dag",
   "text": "Een stille grijze dag. Helemaal geen wind. Koen zat op een steen en zuchtte. \"Wat is er?\" vroeg Pim.\n\n\"Niks om te bestuderen,\" zei Koen. \"Geen wind, geen golven, geen sneeuw.\"\n\nPim dacht diep na. Toen rende hij zo hard als hij kon rondjes om Koen heen. \"Wind!\"\n\nKoens vacht wapperde, een heel klein beetje. \"Dat is een heel klein windje,\" zei hij glimlachend. \"Maar het telt.\"",
@@ -212,9 +233,11 @@
   "tempC": 3,
   "weather": "helder, 's nachts vorst",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 9,
+   "of": 12
   },
   "title": "De roltest",
   "text": "De familie had een luie dag tegen een helling. Lisa had de helling gekozen. Pim testte hem.\n\nHij rolde naar beneden. \"Goede helling.\" Hij klom weer omhoog en rolde nog een keer. \"Heel goede helling.\"\n\n\"Je hoeft hem niet te testen,\" zei Lisa. \"Ik heb hem al gecontroleerd.\" \"Jouw manier is kijken,\" zei Pim. \"Mijn manier is rollen.\"\n\nKoen knikte. \"Allebei geldige methodes,\" zei hij. Pim rolde een derde keer naar beneden, voor de wetenschap."
@@ -228,9 +251,11 @@
   "tempC": 0,
   "weather": "natte sneeuwbuien",
   "kind": "long",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 10,
+   "of": 12
   },
   "title": "Alsof ze de boot hoorden",
   "text": "Ver weg kwam er een boot langs de kust aantuffen. Mama tilde haar kop op en luisterde.\n\nToen stond de hele familie op en liep de langste wandeling van de maand. Helemaal terug de andere kant op!\n\n\"Waarom gaan we weg?\" vroeg Pim. \"Boten maken lawaai,\" zei Lisa. \"Wij houden van stilte.\"\n\n\"Mogen we er verstoppertje mee spelen?\" vroeg Pim. \"Dat doen we al,\" zei Koen.",
@@ -248,9 +273,11 @@
   "tempC": 4,
   "weather": "lichte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 11,
+   "of": 12
   },
   "title": "Sam leert wachten",
   "text": "Op het strand lag een dode walrus. Boven op de walrus zat een grote oude mannetjesbeer te eten.\n\nDaar kwam Sam. De oude Sam was erop af gestormd en weggejaagd.\n\nDeze keer ging Sam zitten. Hij wachtte. En wachtte. En wachtte. \"Is hij ziek?\" fluisterde Pim. \"Hij leert,\" fluisterde Koen.\n\nEindelijk slenterde de grote beer weg, en Sam had lunch. Grotere beren eten altijd eerst. Sam had het gezien.",
@@ -278,9 +305,11 @@
    "count": 3,
    "how": "from Tagak's boat: all four, Koen thin and lagging, Lisa waiting, Pim at his side"
   },
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 33,
+   "title": "Sam leert wachten",
+   "day": 12,
+   "of": 12
   },
   "title": "Kolonel Lisa wacht",
   "text": "De familie liep langs de rotsige kust. Mama. Lisa. Pim. En Koen, een stukje erachter, dun en langzaam.\n\nLisa wachtte tot hij er was. Toen liep ze door, en wachtte weer. Lisa had geteld: wachten werkte elke keer. \"Waarom zijn we zo langzaam?\" vroeg Pim.\n\n\"Omdat we in het tempo van de familie gaan,\" zei Lisa. \"Eigenlijk,\" hijgde Koen, \"spaart een beer die langzaam loopt vet.\" \"Dan spaar ik heel veel,\" zei Pim, en hij plofte naast hem neer. Plof.\n\nPim liep de hele dag naast Koen.",
@@ -310,9 +339,12 @@
   "tempC": -1,
   "weather": "zonnig, koude wind",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 1,
+   "of": 12,
+   "opens": true
   },
   "title": "Laat hem slapen",
   "text": "De familie lag de hele dag in de zon. \"Koen, gaat het wel?\" vroeg Pim.\n\n\"Dun,\" zei Koen. \"Ik ben lang en ik gebruik veel energie. Maar rusten spaart vet. Elke stap die je niet zet, is vet voor later.\"\n\n\"Dan laat ik jou geen stappen zetten,\" zei Pim, en hij ging op Koens poten liggen.\n\nKoen lachte. \"Dat is het beste medicijn dat ik ooit heb gehad.\"",
@@ -334,9 +366,11 @@
    "count": 3,
    "how": "from Tagak's boat: all four in a day bed by the sea; Pim stalks the Thursday eagle"
   },
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 2,
+   "of": 12
   },
   "title": "Pim besluipt de zeearend",
   "text": "De arend vloog langs de kust en landde op een rotsblok vlak naast de familie. Donderdag, natuurlijk. Hij was nog nooit zo dichtbij geweest.\n\nMama deed één oog open. Koen sliep. Lisa tilde haar kop op. Pim stond op.\n\nBuik laag sloop hij, zoals Mama naar een zeehond sluipt. Eén poot. Stilstaan. Eén poot. Stilstaan. \"Ik heb hem,\" fluisterde hij.\n\nDe arend wachtte. Toen twee langzame vleugelslagen, en weg was hij. Pim ging zitten en keek heel lang naar de lucht.",
@@ -366,9 +400,11 @@
   "tempC": -6,
   "weather": "grijs, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 3,
+   "of": 12
   },
   "title": "Dat is niet verdrietig, dat is nadenken",
   "text": "\"Ben je verdrietig, Pim?\" vroeg Lisa. \"Om de arend?\" Pim zat nog steeds naar de lucht te kijken. \"Nee,\" zei hij. \"Ik denk na.\"\n\n\"Waarover?\" \"Volgende donderdag,\" zei Pim. \"Volgende keer besluip ik hem van achteren.\"\n\n\"Arenden kunnen bijna achter zich kijken,\" zei Koen. \"Hun ogen zitten aan de zijkant.\"\n\n\"Dan van bovenaf,\" zei Pim. Hij was al aan het plannen."
@@ -382,9 +418,11 @@
   "tempC": -5,
   "weather": "lichte sneeuw",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 4,
+   "of": 12
   },
   "title": "De berenstapel",
   "text": "Lichte sneeuw. De familie maakte een stapel, geen rij.\n\nMama onderop. Lisa aan de rand, één oor omhoog. Koen in het midden, waar het het warmst was. Pim bovenop, omdat hij als laatste kwam.\n\n\"In het midden kruipen helpt een dunne beer warm te blijven,\" zei Koen. \"Dat is natuurkunde.\"\n\n\"Het is bedtijd,\" zei Pim. \"Allebei,\" zei Koen, en hij deed zijn ogen dicht."
@@ -398,9 +436,11 @@
   "tempC": 0,
   "weather": "storm uit het zuidoosten, sneeuw",
   "kind": "storm",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 5,
+   "of": 12
   },
   "title": "Stormdutje",
   "text": "Er kwam een storm van zee, met sneeuw die opzij vloog. De familie vond vroeg een knusse geul en ging erin liggen.\n\n\"Ga je de wind niet meten, Koen?\" vroeg Pim.\n\n\"Vandaag niet,\" zei Koen. \"Stilliggen spaart vet. Vandaag bestudeer ik de binnenkant van de geul.\" \"Wat heb je gevonden?\"\n\n\"Het is warm,\" zei Koen. \"Heel belangrijke uitkomst.\" Alle vier sliepen ze door de storm heen, Koen ook.",
@@ -420,9 +460,11 @@
   "tempC": -1,
   "weather": "natte sneeuwbuien",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 6,
+   "of": 12
   },
   "title": "Pim neemt de natte route",
   "text": "Na de storm een echt dagje uit. Overal beekjes.\n\nLisa was als eerste aan de overkant van elk beekje. Koen sprong over waar het het smalst was. \"Kortste sprong, minste moeite.\"\n\nPim stond IN elk beekje. Plons, plons, plons, schudden. \"Er is ook een droge weg, Pim,\" zei Lisa.\n\n\"Weet ik,\" zei Pim. \"Maar in de natte weg zitten vissen.\" Er zaten geen vissen. Hij keek toch, in elk beekje."
@@ -436,9 +478,11 @@
   "tempC": -1,
   "weather": "natte sneeuwbuien",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 7,
+   "of": 12
   },
   "title": "De Mamaberg beklimmen",
   "text": "Een rustdag met natte sneeuw. Mama lag stil. Toen: een schokje. Toen een grotere.\n\nPim klom op Mama's rug. Koen klom erop om hem eraf te duwen. Pim hield zich vast als een sticker.\n\n\"Koen!\" zei Lisa. \"Je klimt!\" \"Ik ben goed genoeg om te stoeien,\" zei Koen. \"Dat is een uitstekend teken.\"\n\nMama deed haar ogen niet eens open. Moeders hebben daar een speciaal talent voor.",
@@ -456,9 +500,11 @@
   "tempC": -5,
   "weather": "zonnig, koude wind",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 8,
+   "of": 12
   },
   "title": "De lucht geeft een voorstelling",
   "text": "Toen het donker was, begon de lucht te bewegen. Een lichtgroene boog, toen gordijnen, die openvouwden en dichtvouwden boven het water.\n\n\"Wat IS dat?\" fluisterde Pim.\n\n\"Noorderlicht,\" zei Koen. \"Piepkleine deeltjes die van de zon worden weggeblazen, botsen hoog boven ons tegen de lucht en laten hem gloeien.\"\n\n\"Moet ik ons ertegen beschermen?\" vroeg Pim. \"Het is heel ver weg,\" zei Lisa. Pim hield toch de wacht. Mama sliep er dwars doorheen.",
@@ -484,9 +530,11 @@
   "tempC": -1,
   "weather": "bewolkt, wind 10 m/s",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 9,
+   "of": 12
   },
   "title": "Laten zitten door een arend",
   "text": "Donderdag. Pim zat op een rots, klaar om de arend van bovenaf te besluipen.\n\nHij wachtte. En wachtte. Geen arend. Alleen meeuwen. \"Misschien is hij het vergeten,\" zei Pim.\n\n\"Veel arenden vliegen in de herfst naar het zuiden,\" zei Koen. \"Misschien maakt hij zich klaar.\"\n\nOndertussen stak er een harde wind op. Koen ging er even in staan. Toen ging hij liggen. Toen ging hij weer staan. Sommig onderzoek kan niet wachten.",
@@ -506,9 +554,11 @@
   "tempC": -1,
   "weather": "grijs, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 10,
+   "of": 12
   },
   "title": "Je bent te laat!",
   "text": "Vrijdagochtend, en daar was de arend, cirkelend boven de familie.\n\n\"Je bent te laat!\" riep Pim. De arend keek op hem neer. Hij zei geen sorry. Dat doet hij nooit.\n\n\"Donderdagarend op een vrijdag,\" zei Lisa, en ze schreef het in haar dossier. \"Alweer.\"\n\n\"Hij had vast een goede reden,\" zei Koen. \"Zoals?\" vroeg Pim. Koen dacht na. \"Arendenzaken,\" zei hij.",
@@ -532,9 +582,11 @@
   "tempC": 1,
   "weather": "zonnig, koude wind",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 11,
+   "of": 12
   },
   "title": "Koen, op windkracht",
   "text": "Weer een heel lange wandeling. Zonnig, met een koude wind. Koens favoriet.\n\nHij liep de hele weg met zijn neus omhoog en las de bries. \"Koud uit het noorden. De zee is nog te warm om te bevriezen.\"\n\n\"Waarom?\" vroeg Pim. \"Zout water moet kouder worden dan zoet water voordat het ijs wordt,\" zei Koen.\n\nLisa zag dat Koen vandaag voorop liep. Ze zei niks. Ze glimlachte alleen."
@@ -548,9 +600,11 @@
   "tempC": -2,
   "weather": "zonnig, koude wind",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 34,
+   "title": "De lucht geeft een voorstelling",
+   "day": 12,
+   "of": 12
   },
   "title": "Pims kleine rondje",
   "text": "Een luie dag. Pim stond op. \"Ben zo terug.\"\n\nHij liep weg om iets te bekijken. Een steen. Een veer. De geur van de hele kust in één grote snuffel. Toen liep hij terug.\n\n\"Wat heb je gevonden?\" vroeg Lisa. Pim deed zijn bek open. Er viel een kiezel uit. \"Schat.\"\n\nKoen bestudeerde hem zorgvuldig. \"Graniet. Heel oud. Uitstekende vondst.\" Pim legde hem bij zijn verzameling, naast de veer."
@@ -564,9 +618,12 @@
   "tempC": -1,
   "weather": "helder, 's nachts vorst",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 35,
+   "title": "De kaart van de tweeling",
+   "day": 1,
+   "of": 12,
+   "opens": true
   },
   "title": "De kaart van de tweeling",
   "text": "\"Hoe weet Mama altijd waar ze heen moet?\" vroeg Pim. \"Ze onthoudt het,\" zei Lisa. \"Elk strand, elke heuvel. Dus ik ook.\"\n\nKoen dacht er natuurkunde bij. \"Zoet water bevriest makkelijker dan zout water. Dus bij een riviertje komt het ijs het eerst.\"\n\nZe zochten de hele dag de kust af. Eerste baai: diep en donker. Mis. Tweede baai: ondiep, met een riviertje. \"Hier,\" zeiden ze tegelijk.\n\nPim liep achter ze om de kaart te leren. Tegen de avond wist hij waar elke plas was. Dat is een begin.",
@@ -584,9 +641,11 @@
   "tempC": -3,
   "weather": "lichte sneeuw",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 35,
+   "title": "De kaart van de tweeling",
+   "day": 2,
+   "of": 12
   },
   "title": "Koen stoeit terug",
   "text": "Lichte sneeuw. Pim sprong op Koen. \"Hebbes!\"\n\nKoen duwde terug. Pim rolde door de verse sneeuw. Koen sprong. Pim sprong. Overal sneeuw.\n\n\"Koen stoeit!\" riep Pim. \"Hij wint!\" \"Jonge beren stoeien alleen als ze zich goed voelen,\" zei Lisa, die met een grote grijns toekeek.\n\nHet was het beste nieuws van de week. Pim verloor elke ronde en was over allemaal dolblij."
@@ -600,9 +659,11 @@
   "tempC": -1,
   "weather": "zonnig, koude wind",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 35,
+   "title": "De kaart van de tweeling",
+   "day": 3,
+   "of": 12
   },
   "title": "Wiens idee was het?",
   "text": "De familie treuzelde de hele ochtend in een klein rondje. Toen, laat op de dag, besliste iemand, en daar gingen ze naar het oosten.\n\n\"Het was mijn idee,\" zei Lisa, voorop. \"Het was Mama's idee,\" zei Koen.\n\n\"Het was mijn idee dat het Mama's idee was,\" zei Lisa.\n\nPim dacht er heel lang over na. \"Ik volg gewoon de beer voor me,\" zei hij. Dat was Lisa. Die Mama volgde.",
@@ -622,9 +683,11 @@
   "tempC": -1,
   "weather": "zonnig, koude wind",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 35,
+   "title": "De kaart van de tweeling",
+   "day": 4,
+   "of": 12
   },
   "title": "Het rapport van de zeearend",
   "text": "De familie lag in de zon. De zee was nog steeds open.\n\nDonderdag, en de arend kwam, hoog boven het water, precies op tijd.\n\n\"Rapport,\" zei Lisa. \"Arend: kwam deze maand elke donderdag behalve één. Haalde die in op vrijdag.\"\n\n\"Cijfer?\" vroeg Koen. \"Voldoende. Kan beter.\" De arend vloog weg. Pim zwaaide. \"Tot volgende donderdag!\"",

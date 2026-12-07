@@ -137,13 +137,16 @@ function splitNotes(raw) {
   return { previously, text: body.join('\n\n'), notes };
 }
 
-// The chapters of the family's year (tools/chapters.json): each day carries its chapter's number and title, and the
-// first day of a chapter says so, so the page can open the chapter there.
-const chapters = JSON.parse(fs.readFileSync(path.join(root, 'tools/chapters.json'), 'utf8')).chapters;
-function chapterOf(date) {
-  const i = chapters.findLastIndex((c) => c.from <= date);
+// The albums of the family's year (tools/albums.json, §24): each day carries its album's number and title, its day in
+// the album and the album's length, so the page can say "dag 3 van 12"; the first day opens the album.
+const albums = JSON.parse(fs.readFileSync(path.join(root, 'tools/albums.json'), 'utf8')).albums;
+const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+function albumOf(date, lastDate) {
+  const i = albums.findLastIndex((c) => c.from <= date);
   if (i < 0) return {};
-  return { chapter: { n: i + 1, title: chapters[i].title, ...(chapters[i].from === date ? { opens: true } : {}) } };
+  const end = albums[i + 1] ? addDays(albums[i + 1].from, -1) : lastDate;
+  return { album: { n: i + 1, title: albums[i].title, day: daysBetween(albums[i].from, date) + 1, of: daysBetween(albums[i].from, end) + 1,
+    ...(albums[i].from === date ? { opens: true } : {}) } };
 }
 
 // A day's photographs (tools/photos.json), those whose file is in public/photos as <date>-<n>-<key>.webp
@@ -184,7 +187,7 @@ for (const [month, list] of Object.entries(byMonth)) {
     weather: weatherNl(d.weather),
     kind: d.kind,
     ...(extra[d.date] ? { cubs: extra[d.date] } : {}),
-    ...chapterOf(d.date),
+    ...albumOf(d.date, days.at(-1).date),
     ...(text[d.date]?.title ? { title: text[d.date].title } : {}),
     ...(text[d.date]?.previously ? { previously: text[d.date].previously } : {}),
     text: text[d.date]?.text || '',

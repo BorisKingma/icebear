@@ -8,9 +8,12 @@
   "tempC": -28,
   "weather": "zeerook boven de wakken",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 1,
+   "of": 11,
+   "opens": true
   },
   "title": "Een zon als een platgezeten abrikoos",
   "text": "Vandaag kwam de zon terug. Nou ja, een stukje. Hij gluurde over de rand van de wereld, plat en oranje, als een abrikoos waar iemand op heeft gezeten.\n\n\"Waarom is hij plat?\" vroeg Pim. \"Koude lucht vlak bij de grond buigt het licht,\" zei Koen. \"Daardoor lijkt de zon plat.\"\n\nLisa staarde er strak naar. \"Ik zag hem het eerst.\" \"We zagen hem allemaal tegelijk,\" zei Koen. \"Dan zag ik hem het hardst.\"\n\nDe zon schoof zijwaarts weg, als een verlegen gast. Pim zwaaide hem gedag."
@@ -24,9 +27,11 @@
   "tempC": -27,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 2,
+   "of": 11
   },
   "title": "De grootste rolband van de wereld",
   "text": "Mama ging liggen voor een dutje. Toen ze wakker werd, was het ijs verschoven. Met iedereen erop.\n\n\"We zijn gestolen!\" zei Pim. \"Niet gestolen,\" zei Koen. \"Wind en zee duwen de hele ijsvlakte vooruit. Het is een rolband zo groot als een land.\"\n\nLisa controleerde de sterren, en daarna de ijsruggen. \"Klopt. In onze slaap naar het zuiden gedreven. Genoteerd.\"\n\nPim ging op zijn rug liggen. \"Dan reis ik vanaf nu zo.\" Het was de luiste reis uit de geschiedenis van de beren."
@@ -40,9 +45,11 @@
   "tempC": -29,
   "weather": "zeerook boven de wakken",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 3,
+   "of": 11
   },
   "title": "Een nies bij het zeehondengat",
   "text": "Mama stond boven het ademgat van een zeehond. Stil. Zo stil. Drie welpen stonden achter haar, stiller dan ooit.\n\nEr kriebelde iets in Koens neus. Hij hield het in. Hij hield het nog langer in. \"Ha... ha... TSJOE!\"\n\nBeneden in het water hoorde de zeehond een trompet. Zeehonden horen onder water heel goed. Plop, weg.\n\n\"Het was een heel klein niesje,\" zei Koen. \"Wetenschappelijk klein.\" Mama keek hem alleen maar aan. Het eten moest wachten.",
@@ -60,9 +67,11 @@
   "tempC": -30,
   "weather": "nevel, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 4,
+   "of": 11
   },
   "title": "Mama, het springkussen",
   "text": "Mama ging liggen voor een lange, lange rust. Grote vergissing, alweer.\n\nLisa klom aan de ene kant omhoog. Koen aan de andere kant. Pim zat bovenop als een hoedje. \"Ik ben de langste beer van het poolgebied!\"\n\n\"Grote beren slapen veel om energie te sparen,\" legde Koen uit, staand op haar oor. \"Waarom slaapt ze dan niet?\" vroeg Pim.\n\nMama deed één oog open. Ver weg draaide de donderdagarend één rondje en keurde de opvoeding. Toen vloog hij door.",
@@ -86,9 +95,11 @@
   "tempC": -30,
   "weather": "helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 5,
+   "of": 11
   },
   "title": "Honden op de wind",
   "text": "Het was een heel stille, heel koude dag. Toen gingen Pims oren omhoog. \"Wolven?\"\n\nVer, ver weg huilde een sledehond. Toen heel veel honden. Ergens stak een hondenspan het ijs over.\n\n\"Waarom horen we ze van zo ver?\" vroeg Lisa. \"Koude lucht vlak bij het ijs buigt het geluid terug naar beneden,\" zei Koen. \"Daarom draagt het op stille nachten zo ver.\"\n\nPim huilde terug, heel zachtjes. Ergens ver weg antwoordde één hond. Pim was de rest van de dag door het dolle heen.",
@@ -108,9 +119,11 @@
   "tempC": -31,
   "weather": "helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 6,
+   "of": 11
   },
   "title": "Wie is de baas?",
   "text": "\"Op een rij!\" zei Lisa. \"Ik voorop. Pim achter mij. Koen achteraan.\"\n\n\"Waarom sta ik achteraan?\" vroeg Koen. \"Weerdienst,\" zei Lisa. Koen dacht erover na. \"Dat is eigenlijk het beste baantje.\" Hij snoof heel serieus aan de wind.\n\nMama liep langs ze allemaal en ging voorop lopen. Niemand zei iets.\n\nLisa sloot achter haar aan. \"Zoals gepland,\" zei ze.",
@@ -130,9 +143,11 @@
   "tempC": -30,
   "weather": "storm, wind 24 m/s, alles wit",
   "kind": "storm",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 7,
+   "of": 11
   },
   "title": "Koen vraagt om een revanche",
   "text": "Er kwam een storm over het ijs geraasd. Mama ging liggen met haar rug ernaar. \"Iedereen erin.\"\n\nKoen ging rechtop in de wind staan. \"Kleine oren en een kort staartje,\" riep hij. \"Er steekt minder beer uit, dus er waait minder warmte weg!\"\n\n\"Waarom steek jij dan uit?\" riep Lisa.\n\nKoen dacht na. De storm dacht ook na, en duwde hem omver. Hij kroop naast Mama. \"De gegevens zijn duidelijk,\" zei hij, van onder haar kin.",
@@ -152,9 +167,11 @@
   "tempC": -28,
   "weather": "storm, wind 18 m/s",
   "kind": "storm",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 8,
+   "of": 11
   },
   "title": "Het sneeuwigste dekbed van het poolgebied",
   "text": "De storm waaide de hele dag. De sneeuw hoopte zich op de familie op als een groot wit dekbed.\n\n\"Is het al ochtend?\" vroeg Pim, ergens binnenin. \"Nog steeds storm,\" zei Lisa. \"Sneeuw zit vol opgesloten lucht,\" zei Koen. \"Daarom is het zo knus.\"\n\nBij het ochtendgloren stak één beertje zijn kop naar buiten om de wind te controleren. Woesj! Er kwam een poot naar buiten die hem bij zijn nekvel terugtrok.\n\nRaad eens wie er naar buiten stak. Raad eens van wie die poot was.",
@@ -178,9 +195,11 @@
   "tempC": -29,
   "weather": "ijsmist",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 9,
+   "of": 11
   },
   "title": "Vier broden uit de oven",
   "text": "De storm hield op. De sneeuw brak open. Daar kwamen vier beren uit, als broden uit de oven.\n\nZe schudden zich uit, zoals natte honden doen. Schud, schud, schud! Overal sneeuw.\n\n\"Nog een keer!\" zei Pim, en hij rolde er meteen weer in. Koen niesde een uur lang sneeuw. \"Mijn neus heeft een monster genomen,\" zei hij.\n\nLisa marcheerde al. \"Twee dagen stilliggen. Nu RENNEN we.\" En dat deden ze, helemaal tot de volgende sneeuwhoop."
@@ -194,9 +213,11 @@
   "tempC": -33,
   "weather": "helder, lage zon",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 10,
+   "of": 11
   },
   "title": "De broodjesservice van de raaf",
   "text": "Mama had een oude zeehond gevonden, grotendeels opgegeten door iemand anders. Toch: een hapje is een hapje.\n\nEr landde een raaf naast ze. Hij hupte dichterbij. En nog dichterbij. \"Ksst,\" zei Lisa, met haar beste generaalsstem.\n\nDe raaf ging niet weg. Hij griste een stuk blubber, het lievelingsvet van de beer, en flapte weg.\n\n\"Onbeleefd,\" zei Lisa. \"Slim,\" zei Koen. \"Hij zei niet eens alsjeblieft,\" zei Pim. De raaf kwam toch terug voor een tweede portie."
@@ -210,9 +231,11 @@
   "tempC": -34,
   "weather": "zeerook boven de wakken",
   "kind": "long",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 14,
+   "title": "De broodjesservice van de raaf",
+   "day": 11,
+   "of": 11
   },
   "title": "De binnendoorweg langs de snoepautomaten",
   "text": "Mama liep de hele dag naar het westen. Het westen! Terug waar ze vandaan kwamen. \"Verkeerde kant!\" zei Lisa. \"Volgens mijn kaart.\"\n\n\"Niet verkeerd,\" zei Koen. \"Kijk: een lange scheur. Daar komen zeehonden boven om te ademen. Het is alsof je langs een rij snoepautomaten loopt.\"\n\nKoen stapte in Mama's voetstappen om energie te sparen. Pim stapte in die van Koen. Lisa had geen voetstappen nodig. Zij maakte haar eigen.\n\nLaat op de dag kwam de donderdagarend, laag over het ijs, om de snoepautomaten ook te controleren.",
@@ -230,9 +253,12 @@
   "tempC": -30,
   "weather": "helder, lage zon",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 15,
+   "title": "Het vosje dat te dapper werd",
+   "day": 1,
+   "of": 7,
+   "opens": true
   },
   "title": "Pims lievelingskussen",
   "text": "Na een lange mars, een lange rust. Iedereen had een taak.\n\nMama's taak: pijnlijke voeten. Koens taak: slapen voor hij lag. Lisa's taak: het ijs in de gaten houden, heel alert.\n\nPims taak: het zachtste kussen van het poolgebied vinden. Hij probeerde de sneeuw. Te koud. Hij probeerde Koen. Te snurkerig. Hij probeerde Lisa. Perfect.\n\n\"Ik heb dienst,\" zei Lisa. \"Mmm,\" zei Pim, al in slaap. Lisa bleef dienst houden, heel stil, heel lang.",
@@ -250,9 +276,11 @@
   "tempC": -29,
   "weather": "helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 15,
+   "title": "Het vosje dat te dapper werd",
+   "day": 2,
+   "of": 7
   },
   "title": "Pim houdt het twee minuten vol",
   "text": "Wachten bij een zeehondengat is een groot deel van ijsbeer zijn. Mama kan uren wachten zonder één oor te bewegen.\n\nLisa wachtte en telde. Koen wachtte en rekende. Pim wachtte twee hele minuten.\n\n\"Is het nu?\" Nee. \"Is het nu?\" Nee. \"En nu?\" Mama gaf hem De Blik.\n\nDus gingen de welpen maar stoeien. Stoeien is hoe jonge beren oefenen. Vandaag: veel oefening, één Blik."
@@ -266,9 +294,11 @@
   "tempC": -30,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "kill",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 15,
+   "title": "Het vosje dat te dapper werd",
+   "day": 3,
+   "of": 7
   },
   "title": "Rode snoetjes",
   "text": "'s Nachts sprong Mama. Krak! Eindelijk een zeehond. Fijne Valentijnsdag, familie.\n\nDe welpen drongen dicht tegen elkaar en wachtten op hun beurt. \"Lisa eerst,\" zei Lisa. \"Volgens de natuurkunde zit daar het grootste gat,\" zei Koen, en hij glipte ertussen. Pim dook er gewoon in.\n\nDaarna waren er vier heel vieze snoetjes. Dus rolde iedereen door de sneeuw. Een schone vacht houdt een beer warmer.\n\n\"Heb ik alles?\" vroeg Pim. Hij had niet alles.",
@@ -286,9 +316,11 @@
   "tempC": -29,
   "weather": "helder, wind 10 m/s",
   "kind": "rest",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 15,
+   "title": "Het vosje dat te dapper werd",
+   "day": 4,
+   "of": 7
   },
   "title": "Het vosje wordt iets te dapper",
   "text": "De familie rustte bij hun zeehond. Toen gluurde er een wit snoetje om een ijsrug. Het vosje!\n\n\"Elke dag drie stappen dichterbij,\" zei Lisa. \"Ik heb het geteld.\" Koen snoof. \"Hij komt tegen de wind in. Dan ruikt hij ons, en wij hem niet. Theorie: als we groot staan, rekent hij opnieuw.\"\n\nPim stond als eerste groot. Hij nieste. Hatsjoe! Het vosje deed nog een stap.\n\nTweede keer, samen: drie welpen tegelijk op hun achterpoten. Het vosje herinnerde zich opeens een afspraak ergens anders.",
@@ -312,9 +344,11 @@
   "tempC": -32,
   "weather": "helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 15,
+   "title": "Het vosje dat te dapper werd",
+   "day": 5,
+   "of": 7
   },
   "title": "Lisa's lege-buikverslag",
   "text": "\"Verslag,\" zei Lisa. \"Dagen sinds zeehond: drie. Buiken: rommelen. Humeur: prima.\"\n\n\"We kunnen heel lang zonder eten,\" zei Koen. \"Ons vet is opgeslagen voedsel. Net een lunchpakketje dat we overal mee naartoe nemen.\"\n\nPim keek naar zijn buik. \"Mijn lunchpakketje is heel klein.\" \"Jij bent de jongste,\" zei Lisa. \"Jouw lunch groeit nog.\"\n\nDe zon bleef vandaag iets langer op. Pim vond de beste helling en gleed naar beneden, lunchpakketje en al."
@@ -328,9 +362,11 @@
   "tempC": -30,
   "weather": "ijsmist",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 15,
+   "title": "Het vosje dat te dapper werd",
+   "day": 6,
+   "of": 7
   },
   "title": "Lisa verkent in de mist",
   "text": "Dikke mist rolde over het ijs. De wereld kromp tot zo groot als één snuffel.\n\nLisa marcheerde de mist in en verdween. Toen floepte ze terug. \"Iedereen er nog? Mooi.\" Ze verdween weer. Floepte terug. \"Nog steeds? Mooi.\"\n\n\"Mist is piepkleine waterdruppeltjes die in de koude lucht zweven,\" zei Koen. \"Het verstopt dingen, maar geen geuren.\"\n\nPim hield de hele weg Lisa's staartje vast. Zo hoefde niemand hem twee keer te tellen."
@@ -344,9 +380,11 @@
   "tempC": -36,
   "weather": "nevel, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 2,
-   "title": "Logeerpartij op het ijs"
+  "album": {
+   "n": 15,
+   "title": "Het vosje dat te dapper werd",
+   "day": 7,
+   "of": 7
   },
   "title": "Koudste dag, coolste arend",
   "text": "Het was de koudste dag van de maand. Zelfs de sneeuw piepte.\n\n\"Waarom bevriezen we niet?\" vroeg Pim. \"Onze haren zijn doorzichtig en hol,\" zei Koen. \"En onze huid eronder is zwart. Zwart slurpt warmte op.\"\n\nPim keek naar zijn vacht. \"Dus ik ben stiekem een zwarte beer?\" \"Technisch gezien,\" zei Koen.\n\nDie middag zat de donderdagarend op een ijsberg, stil als een standbeeld, alsof hij er al die tijd al zat. Opschepper.",
@@ -364,9 +402,11 @@
   "tempC": -36,
   "weather": "zeerook boven de wakken",
   "kind": "normal",
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland",
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 1,
+   "of": 10,
    "opens": true
   },
   "title": "De tweeling wijst naar Groenland",
@@ -391,9 +431,11 @@
   "tempC": -34,
   "weather": "nevel, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 2,
+   "of": 10
   },
   "title": "Oost, oost, oost",
   "text": "De hele ochtend naar het oosten. De hele middag naar het oosten. \"Zijn we er bijna?\" vroeg Pim.\n\n\"Lisa's manier,\" zei Lisa. \"Tel de ijsruggen. Zeventien tot nu toe. Nog heel veel te gaan.\" \"Koens manier,\" zei Koen. \"Groenland is heel groot. Wij niet. Dus nee.\"\n\nPim zuchtte en ging zitten. Toen besprongen Lisa en Koen hem, en hij vergat de hele vraag.\n\nZe stoeiden een uur lang. Mama ging liggen en was er blij mee."
@@ -407,9 +449,11 @@
   "tempC": -31,
   "weather": "helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 3,
+   "of": 10
   },
   "title": "De raaf bestelt de vis",
   "text": "Mama had vandaag een vis, een grote bevroren, zo stijf als een plank. Ze legde hem even neer om aan de wind te snuffelen.\n\nToen ze terugkeek, sleepte de raaf hem weg. De vis was bijna zo groot als de raaf.\n\n\"Houd de dief!\" riep Lisa. \"Hij komt niet ver,\" zei Koen. \"Te zwaar.\" De raaf kwam behoorlijk ver.\n\nPim moest zo hard lachen dat hij omviel. Mama pakte haar vis terug. De raaf maakte een buiginkje en vertrok."
@@ -423,9 +467,11 @@
   "tempC": -30,
   "weather": "helder, wind 10 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 4,
+   "of": 10
   },
   "title": "Gezoem in de lucht",
   "text": "Er kwam een klein gezoem over het ijs. Toen harder. Bzzzz.\n\n\"Reuzenbij,\" zei Pim. \"Vliegtuig,\" zei Koen. \"Ver weg en hoog. Wetenschappers die beren tellen.\"\n\nLisa ging kaarsrecht staan, borst vooruit. \"Dan moeten we makkelijk te tellen zijn.\" Ze zette iedereen op een rij. Mama, dan zijzelf, dan Pim, dan Koen.\n\nHet vliegtuig zoemde weg. \"Hebben ze ons?\" vroeg Pim. \"Morgen komen ze dichterbij,\" zei Koen. Hij had er een gevoel over."
@@ -443,9 +489,11 @@
    "count": 3,
    "how": "from the survey plane: all four walking east, Lisa up on a ridge in front, Pim behind her, Koen at the back"
   },
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 5,
+   "of": 10
   },
   "title": "Gezien vanuit de lucht: Luitenant-kolonel Lisa",
   "text": "Het vliegtuig kwam terug, hoog in de lucht. Lisa klom op de hoogste ijsrug en stond daar, kin omhoog, alsof het haar ijsrug was. Pim klauterde achter haar aan. Woesj! Een windvlaag zette Pim op zijn billen.\n\n\"Eigenlijk,\" zei Koen vanaf een beschut plekje, \"is de wind trager bij de grond. Zit laag, blijf zitten.\" Pim bleef zitten.\n\nDie avond besnuffelde Mama Lisa heel lang. Iedereen begreep het. Majoor Lisa was nu Luitenant-kolonel. \"Is dat hoger?\" vroeg Pim. \"Langer,\" zei Koen. \"En hoger.\"",
@@ -500,9 +548,11 @@
   "tempC": -30,
   "weather": "zeerook boven de wakken",
   "kind": "normal",
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 6,
+   "of": 10
   },
   "title": "Zoek de snelle beer",
   "text": "Er raasde iets over het ijs. Snel. Sneller. Een magere jonge beer, op volle snelheid.\n\n\"SAM!\" riep Pim. Sam stopte niet. \"Kan niet stoppen! Ik moet ergens heen!\"\n\n\"Waarheen?\" vroeg Lisa. \"Daarheen,\" zei Sam, en weg was hij.\n\nKoen keek waar hij heen ging. Een scheur in het ijs, net dichtgevroren. \"Dat ijs is grijs,\" zei Koen. \"Grijs ijs is dun.\" Lisa knikte. \"Dit kon wel eens spannend worden.\"",
@@ -530,9 +580,11 @@
    "count": 3,
    "how": "the survey crew on the way home: all four at the edge of a refrozen lead, Sam wet beyond"
   },
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 7,
+   "of": 10
   },
   "title": "Sam neemt de natte binnendoorweg",
   "previously": "Sam rende naar een scheur met dun nieuw ijs.",
@@ -557,9 +609,11 @@
   "tempC": -29,
   "weather": "zeerook boven de wakken",
   "kind": "long",
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 8,
+   "of": 10
   },
   "title": "Lisa neemt de lange droge weg",
   "text": "\"Lisa's manier,\" zei Lisa. \"Langs de scheur lopen. De rand testen met een poot. Pim er weghouden.\" Ze duwde hem terug. Twee keer.\n\n\"Koens manier,\" zei Koen. \"Open water dampt in de kou. Waar de damp ophoudt, houdt de scheur op.\" Hij liep naar het einde van de damp.\n\nHet was dezelfde weg. Natuurlijk.\n\nEen natte vacht wordt snel koud, dus een droge omweg is elke stap waard. Zelfs de saaie. Pim telde de saaie hardop.",
@@ -577,9 +631,11 @@
   "tempC": -28,
   "weather": "ijsmist",
   "kind": "normal",
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 9,
+   "of": 10
   },
   "title": "Om het eind heen, droog en dansend",
   "previously": "de familie liep langs een scheur, op zoek naar het droge eind.",
@@ -598,9 +654,11 @@
   "tempC": -22,
   "weather": "ijsmist",
   "kind": "normal",
-  "chapter": {
-   "n": 3,
-   "title": "De grote wandeling naar Groenland"
+  "album": {
+   "n": 16,
+   "title": "De grote oversteek naar Groenland",
+   "day": 10,
+   "of": 10
   },
   "title": "Roze ijsbergen, vier beren op komst",
   "text": "Bij zonsondergang werden de ijsbergen roze. \"Ze blozen,\" zei Pim.\n\n\"Sneeuw en ijs weerkaatsen de kleur van de lucht,\" zei Koen. \"Dus bij zonsondergang bloost alles.\" \"Ik ook?\" Pim keek. Een beetje roze. Dolblij.\n\nLisa maakte haar maandverslag. \"Eén zeehond. Eén storm. Eén lange wandeling de verkeerde kant op. Eén droge omweg. Beren: vier.\" Mama liep verder, richting Groenland.",

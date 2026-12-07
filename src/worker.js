@@ -55,7 +55,8 @@ export function handleApi(url, now = Date.now(), entries = ENTRIES) {
         date: e.date, day: dayNumber(e.date), lat: e.lat, lon: e.lon, km: e.km,
         // What the feed's card shows: only of a day that has come, like everything else here.
         title: postTitle(e),
-        ...(e.chapter ? { chapter: { n: e.chapter.n, title: e.chapter.title } } : {}),
+        // The album the day belongs to and where the day is in it (§24); the album's later posts stay unsent.
+        ...(e.album ? { album: { n: e.album.n, title: e.album.title, day: e.album.day, of: e.album.of } } : {}),
         ...(e.photos?.length ? { photo: e.photos[0].src } : {}),
         excerpt: excerpt(e),
         // A sighting of the young, for the map's mark (the field note on how they were seen stays in the repo).

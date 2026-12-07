@@ -8,9 +8,11 @@
   "tempC": -12,
   "weather": "ijsmist",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 37,
+   "title": "De professor stoeit",
+   "day": 12,
+   "of": 12
   },
   "title": "De kers op de taart",
   "text": "De familie maakte een hoop, uit de wind. Mama onderop. Lisa aan de windkant, op wacht. Koen in het warme midden.\n\nPim klom bovenop. \"Ik ben de kers op de taart,\" zei hij.\n\n\"Je bent de kers op mijn hoofd,\" zei Lisa. \"Zelfde ding,\" zei Pim.\n\nKoen snoof de koude lucht op. \"Het gaat vriezen,\" zei hij. \"Laat. Maar het komt.\" Iedereen kruiste zijn poten.",
@@ -28,9 +30,12 @@
   "tempC": -16,
   "weather": "donker, helder, noorderlicht",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 1,
+   "of": 9,
+   "opens": true
   },
   "title": "Koen ruikt aan het noorderlicht",
   "text": "Groen noorderlicht golfde langs de hemel.\n\nKoen stak zijn neus omhoog en snoof, heel voorzichtig. \"Waar ruikt het naar?\" vroeg Pim.\n\n\"Nergens naar,\" zei Koen. \"Het gloeit veel hoger dan een beer kan komen. Veel te hoog om te ruiken.\" \"Waarom snuffel je dan?\"\n\n\"Om grondig te zijn,\" zei Koen. \"Een goede wetenschapper controleert het, zelfs als hij het al weet.\" Pim snuffelde ook. Grondig.",
@@ -56,9 +61,11 @@
   "tempC": -19,
   "weather": "helder, windstil",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 2,
+   "of": 9
   },
   "title": "Mama, de trampoline",
   "text": "Mama lag doodstil. En toch stuiterde ze. En stuiterde ze. \"Pim,\" zei Mama, ogen dicht. \"Ik niet,\" zei Pim, stuiterend. \"Koen?\"\n\n\"Laboratoriumassistent,\" zei Koen. \"We testen hoe veerkrachtig een moeder is.\"\n\n\"Uitkomst?\" \"Heel veerkrachtig,\" zei Koen. \"En heel geduldig.\"\n\nMama hield haar ogen dicht. IJsberenmoeders zijn beroemd om hun geduld. Mensenmoeders bij bedtijd iets minder."
@@ -72,9 +79,11 @@
   "tempC": -21,
   "weather": "schemer, windstil",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 3,
+   "of": 9
   },
   "title": "Er is iets aan de hand!",
   "text": "De koudste ochtend tot nu toe. Mooi! Kou maakt ijs.\n\nIn de middagschemer draaide er langzaam een grote donkere vogel boven de baai: de donderdagarend. Hij vloog recht over de familie en keek streng naar beneden.\n\n\"Hij vertelt ons iets,\" zei Pim. \"Arenden praten niet,\" zei Lisa.\n\nLaat die avond stond Mama op en begon te lopen. Mama staat 's avonds nooit op. \"Zie je wel?\" zei Pim. \"Er is iets aan de hand!\""
@@ -88,9 +97,11 @@
   "tempC": -18,
   "weather": "schemer, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 4,
+   "of": 9
   },
   "title": "Mama ontloopt de drukte",
   "text": "Mama liep de hele nacht, weg van de kust bij het dorp. Daar kwamen jonge beren uit de heuvels om op het ijs te wachten.\n\n\"Waarom blijven we niet bij de anderen?\" vroeg Pim.\n\n\"In de herfst verzamelen veel beren zich waar het ijs het eerst komt,\" zei Koen. \"Mama houdt niet van drukte.\"\n\nLisa voorop. Pim achter Lisa. Dan Mama. Koen als laatste, in Mama's voetstappen. Niemand klaagde. Nou ja. Niemand klaagde veel.",
@@ -108,9 +119,11 @@
   "tempC": -15,
   "weather": "helder, wind 10 m/s",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 5,
+   "of": 9
   },
   "title": "De tweeling is het eens: er komt ijs",
   "text": "Er kwam een noordenwind over het dal, en de tweeling ging allebei staan om eraan te snuffelen.\n\nKoens manier: \"Noordenwinden brengen heel koude lucht van de top van de wereld. Koude lucht maakt van de zee ijs. Dus: binnenkort ijs,\" zei Koen.\n\nLisa's manier: \"Ik heb de vriesnachten geteld. Elke week meer. Dus: binnenkort ijs.\"\n\nZe keken elkaar aan, heel tevreden. Pim beet in de wind en was nog tevredener.",
@@ -130,9 +143,11 @@
   "tempC": -18,
   "weather": "donker, helder, noorderlicht",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 6,
+   "of": 9
   },
   "title": "Pim en de lemming",
   "text": "Pim bleef staan. Hij legde zijn oor op de sneeuw. \"Daar zit iemand!\" \"Een lemming,\" zei Koen. \"Die brengen de winter door in tunnels onder de sneeuw.\"\n\nPim groef. Voorkant in de sneeuw, achterkant zwaaiend. Graaf, graaf, graaf.\n\nMama wachtte. En wachtte. Een moeder stopt meestal niet voor een lemming. Deze moeder wel.\n\nPim ving hem niet. \"Maar bijna,\" vertelde hij aan iedereen, de hele weg naar de kust.",
@@ -150,9 +165,11 @@
   "tempC": -15,
   "weather": "storm uit het noorden, stuifsneeuw",
   "kind": "storm",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 7,
+   "of": 9
   },
   "title": "Sneeuwdag",
   "text": "Storm. De familie lag opgerold achter een rug, staarten over hun neuzen.\n\n\"Koen, jij mag niet naar buiten,\" zei Lisa. \"Eén proefje maar,\" zei Koen. \"Nee.\"\n\nKoen zuchtte en ging weer liggen. \"Grote golven slaan dun ijs aan gruzelementen,\" zei hij. \"Een hele week vriezen, weg.\"\n\n\"Geeft niks,\" zei Pim vanuit het midden. \"Het komt terug. IJs komt altijd terug.\"",
@@ -172,9 +189,11 @@
   "tempC": -18,
   "weather": "helder, wind 10 m/s",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 8,
+   "of": 9
   },
   "title": "De grote schudbeurt",
   "text": "Na de storm klom de familie uit een sneeuwhoop. Mama schudde zich als een natte hond, van neus tot staart.\n\nWOESJ! Iedereen naast haar kreeg een gezicht vol sneeuw.\n\nLisa knipperde. Koen knipperde. Pim was helemaal verdwenen. Alleen zijn oren staken eruit.\n\n\"Pim?\" \"Ik ben in orde,\" zei een klein stemmetje uit de sneeuw. \"Mag ze het nog een keer doen?\""
@@ -188,9 +207,11 @@
   "tempC": -18,
   "weather": "schemer, windstil",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 38,
+   "title": "Er komt ijs!",
+   "day": 9,
+   "of": 9
   },
   "title": "Buikglijden",
   "text": "Een stille, heldere dag. Een sneeuwwal! De welpen klommen omhoog en gleden op hun buik naar beneden, steeds weer.\n\nLisa ging met haar poten vooruit, sturend. \"Gecontroleerde afdaling.\" Koen ging met zijn neus vooruit. \"Snelste vorm. Minder sneeuw in de weg.\"\n\nPim ging alle kanten tegelijk op. Zijwaarts. Achteruit. Draaiend. \"Joehoe!\"\n\n\"Wat is jouw methode, Pim?\" vroeg Koen. \"Ja,\" zei Pim."
@@ -204,9 +225,12 @@
   "tempC": -16,
   "weather": "donker, helder, noorderlicht",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 39,
+   "title": "Hallo ijs, daar zijn we weer!",
+   "day": 1,
+   "of": 9,
+   "opens": true
   },
   "title": "Nog niet dik genoeg",
   "text": "De familie stond aan de kust. Voor hen lag nieuw ijs, grijs en dun. Lisa zette er één poot op. Kraak. Ze haalde hem er weer af.\n\n\"Niet dik genoeg,\" zei Koen. \"Het ijs moet dik genoeg zijn om een zware beer te houden. Nog een paar koude nachten.\"\n\n\"Hoeveel is een paar?\" vroeg Pim. \"Meer dan één,\" zei Lisa.\n\nOm twaalf uur, omdat het donderdag was, cirkelde de arend twee keer boven de familie. Hij had geen ijs nodig. Opschepper.",
@@ -226,9 +250,11 @@
   "tempC": -16,
   "weather": "helder, wind 10 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 39,
+   "title": "Hallo ijs, daar zijn we weer!",
+   "day": 2,
+   "of": 9
   },
   "title": "Twee sporen, vier beren",
   "text": "De familie liep de hele nacht heen en weer tussen het strand en de kliffen, als wachten op een bus die te laat is.\n\n's Ochtends lagen hun sporen in de sneeuw: maar twee. Een grote en een middelgrote.\n\n\"We zijn twee beren kwijt!\" zei Pim. \"Nee,\" zei Koen. \"Ik stapte in Mama's voetstappen. Jij stapte in die van Lisa.\"\n\nPim keek. Toen deed hij het nog een keer, voor de zekerheid. \"We zijn heel goed in verstoppen,\" zei hij.",
@@ -246,9 +272,11 @@
   "tempC": -17,
   "weather": "helder, wind 10 m/s",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 39,
+   "title": "Hallo ijs, daar zijn we weer!",
+   "day": 3,
+   "of": 9
   },
   "title": "Sam is iedereen voor op het ijs",
   "text": "Op het dunne nieuwe ijs liep al een beer, laag, met zijn poten wijd. Geel oormerk. Sam!\n\n\"Hij is de eerste!\" zei Pim. \"Alweer!\" Sam stak een poot in een scheur en kwam boven met een kleine zeehond. \"Hebbes!\"\n\nHij rende weg om hem op te eten. Even later kwam er bij dezelfde scheur een grote dikke zeehond boven, keek rond, en ging weer naar beneden.\n\n\"Als hij had gewacht,\" zei Koen. \"Hij wacht nooit,\" zei Lisa.",
@@ -272,9 +300,11 @@
   "tempC": -16,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 39,
+   "title": "Hallo ijs, daar zijn we weer!",
+   "day": 4,
+   "of": 9
   },
   "title": "Grote zachte sneeuwvlokken",
   "text": "De eerste sneeuw die blijft liggen: grote zachte vlokken die recht naar beneden vallen. Ze landden op vier witte ruggen als suiker op bolletjes.\n\n\"Geen wind,\" zei Koen verdrietig. \"Ik heb mijn weer graag zijwaarts.\" \"Vang ze toch,\" zei Pim.\n\nDus ving Koen ze op zijn tong, voor de administratie. Lisa telde ze. Pim at ze op.\n\n\"Tellen sneeuwvlokken mee tegen de wind?\" vroeg Pim. \"Nee,\" zei Koen. \"Andere afdeling.\"",
@@ -292,9 +322,11 @@
   "tempC": -19,
   "weather": "helder, wind 10 m/s",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 39,
+   "title": "Hallo ijs, daar zijn we weer!",
+   "day": 5,
+   "of": 9
   },
   "title": "Lisa inspecteert het front",
   "text": "\"Inspectie,\" zei Lisa, en ze marcheerde naar de kust.\n\nDe anderen volgden. De Kolonel keek naar het nieuwe ijs. Het was grijs en donker.\n\n\"Niet klaar,\" zei ze. \"Nieuw zee-ijs is grijs,\" zei Koen. \"Het wordt wit als het dikker wordt.\"\n\n\"Net als een boterham in de broodrooster,\" zei Pim. \"Maar dan andersom.\" Ze marcheerden het strand weer op. Het front was niet klaar. Maar het werd wel witter."
@@ -308,9 +340,11 @@
   "tempC": -18,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "rest",
-  "chapter": {
-   "n": 6,
-   "title": "Zomerkamp op het strand"
+  "album": {
+   "n": 39,
+   "title": "Hallo ijs, daar zijn we weer!",
+   "day": 6,
+   "of": 9
   },
   "title": "Stoeien terwijl we wachten",
   "text": "Wachten bij het strand, vlak bij het nieuwe ijs. Wachten. Wachten.\n\nPim sprong op Koen. Koen sprong op Pim. Ze rolden tegen Mama's zij.\n\n\"Regels?\" vroeg Lisa. \"Geen regels,\" zei Pim. \"Wie wint er dan?\" \"Ik,\" zei Pim.\n\nVoor zover iemand kon zien waren er geen regels, en Pim won. Koen vond het niet erg. Hij was druk bezig uit te zoeken hoe Pim altijd bovenop landde."
@@ -324,10 +358,11 @@
   "tempC": -18,
   "weather": "helder, windstil, zeerook boven de baai",
   "kind": "long",
-  "chapter": {
-   "n": 7,
+  "album": {
+   "n": 39,
    "title": "Hallo ijs, daar zijn we weer!",
-   "opens": true
+   "day": 7,
+   "of": 9
   },
   "title": "Hallo ijs, daar zijn we weer!",
   "text": "Mama liep het ijs op en stopte niet. Ze ging.\n\n\"Is het klaar?\" vroeg Pim. \"Het houdt ons,\" zei Koen. \"Dus ja.\"\n\nDaar gingen ze, de hele nacht, ver het nieuwe ijs op. Roze zeerook steeg op boven het open water. Koen in Mama's sporen. Lisa een stap voorop. Pim huppelend erachteraan.\n\n\"Hallo ijs, daar zijn we weer!\" riep Pim. \"We hebben je gemist!\"",
@@ -357,9 +392,11 @@
   "tempC": -19,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 39,
+   "title": "Hallo ijs, daar zijn we weer!",
+   "day": 8,
+   "of": 9
   },
   "title": "Heel stil, best stil, niet stil",
   "text": "Mama wachtte naast een ademgat tot er een zeehond boven kwam om te ademen. Heel stil.\n\nDe welpen lagen vlakbij, kin op de sneeuw, en probeerden net zo stil te zijn als zij.\n\nLisa: best stil. Koen: stil, behalve zijn neus. Pim: \"Is het nu? Is het nu? Is het nu?\" \"Ssst,\" zei iedereen.\n\nDe donderdagarend kwam laag over het ijs, ging op een rug zitten en keek. Hij was heel stil. Pim was onder de indruk."
@@ -377,9 +414,11 @@
    "count": 3,
    "how": "hunters on the new ice: all four at a seal she killed, Pim with a strip of skin"
   },
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 39,
+   "title": "Hallo ijs, daar zijn we weer!",
+   "day": 9,
+   "of": 9
   },
   "title": "Eindelijk een zeehond!",
   "previously": "Mama wachtte bij een ademgat op het nieuwe ijs.",
@@ -425,9 +464,12 @@
    "count": 3,
    "how": "hunters on the new ice: all four at the kill, Lisa stares down a fox, Pim chasing skin"
   },
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 1,
+   "of": 11,
+   "opens": true
   },
   "title": "Koen gaat op de wind zitten",
   "text": "De wind greep een flap zeehondenvel en blies hem over het ijs.\n\nKoens manier: \"Bergaf en met de wind mee. Dus: daar,\" zei Koen. Hij wees.\n\nLisa's manier: \"In april ging het die kant op. Dus: daar.\" Ze wees dezelfde kant op.\n\nHet vel rolde precies naar ze toe. Koen ging erop zitten. De wind trok. Koen gaf niet mee. \"Punt,\" zei hij.",
@@ -455,9 +497,11 @@
    "count": 3,
    "how": "hunters on the new ice: all four at breathing holes, Koen and Pim behind, Sam waiting at a hole nearby"
   },
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 2,
+   "of": 11
   },
   "title": "Zelfs Sam kan nu wachten",
   "text": "De familie lag bij een rij ademgaten: Mama bij het ene, Lisa bij het andere, Koen en Pim erachter, doend alsof.\n\nBij het volgende gat lag Sam. Stil liggend. Sam! Stil!\n\nHij wachtte net zo lang als Mama wachtte. Hij stormde niet. Hij groef niet. Toen sloeg Mama toe, en even later Sam ook.\n\nTwee gaten. Twee zeehonden. \"Zagen jullie dat?\" zei Sam. \"Ik heb gewacht!\" \"We zagen het,\" zei Lisa. Zelfs zij was onder de indruk.",
@@ -487,9 +531,11 @@
   "tempC": -20,
   "weather": "helder, wind 10 m/s",
   "kind": "rest",
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 3,
+   "of": 11
   },
   "title": "Volle buiken, blije beren",
   "text": "Wat doet een berenfamilie met volle buiken op een winderige dag?\n\nMama: slapen. Lisa: op wacht, doend alsof ze niet slaperig was. Pim: slapend op Lisa, en dat maakte doen-alsof moeilijker.\n\nKoen: buiten in de wind, neus omhoog. \"Een dikke zeehond geeft een beer dagenlang energie,\" meldde hij. \"Net het eerste avondeten thuis na een lange reis.\"\n\n\"Verslag genoteerd,\" mompelde Lisa, met haar ogen dicht."
@@ -503,9 +549,11 @@
   "tempC": -19,
   "weather": "helder, windstil",
   "kind": "long",
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 4,
+   "of": 11
   },
   "title": "Op naar het pakijs",
   "text": "Mama nam de familie een heel eind mee naar het oosten, het drijvende pakijs van de open baai op.\n\n\"Wat is hier?\" vroeg Pim. \"Alles wat de winter heeft neergelegd,\" zei Lisa. \"Wij komen het inspecteren.\"\n\nSchotsen, ruggen, scheuren, sneeuw. Pim snuffelde aan alles. \"Het is groot,\" zei hij.\n\n\"Het is de hele baai,\" zei Koen. \"En hij groeit elke nacht.\"",
@@ -523,9 +571,11 @@
   "tempC": -20,
   "weather": "helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 5,
+   "of": 11
   },
   "title": "Lisa wil meer",
   "text": "De familie draaide terug naar het stevige ijs bij de kust. \"Waarom gaan we terug?\" vroeg Lisa. \"Er is nog meer te zien.\"\n\n\"Omdat Mama het zegt,\" zei Koen. \"Mama laat mij voorop lopen,\" zei Lisa.\n\n\"Mama laat jou voorop lopen waar zij toch al heen ging,\" zei Koen.\n\nLisa dacht daar heel lang over na. Toen marcheerde ze weer voorop, precies waar Mama heen ging.",
@@ -545,9 +595,11 @@
   "tempC": -18,
   "weather": "sneeuwstorm, wind 20 m/s",
   "kind": "storm",
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 6,
+   "of": 11
   },
   "title": "Scoren in een sneeuwstorm",
   "text": "Sneeuwstorm. De wind scheurde de sneeuw in lappen van de ruggen. Donderdag, maar geen arend. Hier vliegt niemand in.\n\nDe familie lag achter een rug, met hun rug naar de wind. Drie van hen, tenminste. Eentje keek erin, neus omhoog.\n\n\"Koen, kom naar beneden,\" zei Lisa.\n\n\"Eén seconde,\" zei Koen. De wind duwde hem omver. \"Terecht punt,\" zei hij, en hij kwam naar beneden.",
@@ -571,9 +623,11 @@
    "count": 3,
    "how": "hunters from Clyde River: the family at holes on the fast-ice edge, Pim at one of his own"
   },
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 7,
+   "of": 11
   },
   "title": "Pim bij zijn eigen gat",
   "text": "Mama bij een ademgat. Lisa bij een ander. Koen bij een derde.\n\nEn Pim, bij een gat helemaal van hemzelf. Hij ging precies zo liggen als Mama, kin op de sneeuw.\n\nHij wachtte. Hij wachtte. Hij wachtte ongeveer vier hele minuten. Toen stak hij zijn hele kop in het gat. \"HALLO? ZEEHONDEN?\"\n\n\"Zo werkt het niet,\" zei Lisa. \"Bij mij werkt het zo,\" zei Pim.",
@@ -597,9 +651,11 @@
   "tempC": -16,
   "weather": "ijsmist",
   "kind": "kill",
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 8,
+   "of": 11
   },
   "title": "Wiens zeehond was het?",
   "text": "Weer een zeehond! Vier beren aan het eten, Koen het meest. Mooi. \"Wiens gat was het?\" vroeg Pim. \"Het mijne?\" \"Dat van Mama,\" zei Lisa.\n\n\"Ringelrobben hebben heel veel gaten,\" zei Koen. \"Net een huis met heel veel achterdeuren.\"\n\nPim dacht na. \"Dus mijn zeehond zit nog in de zee?\"\n\n\"Te lachen,\" zei Lisa. Pim besloot dat hij met hem mee lachte, niet om hem.",
@@ -617,9 +673,11 @@
   "tempC": -21,
   "weather": "helder, windstil",
   "kind": "rest",
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 9,
+   "of": 11
   },
   "title": "Pim houdt het langer vol dan niemand",
   "text": "Een dag naast de zeehond. De welpen stoeiden. Mama rolde over ze allemaal heen.\n\nToen ging Pim terug naar zijn gat en ging liggen, kin op het ijs, net als Mama. \"Deze keer wacht ik langer.\"\n\nLisa lag bij het volgende gat. Koen bij het volgende.\n\nPim hield het langer vol dan de vorige keer. Lisa hield het langer vol dan Pim. Koen hield het het langst vol, want hij sliep."
@@ -633,9 +691,11 @@
   "tempC": -20,
   "weather": "helder, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 10,
+   "of": 11
   },
   "title": "Niemand durft het Lisa te vertellen",
   "text": "Lisa wilde verder. Mama niet. \"Koen,\" fluisterde Pim, \"blijven we altijd samen?\"\n\nKoen dacht na. \"Welpen gaan meestal rond hun tweeënhalfde hun eigen weg. Dat zijn Lisa en ik, volgend jaar. Jij bent jonger. Jij blijft langer bij Mama.\"\n\nPim keek naar Lisa. \"Wie zorgt er dan voor mij?\" \"Mama,\" zei Koen. \"En dan ben jij de grote.\"\n\nNiemand heeft het de Kolonel nog verteld. Niemand durft.",
@@ -657,9 +717,11 @@
    "count": 3,
    "how": "hunters from Clyde River: tracks of four on the new ice, Pim's hopping in and out"
   },
-  "chapter": {
-   "n": 7,
-   "title": "Hallo ijs, daar zijn we weer!"
+  "album": {
+   "n": 40,
+   "title": "Een jaar eindigt met een Generaal",
+   "day": 11,
+   "of": 11
   },
   "title": "Een jaar eindigt met een Generaal",
   "text": "Ver weg glimlachte Maren naar haar kaart. Rond een ademgat lagen sporen van vier: één grote, twee middelgrote, en één kleintje dat in een middelgroot spoor huppelde.\n\n\"We zijn terug waar we begonnen,\" zei Koen. \"Eigenlijk het ijs ook. Zee-ijs smelt en bevriest elk jaar opnieuw.\" \"Nog een keer!\" zei Pim. Joehoe! Hij gleed tegen Lisa aan. Bonk.\n\nMama gaf Lisa de langste snuffel van het jaar. Generaal Lisa! \"Papierwerk?\" vroeg Koen. \"Klaar,\" zei Lisa. \"In drievoud.\"\n\n\"Iedereen aanwezig,\" zei de Generaal. En daar gingen ze, een nieuwe winter in.",

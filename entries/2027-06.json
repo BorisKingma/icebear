@@ -8,9 +8,11 @@
   "tempC": -5,
   "weather": "zonnig, smeltplassen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 25,
+   "title": "Vlotten in zicht!",
+   "day": 5,
+   "of": 12
   },
   "title": "Pim ontdekt plassen",
   "text": "Overal lagen smeltplassen: poelen smeltwater boven op het ijs, felblauw als zwembaden.\n\nMama liep eromheen. Lisa liep eromheen. Koen bleef aan de rand staan. \"In de zomer smelt het ijs van bovenaf,\" zei hij. \"Het water verzamelt zich in de kuilen.\"\n\n\"Hoe diep is het?\" vroeg Pim. \"Ik ben het aan het uitrekenen,\" zei Koen.\n\nPLONS. Pim had het eerder uitgerekend. \"Tot aan mijn kin!\" riep hij blij."
@@ -24,9 +26,11 @@
   "tempC": -4,
   "weather": "stralend, middernachtzon",
   "kind": "kill",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 25,
+   "title": "Vlotten in zicht!",
+   "day": 6,
+   "of": 12
   },
   "title": "Zeehonden als worstjes",
   "text": "Ringelrobben lagen plat in de zon naast hun gaten, als worstjes op de barbecue. Mama sloop. De zeehond keek op. Plons. Weg.\n\nKoen dacht na. \"Ze dutten in korte stukjes,\" fluisterde hij. \"Kop omlaag, slapen. Kop omhoog, kijken.\" Lisa telde mee. \"Slapen: tot twintig. Kijken: tot vijf.\"\n\nDus speelden ze samen. Bij slapen sloop Mama. Bij kijken was ze een standbeeld. Sluipen. Stilstaan. Sluipen. Tweede keer: hap!\n\nDeze keer won Mama, met de tweeling als tellers. Pim ging op de zeehond zitten. \"Ik heb hem gevangen,\" zei hij.",
@@ -50,9 +54,11 @@
   "tempC": -2,
   "weather": "stralend, middernachtzon",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 25,
+   "title": "Vlotten in zicht!",
+   "day": 7,
+   "of": 12
   },
   "title": "Pim strijkt de eer op",
   "text": "Volle beren waggelen. De familie waggelde weg van hun zeehond, niet ver, niet snel.\n\n\"Wie heeft de zeehond gevangen?\" vroeg Lisa, voor de administratie. \"Ik,\" zei Pim. \"Mama heeft de zeehond gevangen,\" zei Koen.\n\n\"Ik ben erop gaan zitten,\" zei Pim. \"Dat is het belangrijkste deel.\"\n\nDe donderdagarend kwam over, hoog en langzaam, en keek lang naar Pim. Zelfs de arend wist het niet zeker.",
@@ -76,9 +82,11 @@
   "tempC": 1,
   "weather": "lage wolken, natte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 25,
+   "title": "Vlotten in zicht!",
+   "day": 8,
+   "of": 12
   },
   "title": "Onderzoek is besmettelijk",
   "text": "De eerste warme dag. Grote, zachte, natte sneeuwvlokken kwamen naar beneden zweven. Koen ving ze op zijn tong. \"Dat is heel kinderachtig,\" zei Lisa.\n\n\"Het is onderzoek,\" zei Koen. \"Vlak bij het smeltpunt worden vlokken plakkerig en klonteren ze samen. Op warme dagen vallen de grootste sneeuwvlokken.\"\n\nLisa ving er een, om zijn werk te controleren. Toen nog een. En nog een. Pim deed meteen mee.\n\nAl snel stonden er drie welpen op een rij met hun tong uit hun mond, heel wetenschappelijk."
@@ -92,9 +100,11 @@
   "tempC": 2,
   "weather": "mist, windstil",
   "kind": "long",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 25,
+   "title": "Vlotten in zicht!",
+   "day": 9,
+   "of": 12
   },
   "title": "Afgeschud, met bewijs",
   "text": "De familie liep een heel eind naar het zuidwesten, de grote baai uit. \"Is de enorme beer er nog?\" vroeg Pim.\n\nLisa klom op een ijsrug. Niks. Ze klom opnieuw, op een hogere. Nog steeds niks. \"Wekenlang heb ik zijn sporen geteld. Vandaag: nul.\"\n\nKoen snoof aan het laatste oude spoor. \"Er ligt sneeuw in. En het gaat naar het noorden. Hij is naar huis.\"\n\nZe hadden het grote mannetje uitgelopen, met Lisa's lijst en Koens neus. \"Niemand loopt ons eruit,\" zei Pim trots. Mama glimlachte en liep alweer.",
@@ -118,9 +128,11 @@
   "tempC": 1,
   "weather": "bewolkt, motregen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 25,
+   "title": "Vlotten in zicht!",
+   "day": 10,
+   "of": 12
   },
   "title": "Een dag met niks erachter",
   "text": "Geen groot mannetje. Geen storm. Geen haast. Gewoon een familie die in de zon loopt. \"Wat gaan we vandaag doen?\" vroeg Pim. \"Niks,\" zei Mama.\n\nPim had nog nooit niks gedaan. Hij probeerde het. Hij ging liggen. Hij keek naar de lucht. Hij snuffelde aan één plas. Hij ging weer liggen.\n\n\"En?\" vroeg Koen.\n\n\"Het is het leukste wat ik ooit heb gedaan,\" zei Pim. Een familie die goed gegeten heeft en niemand achter zich heeft, kan best een luie dag nemen."
@@ -134,9 +146,11 @@
   "tempC": 3,
   "weather": "zonnig, smeltplassen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 25,
+   "title": "Vlotten in zicht!",
+   "day": 11,
+   "of": 12
   },
   "title": "Zwemles",
   "text": "Mama stapte in een grote smeltplas, diep genoeg om te peddelen. Ze zwom naar de overkant.\n\nKoen ging er meteen in, want de wind maakte rimpels en hij wilde weten hoe. Pim ging er achter Koen in, want Koen.\n\n\"Poten wijd!\" riep Koen. \"IJsberen hebben een beetje zwemvlies tussen hun tenen. Ingebouwde zwemvliezen.\"\n\nLisa liep om de plas heen en wachtte droog aan de overkant. \"Jullie zijn laat,\" zei ze toen ze eruit klommen."
@@ -150,9 +164,11 @@
   "tempC": 0,
   "weather": "harde wind en mist, regen op het ijs",
   "kind": "storm",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 25,
+   "title": "Vlotten in zicht!",
+   "day": 12,
+   "of": 12
   },
   "title": "Regendag binnen",
   "text": "Er waaide een harde wind binnen, met mist en regen. Regen op het ijs in juni is niet leuk: regen is warmer dan sneeuw, dus het ijs smelt sneller.\n\nDe familie had een plan: een kuil, een hoop, een lang dutje. Pim in het midden, warm als een geroosterde boterham. Lisa en Mama om hem heen als een dekbed.\n\nKoen zat aan de rand, neus in de wind. \"Regendruppels tellen,\" zei hij.\n\n\"Hoeveel?\" vroeg Pim. \"Veel,\" zei Koen. \"Ik rond het af.\"",
@@ -176,9 +192,12 @@
    "count": 3,
    "how": "from the survey aircraft: all four on a floe, Koen's limp mended, Pim at Lisa's side"
   },
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 1,
+   "of": 12,
+   "opens": true
   },
   "title": "Kolonel Lisa houdt de schots",
   "text": "De familie rustte op een schots toen Sam over het ijs kwam springen. Boing! Boing! Zijn laatste lange sprong landde op een schots die de verkeerde kant op dreef. Plons!\n\nSam zwom terug en klom eruit, recht voor Lisa. \"Hallo,\" zei Sam. Lisa knipperde niet. Toen knipperde ze nog wat langer niet. Sam zwom weg.\n\n\"Goed gehouden,\" zei Koen, weer op vier goede poten. \"IJsberen kunnen urenlang zwemmen, dus Sam is in orde. Zijn trots wat minder.\"\n\nDie avond besnuffelde Mama Lisa heel lang. Kolonel!",
@@ -209,9 +228,11 @@
   "tempC": 8,
   "weather": "grijs, wind 8 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 2,
+   "of": 12
   },
   "title": "Sam legt het uit",
   "text": "Sam schudde zich droog op zijn eigen schots en riep over het water. \"Ik was wel de eerste, hoor! Ik ben over drie schotsen gegaan!\"\n\n\"Je bent de verkeerde kant op over drie schotsen gegaan,\" riep Lisa. \"Nog steeds drie,\" zei Sam.\n\nKoen maakte de som. \"Als je één minuut had gewacht, waren de schotsen naar elkaar toe gedreven. Dan had je eroverheen kunnen lopen.\"\n\nSam dacht erover na. Toen zwom hij toch weg. De donderdagarend vloog over en keek heel lang naar het water.",
@@ -229,9 +250,11 @@
   "tempC": 5,
   "weather": "lage wolken, natte sneeuw",
   "kind": "long",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 3,
+   "of": 12
   },
   "title": "Een vloer die beweegt",
   "text": "Twee dagen lang blies een harde wind het gebroken ijs vooruit, familie en al. \"We bewegen,\" zei Pim, \"en ik loop niet.\"\n\n\"De wind duwt de schotsen,\" zei Koen voorop, neus in de bries. \"Soms sneller dan een beer loopt.\"\n\nLisa marcheerde over de schots op en neer en inspecteerde het dek als een kapitein. \"Iedereen aanwezig.\"\n\nPim ging liggen. \"Maak me wakker als we ergens zijn,\" zei hij, en hij viel in slaap in de eerste klas."
@@ -245,9 +268,11 @@
   "tempC": 3,
   "weather": "mist, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 4,
+   "of": 12
   },
   "title": "Volg de neus",
   "text": "Er zakte mist naar beneden, dik als pap. Niemand zag iets. \"Hoe wijzen we nu de weg?\" vroeg Pim.\n\n\"Met onze neus,\" zei Lisa. \"Een ijsbeer ruikt een zeehond onder diepe sneeuw. Mist is niks.\"\n\nDus snuffelde Lisa voorop. Mama volgde Lisa. Koen volgde Mama. Pim volgde Koen, snuffelend aan Koens staart.\n\n\"Pim,\" zei Koen, \"ik ben de weg niet.\" \"Je ruikt wel naar de weg,\" zei Pim."
@@ -261,9 +286,11 @@
   "tempC": 1,
   "weather": "zonnig, smeltplassen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 5,
+   "of": 12
   },
   "title": "Lunch, maar waar?",
   "text": "Al bijna twee weken geen zeehond. Zonnende zeehonden zijn moeilijk te vangen. \"Ik heb honger,\" zei Pim.\n\n\"Mama heeft in de lente heel veel vet opgeslagen,\" zei Koen. \"Vet is haar lunchpakketje. Het gaat wekenlang mee.\"\n\nPim keek naar zijn eigen buik. \"Waar is mijn lunchpakketje?\" \"Hier,\" zei Lisa, en ze porde erin.\n\n\"O, gelukkig,\" zei Pim. Hij voelde zich veel beter, en ging een meeuw achternazitten, en dat hielp ook.",
@@ -287,9 +314,11 @@
   "tempC": 1,
   "weather": "bewolkt, motregen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 6,
+   "of": 12
   },
   "title": "Vier beren, één stip",
   "text": "\"Waar zijn we?\" vroeg Pim.\n\nKoen tekende het met zijn klauw in de sneeuw. \"De kust van Groenland. Hier. Smelt weg in open water. Het ijs in het midden drijft naar het westen. Daar zitten wij op. Hier.\"\n\nHij tekende één stip. \"Dat zijn wij niet,\" zei Pim. \"We hebben oren nodig.\"\n\nDus tekende Pim er vier beertjes met oren bij. Lisa tekende er een vlag bij. Koen zuchtte en tekende er een kompas bij. Het was, vond iedereen, de beste kaart ooit.",
@@ -309,9 +338,11 @@
   "tempC": 0,
   "weather": "zonnig, smeltplassen",
   "kind": "kill",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 7,
+   "of": 12
   },
   "title": "De stiekeme zwempartij",
   "text": "Mama zag een zeehond zonnen aan de rand van een schots. Ze gleed het water in zonder een plons.\n\nZe zwom onder de rand door met alleen haar neus boven water. Toen klom ze eruit tussen de zeehond en zijn gat. Hebbes!\n\n\"Stiekem,\" zei Lisa, onder de indruk. Pim probeerde dezelfde truc in een smeltplas. Tot aan zijn enkels. Heel luid.\n\n\"Tien voor stijl,\" zei Koen. \"Nul voor stiekem.\"",
@@ -335,9 +366,11 @@
   "tempC": 3,
   "weather": "mist, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 8,
+   "of": 12
   },
   "title": "Het knopenblik van de raaf",
   "text": "De raaf vond de familie bij hun zeehond, natuurlijk. Hij hupte dichterbij. En dichterbij. \"Ksst,\" zei Lisa.\n\nDe raaf ging niet weg. Hij pakte een snorhaar van de zeehond, een veertje en een glimmend stukje ijs, en vloog weg.\n\n\"Waarom wil hij ijs?\" vroeg Pim. \"Raven verzamelen rare, glimmende, nutteloze dingen,\" zei Koen. \"Net het knopenblik van oma.\"\n\nPim dacht erover na. Toen begon hij zijn eigen verzameling, met een kiezel."
@@ -351,9 +384,11 @@
   "tempC": 4,
   "weather": "bewolkt, motregen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 9,
+   "of": 12
   },
   "title": "Schots voor schots",
   "text": "De schotsen waren groot en lagen dicht bij elkaar, makkelijk om overheen te springen.\n\n\"Schots een: veilig,\" zei Lisa, springend. \"Schots twee: veilig. Schots drie: veilig.\"\n\n\"Waarom controleer je ze allemaal?\" vroeg Pim. \"Omdat ik schots vier nog niet ken,\" zei Lisa.\n\nKoen testte de spleten ertussen op wind. Pim testte ze door te springen. Donderdag kwam en ging zonder arend in de lucht, en ook dat noteerde Lisa.",
@@ -373,9 +408,11 @@
   "tempC": 0,
   "weather": "mist, windstil",
   "kind": "rest",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 10,
+   "of": 12
   },
   "title": "Iedereen groeit",
   "text": "\"Appèl,\" zei Lisa. \"Mama: dik.\" \"Dank je,\" zei Mama. Vet is het lunchpakketje van een ijsbeer voor de zomer, en Mama had een groot pakket gemaakt.\n\n\"Ik: bijna tot Mama's schouder. Professor: net zo, vier goede poten. Pim: een kop kleiner, bij mijn hiel.\"\n\n\"Ik ben een kop kleiner omdat ik een kop jonger ben,\" zei Pim. \"Klopt,\" zei Koen.\n\nNa de lunch kwam de arend over, een dag te laat. Hij zei geen sorry. Dat doet hij nooit.",
@@ -399,9 +436,11 @@
   "tempC": -3,
   "weather": "mist, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 11,
+   "of": 12
   },
   "title": "Krak!",
   "text": "Een koude nacht. 's Ochtends had elke smeltplas een deksel: een dun velletje nieuw ijs.\n\nKoen tikte erop. \"Dun ijs. Breekt makkelijk. Ik test het even.\" KRAK!\n\nPim stampte op het volgende. KRAK! Lisa vond er ook een, stampte erop, en deed toen alsof ze dat niet had gedaan. Grote mensen doen dat ook met plassen.\n\n\"Dit is oefenen,\" zei Koen. \"Beren breken door ijs om bij zeehonden te komen.\" \"Ik oefen heel hard,\" zei Pim. KRAK!",
@@ -421,9 +460,11 @@
   "tempC": -2,
   "weather": "zonnig, smeltplassen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 26,
+   "title": "Kolonel Lisa houdt de schots",
+   "day": 12,
+   "of": 12
   },
   "title": "Pims eigen glijbaan",
   "text": "Op de schots stond een kruiende ijsrug, een muur van ijsblokken die omhoog was geduwd waar twee schotsen botsten.\n\nLisa klom naar de top en stond in de zon, trots op haar koninkrijk.\n\nPim klom halverwege, ging zitten en gleed op zijn buik naar beneden. Joehoe! En nog een keer. En nog een keer. En nog een keer.\n\n\"Pim,\" riep Lisa van boven, \"we gaan.\" \"Nog één keer!\" zei Pim. Lisa kwam naar beneden om hem te halen, als een ouder bij sluitingstijd."
@@ -437,9 +478,12 @@
   "tempC": 0,
   "weather": "mist, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 1,
+   "of": 12,
+   "opens": true
   },
   "title": "De langste dag",
   "text": "Het was de langste dag van het jaar. Hier ging de zon helemaal niet onder.\n\n\"Wanneer is het bedtijd?\" vroeg Pim. \"Als de zon ondergaat,\" zei Lisa.\n\n\"In de zomer gaat de zon niet onder,\" zei Koen. \"Hij draait de hele nacht rondjes langs de hemel.\" Pims ogen begonnen te stralen. \"Dus bedtijd is afgelast?\"\n\nMama gaapte, ging liggen en deed haar ogen dicht. Bedtijd was niet afgelast. Bedtijd was wanneer Mama het zei.",
@@ -459,9 +503,11 @@
   "tempC": 2,
   "weather": "mist, windstil",
   "kind": "long",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 2,
+   "of": 12
   },
   "title": "De rolband",
   "text": "Mist en windstil, maar de familie kwam ver zonder veel te lopen. \"Waarom gaan we zo snel?\" vroeg Pim.\n\n\"Een zeestroming,\" zei Koen. \"Die duwt de schotsen langs de Canadese kant van de baai naar het zuiden. We staan op een lopende band.\"\n\n\"Net een rolpad!\" zei Pim, en hij rende achteruit om het sneller te laten gaan.\n\nDat deed het niet. Maar hij was daarna heel moe, en dat was volgens Mama bijna net zo goed."
@@ -479,9 +525,11 @@
    "count": 3,
    "how": "from an ice-reconnaissance plane: Pim alone on the next floe, four hours later all four together"
   },
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 3,
+   "of": 12
   },
   "title": "Pim wipt even bij de buren langs",
   "text": "De familie sliep op een grote schots in de zon. Allemaal? Niet helemaal.\n\nPim was naar de volgende schots gesprongen om op ontdekking te gaan. Hij snuffelde aan elke bult. Hij likte aan een ijspegel. Hij vond een veertje en hield het.\n\nToen Lisa wakker werd, telde ze. \"Mama, Professor, ik.\" Stilte. \"Pim?\"\n\n\"HIER!\" Pim kwam met het veertje over de spleet teruggesprongen. \"Ik ben naar het buitenland geweest!\" Hij kroop tegen Lisa aan alsof hij nooit weg was geweest.",
@@ -505,9 +553,11 @@
   "tempC": 7,
   "weather": "bewolkt, motregen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 4,
+   "of": 12
   },
   "title": "Sams afhaallunch",
   "text": "Aan de overkant van het water had Sam een zeehond, helemaal voor zichzelf. Hij at snel en keek tussen elke hap om zich heen.\n\n\"Waarom eet hij zo?\" vroeg Pim.\n\n\"Jonge mannetjes raken hun eten vaak kwijt aan grotere beren,\" zei Koen. \"Dus ze schrokken.\" \"Net als staand lunchen,\" zei Lisa.\n\nDe donderdagarend landde op een brok ijs vlak bij Sam en keek. Sam schrokte sneller. De arend kreeg niks, en keek alsof hij dat al had verwacht.",
@@ -525,9 +575,11 @@
   "tempC": 5,
   "weather": "grijs, wind 8 m/s",
   "kind": "long",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 5,
+   "of": 12
   },
   "title": "Drie manieren om een noordenwind te begroeten",
   "text": "Een harde noordenwind. Iedereen moest op de schots blijven staan.\n\nLisa's manier: in mei was ze een keer omvergeblazen. Dat wist ze nog. Ze ging zitten.\n\nKoens manier: \"Leun in de wind tot hij je ophoudt. Houd één achterpoot klaar, want wind stopt altijd,\" zei Koen. Hij leunde. De wind stopte. Hij bleef staan.\n\nPims manier: hij ging plat liggen als een kleedje en liet de rest zich er zorgen over maken.",
@@ -547,9 +599,11 @@
   "tempC": -1,
   "weather": "lage wolken, natte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 6,
+   "of": 12
   },
   "title": "De roltrap de verkeerde kant op",
   "text": "Het ijs dreef naar het zuiden. Mama liep naar het noorden. Het ijs dreef weer naar het zuiden. Mama liep weer naar het noorden.\n\n\"We lopen de roltrap naar beneden op,\" zei Lisa.\n\n\"Klopt,\" zei Koen. \"Onze snelheid min die van het ijs. Vandaag: bijna niks.\"\n\nPim probeerde het. Hij liep naar het noorden. Hij keek achterom. Hij stond nog op dezelfde plek. \"Dit is het leukste spel,\" zei hij, en hij deed het een uur lang."
@@ -563,9 +617,11 @@
   "tempC": 1,
   "weather": "stralend, middernachtzon",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 7,
+   "of": 12
   },
   "title": "Een tekening van de familie",
   "text": "In een huis ver weg in het dorp tekende een meisje de beren met kleurpotlood. Mama op een schots. Lisa met een soldatenmutsje. Koen met een schrift. Pim op Lisa's rug, zwaaiend. Een stip met vleugels. En een heel natte beer, helemaal alleen.\n\nOp het ijs klom de echte Pim op de rug van de echte Lisa.\n\n\"Pim,\" zei Lisa, \"waarom?\"\n\n\"Ik voel me vandaag gewoon alsof ik op een tekening sta,\" zei Pim.",
@@ -591,9 +647,11 @@
   "tempC": 3,
   "weather": "grijs, wind 8 m/s",
   "kind": "rest",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 8,
+   "of": 12
   },
   "title": "Let op de wind",
   "text": "Het ijs brak in steeds kleinere stukken. \"Waar gaan we heen als het helemaal weg is?\" vroeg Pim.\n\n\"Waar de wind het laatste ijs heen duwt,\" zei Koen. \"Daar gaan we aan land.\"\n\n\"Verslag, Professor?\" vroeg Lisa.\n\nKoen stak zijn neus omhoog. \"Westen. Richting Baffineiland.\" Een windvlaag drukte zijn oren plat. \"En behoorlijk hard.\"",
@@ -613,9 +671,11 @@
   "tempC": 1,
   "weather": "zonnig, smeltplassen",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 9,
+   "of": 12
   },
   "title": "De laatste ijsblokjes",
   "text": "De baai was nu vooral water, met schotsen in stroken en plukken, als de laatste ijsblokjes in een glas.\n\n\"Onze schots wordt kleiner,\" zei Pim.\n\n\"Hij smelt,\" zei Koen. \"IJs smelt sneller als het water eromheen donker is, want donker water slurpt de zon op.\"\n\nLisa ijsbeerde langs de rand. \"Dan blijven we erop zolang hij groot genoeg is om vanaf te jagen.\" Mama knikte. Een voorzichtige moeder blijft nog iets langer.",
@@ -639,9 +699,11 @@
   "tempC": 1,
   "weather": "grijs, wind 8 m/s",
   "kind": "normal",
-  "chapter": {
-   "n": 5,
-   "title": "Spetterseizoen"
+  "album": {
+   "n": 27,
+   "title": "De langste dag",
+   "day": 10,
+   "of": 12
   },
   "title": "Vier en een natte",
   "text": "\"Met hoeveel zijn we?\" vroeg Pim, tellend op zijn poten. \"Vier,\" zei Lisa. \"Mama, ik, de Professor, jij.\" \"En Sam?\"\n\n\"Sam is geen familie,\" zei Lisa. \"Sam is een bezoeker.\" \"En de arend?\"\n\n\"De arend is de postbode,\" zei Koen. \"Komt op donderdag.\"\n\nPim telde opnieuw. \"Dus vier, een natte, en een postbode.\" Hij was heel tevreden met zijn som."

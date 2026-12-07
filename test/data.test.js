@@ -7,7 +7,7 @@ import { km, onLand, iceAt } from '../public/js/geo.js';
 import { ENTRIES } from '../entries/index.js';
 import { FIRST_DAY, diaryToday } from '../src/worker.js';
 import { photoKey, refresh } from '../tools/key-photos.js';
-import { STORYBOOK_MONTHS, storyShape, LADDER, LISA_RANKS, RANKS, rung, lowerRanks, higherRanks, ladderSteps, FOR_EVERYBODY, SOUNDS, WINKS, HEROES, LISA_TALENT, KOEN_TALENT, EFFORT, LUCK, GLOOM } from '../tools/storybook.js';
+import { STORYBOOK_MONTHS, storyShape, LADDER, LISA_RANKS, RANKS, rung, lowerRanks, higherRanks, ladderSteps, FOR_EVERYBODY, SOUNDS, WINKS, HEROES, LISA_TALENT, KOEN_TALENT, EFFORT, LUCK, GLOOM, ALBUM_CAST, COMIC_NAMES, comicNames } from '../tools/storybook.js';
 import { DUTCH_MONTHS, englishWords } from '../tools/nl.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -59,8 +59,8 @@ test('every post is one small story: 40 to 90 words, short paragraphs, no markdo
   // §14 (the owner, 2026-12-04): light, funny stories, easily told; the day's numbers sit in the facts strip.
   for (const e of ENTRIES) {
     const n = words(e.text);
-    // §15: told by Tilly Snowgrass for kids, 40 to 90 words, every post of the year.
-    assert.ok(n >= 40 && n <= 90, `${e.date}: ${n} words (40 to 90)`);
+    // §15: told by Tilly Snowgrass for kids, 40 to 90 words; §24: an album page may run to about 150.
+    assert.ok(n >= 40 && n <= 150, `${e.date}: ${n} words (40 to 150)`);
     assert.ok(e.text.split(/\n\s*\n/).length <= 5, `${e.date}: at most five paragraphs`);
     assert.ok(!/^#|\*\*|^- /m.test(e.text), `${e.date} carries markdown`);
     // No times, coordinates, km, °C, kg or totals: no digit at all, except in the collar's name.
@@ -255,12 +255,19 @@ test('no entry text or position ships in the public files', () => {
   }
 });
 
-test('a family adventure: seven chapters, a short "Previously" line or none, and no lesson spelled out', () => {
-  const chapters = [...new Map(ENTRIES.map((e) => [e.chapter?.n, e.chapter?.title])).entries()];
-  assert.deepEqual(chapters, [[1, 'Kamperen aan de kust'], [2, 'Logeerpartij op het ijs'], [3, 'De grote wandeling naar Groenland'], [4, 'Het zeehondenbuffet'],
-    [5, 'Spetterseizoen'], [6, 'Zomerkamp op het strand'], [7, 'Hallo ijs, daar zijn we weer!']], 'the chapters, in order, each a run of days');
-  assert.deepEqual(ENTRIES.filter((e) => e.chapter.opens).map((e) => e.date),
-    ['2026-09-02', '2026-12-01', '2027-02-19', '2027-03-15', '2027-05-07', '2027-07-27', '2027-11-17'], 'a chapter opens on its first day only');
+test('a family adventure in albums (§24): each a run of seven to fourteen days, a short "Previously" line or none, and no lesson spelled out', () => {
+  // Every day carries its album: numbered in order, one unbroken run of days each, its day in it and its length.
+  const runs = [];
+  for (const e of ENTRIES) {
+    if (runs.at(-1)?.n !== e.album.n) runs.push({ n: e.album.n, title: e.album.title, from: e.date, days: [] });
+    runs.at(-1).days.push(e);
+  }
+  assert.deepEqual(runs.map((r) => r.n), runs.map((r, i) => i + 1), 'the albums, in order, each a run of days');
+  assert.equal(new Set(runs.map((r) => r.title)).size, runs.length, 'every album has its own title');
+  for (const r of runs) {
+    assert.ok(r.days.length >= 7 && r.days.length <= 14, `album ${r.n} "${r.title}": ${r.days.length} days (7 to 14)`);
+    r.days.forEach((e, k) => assert.deepEqual([e.album.day, e.album.of, !!e.album.opens], [k + 1, r.days.length, k === 0], `${e.date}: day ${k + 1} of ${r.n}`));
+  }
   for (const e of ENTRIES) {
     // "Previously" is one short sentence, or dropped when the story stands on its own (§14).
     if (e.previously) assert.ok(!e.previously.includes('\n') && words(e.previously) <= 18, `${e.date}: one short "Previously" line`);
@@ -351,7 +358,7 @@ test('adventures like a funny children\'s book (§19): the animals talk, one thr
   assert.ok(retold.length >= 28 * STORYBOOK_MONTHS.length, `${retold.length} posts in ${STORYBOOK_MONTHS.join(', ')}`);
   for (const e of retold) {
     assert.deepEqual(storyShape(e.text), [], `${e.date} "${e.title}"`);
-    assert.ok(words(e.text) >= 40 && words(e.text) <= 90, `${e.date}: ${words(e.text)} words`);
+    assert.ok(words(e.text) >= 40 && words(e.text) <= 150, `${e.date}: ${words(e.text)} words`);
   }
   // Every written month is retold in this shape.
   const months = [...new Set(ENTRIES.map((e) => e.date.slice(0, 7)))];
@@ -427,7 +434,7 @@ test('in Dutch (§21): the months told in Dutch carry no English, and the facts 
   // Every written day, from day 1 to the end of the year (a later part adds its months to DUTCH_MONTHS).
   assert.equal(dutch.length, ENTRIES.length, 'every post in Dutch');
   for (const e of dutch) {
-    const words = [e.title, e.previously, e.text, ...(e.notes || []).map((n) => n.text), e.event?.title, e.chapter.title,
+    const words = [e.title, e.previously, e.text, ...(e.notes || []).map((n) => n.text), e.event?.title, e.album.title,
       ...(e.photos || []).flatMap((p) => [p.caption, ...(p.notes || []).map((n) => n.text)])].filter(Boolean).join('\n');
     assert.deepEqual(englishWords(words), [], `${e.date} "${e.title}"`);
     assert.doesNotMatch(words, /\bMum\b|Snowgrass|\bvs\.|Previously/, `${e.date}: Mama, Tilly Sneeuwgras, tegen, Eerder`);
@@ -468,4 +475,34 @@ test('Lisa and Koen are the heroes (§23): their talent and effort solve the pro
   // The check itself: a post where Mama solves it alone and luck ends it fails.
   const mamaAlone = 'Mama vond het gat. Mama ving de zeehond. "Geluk gehad," zei Pim.';
   assert.ok(!LISA_TALENT.test(mamaAlone) && !KOEN_TALENT.test(mamaAlone) && LUCK.test(mamaAlone));
+});
+
+test('real adventures as albums (§24): a told album is a quest with our own rivals, the twins win it, and it ends in a feast; no names from existing comics', () => {
+  const albums = JSON.parse(fs.readFileSync(path.join(root, 'tools/albums.json'), 'utf8')).albums;
+  const told = albums.map((a, i) => ({ ...a, n: i + 1 })).filter((a) => a.told);
+  assert.ok(told.length >= 1, 'at least one album told from start to feast');
+  for (const a of told) {
+    const posts = ENTRIES.filter((e) => e.album.n === a.n);
+    const all = posts.map((e) => e.text).join('\n\n');
+    // A journey with rivals: at least three of our own recurring cast meet the family on the way.
+    const cast = Object.entries(ALBUM_CAST).filter(([, re]) => re.test(all)).map(([k]) => k);
+    assert.ok(cast.length >= 3, `album ${a.n} "${a.title}": its rivals and side characters (${cast.join(', ')})`);
+    // Every page moves it on and the bears talk; the twins carry it; the last page is the feast on the ice.
+    for (const e of posts) assert.match(e.text, /"[^"]+"/, `${e.date}: the bears talk`);
+    assert.ok(posts.filter((e) => /\bLisa\b/.test(e.text) && /\bKoen\b/.test(e.text)).length >= posts.length * 0.75, `album ${a.n}: Lisa and Koen lead it`);
+    assert.match(posts.at(-1).text, /\bfeest/i, `album ${a.n}: it closes with a feast`);
+    assert.ok(!posts.at(-1).place.startsWith('land'), `album ${a.n}: the feast is on the ice`);
+    // From the second page on, a one-sentence "Eerder" says where the album stands.
+    assert.ok(posts.slice(1).filter((e) => e.previously).length >= posts.length / 2, `album ${a.n}: Eerder lines`);
+  }
+  // Inspiration only: no name, place or catchphrase of an existing comic anywhere the reader sees.
+  const files = ['public/index.html', 'public/about.html', 'public/privacy.html', 'public/disclaimer.html', 'public/js/app.js', 'tools/albums.json',
+    'diary/BIBLE.md'];
+  const seen = [...ENTRIES.map((e) => [e.date, JSON.stringify(e)]), ...files.map((f) => [f, fs.readFileSync(path.join(root, f), 'utf8')])]
+    .flatMap(([where, text]) => comicNames(text).map((n) => `${where}: ${n}`));
+  assert.deepEqual(seen, [], 'names from existing comics');
+  // The checker knows them when it sees them, and leaves our own cast and plain Dutch alone.
+  assert.deepEqual(comicNames('Asterix en Obelix drinken toverdrank. Rare jongens!'), ['Asterix', 'Obelix', 'toverdrank', 'Rare jongens']);
+  assert.deepEqual(comicNames('De Pochpoten, Snorrebaas en een flinke storm. Koen dommelde.'), []);
+  assert.ok(COMIC_NAMES.length >= 40);
 });

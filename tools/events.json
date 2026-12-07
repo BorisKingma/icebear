@@ -166,6 +166,10 @@
    "kind": "event",
    "title": "Sam steekt de baai over, druipnat; de tweeling droog"
   },
+  "2026-11-18": {
+   "kind": "event",
+   "title": "Roddelraaf: de Pochpoten willen al het eerste ijs"
+  },
   "2026-11-19": {
    "kind": "update",
    "title": "De baai vriest dicht; nog te dun voor een familie"
@@ -174,9 +178,17 @@
    "kind": "event",
    "title": "Sam zakt door het nieuwe ijs, zwemt, en redt het"
   },
+  "2026-11-21": {
+   "kind": "event",
+   "title": "Lisa's kaart en Koens som wijzen naar de stille fjord"
+  },
   "2026-11-22": {
    "kind": "event",
-   "title": "Sam heeft een zeehond; de laatste zonnedag bij Clyde River"
+   "title": "Op reis langs de kust; de laatste zonnedag"
+  },
+  "2026-11-23": {
+   "kind": "event",
+   "title": "De tweeling sluipt langs Snorrebaas de walrus"
   },
   "2026-11-24": {
    "kind": "event",
@@ -185,19 +197,23 @@
   },
   "2026-11-25": {
    "kind": "event",
-   "title": "Pim laat zijn gewei achter op het strand"
+   "title": "De Pochpoten zijn er al; Pim laat zijn gewei achter"
   },
   "2026-11-26": {
    "kind": "event",
-   "title": "De familie wandelt het nieuwe ijs op"
+   "title": "De tweeling wint de ijsrace over de witte weg"
+  },
+  "2026-11-27": {
+   "kind": "update",
+   "title": "Lisa kiest het kleine ademgat met vers rijp"
   },
   "2026-11-28": {
    "kind": "event",
-   "title": "Glijden op nieuw ijs; de eerste ademgaten"
+   "title": "De tweeling leert stil liggen bij het ademgat"
   },
   "2026-11-29": {
    "kind": "event",
-   "title": "De zeehond ontsnapt; Koen vindt iets tegen niezen"
+   "title": "Feest op het ijs: de neus-in-de-vacht-methode werkt"
   },
   "2026-12-01": {
    "kind": "event",

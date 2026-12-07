@@ -8,9 +8,12 @@
   "tempC": -21,
   "weather": "zonnig, zwakke wind",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 1,
+   "of": 11,
+   "opens": true
   },
   "title": "Eén april op het ijs",
   "text": "\"Vandaag is het één april,\" zei Koen. \"Dan haal je grappen uit.\"\n\nPim verstopte zich achter een brok ijs. \"Mama! Er komt een enorme enge beer aan!\" Mama draaide zich niet eens om. \"Hallo, Pim.\"\n\nLisa probeerde het daarna. \"Mama! Een zeehond, daar!\" Mama keek. Sneeuw. Lisa grijnsde.\n\nToen dook de donderdagarend laag over ze heen, precies op tijd. Pim gilde. Lisa gilde. Koen dook weg. Mama knipperde niet eens. Wie was er nu beetgenomen?",
@@ -36,9 +39,11 @@
   "tempC": -19,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "kill",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 2,
+   "of": 11
   },
   "title": "Middernachtsnack, pluizige versie",
   "text": "'s Nachts stond Mama heel stil. Toen KRAK! Een zeehondenjong.\n\n\"Babyzeehonden hebben een pluizige witte vacht,\" zei Koen. \"Net een onesie.\" \"Lekkere onesie,\" zei Pim, neus erin.\n\nLisa was er het eerst. Pim als tweede, met zijn neus er nog dieper in. Koen kwam als laatste, want hij bestudeerde hoe sneeuwvlokken vallen. \"Iemand moet het doen.\"\n\nTegen de ochtend was iedereen vol en slaperig. Zelfs de sneeuwvlokken waren gestopt.",
@@ -62,9 +67,11 @@
   "tempC": -17,
   "weather": "helder, laag stuivende sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 3,
+   "of": 11
   },
   "title": "Je bent wat je eet",
   "text": "\"Waar is blubber van gemaakt?\" vroeg Pim, likkend aan zijn poot.\n\n\"Van eten,\" zei Koen. \"Alles wat je eet laat kleine aanwijzingen achter in je vet. Wetenschappers kunnen die lezen, als een dagboek.\"\n\nPim dacht diep na. \"Dus mijn vet zegt 'zeehond, zeehond, zeehond, zeehond'?\" \"Vooral,\" zei Koen. \"En één stukje van Lisa's oor.\"\n\n\"Dat was per ongeluk!\" zei Pim. \"Genoteerd,\" zei Lisa, wrijvend over haar oor."
@@ -78,9 +85,11 @@
   "tempC": -11,
   "weather": "helder, windstil, stralend",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 4,
+   "of": 11
   },
   "title": "Lisa kan niet wachten (op niks)",
   "text": "\"Op een rij,\" zei Lisa. \"We gaan nu.\" Mama sliep nog. Koen dacht nog na. Pim at nog.\n\n\"NU,\" zei Lisa, en ze marcheerde in haar eentje weg. Tien stappen. Twintig stappen. Ze bleef staan en keek achterom. Niemand.\n\nZe marcheerde terug. \"We gaan als iedereen klaar is,\" zei ze. \"Dat was altijd al het plan.\"\n\nIn de lente lopen beren vaak 's nachts. Hier in april is de nacht toch nauwelijks donker. Dus daar gingen ze, alle vier, eindelijk."
@@ -94,9 +103,11 @@
   "tempC": -14,
   "weather": "zonnig, zwakke wind",
   "kind": "kill",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 5,
+   "of": 11
   },
   "title": "Pim gaat wandelen (alleen)",
   "text": "Pim zag een lange rug van opgestapeld ijs. \"Ik ga de wereld bekijken,\" zei hij. \"Ben zo terug.\"\n\nDe rug op. Over de top. Hij groef een gat, zomaar. Toen ging hij zitten en keek naar het uitzicht. Het was een heel groot uitzicht.\n\nZijn buik rommelde. \"Hm. De wereld is leuk. Maar de lunch is daar.\"\n\nHij galoppeerde terug. \"Ik heb ALLES gezien,\" vertelde hij Lisa. \"Mooi,\" zei Lisa. \"Je bent precies op tijd voor het eten.\"",
@@ -120,9 +131,11 @@
   "tempC": -15,
   "weather": "zonnig, zwakke wind",
   "kind": "rest",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 6,
+   "of": 11
   },
   "title": "Mama, het klimrek",
   "text": "Rustdag. Mama ging liggen. Mama was het meubilair.\n\nLisa klom tegen haar zij op. Koen klom op haar rug. Pim zat op haar neus. \"Mama, lig je lekker?\" Mama zuchtte. Een volle moeder pikt bijna alles.\n\n\"Waarom rusten wij nooit?\" vroeg Pim. \"Omdat jullie klimmen,\" zei Koen. \"Klimmen IS rusten,\" zei Pim.\n\nMama sprak hem niet tegen. Ze had het druk met berg zijn."
@@ -136,9 +149,11 @@
   "tempC": -15,
   "weather": "helder, laag stuivende sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 7,
+   "of": 11
   },
   "title": "Wie krijgt de krokante stukjes?",
   "text": "Mama ving weer een zeehond. Het zeehondenbuffet was open!\n\n\"Mama eet eerst de blubber,\" legde Koen uit. \"Dik vet, beste brandstof. Het vlees laat ze vaak liggen.\"\n\n\"Dus het vlees is voor ons!\" zei Pim. \"Voor wie het snelst is,\" zei Lisa, en zij was het snelst.\n\nKoen at wat Lisa liet vallen, na het te hebben geïnspecteerd. En Pim kreeg de stukjes die Lisa voor hem had bewaard, stilletjes, toen niemand keek. Zo zijn grote zussen.",
@@ -162,9 +177,11 @@
   "tempC": -13,
   "weather": "nevel, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 8,
+   "of": 11
   },
   "title": "Sam graaft, en graaft, en graaft",
   "text": "Sam groef in een sneeuwhoop als een kleine bulldozer. Niks. Een tweede hoop. Niks. Een derde: oude sneeuw.\n\n\"Eerst snuffelen,\" riep Koen. \"Dan één keer graven.\" \"Geen tijd!\" zei Sam, en hij groef een vierde gat.\n\nEn in het vierde gat: een zeehondenjong! \"Ha!\" riep Sam, en hij rende weg om een vijfde te graven.\n\nDe donderdagarend vloog over en keek naar al die gaten als een juf die huiswerk nakijkt.",
@@ -188,9 +205,11 @@
   "tempC": -8,
   "weather": "storm uit het noorden, stuifsneeuw, 20 m/s",
   "kind": "storm",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 9,
+   "of": 11
   },
   "title": "Dekbeddag",
   "text": "Er rolde een storm binnen. Lisa kroop achter Mama. Pim kroop boven op Lisa, al in slaap.\n\nKoen stak zijn neus omhoog voor één snelle meting. \"Sterk, koud, uit het noorden.\" Toen kroop hij er ook in. \"De gegevens kunnen wachten.\"\n\n\"IJsberen hebben zelfs harige voeten,\" fluisterde hij. \"Ingebouwde sloffen.\" \"Ssst,\" zei Lisa. \"De sloffen slapen.\"\n\nVier beren, één hoop, één storm. Snurk.",
@@ -216,9 +235,11 @@
   "tempC": -8,
   "weather": "helder, windstil, stralend",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 10,
+   "of": 11
   },
   "title": "Sleeën zonder slee",
   "text": "De storm liet overal gloednieuwe sneeuwhopen achter, steil en zacht. Pim keek ernaar. Zijn ogen werden groot.\n\nHij klom op de eerste. JOEHOE! De andere kant af. Hij klom op de volgende. JOEHOE! En de volgende.\n\n\"Lisa's manier,\" zei Lisa. \"Tel de hopen. Zeven.\" \"Koens manier,\" zei Koen. \"Steil plus zacht is snel.\"\n\nPim telde niet en rekende niet. Hij ging gewoon JOEHOE, de hele weg, en was er het eerst.",
@@ -238,9 +259,11 @@
   "tempC": -13,
   "weather": "nevel, windstil",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 20,
+   "title": "Wat zit er op de wind?",
+   "day": 11,
+   "of": 11
   },
   "title": "Wat zit er op de wind?",
   "text": "Mama bleef staan en snoof.\n\nLisa keek naar haar lijstje. \"Als Mama zo stilstaat, is het iets groots. Vier keer gezien, vier keer iets groots.\" Koen dacht na. \"Een berenneus ruikt dingen van heel ver weg. Alsof je pizza ruikt aan de andere kant van de stad. De wind komt uit het noorden, dus daar zit het.\"\n\n\"Dus wij gaan naar het zuiden,\" zeiden ze tegelijk. Mama keek naar de tweeling, en draaide om.\n\n\"Wat is pizza?\" vroeg Pim. Niemand wist het.",
@@ -264,9 +287,12 @@
    "count": 3,
    "how": "from the sledge with Aqqaluk: all four at a lair, Pim eating at Lisa’s elbow"
   },
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 1,
+   "of": 10,
+   "opens": true
   },
   "title": "Koen scoort een punt!",
   "text": "Er kwam een reep oud zeehondenvel langs flapperen in de wind. Lisa rende erachteraan. Pim rende achter Lisa aan.\n\nKoen rende niet. Hij keek welke kant het op rolde. Hij rende vooruit naar een kuil in de sneeuw. En hij wachtte.\n\nDe wind rolde het vel precies onder zijn poten. Hij hield het vast tot de wind het opgaf.\n\n\"Verslag, Professor?\" vroeg Lisa. Koen zat op zijn prijs. \"Wind: voorspelbaar. Uitkomst: één punt voor mij.\"",
@@ -315,9 +341,11 @@
   "tempC": -13,
   "weather": "helder, windstil, stralend",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 2,
+   "of": 10
   },
   "title": "Kleine beer, grote praatjes",
   "text": "Pim liep over het ijs alsof het van hem was. Borst vooruit. Oren te groot. Voor helemaal niks bang.\n\n\"Waarom loop je zo?\" vroeg Koen. \"Omdat ik de grootste ben,\" zei Pim. \"Jij bent de jongste,\" zei Lisa. \"De jongste EN de grootste,\" zei Pim.\n\nKoen dacht erover na om hem te verbeteren. Toen deed hij het niet.\n\nPim is bijna een half jaar bij de familie. Hij denkt nog steeds dat hij de baas is. Niemand heeft het hart gehad om het hem te vertellen.",
@@ -339,9 +367,11 @@
    "count": 3,
    "how": "from the sledge: all four walking in a line, Pim at Lisa’s side, stalking a snow bunting"
   },
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 3,
+   "of": 10
   },
   "title": "Pim tegen de sneeuwgors",
   "text": "Er landde een sneeuwgors op de ijsrug. Een piepklein vogeltje dat elk voorjaar helemaal naar het noorden vliegt.\n\nPim ging plat liggen. Oren naar voren. Billen omhoog. Hij sloop, precies als Mama bij een zeehondengat. Langzaam. Heel serieus.\n\nDe gors wachtte tot hij er bijna was. Toen hupte hij één stapje naar links.\n\nPim sprong op de plek waar hij had gezeten. Hij ging rechtop zitten. \"Dat was de bedoeling,\" zei hij. \"Natuurlijk,\" zei Lisa. De gors zong.",
@@ -365,9 +395,11 @@
   "tempC": -14,
   "weather": "helder, laag stuivende sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 4,
+   "of": 10
   },
   "title": "Waar is de zeearend?",
   "text": "Donderdag. Lisa keek omhoog. Geen arend. Koen keek omhoog. Geen arend.\n\nPim keek omhoog, en nog verder omhoog, tot hij achterover viel. \"Misschien is hij op mijn feestje.\"\n\n\"Welk feestje?\" vroeg Koen. \"Mijn half-jaar-bij-jullie-feestje,\" zei Pim. \"Dat heb ik besloten.\" Lisa knikte. \"Goedgekeurd.\"\n\nDus hielden ze een feestje. Eén keer stoeien, één keer glijden, één dutje. De arend kwam niet. Pim zei dat hij zich bewaarde voor de taart.",
@@ -387,9 +419,11 @@
   "tempC": -15,
   "weather": "zonnig, zwakke wind",
   "kind": "kill",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 5,
+   "of": 10
   },
   "title": "Pim, voedselinspecteur",
   "text": "Weer een zeehond! Pim controleerde elk stukje als een kleine voedselinspecteur: snuffelen, porren, goedkeuren.\n\n\"Goedgekeurd,\" zei hij. Koen at het op. \"Goedgekeurd.\" Koen at dat ook op.\n\n\"Jij eet alles op wat ik goedkeur,\" zei Pim. \"Zo werken inspecties,\" zei Koen.\n\n\"Groeiende welpen hebben bergen vet nodig,\" voegde Koen eraan toe. \"Een jonge beer kan in een jaar bijna twee keer zo zwaar worden.\" Dat keurde Pim ook goed.",
@@ -413,9 +447,11 @@
   "tempC": -15,
   "weather": "nevel, windstil",
   "kind": "rest",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 6,
+   "of": 10
   },
   "title": "Het verrassingsfeest dat niemand snapte",
   "text": "Ver weg in het dorp tekende een meisje een feestplaat. Mama, Lisa voorop, Koen die de wind meet, en Pim met een sneeuwgors net buiten bereik.\n\nOp het ijs niesde Pim. \"Iemand geeft een feestje voor mij,\" zei hij. \"Zo werkt niezen niet,\" zei Koen. Alweer.\n\nLisa gaf Pim een klap op zijn rug. \"Gefeliciteerd met je halve jaar, rekruut.\" Pim straalde de rest van de dag.",
@@ -439,9 +475,11 @@
   "tempC": -15,
   "weather": "zonnig, zwakke wind",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 7,
+   "of": 10
   },
   "title": "Pim bepaalt het tempo",
   "text": "Vandaag bepaalde Pim het tempo. Stukje lopen. Stoppen. Dutje. Stukje lopen. Stoppen. Eten. Dutje.\n\n\"We zijn heel langzaam,\" zei Lisa. \"Groeien kost heel veel slaap,\" zei Koen. \"Vraag maar aan een puber.\"\n\nMama wachtte elke keer. Ze vond het niet erg. Haar voeten waren ook moe.\n\nBij de laatste stop viel Pim midden in een zin in slaap. \"En toen heb ik...\" Snurk. Lisa wachtte op het eind van het verhaal. Dat kwam nooit."
@@ -459,9 +497,11 @@
    "count": 3,
    "how": "from the survey plane: Lisa at a lair of her own, a pup caught; Koen and Pim with their mother"
   },
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 8,
+   "of": 10
   },
   "title": "Lisa's eerste zeehond, helemaal zelf",
   "text": "Lisa snuffelde aan een sneeuwhoop. Snuf. Snuf. Snuf. \"Daar,\" zei ze. Lisa had geteld: drie keer snuffelen, dan graven. Bij Mama werkte dat altijd.\n\n\"Zeehondenjongen verstoppen zich in sneeuwholen op het ijs,\" zei Koen. \"Er lekt warme lucht uit, en een neus vindt die.\" Zelfde antwoord, andere weg.\n\nKop erin. Kop eruit. Krak! Lisa kwam boven met haar allereerste zeehondenjong, helemaal zelf!\n\nMama besnuffelde haar heel lang. \"Is dat een bevordering?\" vroeg Lisa. \"Een medaille,\" zei Koen. \"Voor een bevordering is papierwerk nodig.\"",
@@ -491,9 +531,11 @@
   "tempC": -10,
   "weather": "stralend, dunne bewolking",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 9,
+   "of": 10
   },
   "title": "Dagorder van Lisa: zit me achterna!",
   "text": "\"Dagorder,\" zei Lisa. \"Iedereen: zit me achterna!\"\n\nZe joegen haar om een ijsrug. En nog een keer. Plof! Pim viel, stond op en rende door. Koen nam een binnendoorweg. \"Meetkunde,\" zei Koen.\n\n\"Dat is valsspelen,\" zei Lisa. \"Dat is wiskunde,\" zei Koen.\n\nMama lag in de zon te kijken, als bij een vergadering die ook een dutje had kunnen zijn. Niemand ving Lisa, maar iedereen was doodmoe, en dat was het echte plan.",
@@ -517,9 +559,11 @@
   "tempC": -13,
   "weather": "zonnig, zwakke wind",
   "kind": "kill",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 21,
+   "title": "Lisa's eerste zeehond",
+   "day": 10,
+   "of": 10
   },
   "title": "Zeehonden die zingen onder het ijs",
   "text": "Koen drukte zijn oor tegen een scheur. \"Luister!\"\n\nKraak. Gekreun. Toen een lange, zwierige triller, als een ruimteschip dat landt. \"Woe-oe-OEOE!\"\n\n\"Een spook!\" zei Pim. \"Een baardrob,\" zei Koen. \"Jongensrobben zingen in de lente om indruk te maken op de meisjes.\"\n\nPim drukte zijn oor ook tegen het ijs. Toen zong hij terug: \"Woeoe!\" De zeehond stopte. \"Hij is verliefd op me,\" zei Pim. Koen dacht van niet.",
@@ -541,9 +585,12 @@
    "count": 3,
    "how": "from the sledge: all four on a ridge, Koen and Pim wrestling; Sam takes a lair pup from Lisa"
   },
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 1,
+   "of": 12,
+   "opens": true
   },
   "title": "Sam dringt voor",
   "text": "Lisa snuffelde langzaam langs een sneeuwhoop. Deze keer aan de goede kant. Geduldig. Voorzichtig. \"Bijna...\"\n\nWOESJ! Sam kwam van de andere kant. Hij snoof niet twee keer. Hij sprong dwars door het dak, dook achter het zeehondenjong aan, en kwam ermee boven.\n\n\"Dat was MIJN zeehond!\" zei Lisa. \"Was,\" zei Sam, met volle mond.\n\nDe donderdagarend keek naar ze allebei. Met popcorn, waarschijnlijk.",
@@ -573,9 +620,11 @@
   "tempC": -11,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 2,
+   "of": 12
   },
   "title": "Mama zegt nee, dank je",
   "text": "Sam hing de hele dag rond, in de hoop op restjes. Mama blies naar hem. HMPF.\n\n\"Wat betekent hmpf?\" vroeg Pim. \"Het betekent: ga weg, beleefd,\" zei Koen. \"Beren praten met blazen en kaakgeklak.\"\n\nSam deinsde terug. Toen kwam hij terug. HMPF. Hij deinsde weer terug.\n\n\"Waarom vindt Mama hem niet aardig?\" vroeg Pim. \"Jonge jongensberen horen niet bij welpen,\" zei Lisa. \"Dat staat in mijn regels.\" Sam bleef op eerbiedige afstand. Meestal."
@@ -589,9 +638,11 @@
   "tempC": -9,
   "weather": "storm, natte sneeuw, wind 18 m/s",
   "kind": "storm",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 3,
+   "of": 12
   },
   "title": "Een soppige sneeuwdag",
   "text": "De lucht gooide een emmer prut naar beneden. Natte, zware sneeuw, overal.\n\n\"Onze vacht werkt het best als hij droog en pluizig is,\" zei Koen. \"Een natte vacht is niet leuk.\" Dus toen het ophield, schudde iedereen zich uit, als honden na het bad. Schud, schud, SCHUD.\n\nPim schudde zo hard dat hij omviel. Lisa schudde in een rechte lijn, heel netjes.\n\nKoen schudde in de wind. De wind blies alles terug in zijn gezicht.",
@@ -611,9 +662,11 @@
   "tempC": -9,
   "weather": "helder, laag stuivende sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 4,
+   "of": 12
   },
   "title": "Iedereen is in orde, iedereen groeit",
   "text": "Lisa maakte haar verslag. \"Mama: eet goed. Ik: Luitenant-kolonel, met mijn eigen zeehond. Koen: één punt tegen de wind.\"\n\n\"En een schrift vol theorieën,\" zei Koen.\n\n\"Pim: klein, overal, in slaap midden in alles.\" Pim deed één oog open. \"Dat hoorde ik.\" Toen deed hij het weer dicht.\n\nMama gaapte. De hele familie, gezond en groeiend, sterk voor de lente.",
@@ -637,9 +690,11 @@
   "tempC": -11,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 5,
+   "of": 12
   },
   "title": "Het ijs lacht een scheur",
   "text": "Koen zag ver weg een donkere lijn. Open water! De eerste scheur van de lente.\n\n\"Mogen we al zwemmen?\" vroeg Pim. \"Kun je zwemmen?\" vroeg Lisa. \"Ik ben de beste zwemmer ooit,\" zei Pim. \"Heb je het al geprobeerd?\" \"Nog niet.\"\n\n\"IJsberen peddelen met hun grote voorpoten, als roeispanen,\" zei Koen. \"En ze sturen met hun achterpoten.\"\n\nPim oefende in de sneeuw en peddelde met zijn poten in de lucht. \"Zo?\" \"Precies zo,\" zei Lisa. \"Alleen natter.\"",
@@ -659,9 +714,11 @@
   "tempC": -14,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "kill",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 6,
+   "of": 12
   },
   "title": "De raaf nodigt zichzelf uit",
   "text": "Weer een zeehond! En weer een gast: de raaf, die dichterbij hupte en naar de blubber loerde.\n\nMama tilde haar kop op. De raaf hupte één stapje terug. Pim stormde erop af. \"KSST!\" De raaf hupte twee stapjes terug.\n\n\"Hij heeft meer respect voor mij dan voor Mama,\" zei Pim trots. \"Hij vindt jou grappiger,\" zei Koen.\n\nToen kwam de raaf meteen terug, als een neef bij een buffet, en pakte het krokantste stukje.",
@@ -685,9 +742,11 @@
   "tempC": -11,
   "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 7,
+   "of": 12
   },
   "title": "Sam was hier (al weg)",
   "text": "Er raasde een stipje langs de horizon. Pim kneep zijn ogen samen. \"Is dat...?\"\n\nHet was Sam, op volle snelheid. Hij stopte niet. Hij zwaaide niet eens echt. \"Kan niet stoppen! Ik moet ergens heen!\"\n\n\"Waarheen?\" riep Lisa. Maar Sam was al weg, een piepklein stipje, en toen niks.\n\n\"Hij is de vriend die vanuit de bus zwaait,\" zei Koen. \"Er is geen bus,\" zei Pim. \"Precies,\" zei Koen.",
@@ -711,9 +770,11 @@
   "tempC": -14,
   "weather": "helder, windstil, stralend",
   "kind": "long",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 8,
+   "of": 12
   },
   "title": "De heel lange wandeling",
   "text": "Mama liep en liep. Verder dan op welke dag deze maand ook. Helemaal naar de Melvillebaai.\n\nPim deed het op de kortste pootjes, twee stapjes voor elke stap van Lisa. \"Ik loop voorop,\" zei hij, achteraan.\n\nDe donderdagarend vloog naar het noorden, dezelfde kant op. \"Hij volgt ons,\" zei Lisa. \"Of wij volgen hem,\" zei Koen.\n\nDie avond waren alle voeten heel moe. Die van Pim het moeist. Dat vertelde hij aan iedereen.",
@@ -737,9 +798,11 @@
   "tempC": -11,
   "weather": "helder, windstil, stralend",
   "kind": "normal",
-  "chapter": {
-   "n": 4,
-   "title": "Het zeehondenbuffet"
+  "album": {
+   "n": 22,
+   "title": "Het ijs lacht een scheur",
+   "day": 9,
+   "of": 12
   },
   "title": "Poten omhoog, april is voorbij",
   "text": "Een korte dag. Veel liggen. Poten in de lucht.\n\n\"Aprilverslag,\" zei Lisa. \"Zeehonden: zes. Eén daarvan van mij. Eén daarvan bijna van mij.\" Ze keek boos richting Sam.\n\n\"De zon gaat steeds later onder,\" zei Koen. \"Straks gaat hij helemaal niet meer onder. De middernachtzon.\"\n\nPim ging rechtop zitten. \"Wanneer is het dan bedtijd?\" Niemand had een antwoord. Pim vond dat uitstekend nieuws.",
