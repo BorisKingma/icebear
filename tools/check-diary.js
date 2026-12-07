@@ -20,7 +20,7 @@ for (let i = 1; i < parts.length; i += 3) { text[parts[i]] = parts[i + 2].trim()
 const LOG = /\d|°|\bkm\b|\bkg\b|m\/s|\bper ?cent\b/;
 const storyText = (t) => t.replace(/\bBB-117\b|\b117\b/g, '');
 
-// §15 (the owner, 2026-12-04): told by Tilly Snowgrass for kids, 40 to 90 words a post, every month.
+// §15 (the owner, 2026-12-04): told by Tilly Sneeuwgras (§21: in Dutch) for kids, 40 to 90 words a post, every month.
 const most = 90;
 const problems = [];
 let total = 0;

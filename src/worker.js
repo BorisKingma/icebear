@@ -58,7 +58,8 @@ export function handleApi(url, now = Date.now(), entries = ENTRIES) {
         ...(e.chapter ? { chapter: { n: e.chapter.n, title: e.chapter.title } } : {}),
         ...(e.photos?.length ? { photo: e.photos[0].src } : {}),
         excerpt: excerpt(e),
-        ...(e.cubs ? { cubs: e.cubs } : {}),
+        // A sighting of the young, for the map's mark (the field note on how they were seen stays in the repo).
+        ...(e.cubs ? { cubs: { count: e.cubs.count } } : {}),
         // A life event is listed with its day, so one still to come is never sent.
         ...(e.event ? { event: e.event } : {}),
       })),
@@ -68,8 +69,8 @@ export function handleApi(url, now = Date.now(), entries = ENTRIES) {
   if (m) {
     const e = days.find((d) => d.date === m[1]);
     if (!e) return json({ error: 'Voor die dag is er nog geen verhaal.' }, 404);
-    const { kind, ...rest } = e;
-    return json({ ...rest, day: dayNumber(e.date) });
+    const { kind, cubs, ...rest } = e;
+    return json({ ...rest, ...(cubs ? { cubs: { count: cubs.count } } : {}), day: dayNumber(e.date) });
   }
   return json({ error: 'Niet gevonden.' }, 404);
 }

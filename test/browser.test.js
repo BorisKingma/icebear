@@ -402,10 +402,10 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.match(n.place, /^(zee-ijs|vast ijs)/);
         assert.equal(n.dots, 444);
         assert.match(n.cubs.at(-1), /^19 november 2027: de welpen gezien$/, "the 19th's sighting on the map");
-        assert.match(n.cap, /A seal at last.*beeld: gegenereerd$/);
+        assert.match(n.cap, /Eindelijk een zeehond.*beeld: gegenereerd$/);
         // Maren's pencil: margin notes under their lines, a note over the photo.
         assert.equal(n.margin.length, 2);
-        assert.match(n.margin[0], /^Koen at dinner/);
+        assert.match(n.margin[0], /^Koen aan tafel/);
         assert.match(n.photoNote, /Koen/);
         assert.equal(n.next, true, 'the 19th has no later day');
         assert.ok(n.scrollW <= width, `no sideways scroll at ${width}: ${n.scrollW}`);

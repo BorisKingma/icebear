@@ -395,9 +395,8 @@ test('Major Lisa (§20): Cadet to Major on 7 December, General at the year\'s en
 test('in Dutch (§21): the months told in Dutch carry no English, and the facts strip, chapters and timeline are Dutch', () => {
   // The owner, 2026-12-07: "Maak het Nederlands". The months told in Dutch so far (tools/nl.js); the rest follow.
   const dutch = ENTRIES.filter((e) => DUTCH_MONTHS.includes(e.date.slice(0, 7)));
-  assert.ok(dutch.length >= 120, `${dutch.length} posts in Dutch`);
-  // Every day the site has served or will serve before the next part is told is Dutch: no gap in the months.
-  assert.equal(DUTCH_MONTHS[0], FIRST_DAY.slice(0, 7));
+  // Every written day, from day 1 to the end of the year (a later part adds its months to DUTCH_MONTHS).
+  assert.equal(dutch.length, ENTRIES.length, 'every post in Dutch');
   for (const e of dutch) {
     const words = [e.title, e.previously, e.text, ...(e.notes || []).map((n) => n.text), e.event?.title, e.chapter.title,
       ...(e.photos || []).flatMap((p) => [p.caption, ...(p.notes || []).map((n) => n.text)])].filter(Boolean).join('\n');

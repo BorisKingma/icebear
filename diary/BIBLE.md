@@ -1,5 +1,15 @@
 # The diary's bible (for whoever writes the next months)
 
+**In Dutch since §21 (2026-12-07, R3522).** The whole site and every post is Dutch, written as a funny Dutch
+children's book, not translated word for word. The narrator is **Tilly Sneeuwgras** (invented; no real person by
+that name found on the web), Mum is **Mama**, "Previously:" is **"Eerder: "**, the tally is **"Koen tegen de wind:
+2–33"**, Lisa's ranks are **Cadet, Majoor, Luitenant-kolonel, Kolonel, Generaal** (tools/storybook.js maps them to the
+English rungs), "Lisa's manier" / "Koens manier", "Verslag, Professor?", the eagle is the **donderdagarend** (a zeearend).
+Sound words: plof, plons, krak, boem, zoef, joehoe, pets, bonk. Place and weather in the facts strip are said in
+Dutch by tools/nl.js from the English plan. A month is added to `DUTCH_MONTHS` in tools/nl.js; the test then fails on
+any English word in its posts, captions, notes or timeline. The rest of this bible is older and in English; its
+rules hold, its example lines are now Dutch in the diary files.
+
 Fiction, but true to the animal, the ice, the places and the science. Since §15 (2026-12-04) every post is told
 by **Tilly Snowgrass**, an invented science communicator for kids: 40 to 90 words (aim 55 to 75), words an
 8 to 10-year-old knows, one true fact hidden in the joke, no digits or units, no stated lessons. Maren Holt is

@@ -104,3 +104,17 @@ test('every file in public/ is served as it is, photos too (the deploy checks ea
   const conf = JSON.parse(fs.readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'));
   assert.equal(conf.assets.run_worker_first, undefined);
 });
+
+test('in Dutch (§21): the API speaks no English, also where the page does not show it', async () => {
+  const { englishWords } = await import('../tools/nl.js');
+  // Every string the API sends (its keys are the code's, not the reader's).
+  const words = (v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(words) : []);
+  const days = (await get('/api/days', at('2027-11-30T07:00:00Z'))).body;
+  assert.equal(days.days.length, 455);
+  assert.deepEqual(englishWords(words(days).join('\n')), []);
+  for (const date of ['2026-09-02', '2026-12-07', '2027-03-24', '2027-07-27', '2027-11-30']) {
+    const { body } = await get(`/api/day/${date}`, at('2027-11-30T07:00:00Z'));
+    assert.deepEqual(englishWords(words(body).join('\n')), [], date);
+  }
+  assert.match((await get('/api/day/2027-12-01', at('2027-11-30T07:00:00Z'))).body.error, /nog geen verhaal/);
+});

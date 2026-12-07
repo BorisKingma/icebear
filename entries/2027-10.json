@@ -16,7 +16,7 @@
   "text": "De familie lag de hele nacht in een bed, vet te sparen.\n\nMidden in de nacht wriemelde er iets. Er klom iets helemaal over Mama heen en wurmde zich tussen haar en de warme kant van het bed.\n\n\"Pim,\" zei Kolonel Lisa, \"dat was mijn plekje.\" \"Het was leeg,\" zei Pim. \"Ik lag erin.\"\n\n\"Je lag er een beetje in,\" zei Pim, en hij viel in slaap. Lisa liet het gaan. Deze ene keer.",
   "event": {
    "kind": "update",
-   "title": "Day 305: a day bed, and a heap of bears saving fat"
+   "title": "Dag 305: een bed, en een hoop beren die vet sparen"
   }
  },
  {
@@ -47,12 +47,12 @@
   "photos": [
    {
     "src": "/photos/2027-10-02-1-2719bf244cb10c5c.webp",
-    "caption": "One big set, two smaller. Look closer: tiny prints inside Lisa's. Pim, travelling in the Colonel's boots."
+    "caption": "Eén groot spoor, twee kleinere. Kijk beter: piepkleine afdrukjes in die van Lisa. Pim, reizend in de laarzen van de Kolonel."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Pim's tiny prints inside Lisa's: tracks of all four"
+   "title": "Pims piepkleine sporen in die van Lisa: sporen van alle vier"
   }
  },
  {
@@ -110,7 +110,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "58.2 km north in a straight line, unexplained"
+   "title": "58,2 km recht naar het noorden, onverklaard"
   }
  },
  {
@@ -184,7 +184,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sam seen alone near Scott Inlet; not the family"
+   "title": "Sam alleen gezien bij Scott Inlet; niet de familie"
   }
  },
  {
@@ -253,7 +253,7 @@
   "photos": [
    {
     "src": "/photos/2027-10-13-1-6e56890061a0be6e.webp",
-    "caption": "Clyde River from the plane: houses, a sprinkle of snow like icing sugar, and a bay with no ice yet."
+    "caption": "Clyde River vanuit het vliegtuig: huizen, een laagje sneeuw als poedersuiker, en een baai zonder ijs."
    }
   ]
  },
@@ -306,15 +306,15 @@
   "photos": [
    {
     "src": "/photos/2027-10-15-1-4f4781e49978c280.webp",
-    "caption": "Lisa in front, then Mum, then Koen, walking well! Pim is under Mum's chin, glaring at the helicopter. Grr.",
+    "caption": "Lisa voorop, dan Mama, dan Koen, en hij loopt goed! Pim zit onder Mama's kin en kijkt boos naar de helikopter. Grr.",
     "notes": [
      {
-      "text": "Colonel Lisa ↓",
+      "text": "Kolonel Lisa ↓",
       "x": 0.7,
       "y": 0.22
      },
      {
-      "text": "↑ Koen. Thin. Here.",
+      "text": "↑ Koen. Dun. Maar hier.",
       "x": 0.08,
       "y": 0.72
      }
@@ -323,7 +323,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "All four from the air: Koen thin, Lisa in front"
+   "title": "Alle vier vanuit de lucht: Koen dun, Lisa voorop"
   }
  },
  {
@@ -414,12 +414,12 @@
   "photos": [
    {
     "src": "/photos/2027-10-20-1-dddc66dbacc26f34.webp",
-    "caption": "The very first grease ice, soft as porridge. The sea is starting to freeze! Hooray!"
+    "caption": "Het allereerste vetijs, zacht als pap. De zee begint te bevriezen! Hoera!"
    }
   ],
   "event": {
    "kind": "event",
-   "title": "59.3 km west, back along the coast to Scott Inlet"
+   "title": "59,3 km westwaarts, terug langs de kust naar Scott Inlet"
   }
  },
  {
@@ -521,7 +521,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sam first on the shore, and for once he sits and waits"
+   "title": "Sam als eerste aan de kust, en voor één keer gaat hij zitten"
   }
  },
  {
@@ -547,7 +547,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "Condition: she fat score 2; Koen 1, but walking"
+   "title": "Conditie: zij vetscore 2; Koen 1, maar hij loopt"
   }
  },
  {
@@ -594,12 +594,12 @@
   "photos": [
    {
     "src": "/photos/2027-10-28-1-46fb89a98df94275.webp",
-    "caption": "Two trails, four bears: Koen walks in Mum's prints, Pim in Lisa's. Follow the leader, bear style."
+    "caption": "Twee sporen, vier beren: Koen loopt in Mama's voetstappen, Pim in die van Lisa. Volg de leider, op zijn beers."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Pim in Lisa's prints: two sets of tracks, four bears"
+   "title": "Pim in Lisa's sporen: twee sporen, vier beren"
   }
  },
  {
@@ -663,7 +663,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "98 days ashore, all four 12 km from Clyde River"
+   "title": "98 dagen aan land, alle vier op 12 km van Clyde River"
   }
  }
 ]
