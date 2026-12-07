@@ -215,6 +215,10 @@
    "kind": "event",
    "title": "Feest op het ijs: de neus-in-de-vacht-methode werkt"
   },
+  "2026-11-30": {
+   "kind": "event",
+   "title": "Roddelraaf: de Pochpoten kennen het geheim van de gaten"
+  },
   "2026-12-01": {
    "kind": "event",
    "title": "Dag 91: de lange nacht begint, vier beren op het ijs"
@@ -232,6 +236,10 @@
    "title": "Majoor Lisa: de grootste ceremonie, rang voor rang verdiend",
    "rank": "Majoor"
   },
+  "2026-12-08": {
+   "kind": "update",
+   "title": "Verse krassen: de tweeling vindt het gat van de zeehond"
+  },
   "2026-12-09": {
    "kind": "event",
    "title": "De eerste zeehond, bij het gat van de tweeling"
@@ -240,9 +248,13 @@
    "kind": "event",
    "title": "De donderdagarend volgt ze het ijs op"
   },
+  "2026-12-11": {
+   "kind": "update",
+   "title": "Koen snapt het: gestamp jaagt zeehonden naar stille gaten"
+  },
   "2026-12-12": {
    "kind": "event",
-   "title": "Sam eindelijk op het ijs: hij stormt erop af en grijpt"
+   "title": "Sam stormt erop af; de tweeling vindt de zeehonden: feest"
   },
   "2026-12-13": {
    "kind": "event",

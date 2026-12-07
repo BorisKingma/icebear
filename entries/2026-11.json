@@ -881,8 +881,8 @@
    "of": 13,
    "opens": true
   },
-  "title": "Negentig dagen wachten, klaar",
-  "text": "\"Seizoensverslag,\" zei Lisa, kaarsrecht op het nieuwe ijs.\n\n\"Namen: vier. Rekruten: één. Geweien: één, wachtend op een steen. Zeehonden gevangen: één, met feest. Zeehonden die giechelden: één.\"\n\n\"Koen tegen de wind?\" Koen zuchtte. \"Eén winst. Negentien uitkomsten.\" \"Uitkomsten zijn goed,\" zei Mama.\n\nAchter hen lag het land in het donker. Voor hen ging het ijs maar door, onder de sterren. \"Morgen,\" zei Pim, \"beginnen we een nieuwe bladzijde.\" Voor één keer had hij helemaal gelijk.",
+  "title": "Roddelraaf weet een geheim",
+  "text": "Lisa stond kaarsrecht op het nieuwe ijs. \"Seizoensverslag. Namen: vier. Rekruten: één. Zeehonden gevangen: één, met feest.\"\n\nKraa! Roddelraaf landde midden in het verslag. \"Nieuws! Nieuws! De Pochpoten kennen het geheim van de zeehondengaten. Wie het geheim kent, eet de hele winter. De hele winter!\"\n\n\"Welk geheim?\" vroeg Pim. \"Geheim,\" zei de raaf. \"Dat is juist het geheim. Het geheim.\" En weg was hij.\n\nKoen keek naar het donkere ijs, dat doorliep tot aan de sterren. \"Onder dat ijs zwemmen zeehonden. Ze moeten ademen. Dus zijn er gaten. Dus is er een geheim.\" Lisa sloeg een nieuwe bladzijde om. \"Opdracht: het geheim vinden. Vóór de Pochpoten.\"",
   "notes": [
    {
     "after": 3,
@@ -894,6 +894,10 @@
     "src": "/photos/2026-11-30-1-cbbd29aae1fdf573.webp",
     "caption": "Middag in Upernavik. Ja, echt, middag. Knusse ramen, snoepkleurige huizen, en de familie ergens aan de overkant van de baai."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Roddelraaf: de Pochpoten kennen het geheim van de gaten"
+  }
  }
 ]
