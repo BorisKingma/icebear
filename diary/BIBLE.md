@@ -171,5 +171,11 @@ calls him small, smaller, a clown, or has him fall over or tumble.
 - The seal arc: 28 Nov Lisa notes why the seal dives, 29 Nov Koen invents "nose in the fur" against sneezing,
   9 Dec the twins pick the hole, 20 Dec rota plus physics wins the sit-still contest. Pim's hikes end with the twins
   finding him (29 Oct by the tide line, 18 to 20 Aug 2027 at the kelp beach).
+- 2027 (R3525): 8 Jan the twins teach Pim to lie still (sound carries in water); 15 Feb they face the fox down
+  together; 11 Apr and 7 to 9 May the twins read the big male's scent and tracks and lead the escape over hard ice,
+  stepping in Mama's prints; 5 Jun Lisa's count and Koen's nose prove he has gone home; 2 Jun they time the seals'
+  naps for Mama; 25 to 26 Jul they swim their own route to the beach on Lisa's map, round the cliff, and land on 27 Jul;
+  6 to 7 Aug they smell Sam coming and lead the family over the hill; 27 Sep they map where the ice comes first.
+- Mama still catches the seals (yearlings do not hunt alone in winter); the twins choose, count and plan.
 - tools/storybook.js `HEROES` lists the posts that show it; test/data.test.js holds them to both twins, Lisa's talent,
   Koen's talent, effort and a good ending, and bans luck as a solver all year (`LUCK`).

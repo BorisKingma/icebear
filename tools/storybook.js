@@ -63,8 +63,9 @@ export function higherRanks(date, words) {
 // talent en inzet"): the posts where a problem is solved by Lisa's records and Koen's reasoning, with effort, and
 // ends well; before R3524 Mama, Sam or luck solved these. Luck never solves a post anywhere in the year.
 export const HEROES = ['2026-10-21', '2026-10-25', '2026-10-29', '2026-11-03', '2026-11-14', '2026-11-28', '2026-11-29',
-  '2026-12-09', '2026-12-12', '2026-12-20', '2026-12-27', '2027-02-19', '2027-03-10', '2027-03-29', '2027-07-24',
-  '2027-08-18', '2027-08-19', '2027-08-20'];
+  '2026-12-09', '2026-12-12', '2026-12-20', '2026-12-27', '2027-01-08', '2027-02-15', '2027-02-19', '2027-03-10',
+  '2027-03-29', '2027-04-11', '2027-05-07', '2027-05-09', '2027-06-02', '2027-06-05', '2027-07-24', '2027-07-25',
+  '2027-07-26', '2027-08-06', '2027-08-18', '2027-08-19', '2027-08-20', '2027-09-27'];
 export const LISA_TALENT = /\b(telde|tel|geteld|gecontroleerd|lijst|kende|wist het|noteren|schreef|rooster|kaart|proefgaatjes|aantikken|onthouden|bekeek|Lisa's manier|gezien)\b/i;
 export const KOEN_TALENT = /\b(rekende|som|dacht|theorie|natuurkunde|uitvinding|proef|snoof|Koens manier)\b/i;
 export const EFFORT = /\b(nog een keer|nog eentje|opnieuw|tweede poging|tweede keer|samen|tegelijk|geoefend|oefen\w*|de hele dag|speurtocht|plan)\b/i;

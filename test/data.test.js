@@ -460,7 +460,9 @@ test('Lisa and Koen are the heroes (§23): their talent and effort solve the pro
   }
   // Nowhere in the year does luck solve it, and the old endings where a grown-up or luck saved the day are gone.
   for (const e of ENTRIES) assert.doesNotMatch(e.text, LUCK, `${e.date} "${e.title}": solved by luck`);
-  for (const old of [/Nu nog het geluk/, /Mama heeft altijd een plan/, /Verder at er niemand vandaag/, /"Mama wint," zei Koen/, /"We halen hem op," zei Mama/]) {
+  for (const old of [/Nu nog het geluk/, /Mama heeft altijd een plan/, /Verder at er niemand vandaag/, /"Mama wint," zei Koen/, /"We halen hem op," zei Mama/,
+    /Mama had hem gewoon uitgelopen/, /Niemand loopt Mama eruit/, /"Die komen," zei Mama/, /Wij leren de kaart van haar/,
+    /Onder het ijs zwom de zeehond naar een ander gat/, /Toen stond Mama op\. Ze stond alleen maar op/]) {
     assert.ok(!ENTRIES.some((e) => old.test(e.text)), `an old ending: ${old}`);
   }
   // The check itself: a post where Mama solves it alone and luck ends it fails.
