@@ -28,9 +28,9 @@ for (const d of days) {
   if (!text[d]) { problems.push(`${d}: no entry`); continue; }
   if (!titles[d] || titles[d].length > 60) problems.push(`${d}: a title of at most 60 characters`);
   const paras = text[d].split(/\n\s*\n/).map((p) => p.trim());
-  const prev = paras[0].startsWith('Previously: ') ? paras.shift() : null;
+  const prev = /^(Previously|Eerder): /.test(paras[0]) ? paras.shift() : null;
   if (prev && (prev.includes('\n') || prev.split(/\s+/).length > 18)) problems.push(`${d}: the Previously line is not one short sentence`);
-  if (/\blessons?\b|\bmoral\b/i.test(text[d])) problems.push(`${d}: states a lesson (let the story show it)`);
+  if (/\blessons?\b|\bmoral\b|\bmoraal\b|\bles geleerd\b/i.test(text[d])) problems.push(`${d}: states a lesson (let the story show it)`);
   for (const n of paras.filter((p) => p.startsWith('> '))) {
     if (n.includes('\n') || n.length - 2 > 70) problems.push(`${d}: margin note too long or not one line: ${n.slice(0, 40)}`);
   }

@@ -1,16 +1,16 @@
 [
  {
   "date": "2027-11-01",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 68.8° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 68,8° W",
   "lat": 70.562,
   "lon": -68.808,
   "km": 4.9,
   "tempC": -12,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "The cherry on the cake",
   "text": "The family made a heap out of the wind. Mum at the bottom. Lisa on the windy side, on guard. Koen in the warm middle.\n\nPim climbed on top. \"I'm the cherry on the cake,\" he said.\n\n\"You're the cherry on my head,\" said Lisa. \"Same thing,\" said Pim.\n\nKoen sniffed the cold air. \"Freeze-up is coming,\" he said. \"Late. But coming.\" Everyone crossed their paws.",
@@ -21,16 +21,16 @@
  },
  {
   "date": "2027-11-02",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.3° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,3° W",
   "lat": 70.529,
   "lon": -69.321,
   "km": 19.4,
   "tempC": -16,
-  "weather": "dark, clear, aurora",
+  "weather": "donker, helder, noorderlicht",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Koen sniffs the aurora",
   "text": "Green northern lights rippled across the sky.\n\nKoen lifted his nose and sniffed, very carefully. \"What do they smell like?\" asked Pim.\n\n\"Nothing,\" said Koen. \"They glow far higher than any bear can reach. Much too high to smell.\" \"Then why are you sniffing?\"\n\n\"To be thorough,\" said Koen. \"A good scientist checks, even when he knows.\" Pim sniffed too. Thoroughly.",
@@ -49,48 +49,48 @@
  },
  {
   "date": "2027-11-03",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.3° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,3° W",
   "lat": 70.524,
   "lon": -69.298,
   "km": 1,
   "tempC": -19,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Mum, the trampoline",
   "text": "Mum lay perfectly still. And yet she bounced. And bounced. \"Pim,\" said Mum, eyes shut. \"Not me,\" said Pim, bouncing. \"Koen?\"\n\n\"Lab assistant,\" said Koen. \"We're testing how springy a mum is.\"\n\n\"Results?\" \"Very springy,\" said Koen. \"Also very patient.\"\n\nMum kept her eyes shut. Polar bear mums are famously patient. Human ones at bedtime, less so."
  },
  {
   "date": "2027-11-04",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.2° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,2° W",
   "lat": 70.496,
   "lon": -69.247,
   "km": 3.6,
   "tempC": -21,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Something's up!",
   "text": "The coldest morning yet. Good! Cold makes ice.\n\nIn the noon twilight, a big dark bird turned slowly over the bay: the Thursday eagle. It flew right over the family and looked down hard.\n\n\"It's telling us something,\" said Pim. \"Eagles don't talk,\" said Lisa.\n\nLate that evening, Mum stood up and started walking. Mum never gets up in the evening. \"See?\" said Pim. \"Something's up!\""
  },
  {
   "date": "2027-11-05",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 69.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 69,9° W",
   "lat": 70.598,
   "lon": -69.929,
   "km": 27.6,
   "tempC": -18,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Mum avoids the crowd",
   "text": "Mum walked all night, away from the coast near town. Young bears were coming down from the hills to wait for the ice there.\n\n\"Why don't we stay with the others?\" asked Pim.\n\n\"In autumn, lots of bears gather where the ice comes first,\" said Koen. \"Mum doesn't like crowds.\"\n\nLisa in front. Pim behind Lisa. Then Mum. Koen last, stepping in Mum's footprints. Nobody complaining. Well. Nobody complaining much.",
@@ -101,16 +101,16 @@
  },
  {
   "date": "2027-11-06",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 69.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 69,9° W",
   "lat": 70.556,
   "lon": -69.928,
   "km": 4.7,
   "tempC": -15,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "The twins agree: ice is coming",
   "text": "A north wind came over the valley, and both twins stood up to sniff it.\n\nKoen's way: \"North winds carry very cold air from the top of the world. Cold air turns the sea to ice. Therefore: ice soon.\"\n\nLisa's way: \"I counted the frosty nights. More every week. Therefore: ice soon.\"\n\nThey looked at each other, very pleased. Pim bit the wind and was even more pleased.",
@@ -123,16 +123,16 @@
  },
  {
   "date": "2027-11-07",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.5° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,5° W",
   "lat": 70.529,
   "lon": -69.454,
   "km": 17.8,
   "tempC": -18,
-  "weather": "dark, clear, aurora",
+  "weather": "donker, helder, noorderlicht",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Pim and the lemming",
   "text": "Pim stopped. He put his ear to the snow. \"Someone's down there!\" \"A lemming,\" said Koen. \"They spend the winter in tunnels under the snow.\"\n\nPim dug. Front half in the snow, back half waving. Dig, dig, dig.\n\nMum waited. And waited. A mother doesn't usually stop for a lemming. This mother did.\n\nPim didn't get it. \"But I nearly did,\" he told everybody, all the way to the coast.",
@@ -143,16 +143,16 @@
  },
  {
   "date": "2027-11-08",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.4° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,4° W",
   "lat": 70.522,
   "lon": -69.446,
   "km": 0.8,
   "tempC": -15,
-  "weather": "storm from the north, drifting snow",
+  "weather": "storm uit het noorden, stuifsneeuw",
   "kind": "storm",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Snow day",
   "text": "Storm. The family curled behind a ridge, tails over noses.\n\n\"Koen, you're not allowed out,\" said Lisa. \"Just one experiment,\" said Koen. \"No.\"\n\nKoen sighed and lay back down. \"Big waves smash thin ice to bits,\" he said. \"A whole week of freezing, gone.\"\n\n\"Never mind,\" said Pim from the middle. \"It'll come back. Ice always comes back.\"",
@@ -165,48 +165,48 @@
  },
  {
   "date": "2027-11-09",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.3° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,3° W",
   "lat": 70.496,
   "lon": -69.324,
   "km": 5.4,
   "tempC": -18,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "The big shake",
   "text": "After the storm, the family climbed out of a snowdrift. Mum shook like a wet dog, nose to tail.\n\nFWOOMP! Everybody next to her got a face full of snow.\n\nLisa blinked. Koen blinked. Pim had disappeared completely. Only his ears were sticking out.\n\n\"Pim?\" \"I'm fine,\" said a little voice from the snow. \"Can she do it again?\""
  },
  {
   "date": "2027-11-10",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.3° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,3° W",
   "lat": 70.463,
   "lon": -69.312,
   "km": 3.6,
   "tempC": -18,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Belly slides",
   "text": "A calm, bright day. A snowbank! The cubs climbed up and slid down on their bellies, over and over.\n\nLisa went feet first, steering. \"Controlled descent.\" Koen went nose first. \"Fastest shape. Less snow in the way.\"\n\nPim went every way at once. Sideways. Backwards. Spinning. \"Wheee!\"\n\n\"What's your method, Pim?\" asked Koen. \"Yes,\" said Pim."
  },
  {
   "date": "2027-11-11",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 68.5° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 68,5° W",
   "lat": 70.542,
   "lon": -68.497,
   "km": 31.5,
   "tempC": -16,
-  "weather": "dark, clear, aurora",
+  "weather": "donker, helder, noorderlicht",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Not thick enough yet",
   "text": "The family stood on the shore. Before them lay new ice, grey and thin. Lisa put one paw on it. Creak. She took it off.\n\n\"Not thick enough,\" said Koen. \"Ice must be thick enough to hold a heavy bear. A few more cold nights.\"\n\n\"How many is a few?\" asked Pim. \"More than one,\" said Lisa.\n\nAt noon, being Thursday, the eagle circled twice over the family. It didn't need ice. Show-off.",
@@ -219,16 +219,16 @@
  },
  {
   "date": "2027-11-12",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 68.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 68,9° W",
   "lat": 70.485,
   "lon": -68.904,
   "km": 16.4,
   "tempC": -16,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Two sets of tracks, four bears",
   "text": "The family paced between the beach and the cliffs all night, like waiting for a late bus.\n\nIn the morning, their tracks in the snow: only two sets. A big one and a middling one.\n\n\"We've lost two bears!\" said Pim. \"No,\" said Koen. \"I stepped in Mum's prints. You stepped in Lisa's.\"\n\nPim looked. Then he did it again, just to be sure. \"We're very good at hiding,\" he said.",
@@ -239,16 +239,16 @@
  },
  {
   "date": "2027-11-13",
-  "place": "land, Baffin Island near Clyde River, 70.4° N 68.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,4° N 68,9° W",
   "lat": 70.447,
   "lon": -68.868,
   "km": 4.5,
   "tempC": -17,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Sam beats everybody onto the ice",
   "text": "Out on the thin new ice, a bear was already walking, low, legs spread wide. Yellow tag. Sam!\n\n\"He's first!\" said Pim. \"Again!\" Sam plunged a paw into a crack and came up with a small seal. \"Got one!\"\n\nHe ran off to eat it. A moment later, a big fat seal popped up at the same crack, looked round, and went back down.\n\n\"If he'd waited,\" said Koen. \"He never waits,\" said Lisa.",
@@ -265,16 +265,16 @@
  },
  {
   "date": "2027-11-14",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 68.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 68,9° W",
   "lat": 70.457,
   "lon": -68.868,
   "km": 1.1,
   "tempC": -16,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Big soft snowflakes",
   "text": "The first snow that stays: big soft flakes, falling straight down. They settled on four white backs like sugar on buns.\n\n\"No wind,\" said Koen sadly. \"I like my weather sideways.\" \"Catch them anyway,\" said Pim.\n\nSo Koen caught them on his tongue, for the record. Lisa counted them. Pim ate them.\n\n\"Do snowflakes count against the wind?\" asked Pim. \"No,\" said Koen. \"Different department.\"",
@@ -285,48 +285,48 @@
  },
  {
   "date": "2027-11-15",
-  "place": "land, Baffin Island near Clyde River, 70.4° N 68.8° W",
+  "place": "land, Baffineiland bij Clyde River, 70,4° N 68,8° W",
   "lat": 70.433,
   "lon": -68.785,
   "km": 4,
   "tempC": -19,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Lisa inspects the front",
   "text": "\"Inspection,\" said Lisa, and marched down to the shore.\n\nThe others followed. The Colonel looked at the new ice. It was grey and dark.\n\n\"Not ready,\" she said. \"New sea ice is grey,\" said Koen. \"It turns white as it gets thicker.\"\n\n\"Like toast,\" said Pim. \"But backwards.\" They marched back up the beach. The front was not ready. But it was getting whiter."
  },
  {
   "date": "2027-11-16",
-  "place": "land, Baffin Island near Clyde River, 70.4° N 68.8° W",
+  "place": "land, Baffineiland bij Clyde River, 70,4° N 68,8° W",
   "lat": 70.425,
   "lon": -68.834,
   "km": 2,
   "tempC": -18,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Wrestling while we wait",
   "text": "Waiting by the beach, close to the new ice. Waiting. Waiting.\n\nPim jumped on Koen. Koen jumped on Pim. They rolled against Mum's side.\n\n\"Rules?\" asked Lisa. \"No rules,\" said Pim. \"Then who wins?\" \"Me,\" said Pim.\n\nAs far as anyone could tell, there were no rules, and Pim won. Koen didn't mind. He was busy studying how Pim always landed on top."
  },
  {
   "date": "2027-11-17",
-  "place": "fast ice off Clyde River, 70.9° N 68.8° W",
+  "place": "vast ijs bij Clyde River, 70,9° N 68,8° W",
   "lat": 70.864,
   "lon": -68.765,
   "km": 48.9,
   "tempC": -18,
-  "weather": "clear, calm, frost smoke over the bay",
+  "weather": "helder, windstil, zeerook boven de baai",
   "kind": "long",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!",
+   "title": "Hallo ijs, daar zijn we weer!",
    "opens": true
   },
   "title": "Hello again, ice!",
@@ -350,28 +350,28 @@
  },
  {
   "date": "2027-11-18",
-  "place": "fast ice off Clyde River, 70.8° N 68.4° W",
+  "place": "vast ijs bij Clyde River, 70,8° N 68,4° W",
   "lat": 70.809,
   "lon": -68.438,
   "km": 13.4,
   "tempC": -19,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Very still, quite still, not still",
   "text": "Mum waited beside a breathing hole for a seal to come up for air. Very still.\n\nThe cubs lay nearby, chins on the snow, trying to be as still as she was.\n\nLisa: quite still. Koen: still, except his nose. Pim: \"Is it now? Is it now? Is it now?\" \"Shh,\" said everyone.\n\nThe Thursday eagle came low over the ice, sat on a ridge, and watched. It was very still. Pim was impressed."
  },
  {
   "date": "2027-11-19",
-  "place": "fast ice off Clyde River, 70.8° N 68.4° W",
+  "place": "vast ijs bij Clyde River, 70,8° N 68,4° W",
   "lat": 70.81,
   "lon": -68.407,
   "km": 1.1,
   "tempC": -21,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "kill",
   "cubs": {
    "count": 3,
@@ -379,7 +379,7 @@
   },
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "A seal at last!",
   "previously": "Mum waited at a breathing hole on the new ice.",
@@ -414,12 +414,12 @@
  },
  {
   "date": "2027-11-20",
-  "place": "fast ice off Clyde River, 70.8° N 68.4° W",
+  "place": "vast ijs bij Clyde River, 70,8° N 68,4° W",
   "lat": 70.805,
   "lon": -68.388,
   "km": 0.9,
   "tempC": -21,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "kill",
   "cubs": {
    "count": 3,
@@ -427,7 +427,7 @@
   },
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Koen sits on the wind",
   "text": "The wind grabbed a flap of seal skin and blew it across the ice.\n\nKoen's way: \"Downhill and downwind. Therefore: there.\" He pointed.\n\nLisa's way: \"It went that way in April. Therefore: there.\" She pointed the same way.\n\nThe skin rolled right to them. Koen sat on it. The wind tugged. Koen didn't budge. \"Point,\" he said.",
@@ -444,12 +444,12 @@
  },
  {
   "date": "2027-11-21",
-  "place": "fast ice off Clyde River, 70.7° N 68.1° W",
+  "place": "vast ijs bij Clyde River, 70,7° N 68,1° W",
   "lat": 70.733,
   "lon": -68.07,
   "km": 14.1,
   "tempC": -21,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -457,7 +457,7 @@
   },
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Even Sam can wait now",
   "text": "The family lay at a row of breathing holes: Mum at one, Lisa at another, Koen and Pim behind, pretending.\n\nAt the next hole lay Sam. Lying still. Sam! Still!\n\nHe waited as long as Mum waited. He didn't charge. He didn't dig. Then Mum struck, and a moment later so did Sam.\n\nTwo holes. Two seals. \"Did you see?\" said Sam. \"I waited!\" \"We saw,\" said Lisa. Even she was impressed.",
@@ -480,32 +480,32 @@
  },
  {
   "date": "2027-11-22",
-  "place": "fast ice off Clyde River, 70.7° N 68.0° W",
+  "place": "vast ijs bij Clyde River, 70,7° N 68,0° W",
   "lat": 70.727,
   "lon": -67.972,
   "km": 3.7,
   "tempC": -20,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "rest",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Full tummies, happy bears",
   "text": "What does a bear family do with full tummies on a windy day?\n\nMum: asleep. Lisa: on watch, pretending not to be sleepy. Pim: asleep on Lisa, which made pretending harder.\n\nKoen: out in the wind, nose up. \"A fat seal gives a bear energy for days,\" he reported. \"Like a first dinner home after a long trip.\"\n\n\"Report noted,\" mumbled Lisa, eyes closing."
  },
  {
   "date": "2027-11-23",
-  "place": "sea ice, 70.6° N 66.6° W",
+  "place": "zee-ijs, 70,6° N 66,6° W",
   "lat": 70.583,
   "lon": -66.625,
   "km": 52.1,
   "tempC": -19,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "long",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Off to see the pack",
   "text": "Mum led the family a long way east, out onto the drifting pack ice of the open bay.\n\n\"What's out here?\" asked Pim. \"Everything winter has put out,\" said Lisa. \"We're inspecting it.\"\n\nFloes, ridges, cracks, snow. Pim sniffed all of it. \"It's big,\" he said.\n\n\"It's the whole bay,\" said Koen. \"And it's growing every night.\"",
@@ -516,16 +516,16 @@
  },
  {
   "date": "2027-11-24",
-  "place": "sea ice, 70.8° N 67.2° W",
+  "place": "zee-ijs, 70,8° N 67,2° W",
   "lat": 70.765,
   "lon": -67.199,
   "km": 29.3,
   "tempC": -20,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Lisa wants more",
   "text": "The family turned back towards the solid ice near the coast. \"Why are we going back?\" asked Lisa. \"There's more to see.\"\n\n\"Because Mum said,\" said Koen. \"Mum lets me lead,\" said Lisa.\n\n\"Mum lets you lead where she was going anyway,\" said Koen.\n\nLisa thought about this for a long time. Then she marched in front again, exactly where Mum was going.",
@@ -538,16 +538,16 @@
  },
  {
   "date": "2027-11-25",
-  "place": "sea ice, 70.8° N 67.2° W",
+  "place": "zee-ijs, 70,8° N 67,2° W",
   "lat": 70.787,
   "lon": -67.192,
   "km": 2.4,
   "tempC": -18,
-  "weather": "blizzard, wind 20 m/s",
+  "weather": "sneeuwstorm, wind 20 m/s",
   "kind": "storm",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Scoring in a blizzard",
   "text": "Blizzard. The wind tore the snow off the ridges in sheets. Thursday, but no eagle. Nobody flies in this.\n\nThe family lay behind a ridge, backs to the wind. Three of them, anyway. One was facing it, nose up.\n\n\"Koen, come down,\" said Lisa.\n\n\"One second,\" said Koen. The wind pushed him over. \"Fair point,\" he said, and came down.",
@@ -560,12 +560,12 @@
  },
  {
   "date": "2027-11-26",
-  "place": "fast ice off Clyde River, 70.8° N 67.9° W",
+  "place": "vast ijs bij Clyde River, 70,8° N 67,9° W",
   "lat": 70.813,
   "lon": -67.944,
   "km": 27.6,
   "tempC": -15,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -573,7 +573,7 @@
   },
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Pim at his own hole",
   "text": "Mum at a breathing hole. Lisa at another. Koen at a third.\n\nAnd Pim, at a hole of his very own. He lay down exactly like Mum, chin on the snow.\n\nHe waited. He waited. He waited for about four whole minutes. Then he put his whole head in the hole. \"HELLO? ANY SEALS?\"\n\n\"That's not how it works,\" said Lisa. \"It's how it works for me,\" said Pim.",
@@ -590,16 +590,16 @@
  },
  {
   "date": "2027-11-27",
-  "place": "fast ice off Clyde River, 70.8° N 67.9° W",
+  "place": "vast ijs bij Clyde River, 70,8° N 67,9° W",
   "lat": 70.803,
   "lon": -67.872,
   "km": 2.8,
   "tempC": -16,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "kill",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Whose seal was it?",
   "text": "Another seal! Four bears eating, Koen most of all. Good. \"Whose hole was it?\" asked Pim. \"Mine?\" \"Mum's,\" said Lisa.\n\n\"Ringed seals keep lots of holes,\" said Koen. \"Like a house with many back doors.\"\n\nPim thought. \"So my seal is still in the sea?\"\n\n\"Laughing,\" said Lisa. Pim decided it was laughing with him, not at him.",
@@ -610,32 +610,32 @@
  },
  {
   "date": "2027-11-28",
-  "place": "fast ice off Clyde River, 70.8° N 68.0° W",
+  "place": "vast ijs bij Clyde River, 70,8° N 68,0° W",
   "lat": 70.796,
   "lon": -67.966,
   "km": 3.5,
   "tempC": -21,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "rest",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Pim outlasts nobody",
   "text": "A day beside the seal. The cubs wrestled. Mum rolled over on all of them.\n\nThen Pim went back to his hole and lay down, chin on the ice, like Mum. \"This time I'm waiting longer.\"\n\nLisa lay at the next hole. Koen at the next.\n\nPim lasted longer than last time. Lisa lasted longer than Pim. Koen lasted longest of all, because he was asleep."
  },
  {
   "date": "2027-11-29",
-  "place": "sea ice, 71.0° N 68.1° W",
+  "place": "zee-ijs, 71,0° N 68,1° W",
   "lat": 71.015,
   "lon": -68.064,
   "km": 24.6,
   "tempC": -20,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "Nobody dares tell Lisa",
   "text": "Lisa wanted to go further. Mum didn't. \"Koen,\" whispered Pim, \"will we always be together?\"\n\nKoen thought. \"Cubs usually go off on their own at about two and a half. That's Lisa and me, next year. You're younger. You'll stay with Mum longer.\"\n\nPim looked at Lisa. \"Who'll look after me?\" \"Mum,\" said Koen. \"And you'll be the big one, then.\"\n\nNobody has told the Colonel yet. Nobody dares.",
@@ -646,12 +646,12 @@
  },
  {
   "date": "2027-11-30",
-  "place": "sea ice, 70.9° N 68.0° W",
+  "place": "zee-ijs, 70,9° N 68,0° W",
   "lat": 70.941,
   "lon": -68.014,
   "km": 8.5,
   "tempC": -26,
-  "weather": "dark, clear, calm",
+  "weather": "donker, helder, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -659,7 +659,7 @@
   },
   "chapter": {
    "n": 7,
-   "title": "Hello Again, Ice!"
+   "title": "Hallo ijs, daar zijn we weer!"
   },
   "title": "A year ends with a General",
   "text": "Far away, Maren smiled at her map. Round a breathing hole lay tracks of four: one big, two middling, one small, hopping in and out of a middling set.\n\n\"We're back where we began,\" said Koen. \"Actually, so is the ice. Sea ice melts and freezes again every year.\" \"Again!\" said Pim. Wheee! He slid into Lisa. Bonk.\n\nMum gave Lisa the longest sniff of the year. General Lisa! \"Paperwork?\" asked Koen. \"Done,\" said Lisa. \"In triplicate.\"\n\n\"All present,\" said the General. And off they went, into another winter.",
@@ -682,7 +682,7 @@
   "event": {
    "kind": "event",
    "title": "Day 365: tracks of four, and Lisa made General",
-   "rank": "General"
+   "rank": "Generaal"
   }
  }
 ]

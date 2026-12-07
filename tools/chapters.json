@@ -1,12 +1,12 @@
 {
  "note": "The chapters of the family's year, by season: each runs from its date to the day before the next one. tools/build-track.js gives every day its chapter; the page shows the title and opens a chapter on its first day.",
  "chapters": [
-  { "from": "2026-09-02", "title": "Camping on the Coast" },
-  { "from": "2026-12-01", "title": "Sleepover on the Ice" },
-  { "from": "2027-02-19", "title": "The Big Walk to Greenland" },
-  { "from": "2027-03-15", "title": "The Seal Buffet" },
-  { "from": "2027-05-07", "title": "Splash Season" },
-  { "from": "2027-07-27", "title": "Summer Camp on the Beach" },
-  { "from": "2027-11-17", "title": "Hello Again, Ice!" }
+  { "from": "2026-09-02", "title": "Kamperen aan de kust" },
+  { "from": "2026-12-01", "title": "Logeerpartij op het ijs" },
+  { "from": "2027-02-19", "title": "De grote wandeling naar Groenland" },
+  { "from": "2027-03-15", "title": "Het zeehondenbuffet" },
+  { "from": "2027-05-07", "title": "Spetterseizoen" },
+  { "from": "2027-07-27", "title": "Zomerkamp op het strand" },
+  { "from": "2027-11-17", "title": "Hallo ijs, daar zijn we weer!" }
  ]
 }

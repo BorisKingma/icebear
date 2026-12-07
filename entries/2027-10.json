@@ -1,16 +1,16 @@
 [
  {
   "date": "2027-10-01",
-  "place": "land, Baffin Island near Scott Inlet, 71.1° N 71.4° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,1° N 71,4° W",
   "lat": 71.141,
   "lon": -71.439,
   "km": 3.4,
   "tempC": -1,
-  "weather": "grey, calm, short day",
+  "weather": "grijs, windstil, korte dag",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Who gets the warm side?",
   "text": "The family lay in a day bed all night, saving fat.\n\nIn the small hours, something wriggled. Something climbed right over Mum and squeezed in between her and the warm side of the bed.\n\n\"Pim,\" said Colonel Lisa, \"that was my spot.\" \"It was empty,\" said Pim. \"I was in it.\"\n\n\"You were in it a bit,\" said Pim, and fell asleep. Lisa let it pass. This once.",
@@ -21,12 +21,12 @@
  },
  {
   "date": "2027-10-02",
-  "place": "land, Baffin Island near Scott Inlet, 71.0° N 71.8° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,0° N 71,8° W",
   "lat": 70.982,
   "lon": -71.805,
   "km": 22.1,
   "tempC": -2,
-  "weather": "drifting snow",
+  "weather": "stuifsneeuw",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -34,7 +34,7 @@
   },
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "A footprint inside a footprint",
   "text": "Fresh snow! The family walked along a ridge, leaving tracks: one big set, two smaller sets.\n\nOnly three sets? Look closer. Inside Lisa's footprints sat tiny footprints, a stamp inside a stamp.\n\n\"Pim, why are you hopping?\" asked Lisa. \"Your footprints are already squashed,\" said Pim. \"So I don't have to push through new snow.\"\n\n\"Clever,\" said Koen. \"Lazy,\" said Lisa. Pim said both, at his age, are the same thing.",
@@ -57,48 +57,48 @@
  },
  {
   "date": "2027-10-03",
-  "place": "land, Baffin Island near Scott Inlet, 71.0° N 71.8° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,0° N 71,8° W",
   "lat": 70.996,
   "lon": -71.772,
   "km": 1.9,
   "tempC": -4,
-  "weather": "overcast, wind 12 m/s",
+  "weather": "bewolkt, wind 12 m/s",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Koen files a weather report",
   "text": "The wind whined all night. The family stayed snug in bed.\n\nAt dawn Koen went out to measure it, as the family scientist must. He came back with frost on his whiskers.\n\n\"Report, Professor?\" asked Lisa. \"From the north. Colder every day. The sea is losing heat fast.\"\n\n\"So?\" \"So ice is coming,\" said Koen. Pim sat up. \"Now?\" \"Soon,\" said Koen. Pim lay down again, to wait faster."
  },
  {
   "date": "2027-10-04",
-  "place": "land, Baffin Island near Scott Inlet, 71.0° N 71.8° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,0° N 71,8° W",
   "lat": 71.034,
   "lon": -71.795,
   "km": 4.3,
   "tempC": -8,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Doing nothing, brilliantly",
   "text": "Mum's third day in the same spot. \"Why aren't we going anywhere?\" asked Pim. \"Every walk you don't take is a meal you don't need,\" said Koen.\n\nSo Pim lay very still. He didn't take a walk. He didn't take a step. He didn't even take a sniff.\n\n\"How long do I have to not do anything?\" he whispered. \"Until the ice,\" said Lisa.\n\nPim sighed. Doing nothing, it turns out, is very hard work."
  },
  {
   "date": "2027-10-05",
-  "place": "land, Baffin Island near Scott Inlet, 71.5° N 72.1° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,5° N 72,1° W",
   "lat": 71.55,
   "lon": -72.064,
   "km": 58.2,
   "tempC": -7,
-  "weather": "light snow",
+  "weather": "lichte sneeuw",
   "kind": "long",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "A secret mission",
   "text": "That night Mum stood up and walked north, in a straight line, all night long.\n\n\"Where are we going?\" asked Pim. \"On a mission,\" said Lisa, who didn't know either but liked the word.\n\n\"What mission?\" \"Secret,\" said Lisa. Koen lifted his nose. \"I think Mum smells food on a beach. Bears can smell food from very far away.\"\n\n\"Secret food mission,\" said Pim, marching faster. \"My favourite kind.\"",
@@ -115,64 +115,64 @@
  },
  {
   "date": "2027-10-06",
-  "place": "land, Baffin Island near Scott Inlet, 71.3° N 71.8° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,3° N 71,8° W",
   "lat": 71.318,
   "lon": -71.824,
   "km": 27.1,
   "tempC": -8,
-  "weather": "drifting snow",
+  "weather": "stuifsneeuw",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Beach picnic",
   "text": "At the far end of the coast lay an old dead seal on the beach. Mum had smelled it from miles away.\n\nFour bears around one seal. Lots of elbows.\n\n\"No pushing,\" said Lisa, pushing. \"I'm not pushing, I'm leaning,\" said Pim.\n\nKoen ate slowly. \"Bears on land will eat anything they find. A seal, a bit of whale. It all helps.\" He took another bite. \"This helps a lot.\""
  },
  {
   "date": "2027-10-07",
-  "place": "land, Baffin Island near Scott Inlet, 71.3° N 71.9° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,3° N 71,9° W",
   "lat": 71.296,
   "lon": -71.882,
   "km": 3.2,
   "tempC": -8,
-  "weather": "overcast, wind 12 m/s",
+  "weather": "bewolkt, wind 12 m/s",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "The eagle goes to look",
   "text": "A cold wind carved the snow into long fins. Koen weather. The family lay low in a gully, out of sight. Nobody had seen them for days.\n\nThen, high over the water: the Thursday eagle. It turned two slow circles above the gully. \"It's checking on us,\" said Pim.\n\n\"Eagles can spot things from very high up,\" said Koen. \"Their eyes are much sharper than ours.\"\n\n\"So it knows where we are,\" said Pim. \"Good. Somebody should.\""
  },
  {
   "date": "2027-10-08",
-  "place": "land, Baffin Island near Scott Inlet, 71.5° N 72.2° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,5° N 72,2° W",
   "lat": 71.506,
   "lon": -72.157,
   "km": 25.3,
   "tempC": -9,
-  "weather": "drifting snow",
+  "weather": "stuifsneeuw",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Seconds, please",
   "text": "Mum walked back to the beach picnic. The family followed, licking their lips.\n\n\"How did she remember where it was?\" asked Pim. \"Bears have great memories for where they found food,\" said Koen.\n\n\"So do I,\" said Pim. \"I remember every single snack.\"\n\nLisa guarded the seal as if she'd found it. Koen ate slowly, carefully. Pim tried to drag the whole thing off by himself. He got as far as one step."
  },
  {
   "date": "2027-10-09",
-  "place": "land, Baffin Island near Scott Inlet, 71.4° N 72.1° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,4° N 72,1° W",
   "lat": 71.371,
   "lon": -72.126,
   "km": 15.1,
   "tempC": -14,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Sam has a train to catch",
   "text": "Along the shore came a young bear, walking fast, nose down, as if he had a train to catch. Yellow ear tag. Sam!\n\nHe was heading straight for the beach picnic. Mum stood up and walked her family quietly the other way. No fuss.\n\n\"Why don't we stay and say hello?\" asked Pim. \"Sam is busy,\" said Lisa. \"Sam is always busy.\"\n\nBehind them, Sam reached the seal. \"First!\" he shouted.",
@@ -189,64 +189,64 @@
  },
  {
   "date": "2027-10-10",
-  "place": "land, Baffin Island near Scott Inlet, 71.4° N 72.1° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,4° N 72,1° W",
   "lat": 71.351,
   "lon": -72.083,
   "km": 2.7,
   "tempC": -12,
-  "weather": "drifting snow",
+  "weather": "stuifsneeuw",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Pim slows down",
   "text": "Koen was still thin, and walking slowly. Pim, who usually races off to sniff every stone, walked right next to him.\n\n\"You can run ahead, Pim,\" said Koen. \"I don't want to,\" said Pim. \"Why not?\"\n\nPim thought. \"Because from here I can see everything you're thinking about.\"\n\nKoen laughed. \"That's a lot of things.\" \"I know,\" said Pim happily. \"I'm learning.\""
  },
  {
   "date": "2027-10-11",
-  "place": "land, Baffin Island near Scott Inlet, 71.3° N 71.7° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,3° N 71,7° W",
   "lat": 71.284,
   "lon": -71.727,
   "km": 14.7,
   "tempC": -11,
-  "weather": "clear, frost smoke on the water",
+  "weather": "helder, zeerook op het water",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "With Pim, it's usually a rock",
   "text": "Steady walking, with little pauses. Each pause was Pim.\n\n\"Pim, what is it this time?\" called Lisa. \"A rock!\" \"And this time?\" \"A different rock!\"\n\n\"Young bears explore everything,\" said Koen. \"Sniffing and pawing. It's how they learn the world.\"\n\n\"I've learned that rocks are all different,\" said Pim. \"And all rocks.\""
  },
  {
   "date": "2027-10-12",
-  "place": "land, Baffin Island near Scott Inlet, 71.3° N 71.6° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,3° N 71,6° W",
   "lat": 71.259,
   "lon": -71.645,
   "km": 4.1,
   "tempC": -11,
-  "weather": "drifting snow",
+  "weather": "stuifsneeuw",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Pim chases his shadow",
   "text": "A bright, moonlit night. Pim couldn't sleep.\n\nHe got up. Something black moved next to him. He jumped. It jumped. He ran. It ran. \"KOEN! Something is following me!\"\n\n\"That's your shadow,\" said Koen, sleepily. \"Snow bounces moonlight back so well that Arctic nights can be very bright. Bright enough for shadows.\"\n\nPim looked at his shadow. His shadow looked at him. \"Want to race?\" he asked it."
  },
  {
   "date": "2027-10-13",
-  "place": "land, Baffin Island near Scott Inlet, 71.1° N 71.6° W",
+  "place": "land, Baffineiland bij Scott Inlet, 71,1° N 71,6° W",
   "lat": 71.133,
   "lon": -71.551,
   "km": 14.4,
   "tempC": -10,
-  "weather": "light snow",
+  "weather": "lichte sneeuw",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Counting to four",
   "text": "The family lay in their gully, far from anyone, waiting for the ice.\n\n\"Lisa,\" said Pim, \"can't sleep. Can you count us?\" \"Mum: one,\" said Lisa. \"Me: two. Professor: three. You: four.\"\n\n\"Again,\" said Pim. \"Mum, me, Professor, you. One, two, three, four.\" \"Again.\"\n\nBy the fifth time, Pim was asleep. By the sixth, so was Lisa. Koen counted the stars instead.",
@@ -259,28 +259,28 @@
  },
  {
   "date": "2027-10-14",
-  "place": "land, Baffin Island near Scott Inlet, 70.8° N 71.6° W",
+  "place": "land, Baffineiland bij Scott Inlet, 70,8° N 71,6° W",
   "lat": 70.85,
   "lon": -71.597,
   "km": 31.5,
   "tempC": -11,
-  "weather": "drifting snow",
+  "weather": "stuifsneeuw",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Hide and seek, bear edition",
   "text": "Nobody had seen the family for days and days. Hide and seek was going very well for the bears.\n\n\"Are we winning?\" asked Pim. \"We're not playing,\" said Lisa.\n\n\"We're a bit playing,\" said Koen. \"We're very hard to see. White fur on white snow.\"\n\nOver the bay the Thursday eagle came and went, as if it already knew where they were. Tomorrow, something loud was coming to look."
  },
  {
   "date": "2027-10-15",
-  "place": "land, Baffin Island near Scott Inlet, 70.9° N 70.9° W",
+  "place": "land, Baffineiland bij Scott Inlet, 70,9° N 70,9° W",
   "lat": 70.856,
   "lon": -70.944,
   "km": 23.8,
   "tempC": -11,
-  "weather": "clear, calm, low sun",
+  "weather": "helder, windstil, lage zon",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -288,7 +288,7 @@
   },
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "One, two, three... four!",
   "previously": "nobody had seen the family for days.",
@@ -328,48 +328,48 @@
  },
  {
   "date": "2027-10-16",
-  "place": "land, Baffin Island near Scott Inlet, 70.8° N 70.9° W",
+  "place": "land, Baffineiland bij Scott Inlet, 70,8° N 70,9° W",
   "lat": 70.846,
   "lon": -70.919,
   "km": 1.4,
   "tempC": -11,
-  "weather": "grey, calm, short day",
+  "weather": "grijs, windstil, korte dag",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Lisa restores order",
   "text": "After yesterday, the family lay down. Big day. Then Pim climbed on Koen. Koen let him. Lisa climbed on both of them, to restore order.\n\n\"Colonel, you're squashing us,\" said Koen. \"I'm in charge,\" said Lisa. \"From up here.\"\n\n\"Did you see me tell off the helicopter?\" asked Pim.\n\n\"Everyone saw,\" said Koen. \"It left very quickly.\" Pim was very pleased with himself all afternoon."
  },
  {
   "date": "2027-10-17",
-  "place": "land, Baffin Island near Scott Inlet, 70.8° N 70.9° W",
+  "place": "land, Baffineiland bij Scott Inlet, 70,8° N 70,9° W",
   "lat": 70.837,
   "lon": -70.893,
   "km": 1.4,
   "tempC": -8,
-  "weather": "clear, frost smoke on the water",
+  "weather": "helder, zeerook op het water",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Battery saver",
   "text": "Another day in the same bed. Mum saving her fat, the cubs close by. \"Koen, how are you doing?\" asked Lisa.\n\n\"A resting bear burns fat very slowly,\" said Koen. \"Like a phone on battery saver. Every lazy day helps.\"\n\n\"Then I order a lazy day,\" said Lisa.\n\n\"Yes, Colonel,\" said Koen. Pim saluted from his back, which is not how you salute, but it was very lazy, so it counted."
  },
  {
   "date": "2027-10-18",
-  "place": "land, Baffin Island near Clyde River, 70.8° N 70.3° W",
+  "place": "land, Baffineiland bij Clyde River, 70,8° N 70,3° W",
   "lat": 70.768,
   "lon": -70.336,
   "km": 21.8,
   "tempC": -11,
-  "weather": "light snow",
+  "weather": "lichte sneeuw",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "The ridge report",
   "text": "The family walked east, towards the part of the coast where the ice comes first.\n\nHalfway, Lisa climbed a tall ridge. \"Wait here,\" she ordered. They waited. Pim got stuck in a snowdrift. Koen dug him out.\n\nLisa came back. \"Report: there is more coast. Then sea. No ice yet.\"\n\n\"Good report,\" said Koen. \"Thank you,\" said Lisa. \"Orders for the week: lie still, wait.\"",
@@ -382,32 +382,32 @@
  },
  {
   "date": "2027-10-19",
-  "place": "land, Baffin Island near Clyde River, 70.8° N 70.3° W",
+  "place": "land, Baffineiland bij Clyde River, 70,8° N 70,3° W",
   "lat": 70.779,
   "lon": -70.343,
   "km": 1.3,
   "tempC": -12,
-  "weather": "light snow",
+  "weather": "lichte sneeuw",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Mum becomes a hill",
   "text": "Heavy snow. The family rested in a gully.\n\nMum lay down. Pim climbed up one side of her and slid down the other. Wheee! Then again.\n\n\"Mum, you're the best hill,\" said Pim. Koen climbed up too, carefully, and sat on top. \"I'm measuring the view,\" he said.\n\nMum didn't move. A patient, warm, breathing hill, with somebody sliding down one side and climbing up the other. Every parent has been one."
  },
  {
   "date": "2027-10-20",
-  "place": "land, Baffin Island near Scott Inlet, 70.9° N 71.9° W",
+  "place": "land, Baffineiland bij Scott Inlet, 70,9° N 71,9° W",
   "lat": 70.859,
   "lon": -71.947,
   "km": 59.3,
   "tempC": -13,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "long",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Grease ice!",
   "text": "Koen stopped at the shore. \"Look!\"\n\nOn the water lay a thin, oily skin, wobbling with the waves. \"Is it ice?\" asked Pim.\n\n\"Grease ice,\" said Koen. \"The very first. Grease ice, then a bendy sheet, then pancakes, then ice a bear can walk on. Like a recipe.\"\n\nPim put one paw on it. Plop. Straight through. \"Not yet,\" said Lisa. \"But it's started!\"",
@@ -424,32 +424,32 @@
  },
  {
   "date": "2027-10-21",
-  "place": "land, Baffin Island near Scott Inlet, 70.8° N 71.4° W",
+  "place": "land, Baffineiland bij Scott Inlet, 70,8° N 71,4° W",
   "lat": 70.82,
   "lon": -71.429,
   "km": 19.4,
   "tempC": -9,
-  "weather": "light snow",
+  "weather": "lichte sneeuw",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "At the speed of the family",
   "text": "The family walked back along the coast, slowly, with a stop every so often. \"Why so slow?\" asked Pim.\n\n\"Hurrying burns far more energy,\" said Koen. \"A thin bear saves fat by going slow. I worked out the pace.\"\n\n\"And we walk at Koen's pace,\" said Lisa. \"A family moves as fast as its slowest member.\"\n\nThursday, and no eagle. \"Maybe it's walking slowly too,\" said Pim."
  },
  {
   "date": "2027-10-22",
-  "place": "land, Baffin Island near Scott Inlet, 70.8° N 71.3° W",
+  "place": "land, Baffineiland bij Scott Inlet, 70,8° N 71,3° W",
   "lat": 70.8,
   "lon": -71.325,
   "km": 4.4,
   "tempC": -10,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Eagle time",
   "text": "A day late, broad wings came over the point and a white tail, gliding along the shore like someone who knows exactly what day it is and doesn't care.\n\n\"You're late!\" shouted Pim.\n\n\"It's on eagle time,\" said Lisa, writing it in her records. \"What's eagle time?\"\n\n\"Whenever the eagle feels like it,\" said Koen. Eagles have very sharp eyes. Their manners are less sharp.",
@@ -462,32 +462,32 @@
  },
  {
   "date": "2027-10-23",
-  "place": "land, Baffin Island, 70.7° N 70.6° W",
+  "place": "land, Baffineiland, 70,7° N 70,6° W",
   "lat": 70.669,
   "lon": -70.646,
   "km": 28.9,
   "tempC": -9,
-  "weather": "drifting snow",
+  "weather": "stuifsneeuw",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "So he's lucky",
   "text": "\"Mum,\" said Pim, \"am I lucky?\" Mum looked at him. \"Why?\"\n\n\"Because I had to find a family. And I found the best one.\"\n\nLisa coughed. Koen looked at the sky. Mum didn't say anything. She just pulled Pim close with one paw and kept him there.\n\n\"I'll take that as a yes,\" said Pim, muffled."
  },
  {
   "date": "2027-10-24",
-  "place": "land, Baffin Island, 70.7° N 70.6° W",
+  "place": "land, Baffineiland, 70,7° N 70,6° W",
   "lat": 70.689,
   "lon": -70.628,
   "km": 2.3,
   "tempC": -4,
-  "weather": "blizzard, wind 18 m/s",
+  "weather": "sneeuwstorm, wind 18 m/s",
   "kind": "storm",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Loaves in a tin",
   "text": "Blizzard! Snow blowing everywhere, so you could hardly see your own paws.\n\nMum lay with her broad back to the wind. Three cubs tucked in front of her like loaves in a tin. \"Koen, aren't you going out?\" asked Pim.\n\n\"Not today,\" said Koen. \"A blizzard is a snowstorm with strong winds. Today the wind can win without me.\"\n\nLisa nodded. \"Wise. Very wise.\"",
@@ -500,16 +500,16 @@
  },
  {
   "date": "2027-10-25",
-  "place": "land, Baffin Island near Clyde River, 70.7° N 70.4° W",
+  "place": "land, Baffineiland bij Clyde River, 70,7° N 70,4° W",
   "lat": 70.68,
   "lon": -70.401,
   "km": 8.4,
   "tempC": -2,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Sam sits down by the sea",
   "text": "Down the shore, Sam walked into the slush. Squelch. He pushed it with a paw and sank to his chest. Scramble. Shake.\n\nThen Sam did something new. He sat down. He looked at the water. He waited.\n\n\"He's waiting!\" whispered Pim. \"Slush can't hold a bear yet,\" said Koen. \"Sam is learning that.\"\n\n\"One wet tummy at a time,\" said Lisa.",
@@ -526,16 +526,16 @@
  },
  {
   "date": "2027-10-26",
-  "place": "land, Baffin Island near Clyde River, 70.7° N 70.3° W",
+  "place": "land, Baffineiland bij Clyde River, 70,7° N 70,3° W",
   "lat": 70.679,
   "lon": -70.296,
   "km": 3.9,
   "tempC": 1,
-  "weather": "overcast, wind 12 m/s",
+  "weather": "bewolkt, wind 12 m/s",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "No question marks for Lisa",
   "text": "\"Inspection,\" said Lisa. \"Mum: thin, but strong. Professor?\"\n\n\"Thin,\" said Koen. \"But walking evenly. Mum still lets us have milk. That helps.\"\n\n\"Pim?\" \"Round!\" said Pim, still drinking. \"Me?\" said Lisa. She looked at herself. \"Nearly Mum's size. Excellent.\"\n\nEveryone got a question mark in Lisa's notes, except Lisa. Lisa doesn't do question marks.",
@@ -552,28 +552,28 @@
  },
  {
   "date": "2027-10-27",
-  "place": "land, Baffin Island near Clyde River, 70.7° N 70.2° W",
+  "place": "land, Baffineiland bij Clyde River, 70,7° N 70,2° W",
   "lat": 70.658,
   "lon": -70.15,
   "km": 5.8,
   "tempC": -2,
-  "weather": "drifting snow",
+  "weather": "stuifsneeuw",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "The professor is wrestling!",
   "text": "Pim jumped on Koen. Koen rolled him over. Pim jumped again. Koen rolled him again.\n\n\"Koen's wrestling!\" shouted Pim, thrilled. Lisa watched, very pleased. \"A bear too weak to play doesn't play.\"\n\n\"Exactly,\" said Koen, a bit out of breath. \"This is evidence.\"\n\n\"Then let's do more evidence,\" said Pim, and jumped on him again."
  },
  {
   "date": "2027-10-28",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 69.4° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 69,4° W",
   "lat": 70.588,
   "lon": -69.445,
   "km": 27.2,
   "tempC": -5,
-  "weather": "clear, frost smoke on the water",
+  "weather": "helder, zeerook op het water",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -581,7 +581,7 @@
   },
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Two trails, four travellers",
   "text": "The family walked through new snow. Behind them: just two trails.\n\nOnly two? Look closer. In Mum's big prints, a second foot: Koen, stepping in Mum's footprints. In Lisa's prints, a tiny foot: Pim.\n\n\"Follow the leader!\" said Pim. \"Less snow to push through,\" said Koen. \"Smart walking.\"\n\nOver the point, right on time, the Thursday eagle flew by and looked down. Two trails, four bears. It probably counted.",
@@ -604,16 +604,16 @@
  },
  {
   "date": "2027-10-29",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 69.4° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 69,4° W",
   "lat": 70.559,
   "lon": -69.398,
   "km": 3.6,
   "tempC": -5,
-  "weather": "clear, frost smoke on the water",
+  "weather": "helder, zeerook op het water",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "The chain of command",
   "text": "\"Who's in charge?\" asked Pim. \"Mum,\" said Lisa. \"Then me.\" \"Then me?\" asked Pim.\n\n\"Then the Professor.\" \"Then me?\"\n\n\"Then you,\" said Lisa. \"In charge of who?\" Lisa thought. \"Yourself.\"\n\nPim stood up straight. \"Yes, Colonel!\" He was in charge of himself for the whole afternoon, and it went very well.",
@@ -626,32 +626,32 @@
  },
  {
   "date": "2027-10-30",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.4° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,4° W",
   "lat": 70.55,
   "lon": -69.376,
   "km": 1.3,
   "tempC": -7,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "The fox who never learns",
   "text": "A fox trotted up to the family's bed, in its fresh white winter coat, sniffing for scraps.\n\nLisa stood up and gave it a look. \"There's nothing here,\" said Lisa. \"We haven't eaten for weeks.\"\n\nThe fox sat down anyway. \"In autumn, foxes grow thick white coats,\" said Koen. \"Ready to follow bears onto the ice.\"\n\n\"So it's waiting too,\" said Pim. \"Everybody's waiting,\" said Lisa. The fox smiled. Foxes are good at smiling."
  },
  {
   "date": "2027-10-31",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 68.8° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 68,8° W",
   "lat": 70.606,
   "lon": -68.797,
   "km": 22.3,
   "tempC": -8,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Trick or treat, grr",
   "text": "Late at night, the family looked out at a sea that still wasn't frozen.\n\n\"It's a dressing-up night somewhere,\" said Koen. \"Children dress up as monsters.\"\n\n\"What monsters?\" \"Ghosts. Witches. Sometimes bears.\" Pim stood up on his back legs, as tall as he could. \"GRR!\"\n\nLisa jumped, just a little. \"Very scary, Pim.\" \"I'm a bear dressed as a bear,\" said Pim proudly.",

@@ -5,8 +5,9 @@ const NS = 'http://www.w3.org/2000/svg';
 const $ = (id) => document.getElementById(id);
 const svg = $('mapsvg');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-const SHORT = MONTHS.map((m) => m.slice(0, 3));
+// §21: the site is Dutch (7 december 2026).
+const MONTHS = ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'];
+const SHORT = ['jan', 'feb', 'mrt', 'apr', 'mei', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec'];
 
 let days = [];
 let index = -1;
@@ -71,10 +72,10 @@ function drawBase(land) {
     const t = el('text', { x, y, class: `m-label ${cls}`, 'text-anchor': 'middle', 'data-size': size }, layers.labels);
     t.textContent = text;
   };
-  label('Baffin Island', -74.5, 71.2, '', 11);
-  label('Greenland', -47, 73.5, '', 11);
-  label('Baffin Bay', -63, 73.9, 'sea', 15);
-  label('Davis Strait', -58, 67.2, 'sea', 12);
+  label('Baffineiland', -74.5, 71.2, '', 11);
+  label('Groenland', -47, 73.5, '', 11);
+  label('Baffinbaai', -63, 73.9, 'sea', 15);
+  label('Straat Davis', -58, 67.2, 'sea', 12);
   for (const [name, lon, lat, dx] of [['Upernavik', -56.15, 72.79, 1], ['Clyde River', -68.59, 70.47, -1], ['Pond Inlet', -77.96, 72.7, -1], ['Qaanaaq', -69.23, 77.47, 1]]) {
     const [x, y] = P(lon, lat);
     el('circle', { cx: x, cy: y, r: 2, class: 'm-town', 'data-r': 2 }, layers.labels);
@@ -82,7 +83,7 @@ function drawBase(land) {
     t.textContent = name;
   }
   layers.iceword = el('text', { class: 'm-iceword', 'text-anchor': 'middle', 'data-size': 11 }, svg);
-  layers.iceword.textContent = 'sea ice (approximate)';
+  layers.iceword.textContent = 'zee-ijs (ongeveer)';
   layers.track = el('path', { class: 'm-track' }, svg);
   layers.cubs = el('g', {}, svg);
   layers.dots = el('g', {}, svg);
@@ -118,11 +119,11 @@ function drawTrack() {
     const [x, y] = pts[i];
     el('circle', { cx: x, cy: y, class: 'm-dot', 'data-r': 2.2 }, layers.dots);
     const hit = el('circle', { cx: x, cy: y, class: 'm-hit', 'data-r': 9, 'data-i': i }, layers.hits);
-    el('title', {}, hit).textContent = `${fmtDate(d.date)}, day ${d.day}`;
+    el('title', {}, hit).textContent = `${fmtDate(d.date)}, dag ${d.day}`;
     if (d.cubs) {
       const g = el('g', { class: 'm-cub', 'data-cx': x, 'data-cy': y }, layers.cubs);
       el('path', {}, g);
-      el('title', {}, g).textContent = `The young seen: ${d.cubs.how}`;
+      el('title', {}, g).textContent = `${fmtDate(d.date)}: de welpen gezien`;
     }
   });
   const last = pts[pts.length - 1];
@@ -278,8 +279,8 @@ function renderStrip() {
     b.type = 'button';
     b.setAttribute('role', 'listitem');
     const [, m, dd] = d.date.split('-');
-    b.innerHTML = `<b class="num">${Number(dd)}</b>${SHORT[m - 1]}${read.has(d.date) ? '' : '<span class="nw">new</span>'}`;
-    b.setAttribute('aria-label', `${fmtDate(d.date)}, day ${d.day}${read.has(d.date) ? '' : ', new'}`);
+    b.innerHTML = `<b class="num">${Number(dd)}</b>${SHORT[m - 1]}${read.has(d.date) ? '' : '<span class="nw">nieuw</span>'}`;
+    b.setAttribute('aria-label', `${fmtDate(d.date)}, dag ${d.day}${read.has(d.date) ? '' : ', nieuw'}`);
     if (i === index) b.setAttribute('aria-current', 'true');
     b.addEventListener('click', () => select(i));
     strip.appendChild(b);
@@ -304,13 +305,14 @@ function renderLife() {
     const li = document.createElement('li');
     const b = document.createElement('button');
     const what = d.event.kind === 'update' ? 'update' : 'event';
+    const said = what === 'update' ? 'nieuws' : 'mijlpaal';
     b.type = 'button';
     b.className = `ev ev-${what}`;
     b.dataset.date = d.date;
     const [, m, dd] = d.date.split('-');
     const when = document.createElement('span');
     when.className = 'ev-when num';
-    when.textContent = `${Number(dd)} ${SHORT[m - 1]} · Day ${d.day}`;
+    when.textContent = `${Number(dd)} ${SHORT[m - 1]} · Dag ${d.day}`;
     const title = document.createElement('span');
     title.className = 'ev-title';
     title.textContent = d.event.title;
@@ -321,10 +323,10 @@ function renderLife() {
       const badge = document.createElement('span');
       badge.className = `rank${d.event.rank ? ' promoted' : ''}`;
       badge.textContent = rank;
-      badge.title = d.event.rank ? `Lisa promoted: ${rank}` : `Lisa's rank: ${rank}`;
+      badge.title = d.event.rank ? `Lisa bevorderd: ${rank}` : `Rang van Lisa: ${rank}`;
       b.append(badge);
     }
-    b.setAttribute('aria-label', `${fmtDate(d.date)}, day ${d.day}, ${what}: ${d.event.title}${rank ? `. Lisa's rank: ${rank}` : ''}`);
+    b.setAttribute('aria-label', `${fmtDate(d.date)}, dag ${d.day}, ${said}: ${d.event.title}${rank ? `. Rang van Lisa: ${rank}` : ''}`);
     if (i === index) b.setAttribute('aria-current', 'true');
     b.addEventListener('click', () => go(`#${d.date}`));
     li.append(b);
@@ -332,7 +334,7 @@ function renderLife() {
   }));
   const more = $('life-more');
   more.hidden = lifeAll || list.length <= LIFE_SHOWN;
-  more.textContent = `Show all ${list.length}`;
+  more.textContent = `Toon alle ${list.length}`;
 }
 
 async function select(i, { push = true } = {}) {
@@ -348,7 +350,7 @@ async function select(i, { push = true } = {}) {
   if (push) history.replaceState(history.state, '', `#${d.date}`);
   $('prev').disabled = i === 0;
   $('next').disabled = i === days.length - 1;
-  $('at').textContent = `Day ${d.day} of ${days[days.length - 1].day}`;
+  $('at').textContent = `Dag ${d.day} van ${days[days.length - 1].day}`;
   const prose = $('e-text');
   if (!reduced) prose.classList.add('fade');
   try {
@@ -356,21 +358,21 @@ async function select(i, { push = true } = {}) {
     if (index !== i) return;
     $('e-date').textContent = fmtDate(e.date);
     $('e-title').textContent = d.title || e.title || e.place;
-    $('e-day').textContent = `Day ${e.day}${i === days.length - 1 ? ' · today' : ''}`;
+    $('e-day').textContent = `Dag ${e.day}${i === days.length - 1 ? ' · vandaag' : ''}`;
     $('e-new').hidden = !wasNew;
     $('e-place').textContent = e.place;
     $('e-weather').textContent = `${e.tempC < 0 ? '−' : ''}${Math.abs(e.tempC)} °C, ${e.weather}`;
     // The chapter of the family's year over the date (its first day opens it), and one line on where they are.
-    $('e-chapter').textContent = e.chapter ? `Chapter ${e.chapter.n} · ${e.chapter.title}${e.chapter.opens ? ' · begins' : ''}` : 'Field note';
+    $('e-chapter').textContent = e.chapter ? `Hoofdstuk ${e.chapter.n} · ${e.chapter.title}${e.chapter.opens ? ' · begint' : ''}` : 'Veldnotitie';
     $('e-chapter').classList.toggle('opens', !!e.chapter?.opens);
     $('e-prev').hidden = !e.previously;
-    $('e-prev').replaceChildren(...(e.previously ? [Object.assign(document.createElement('b'), { textContent: 'Previously' }), ` ${e.previously}`] : []));
+    $('e-prev').replaceChildren(...(e.previously ? [Object.assign(document.createElement('b'), { textContent: 'Eerder' }), ` ${e.previously}`] : []));
     // The day's life event, if it has one, in a line above the text.
     const what = e.event?.kind === 'update' ? 'update' : 'event';
     $('e-life').hidden = !e.event;
     $('e-life').className = `life-tag ev-${what}`;
-    $('e-life').textContent = e.event ? `Life ${what}: ${e.event.title}${e.event.rank ? `. Lisa promoted: ${e.event.rank}` : ''}` : '';
-    $('e-km').textContent = e.day === 1 ? 'the first day' : `${e.km.toLocaleString('en', { maximumFractionDigits: 1 })} km since yesterday`;
+    $('e-life').textContent = e.event ? `${what === 'update' ? 'Nieuws' : 'Mijlpaal'}: ${e.event.title}${e.event.rank ? `. Lisa bevorderd: ${e.event.rank}` : ''}` : '';
+    $('e-km').textContent = e.day === 1 ? 'de eerste dag' : `${e.km.toLocaleString('nl', { maximumFractionDigits: 1 })} km sinds gisteren`;
     prose.replaceChildren(...e.text.split(/\n\s*\n/).flatMap((t, n) => {
       const p = document.createElement('p');
       const m = /^(\d{2}:\d{2})\s+([\s\S]*)$/.exec(t.trim());
@@ -392,9 +394,9 @@ async function select(i, { push = true } = {}) {
       return [p, ...notes];
     }));
     renderPhotos(e.photos || []);
-    document.title = `${d.title || fmtDate(e.date)}, day ${e.day} · icebear`;
+    document.title = `${d.title || fmtDate(e.date)}, dag ${e.day} · icebear`;
   } catch {
-    prose.innerHTML = '<p class="loading">This page of the notebook did not load. Try again in a moment.</p>';
+    prose.innerHTML = '<p class="loading">Deze bladzijde laadde niet. Probeer het zo nog eens.</p>';
   }
   prose.classList.remove('fade');
   markRead(d.date);
@@ -409,7 +411,7 @@ function renderPhotos(list) {
     const fig = document.createElement('figure');
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.setAttribute('aria-label', `Open the photo larger: ${ph.caption}`);
+    btn.setAttribute('aria-label', `Open de foto groter: ${ph.caption}`);
     const img = document.createElement('img');
     img.src = ph.src; img.alt = ph.caption; img.loading = n ? 'lazy' : 'eager'; img.width = 1200; img.height = 800;
     // Maren's pencil over the picture: drawn by the page, not in the image.
@@ -422,13 +424,13 @@ function renderPhotos(list) {
       s.textContent = note.text;
       return s;
     }));
-    if (ph.notes?.length) btn.setAttribute('aria-label', `Open the photo larger: ${ph.caption} Notes on it: ${ph.notes.map((n) => n.text).join('; ')}`);
+    if (ph.notes?.length) btn.setAttribute('aria-label', `Open de foto groter: ${ph.caption} Erop geschreven: ${ph.notes.map((n) => n.text).join('; ')}`);
     btn.append(frame);
     btn.addEventListener('click', () => openPhoto(ph));
     const cap = document.createElement('figcaption');
     cap.textContent = ph.caption;
     const gen = document.createElement('span');
-    gen.className = 'gen'; gen.textContent = 'image: generated';
+    gen.className = 'gen'; gen.textContent = 'beeld: gegenereerd';
     cap.append(' ', gen);
     fig.append(btn, cap);
     return fig;
@@ -539,10 +541,10 @@ async function route() {
     scrollTo(0, 0);
     if (name === 'map') {
       drawIce(today.slice(5, 7));
-      document.title = 'The map · icebear';
+      document.title = 'De kaart · icebear';
     } else {
       renderLife();
-      document.title = 'The family · icebear';
+      document.title = 'De familie · icebear';
       $('life-h').focus({ preventScroll: true });
     }
     return;
@@ -595,7 +597,7 @@ function thumb(i) {
   const [cx, cy] = pts[pts.length - 1];
   const x0 = ((bx0 + bx1) / 2 + cx) / 2 - w / 2, y0 = ((by0 + by1) / 2 + cy) / 2 - h / 2;
   const s = el('svg', { class: 'thumb', viewBox: `${x0.toFixed(0)} ${y0.toFixed(0)} ${w.toFixed(0)} ${h.toFixed(0)}`, preserveAspectRatio: 'xMidYMid slice',
-    role: 'img', 'aria-label': `Map of the track up to ${fmtDate(d.date)}` });
+    role: 'img', 'aria-label': `Kaart van de tocht tot ${fmtDate(d.date)}` });
   el('rect', { x: x0 - w, y: y0 - h, width: 3 * w, height: 3 * h, class: 't-sea' }, s);
   el('use', { href: `#${thumbIce(d.date.slice(5, 7))}`, class: 'm-ice', filter: 'url(#t-soft)' }, s);
   el('use', { href: '#t-land' }, s);
@@ -626,24 +628,24 @@ function card(d, i, read, first) {
     img.loading = first ? 'eager' : 'lazy';
     if (first) img.fetchPriority = 'high';
     img.src = d.photo;
-    note.textContent = 'image: generated';
+    note.textContent = 'beeld: gegenereerd';
     pic.append(img, note);
   } else {
     pic.className = 'pic pic-map';
-    note.textContent = `the map, day ${d.day}`;
+    note.textContent = `de kaart, dag ${d.day}`;
     pic.append(thumb(i), note);
   }
   const body = document.createElement('div');
   body.className = 'card-body';
   const when = document.createElement('p');
   when.className = 'card-when num';
-  when.textContent = `${fmtDate(d.date)} · Day ${d.day}`;
+  when.textContent = `${fmtDate(d.date)} · Dag ${d.day}`;
   const nw = document.createElement('span');
-  nw.className = 'new-tag'; nw.textContent = 'New'; nw.hidden = read.has(d.date);
+  nw.className = 'new-tag'; nw.textContent = 'Nieuw'; nw.hidden = read.has(d.date);
   when.append(nw);
   const ch = document.createElement('p');
   ch.className = 'eyebrow card-ch';
-  ch.textContent = d.chapter ? `Chapter ${d.chapter.n} · ${d.chapter.title}` : 'Field note';
+  ch.textContent = d.chapter ? `Hoofdstuk ${d.chapter.n} · ${d.chapter.title}` : 'Veldnotitie';
   const t = document.createElement('h2');
   t.textContent = d.title;
   const ex = document.createElement('p');
@@ -651,7 +653,7 @@ function card(d, i, read, first) {
   ex.textContent = d.excerpt || '';
   ex.hidden = !d.excerpt;
   const more = document.createElement('span');
-  more.className = 'card-go'; more.textContent = first ? 'Read the story →' : 'Read ›';
+  more.className = 'card-go'; more.textContent = first ? 'Lees het verhaal →' : 'Lees ›';
   body.append(when, ch, t, ex, more);
   a.append(pic, body);
   li.append(a);
@@ -666,13 +668,13 @@ function renderMore() {
     frag.append(card(days[i], i, read, shown === 0));
     if (shown === 0 && days.length > 1) {
       const h = document.createElement('li');
-      h.className = 'cards-h'; h.setAttribute('role', 'presentation'); h.textContent = 'More stories from the ice';
+      h.className = 'cards-h'; h.setAttribute('role', 'presentation'); h.textContent = 'Meer verhalen van het ijs';
       frag.append(h);
     }
   }
   $('cards').append(frag);
   const done = shown >= days.length;
-  $('feed-more').textContent = done ? `That is all of it: day 1 was ${fmtDate(days[0].date)}.` : 'Turning the pages…';
+  $('feed-more').textContent = done ? `Dat was alles: dag 1 was ${fmtDate(days[0].date)}.` : 'Bladzijden omslaan…';
   $('feed-more').classList.toggle('end', done);
 }
 // Older posts come a batch at a time as the end of the feed nears the screen.
@@ -695,8 +697,8 @@ async function main() {
   ice = iceData;
   days = list.days;
   drawBase(land);
-  if (!days.length) { $('feed-more').textContent = 'The diary begins soon.'; return; }
-  // Lisa's card carries her rank of today (the page ships with Major, her rank from 7 December 2026).
+  if (!days.length) { $('feed-more').textContent = 'Het dagboek begint binnenkort.'; return; }
+  // Lisa's card carries her rank of today (the page ships with Majoor, her rank from 7 December 2026).
   const rank = rankOn(days.at(-1).date);
   if (rank) $('lisa-name').textContent = `${rank} Lisa`;
   drawTrack();
@@ -705,6 +707,6 @@ async function main() {
   await route();
 }
 main().catch(() => {
-  $('feed-more').textContent = 'The notebook did not open. Try again in a moment.';
-  $('e-text').innerHTML = '<p class="loading">The notebook did not open. Try again in a moment.</p>';
+  $('feed-more').textContent = 'Het schrift ging niet open. Probeer het zo nog eens.';
+  $('e-text').innerHTML = '<p class="loading">Het schrift ging niet open. Probeer het zo nog eens.</p>';
 });

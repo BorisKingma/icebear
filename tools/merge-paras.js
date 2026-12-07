@@ -9,7 +9,7 @@ const file = path.join(root, 'diary', `${process.argv[2]}.md`);
 const parts = fs.readFileSync(file, 'utf8').split(/^(## \d{4}-\d{2}-\d{2}[^\n]*\n)/m);
 for (let i = 2; i < parts.length; i += 2) {
   const paras = parts[i].trim().split(/\n\s*\n/);
-  const prev = paras[0].startsWith('Previously: ') ? [paras.shift()] : [];
+  const prev = /^(Previously|Eerder): /.test(paras[0]) ? [paras.shift()] : [];
   const body = paras.filter((p) => !p.startsWith('> '));
   const notes = paras.filter((p) => p.startsWith('> '));
   if (paras.findIndex((p) => p.startsWith('> ')) !== -1 && paras.findIndex((p) => p.startsWith('> ')) < body.length) {

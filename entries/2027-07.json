@@ -1,16 +1,16 @@
 [
  {
   "date": "2027-07-01",
-  "place": "sea ice, 72.9° N 65.6° W",
+  "place": "zee-ijs, 72,9° N 65,6° W",
   "lat": 72.878,
   "lon": -65.62,
   "km": 22.9,
   "tempC": 3,
-  "weather": "grey, wind 7 m/s",
+  "weather": "grijs, wind 7 m/s",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "The eagle crosses the bay",
   "text": "The family rode the last floes in the middle of the bay, far from any land.\n\n\"Is anyone watching us out here?\" asked Pim. \"Nobody,\" said Lisa. \"Too far.\"\n\nThen a big brown bird with a white tail flew over. Thursday. The eagle had crossed half the bay to check on them, like a mum texting \"home safe?\"\n\n\"Same eagle?\" asked Koen. \"Same eagle,\" said Lisa. \"I'd know that frown anywhere.\"",
@@ -33,32 +33,32 @@
  },
  {
   "date": "2027-07-02",
-  "place": "sea ice, 72.8° N 65.6° W",
+  "place": "zee-ijs, 72,8° N 65,6° W",
   "lat": 72.752,
   "lon": -65.552,
   "km": 14.2,
   "tempC": -1,
-  "weather": "grey, wind 7 m/s",
+  "weather": "grijs, wind 7 m/s",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Ambush!",
   "text": "Koen was sitting on the floe, sniffing the wind and thinking deep thoughts.\n\nBehind a lump of ice, something wiggled. Something small. Something with a plan. \"RAAAH!\" Pim leapt out and landed on Koen's back.\n\nKoen didn't even jump. \"I knew you were there,\" he said. \"The wind is behind you. I could smell you for ages.\"\n\nPim slid off, astonished. \"Then why didn't you move?\" \"Because you'd planned it so nicely,\" said Koen."
  },
  {
   "date": "2027-07-03",
-  "place": "sea ice, 72.7° N 65.7° W",
+  "place": "zee-ijs, 72,7° N 65,7° W",
   "lat": 72.725,
   "lon": -65.674,
   "km": 5,
   "tempC": -1,
-  "weather": "fog over the floes",
+  "weather": "mist boven de schotsen",
   "kind": "rest",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Pim the hat",
   "text": "Fog on the ice. In fog there's nothing to hunt, so Mum did the sensible thing. She slept.\n\nLisa lay against her back, on guard even with her eyes shut. Koen lay against her tummy, nose out into the wind. Pim climbed right on top and lay there like a furry hat.\n\n\"Pim,\" said Mum, without opening her eyes. \"Yes, Mum?\"\n\n\"Nothing,\" said Mum. \"Just checking where my hat went.\"",
@@ -71,16 +71,16 @@
  },
  {
   "date": "2027-07-04",
-  "place": "sea ice, 72.6° N 65.7° W",
+  "place": "zee-ijs, 72,6° N 65,7° W",
   "lat": 72.625,
   "lon": -65.711,
   "km": 11.2,
   "tempC": -1,
-  "weather": "grey, wind 7 m/s",
+  "weather": "grijs, wind 7 m/s",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Why puddles grow",
   "text": "The ice was covered in blue melt ponds. Every day they were bigger.\n\nKoen's way: \"White snow bounces sunlight away. Dark water soaks it up, warms, and melts the ice round it. So puddles make bigger puddles.\"\n\nLisa's way: dip a paw in every pond and keep score. \"The darkest ones grew fastest.\" Same answer.\n\nPim's way: he sat in the biggest pond. \"I'm checking from the inside,\" he said. Nobody had asked.",
@@ -100,32 +100,32 @@
  },
  {
   "date": "2027-07-05",
-  "place": "sea ice, 72.6° N 66.1° W",
+  "place": "zee-ijs, 72,6° N 66,1° W",
   "lat": 72.555,
   "lon": -66.082,
   "km": 14.6,
   "tempC": 0,
-  "weather": "overcast, light rain",
+  "weather": "bewolkt, lichte regen",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Pim likes everything",
   "text": "Rain on the ice. The family curled up and waited, cosy and soggy.\n\n\"Do you like rain, Pim?\" asked Lisa. Pim thought. \"Yes.\" \"Do you like fog?\" \"Yes.\"\n\n\"Do you like wind?\" \"Yes. Wind is Koen's.\" \"Is there anything you don't like?\"\n\nPim thought for a very long time. \"Waiting for an answer,\" he said. Then he went back to liking the rain."
  },
  {
   "date": "2027-07-06",
-  "place": "sea ice, 72.4° N 67.9° W",
+  "place": "zee-ijs, 72,4° N 67,9° W",
   "lat": 72.358,
   "lon": -67.911,
   "km": 65.1,
   "tempC": -1,
-  "weather": "fog over the floes",
+  "weather": "mist boven de schotsen",
   "kind": "long",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "The floe ferry",
   "text": "The family lay down on a big floe and went to sleep. When they woke up, they were somewhere completely different.\n\n\"We moved!\" said Pim. \"A long way! And I didn't walk at all!\"\n\n\"The floe did the walking,\" said Koen. \"The wind and the current pushed it. We had a free ride.\"\n\n\"Like a ferry,\" said Lisa. \"With no tickets,\" said Pim happily. He lay down again, in case it worked twice.",
@@ -148,28 +148,28 @@
  },
  {
   "date": "2027-07-07",
-  "place": "sea ice, 72.3° N 67.9° W",
+  "place": "zee-ijs, 72,3° N 67,9° W",
   "lat": 72.268,
   "lon": -67.895,
   "km": 10,
   "tempC": 1,
-  "weather": "fog banks, calm",
+  "weather": "mistbanken, windstil",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Lisa walks the fence",
   "text": "A quiet day. Lisa walked round the edge of the floe. All the way round. Then again.\n\n\"What are you doing?\" asked Pim. \"Checking the fence,\" said Lisa. \"There isn't a fence.\" \"There's an edge,\" said Lisa. \"The edge is the fence.\"\n\nKoen nodded. \"Bigger floes last longer. And they have more seals round them. Good floe.\"\n\n\"Very good floe,\" said Lisa. She walked round it once more, to be sure."
  },
  {
   "date": "2027-07-08",
-  "place": "sea ice, 72.1° N 67.3° W",
+  "place": "zee-ijs, 72,1° N 67,3° W",
   "lat": 72.146,
   "lon": -67.331,
   "km": 23.5,
   "tempC": 1,
-  "weather": "bright, midnight sun",
+  "weather": "stralend, middernachtzon",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -177,7 +177,7 @@
   },
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Pim versus the gull",
   "text": "Pim crept towards a gull, very slowly. Paw. Paw. Paw. The gull waited until he was one jump away. Then it simply stepped into the air.\n\nPim sat down and stared up at it for a long time. \"That's cheating,\" he said.\n\n\"Gulls have wings,\" said Koen kindly. \"We have paws.\" \"Then I want wings,\" said Pim.\n\nHigh above them, the Thursday eagle sailed past, with very big wings. Pim stared at the eagle too.",
@@ -200,16 +200,16 @@
  },
  {
   "date": "2027-07-09",
-  "place": "sea ice, 72.1° N 67.4° W",
+  "place": "zee-ijs, 72,1° N 67,4° W",
   "lat": 72.149,
   "lon": -67.365,
   "km": 1.2,
   "tempC": 2,
-  "weather": "gale from the north-west, rain",
+  "weather": "harde noordwestenwind, regen",
   "kind": "storm",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "The measurement took him",
   "text": "A gale and rain. The family lay flat on the floe, backs to the wind, a heap of wet fur.\n\nAll except Koen. He stood up. \"One quick measurement,\" he said. \"Strong winds break the ice by bashing floes together, like bumper cars.\"\n\nA gust grabbed him and sat him back down in the heap.\n\n\"Report, Professor?\" asked Lisa, nose in her paws. \"Strong,\" said Koen. \"Very strong. Confirmed.\"",
@@ -222,32 +222,32 @@
  },
  {
   "date": "2027-07-10",
-  "place": "sea ice, 71.9° N 67.8° W",
+  "place": "zee-ijs, 71,9° N 67,8° W",
   "lat": 71.942,
   "lon": -67.802,
   "km": 27.5,
   "tempC": -1,
-  "weather": "bright, midnight sun",
+  "weather": "stralend, middernachtzon",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Bang goes the ice",
   "text": "Across the water, the ice along the shore broke up. Blocks as big as houses cracked and drifted. CRACK! BOOM!\n\n\"Fireworks!\" shouted Pim. Then, at the edge, grey backs came up out of the water. Puff. Puff. One had a long spiral tusk.\n\n\"Narwhals,\" said Koen. \"Whales with one giant tooth that grows into a tusk.\"\n\nPim looked at his own teeth. \"Imagine brushing that,\" said Lisa."
  },
  {
   "date": "2027-07-11",
-  "place": "sea ice, 72.2° N 67.5° W",
+  "place": "zee-ijs, 72,2° N 67,5° W",
   "lat": 72.172,
   "lon": -67.492,
   "km": 27.8,
   "tempC": 5,
-  "weather": "fog over the floes",
+  "weather": "mist boven de schotsen",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Koen at the wheel",
   "text": "Overnight the wind turned and carried their floe back the way they'd come. Two days of walking, undone.\n\nKoen stood at the front, nose in the wind. \"I'm steering,\" he said. Lisa let him think so.\n\nThen he licked the floe. \"Old sea ice loses most of its salt as it ages,\" he said. \"It tastes almost like fresh water.\" He licked it again, to be sure. \"Excellent result.\"",
@@ -260,16 +260,16 @@
  },
  {
   "date": "2027-07-12",
-  "place": "sea ice, 72.2° N 67.5° W",
+  "place": "zee-ijs, 72,2° N 67,5° W",
   "lat": 72.188,
   "lon": -67.483,
   "km": 1.8,
   "tempC": 6,
-  "weather": "fog banks, calm",
+  "weather": "mistbanken, windstil",
   "kind": "rest",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Four bears doing the frog",
   "text": "A warm day, for a bear. All four lay belly-down with their back legs stretched out behind them, like frogs, cooling their tummies on the ice.\n\n\"Why are we lying like this?\" asked Pim.\n\n\"Thin fur on the tummy,\" said Koen. \"Cold ice. Cool bear.\" \"I'm a frog,\" said Pim.\n\nLisa looked like a small grown-up now. Mum was spending her spring fat, just as she should. Pim was a head shorter than the twins and the best frog of all.",
@@ -286,32 +286,32 @@
  },
  {
   "date": "2027-07-13",
-  "place": "sea ice, 72.2° N 68.3° W",
+  "place": "zee-ijs, 72,2° N 68,3° W",
   "lat": 72.242,
   "lon": -68.281,
   "km": 27.8,
   "tempC": 5,
-  "weather": "grey, wind 7 m/s",
+  "weather": "grijs, wind 7 m/s",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Lisa plans the landing",
   "text": "\"Where will we go ashore?\" asked Lisa.\n\nKoen sniffed the wind. \"Where the last ice touches the land. The wind and the current push it south-west.\"\n\nLisa had been counting. \"Last summer we came ashore south of here. Bears go back to the same beaches.\" \"So same place?\" asked Pim.\n\n\"Same place,\" said Lisa and Koen together. Then they looked at each other, a bit annoyed to agree so fast."
  },
  {
   "date": "2027-07-14",
-  "place": "sea ice, 72.2° N 68.5° W",
+  "place": "zee-ijs, 72,2° N 68,5° W",
   "lat": 72.238,
   "lon": -68.541,
   "km": 8.8,
   "tempC": 5,
-  "weather": "sunny, calm",
+  "weather": "zonnig, windstil",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "The seal winks",
   "text": "Mum lay very, very still by the edge of the floe. Then a sudden rush! SPLASH! No seal. Just a ripple and a very surprised Mum.\n\n\"In summer most hunts fail,\" said Koen. \"The seals have the whole open sea to escape into.\"\n\nPim peered into the water. \"I think it's the same seal from the winter. The one who always escapes.\"\n\n\"Impossible,\" said Lisa. \"It winked at me,\" said Pim.",
@@ -324,16 +324,16 @@
  },
  {
   "date": "2027-07-15",
-  "place": "sea ice, 72.4° N 69.8° W",
+  "place": "zee-ijs, 72,4° N 69,8° W",
   "lat": 72.444,
   "lon": -69.804,
   "km": 48.4,
   "tempC": 3,
-  "weather": "fog over the floes",
+  "weather": "mist boven de schotsen",
   "kind": "long",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Grandpa Whiskers",
   "text": "On a small floe nearby lay a bearded seal with long white whiskers, like a grandpa.\n\n\"Lunch?\" asked Pim. \"Too far, too big, and he's awake,\" said Lisa. \"No.\"\n\nThe seal opened one eye, looked at four bears, and closed it again. He didn't seem worried at all.\n\nFar off on a ridge, the Thursday eagle sat and watched, right on time. Nobody had lunch, but everybody had a nice view.",
@@ -346,16 +346,16 @@
  },
  {
   "date": "2027-07-16",
-  "place": "sea ice, 72.3° N 70.6° W",
+  "place": "zee-ijs, 72,3° N 70,6° W",
   "lat": 72.271,
   "lon": -70.564,
   "km": 32,
   "tempC": 5,
-  "weather": "grey, wind 7 m/s",
+  "weather": "grijs, wind 7 m/s",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Sam swims for it",
   "text": "Far ahead, a young bear was swimming hard for land, all on his own. Yellow tag in his ear. Sam! \"He's first again,\" said Pim.\n\n\"He's swimming the whole way,\" said Koen. \"If he'd waited a week, the floes would have carried him most of it.\"\n\n\"Sam doesn't wait a week,\" said Lisa.\n\n\"Sam doesn't wait an afternoon,\" said Koen. Polar bears are strong swimmers. Sam would make it. Wet, tired, and first.",
@@ -372,32 +372,32 @@
  },
  {
   "date": "2027-07-17",
-  "place": "sea ice, 72.2° N 70.8° W",
+  "place": "zee-ijs, 72,2° N 70,8° W",
   "lat": 72.209,
   "lon": -70.781,
   "km": 10.1,
   "tempC": 3,
-  "weather": "sunny, calm",
+  "weather": "zonnig, windstil",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Free lemonade",
   "text": "Pim found a puddle on the floe and drank from it. Slurp. \"Pim! That's sea!\" said Lisa. \"It's not salty,\" said Pim, surprised.\n\n\"Melt ponds are melted snow,\" said Koen. \"Fresh water, not sea water.\"\n\nLisa tried it. Koen tried it. Mum tried it. Soon all four were slurping together.\n\n\"Free lemonade,\" said Pim. \"Without the lemon,\" said Koen."
  },
  {
   "date": "2027-07-18",
-  "place": "sea ice, 72.2° N 70.8° W",
+  "place": "zee-ijs, 72,2° N 70,8° W",
   "lat": 72.197,
   "lon": -70.831,
   "km": 2.1,
   "tempC": 1,
-  "weather": "bright, midnight sun",
+  "weather": "stralend, middernachtzon",
   "kind": "rest",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Can Pim swim?",
   "text": "\"Can I swim far?\" asked Pim. \"All bears can swim,\" said Koen. \"Even young ones.\"\n\n\"How far?\" Koen thought. \"Nobody knows. Not even you.\" \"Then I'll find out,\" said Pim.\n\n\"Polar bears count as sea animals, like seals and whales,\" said Koen. \"Because we spend most of our lives on the sea ice.\"\n\nPim's eyes went huge. \"I'm a SEA CREATURE?\" He walked around for the rest of the day like a sea creature.",
@@ -410,16 +410,16 @@
  },
  {
   "date": "2027-07-19",
-  "place": "sea ice, 72.0° N 71.3° W",
+  "place": "zee-ijs, 72,0° N 71,3° W",
   "lat": 72.02,
   "lon": -71.306,
   "km": 25.5,
   "tempC": 1,
-  "weather": "overcast, light rain",
+  "weather": "bewolkt, lichte regen",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Captain Pim",
   "text": "\"Mum,\" whispered Pim, \"what if I get tired in the water?\"\n\nMum turned and looked at him. She lay down and let him climb on her back.\n\n\"Young cubs sometimes ride on their mum's back when they swim,\" said Koen.\n\nPim sat up very straight, ears up, like a captain on the bridge of a ship. \"I'm not tired,\" he said. \"I'm steering.\"",
@@ -432,16 +432,16 @@
  },
  {
   "date": "2027-07-20",
-  "place": "sea ice, 72.1° N 71.8° W",
+  "place": "zee-ijs, 72,1° N 71,8° W",
   "lat": 72.079,
   "lon": -71.755,
   "km": 16.7,
   "tempC": 5,
-  "weather": "fog over the floes",
+  "weather": "mist boven de schotsen",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Everybody in!",
   "text": "The floe was too small. Time to swim to the next one.\n\nLisa went first, without looking back. Pim went second, because Lisa. Mum went third, calm and steady.\n\nKoen went last, after a long sniff to check conditions. \"Ideal,\" he said, and paddled across with his big front paws, the way all polar bears swim.\n\nThey climbed out on the new floe and shook. Spray everywhere. \"Again!\" said Pim.",
@@ -458,16 +458,16 @@
  },
  {
   "date": "2027-07-21",
-  "place": "sea ice, 71.9° N 73.2° W",
+  "place": "zee-ijs, 71,9° N 73,2° W",
   "lat": 71.916,
   "lon": -73.245,
   "km": 54.3,
   "tempC": 5,
-  "weather": "sunny, calm",
+  "weather": "zonnig, windstil",
   "kind": "long",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Gold at midnight",
   "text": "Walk, swim, walk, swim. Somebody was in a hurry, and for once it wasn't Sam.\n\nAt midnight the family stopped on the edge of the ice. White ice, dark blue water, and the sun low and gold. At midnight!\n\n\"Is it morning or night?\" asked Pim. \"Both,\" said Koen. \"Neither,\" said Lisa.\n\nMum lay down. Whatever it was, she said, it was time to rest.",
@@ -480,16 +480,16 @@
  },
  {
   "date": "2027-07-22",
-  "place": "sea ice, 72.1° N 72.8° W",
+  "place": "zee-ijs, 72,1° N 72,8° W",
   "lat": 72.067,
   "lon": -72.786,
   "km": 23,
   "tempC": 3,
-  "weather": "overcast, light rain",
+  "weather": "bewolkt, lichte regen",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Where is the eagle?",
   "text": "Thursday. The family looked up at the sky. No eagle. Not one feather.\n\n\"Maybe it's lost,\" said Pim. \"Eagles don't get lost,\" said Lisa. \"They can fly huge distances.\"\n\n\"Maybe it's having a day off,\" said Koen. \"On a Thursday?\" said Lisa, shocked.\n\nPim looked at the sky all afternoon. Nothing. \"If it's not here tomorrow,\" he said, \"I'm writing a complaint.\"",
@@ -502,16 +502,16 @@
  },
  {
   "date": "2027-07-23",
-  "place": "sea ice, 71.8° N 74.3° W",
+  "place": "zee-ijs, 71,8° N 74,3° W",
   "lat": 71.803,
   "lon": -74.302,
   "km": 59.9,
   "tempC": -2,
-  "weather": "sunny, calm",
+  "weather": "zonnig, windstil",
   "kind": "long",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "So close!",
   "previously": "no eagle on Thursday, and Pim was writing a complaint.",
@@ -529,32 +529,32 @@
  },
  {
   "date": "2027-07-24",
-  "place": "sea ice, 71.9° N 73.6° W",
+  "place": "zee-ijs, 71,9° N 73,6° W",
   "lat": 71.856,
   "lon": -73.649,
   "km": 23.4,
   "tempC": -2,
-  "weather": "fog, calm water between the floes",
+  "weather": "mist, stil water tussen de schotsen",
   "kind": "normal",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Missing the bus stop",
   "text": "So close to land, and then the floe drifted back out. Land behind them. Calm water all round.\n\n\"We missed our stop!\" said Pim. \"The current took us,\" said Koen. \"We'll have to swim.\" \"How far?\" asked Pim.\n\nKoen looked at the cliffs. Lisa looked at the cliffs. They both said, \"Far.\"\n\nMum lay down to think about it. Mum always has a plan."
  },
  {
   "date": "2027-07-25",
-  "place": "land, Baffin Island near Buchan Gulf, 71.7° N 75.1° W",
+  "place": "land, Baffineiland bij Buchan Gulf, 71,7° N 75,1° W",
   "lat": 71.654,
   "lon": -75.148,
   "km": 56.8,
   "tempC": 5,
-  "weather": "fog banks, calm",
+  "weather": "mistbanken, windstil",
   "kind": "long",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Swimming, swimming, land!",
   "text": "Mum slipped into the water. \"Now,\" she said.\n\nSwimming. Swimming. Swimming. Lisa at Mum's side. Koen paddling steady. Pim on Mum's back some of the time, and swimming bravely the rest.\n\nThe water went on and on. Then, at last, Mum's paws touched stones. \"LAND!\" shouted Pim.\n\nBut where were the twins? Mum turned to look. To be continued!",
@@ -565,16 +565,16 @@
  },
  {
   "date": "2027-07-26",
-  "place": "land, Baffin Island near Buchan Gulf, 71.7° N 75.1° W",
+  "place": "land, Baffineiland bij Buchan Gulf, 71,7° N 75,1° W",
   "lat": 71.677,
   "lon": -75.069,
   "km": 3.8,
   "tempC": 3,
-  "weather": "grey, wind 7 m/s",
+  "weather": "grijs, wind 7 m/s",
   "kind": "rest",
   "chapter": {
    "n": 5,
-   "title": "Splash Season"
+   "title": "Spetterseizoen"
   },
   "title": "Wet and waiting",
   "previously": "Mum and Pim reached the beach after a long, long swim.",
@@ -582,12 +582,12 @@
  },
  {
   "date": "2027-07-27",
-  "place": "land, Baffin Island near Buchan Gulf, 71.8° N 74.9° W",
+  "place": "land, Baffineiland bij Buchan Gulf, 71,8° N 74,9° W",
   "lat": 71.77,
   "lon": -74.918,
   "km": 11.5,
   "tempC": 1,
-  "weather": "bright, calm, midnight sun",
+  "weather": "stralend, windstil, middernachtzon",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -595,7 +595,7 @@
   },
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach",
+   "title": "Zomerkamp op het strand",
    "opens": true
   },
   "title": "All four ashore!",
@@ -624,16 +624,16 @@
  },
  {
   "date": "2027-07-28",
-  "place": "land, Baffin Island near Buchan Gulf, 71.6° N 75.0° W",
+  "place": "land, Baffineiland bij Buchan Gulf, 71,6° N 75,0° W",
   "lat": 71.632,
   "lon": -74.95,
   "km": 15.3,
   "tempC": 2,
-  "weather": "overcast, light rain",
+  "weather": "bewolkt, lichte regen",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Welcome to summer camp",
   "text": "The family walked inland behind the cliffs. Now the long wait began. \"What's for lunch?\" asked Pim.\n\n\"Nothing,\" said Koen. \"On land there's almost nothing for a polar bear to eat. Mum lives on her fat until the sea freezes again.\"\n\n\"How long?\" \"Months.\"\n\nPim's tummy rumbled. Then he saw rocks, moss, puddles, flowers. A world that didn't wobble! \"Okay,\" he said. \"But I'm exploring everything.\"",
@@ -644,16 +644,16 @@
  },
  {
   "date": "2027-07-29",
-  "place": "land, Baffin Island near Buchan Gulf, 71.6° N 75.0° W",
+  "place": "land, Baffineiland bij Buchan Gulf, 71,6° N 75,0° W",
   "lat": 71.618,
   "lon": -74.963,
   "km": 1.6,
   "tempC": 3,
-  "weather": "fog along the coast",
+  "weather": "mist langs de kust",
   "kind": "rest",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Rest is a job",
   "text": "On land, the family rested. And rested. And rested. \"Why are we lying down again?\" asked Pim.\n\n\"Saving energy,\" said Koen. \"If you don't move, you don't use up your fat.\"\n\nPim lay still for a whole minute. \"I've saved lots,\" he said, and went off to explore a gully.\n\nIt was Thursday, and the eagle sat on the cliff, saving energy too.",
@@ -666,16 +666,16 @@
  },
  {
   "date": "2027-07-30",
-  "place": "land, Baffin Island near Buchan Gulf, 71.6° N 75.3° W",
+  "place": "land, Baffineiland bij Buchan Gulf, 71,6° N 75,3° W",
   "lat": 71.611,
   "lon": -75.296,
   "km": 11.7,
   "tempC": 1,
-  "weather": "low cloud on the hills, drizzle",
+  "weather": "lage wolken op de heuvels, motregen",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "Pim knocks on a lemming's door",
   "text": "Pim found a little hole in the moss. \"Hello?\" he said. Nobody answered.\n\n\"A lemming lives there,\" said Koen. \"Small round furry rodents.\"\n\nPim walked round the hole twice. \"Hello? I just want to say hi!\" Nobody came out. Lemmings are not silly.\n\nDown the beach, a young bear was shaking himself dry so hard he blurred. Yellow ear tag. Sam, ashore first, of course.",
@@ -692,16 +692,16 @@
  },
  {
   "date": "2027-07-31",
-  "place": "land, Baffin Island near Buchan Gulf, 71.6° N 75.6° W",
+  "place": "land, Baffineiland bij Buchan Gulf, 71,6° N 75,6° W",
   "lat": 71.6,
   "lon": -75.592,
   "km": 10.5,
   "tempC": 6,
-  "weather": "grey, wind 7 m/s",
+  "weather": "grijs, wind 7 m/s",
   "kind": "normal",
   "chapter": {
    "n": 6,
-   "title": "Summer Camp on the Beach"
+   "title": "Zomerkamp op het strand"
   },
   "title": "What a summer so far",
   "text": "The family sat on a hill and looked back over the water.\n\n\"We crossed all that,\" said Lisa. \"Snow caves, a big bear, a limp, lots of floes, a long swim.\" \"And now land,\" said Koen.\n\n\"And now land,\" said Pim, flat on his back in the moss. \"I like land. It stays where you put it.\"\n\nThe wind blew over the hill and knocked Koen's ears flat. He just smiled.",

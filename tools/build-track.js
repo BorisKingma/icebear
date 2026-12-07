@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { km, onLand, iceAt } from '../public/js/geo.js';
+import { weatherNl, placeNl } from './nl.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const land = JSON.parse(fs.readFileSync(path.join(root, 'public/data/land.json'), 'utf8')).polygons;
@@ -106,9 +107,8 @@ function placeName(p) {
     const d = km(p, n);
     if (d <= n.radius && (!best || d < best.d)) best = { d, n };
   }
-  const coords = `${Math.abs(p.lat).toFixed(1)}° N ${Math.abs(p.lon).toFixed(1)}° W`;
-  if (best) return `${best.n.prefix} ${best.n.name}, ${coords}`;
-  return ashore ? `land, Baffin Island, ${coords}` : `sea ice, ${coords}`;
+  if (best) return placeNl(best.n.prefix, best.n.name, p.lat, p.lon);
+  return placeNl(undefined, ashore, p.lat, p.lon);
 }
 
 function readDiary(month) {
@@ -130,7 +130,7 @@ function splitNotes(raw) {
   let previously = '';
   for (const para of raw.split(/\n\s*\n/)) {
     const t = para.trim();
-    if (!body.length && !notes.length && !previously && t.startsWith('Previously: ')) previously = t.slice(12).trim();
+    if (!body.length && !notes.length && !previously && /^(Previously|Eerder): /.test(t)) previously = t.replace(/^\w+: /, '').trim();
     else if (t.startsWith('> ')) notes.push({ after: Math.max(body.length - 1, 0), text: t.slice(2).trim() });
     else if (t) body.push(t);
   }
@@ -181,7 +181,7 @@ for (const [month, list] of Object.entries(byMonth)) {
     lon: d.lon,
     km: d.km,
     tempC: d.tempC,
-    weather: d.weather,
+    weather: weatherNl(d.weather),
     kind: d.kind,
     ...(extra[d.date] ? { cubs: extra[d.date] } : {}),
     ...chapterOf(d.date),

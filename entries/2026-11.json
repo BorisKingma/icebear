@@ -1,12 +1,12 @@
 [
  {
   "date": "2026-11-01",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.4° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,4° W",
   "lat": 70.46,
   "lon": -69.401,
   "km": 9.1,
   "tempC": -10,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -14,25 +14,25 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Two tunnels, one surprise",
-  "text": "Lisa dug a tunnel into a snowdrift. Head in, bottom out. Dig, dig, dig. Koen dug one from the other side. Dig, dig, dig.\n\nThey met in the middle. Nose to nose. \"Oh!\" \"Oh!\" Both backed out very fast, like someone who opened the bathroom door at the wrong moment.\n\nPim had no tunnel. Pim had his antler. He buried it. He dug it up. He buried it again. \"Treasure needs checking,\" he said.\n\nSnow is full of trapped air. That's why a snow hole stays so cosy.",
+  "title": "Twee tunnels, één verrassing",
+  "text": "Lisa groef een tunnel in een sneeuwhoop. Kop erin, billen eruit. Graaf, graaf, graaf. Koen groef er een vanaf de andere kant. Graaf, graaf, graaf.\n\nIn het midden kwamen ze elkaar tegen. Neus aan neus. \"O!\" \"O!\" Allebei schoten ze heel snel achteruit, als iemand die op het verkeerde moment de badkamerdeur opendoet.\n\nPim had geen tunnel. Pim had zijn gewei. Hij begroef het. Hij groef het op. Hij begroef het weer. \"Een schat moet je controleren,\" zei hij.\n\nSneeuw zit vol opgesloten lucht. Daarom blijft een sneeuwhol zo knus.",
   "notes": [
    {
     "after": 3,
-    "text": "Koen vs. wind: 1–13. No wind today. He looked disappointed."
+    "text": "Koen tegen de wind: 1–13. Geen wind vandaag. Hij keek teleurgesteld."
    }
   ]
  },
  {
   "date": "2026-11-02",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.2° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,2° W",
   "lat": 70.477,
   "lon": -69.187,
   "km": 8.2,
   "tempC": -14,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -40,23 +40,23 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "The sea takes a hot bath",
-  "text": "The whole bay was steaming! \"Is the sea on fire?\" gasped Pim.\n\n\"No,\" said Koen. \"The water is warmer than the freezing air, so it smokes. Like a hot bath in a cold bathroom.\"\n\n\"Who's winning?\" asked Lisa. \"The cold,\" said Koen. \"Slowly.\"\n\nMum watched the steam for an hour without moving. Lisa copied her exactly. Same frown, same stare. \"What are we looking for?\" whispered Pim. \"Ice,\" said Lisa. \"Is it here?\" \"Not yet.\" Pim sighed. \"Grown-ups say that a lot.\"",
+  "title": "De zee neemt een warm bad",
+  "text": "De hele baai dampte! \"Staat de zee in brand?\" hijgde Pim.\n\n\"Nee,\" zei Koen. \"Het water is warmer dan de ijskoude lucht, dus het dampt. Net als een warm bad in een koude badkamer.\"\n\n\"Wie wint er?\" vroeg Lisa. \"De kou,\" zei Koen. \"Langzaam.\"\n\nMama keek een uur naar de damp zonder te bewegen. Lisa deed haar precies na. Zelfde frons, zelfde blik. \"Waar kijken we naar?\" fluisterde Pim. \"IJs,\" zei Lisa. \"Is het er al?\" \"Nog niet.\" Pim zuchtte. \"Dat zeggen grote mensen vaak.\"",
   "event": {
    "kind": "update",
-   "title": "The bay starts to smoke; the family waits on the point"
+   "title": "De baai begint te dampen; de familie wacht op de kaap"
   }
  },
  {
   "date": "2026-11-03",
-  "place": "land, Baffin Island near Clyde River, 70.4° N 69.1° W",
+  "place": "land, Baffineiland bij Clyde River, 70,4° N 69,1° W",
   "lat": 70.388,
   "lon": -69.11,
   "km": 10.4,
   "tempC": -14,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -64,29 +64,29 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Sam's soggy bed",
-  "text": "Zoom! Sam raced past the family to the best spot on the point. \"First!\" He dug like a dog after a bone. Snow and gravel everywhere. \"Done! Champion!\"\n\nHe lay down. He got up again. \"Why is it wet?\"\n\nMum strolled over, sniffed his hole, and dug her own a little higher up. Dry. Three cubs piled on top of her. \"Cosy,\" said Pim.\n\nA wet bed steals a bear's warmth fast. Sam lay in his anyway. \"I like it soggy,\" he said. Nobody believed him.",
+  "title": "Sams soppige bed",
+  "text": "Zoef! Sam rende langs de familie naar de beste plek op de kaap. \"Eerste!\" Hij groef als een hond naar een bot. Sneeuw en grind vlogen rond. \"Klaar!\"\n\nHij ging liggen. Hij stond weer op. \"Waarom is het nat?\"\n\nMama slenterde erheen, snoof en groef haar kuil een stukje hoger. Droog. Drie welpen gingen boven op haar liggen. \"Knus,\" zei Pim.\n\nEen nat bed steelt heel snel de warmte van een beer. Sam bleef er toch in liggen. \"Ik hou van soppig,\" zei hij. Niemand geloofde hem.",
   "notes": [
    {
     "after": 3,
-    "text": "Sam: first to the best bed. Also first out of it."
+    "text": "Sam: als eerste in het beste bed. Ook als eerste eruit."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Sam digs the best day bed in two minutes, and it is wet"
+   "title": "Sam graaft in twee minuten het beste bed, en het is nat"
   }
  },
  {
   "date": "2026-11-04",
-  "place": "land, Baffin Island near Clyde River, 70.4° N 69.1° W",
+  "place": "land, Baffineiland bij Clyde River, 70,4° N 69,1° W",
   "lat": 70.412,
   "lon": -69.085,
   "km": 2.8,
   "tempC": -16,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -94,19 +94,19 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Lisa tests the porridge",
-  "text": "The bay had turned to soup. Thick, oily, sloshy soup. \"Grease ice,\" said Koen. \"Millions of tiny ice crystals.\"\n\n\"Can we walk on it?\" asked Lisa. \"Test it,\" said Koen.\n\nLisa put one paw in. Gloop. It sank like a spoon in porridge. Paw out. Shake, shake. She stared at it like a chef with a bad batch.\n\nThen she marched back to Mum. \"Report: not ready.\" Mum kept her eyes shut. \"Thank you, darling.\" Lisa was very pleased with her report."
+  "title": "Lisa proeft de pap",
+  "text": "De baai was soep geworden. Dikke, olieachtige, klotsende soep. \"Vetijs,\" zei Koen. \"Miljoenen piepkleine ijskristalletjes.\"\n\n\"Kunnen we erop lopen?\" vroeg Lisa. \"Test het,\" zei Koen.\n\nLisa zette één poot erin. Bloeb. Hij zonk weg als een lepel in de pap. Poot eruit. Schudden, schudden. Ze staarde ernaar als een kok naar een mislukte taart.\n\nToen marcheerde ze terug naar Mama. \"Verslag: niet klaar.\" Mama hield haar ogen dicht. \"Dank je, schat.\" Lisa was erg tevreden over haar verslag."
  },
  {
   "date": "2026-11-05",
-  "place": "land, Baffin Island near Clyde River, 70.4° N 69.0° W",
+  "place": "land, Baffineiland bij Clyde River, 70,4° N 69,0° W",
   "lat": 70.363,
   "lon": -69.021,
   "km": 5.9,
   "tempC": -17,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -114,25 +114,25 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Snow that hops",
-  "text": "A cold wind sent snow running along the ground in little white rivers.\n\nKoen put his nose right down. \"Look! Each grain hops, and bumps another one loose, and that one hops too.\" Hop, hop, hop.\n\n\"Why are you lying down?\" asked Pim. \"Below the gusts, the wind is slowest,\" said Koen. Pim stood up to see. Whoosh! Over he went. \"Hey!\"\n\nOn the ridge sat the Thursday eagle, holding up a low score with his face.",
+  "title": "Sneeuw die huppelt",
+  "text": "Een koude wind liet de sneeuw in kleine witte riviertjes over de grond rennen.\n\nKoen legde zijn neus helemaal op de grond. \"Kijk! Elk korreltje huppelt, en tikt een ander los, en dat huppelt ook.\" Hup, hup, hup.\n\n\"Waarom lig je?\" vroeg Pim. \"Onder de windstoten is de wind het traagst,\" zei Koen. Pim ging staan om te kijken. Woesj! Om ging hij. \"Hé!\"\n\nOp de rug zat de donderdagarend, die met zijn gezicht een laag cijfer liet zien.",
   "notes": [
    {
     "after": 3,
-    "text": "Koen vs. wind: 1–14. Snow moves in hops. Pim moves in tumbles."
+    "text": "Koen tegen de wind: 1–14. Sneeuw huppelt. Pim rolt."
    }
   ]
  },
  {
   "date": "2026-11-06",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.0° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,0° W",
   "lat": 70.453,
   "lon": -69.034,
   "km": 10,
   "tempC": -19,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -140,25 +140,25 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "The lemming's back door",
-  "text": "Pim heard something. Squeak. Under the snow! \"A monster,\" he whispered. \"A tiny monster.\"\n\n\"A lemming,\" said Koen. \"They live in tunnels under the snow all winter.\"\n\nPim dug. Dig, dig, dig, down to the moss. \"I'm close!\" Dig, dig. \"I'm SO close!\"\n\nBehind him, a little furry head popped out of a second hole. The lemming looked at Pim's bottom. Then it went back inside. \"Back door,\" said Lisa. \"Every house has one.\"",
+  "title": "De achterdeur van de lemming",
+  "text": "Pim hoorde iets. Piep. Onder de sneeuw! \"Een monster,\" fluisterde hij. \"Een heel klein monster.\"\n\n\"Een lemming,\" zei Koen. \"Die wonen de hele winter in tunnels onder de sneeuw.\"\n\nPim groef. Graaf, graaf, graaf, tot op het mos. \"Ik ben dichtbij!\" Graaf, graaf. \"Ik ben ZO dichtbij!\"\n\nAchter hem stak een harig kopje uit een tweede gat. De lemming keek naar Pims billen. Toen ging hij weer naar binnen. \"Achterdeur,\" zei Lisa. \"Elk huis heeft er een.\"",
   "notes": [
    {
     "after": 3,
-    "text": "Lemming: one. Pim: nearly. Pim's opinion: very nearly."
+    "text": "Lemming: één. Pim: bijna. Pims mening: heel erg bijna."
    }
   ]
  },
  {
   "date": "2026-11-07",
-  "place": "land, Baffin Island near Clyde River, 70.4° N 68.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,4° N 68,9° W",
   "lat": 70.416,
   "lon": -68.948,
   "km": 5.2,
   "tempC": -23,
-  "weather": "dark, clear, aurora",
+  "weather": "donker, helder, noorderlicht",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -166,23 +166,23 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "The truck that honks",
-  "text": "The family wandered towards the town in the dark. Lights! HONK!\n\n\"What's that?\" asked Pim. \"The bear patrol,\" said Koen. \"Lights and noise to tell bears: not this way. They never hurt us.\"\n\nMum stopped. Lisa stopped. Koen stopped. Pim walked into Koen. Bump.\n\nAnother HONK. Mum turned round without hurrying, like a neighbour who came to borrow sugar and remembered she doesn't take sugar. \"Silly town,\" said Pim, trotting after her.",
+  "title": "De auto die toetert",
+  "text": "De familie zwierf in het donker naar het dorp. Lichten! TOET!\n\n\"Wat is dat?\" vroeg Pim. \"De berenwacht,\" zei Koen. \"Licht en lawaai om beren te vertellen: niet deze kant op. Ze doen ons nooit pijn.\"\n\nMama stopte. Lisa stopte. Koen stopte. Pim liep tegen Koen aan. Bonk.\n\nNog een TOET. Mama draaide zich om zonder haast, als een buurvrouw die suiker komt lenen en bedenkt dat ze geen suiker gebruikt. \"Gek dorp,\" zei Pim, en hij draafde achter haar aan.",
   "event": {
    "kind": "event",
-   "title": "The bear patrol turns the family back from town"
+   "title": "De berenwacht stuurt de familie weg van het dorp"
   }
  },
  {
   "date": "2026-11-08",
-  "place": "land, Baffin Island near Clyde River, 70.4° N 69.2° W",
+  "place": "land, Baffineiland bij Clyde River, 70,4° N 69,2° W",
   "lat": 70.445,
   "lon": -69.227,
   "km": 10.9,
   "tempC": -27,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -190,19 +190,19 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Queen of the drift",
-  "text": "A huge snowdrift, taller than Mum. Lisa climbed to the top. \"I am the queen of this drift!\"\n\nKoen ran up. Push! Lisa pushed back. Down he slid. \"Again!\" Same result. Same giggle.\n\nPim crept up the other side. Very quietly. \"I'm invisible,\" he whispered. Lisa sat on him. \"Ooof.\"\n\nMum lay at the bottom like a referee who had lost her whistle on purpose. King of the hill is real training: balance, strength, and sitting on your little brother."
+  "title": "Koningin van de sneeuwhoop",
+  "text": "Een reusachtige sneeuwhoop, hoger dan Mama. Lisa klom naar de top. \"Ik ben de koningin van deze hoop!\"\n\nKoen rende naar boven. Duw! Lisa duwde terug. Naar beneden gleed hij. \"Nog een keer!\" Zelfde uitslag. Zelfde gegiechel.\n\nPim sloop aan de andere kant naar boven. Heel zachtjes. \"Ik ben onzichtbaar,\" fluisterde hij. Lisa ging op hem zitten. \"Oef.\"\n\nMama lag beneden als een scheidsrechter die haar fluitje expres kwijt was. Koning van de heuvel is echte training: evenwicht, kracht, en op je kleine broertje zitten."
  },
  {
   "date": "2026-11-09",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.2° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,2° W",
   "lat": 70.481,
   "lon": -69.188,
   "km": 4.2,
   "tempC": -20,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -210,45 +210,45 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "The raven and the antler",
-  "text": "A raven landed beside Pim's antler. He looked at it with one eye. Then the other. Like a shopkeeper.\n\n\"That's MINE,\" said Pim. The raven hopped closer. Hop. Pim growled his tiny growl. Grrr. The raven hopped back. Hop.\n\nPim looked away for one second. Just one. The raven grabbed the antler. Flap, flap! Too heavy. Thump. He dropped it.\n\n\"Ha!\" said Pim, and sat on it. Ravens are some of the cleverest birds on Earth. Not the strongest, though.",
+  "title": "De raaf en het gewei",
+  "text": "Een raaf landde naast Pims gewei. Hij bekeek het met één oog. Toen met het andere. Als een winkelier.\n\n\"Dat is VAN MIJ,\" zei Pim. De raaf hupte dichterbij. Hup. Pim gromde zijn kleine grommetje. Grrr. De raaf hupte terug. Hup.\n\nPim keek één seconde weg. Eentje maar. De raaf griste het gewei. Flap, flap! Te zwaar. Plof. Hij liet het vallen.\n\n\"Ha!\" zei Pim, en hij ging erop zitten. Raven horen bij de slimste vogels van de wereld. Maar niet bij de sterkste.",
   "notes": [
    {
     "after": 3,
-    "text": "Raven: one try. Pim: one antler, defended. Sat on."
+    "text": "Raaf: één poging. Pim: één gewei verdedigd. Erop gezeten."
    }
   ]
  },
  {
   "date": "2026-11-10",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 69.3° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 69,3° W",
   "lat": 70.566,
   "lon": -69.26,
   "km": 9.9,
   "tempC": -19,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Check-up day",
-  "text": "Mum lined everyone up. \"Check-up!\"\n\n\"Lisa?\" \"Strong! In charge of a recruit! I want a whistle!\" \"Koen?\" \"As tall as Lisa! Still testing the wind!\" \"Pim?\" \"Smallest by a head! In charge of... something!\"\n\n\"And you, Mum?\" asked Lisa. Mum looked at her bony hips. \"Living on my fat, making milk for three.\" \"Superhero,\" said Koen. \"No cape.\"\n\nThen Pim spotted tiny footprints walking inside the bear prints. \"Who's that?\" Somebody new is following the family.",
+  "title": "Controledag",
+  "text": "Mama zette iedereen op een rij. \"Controle!\"\n\n\"Lisa?\" \"Sterk! Baas over een rekruut! Ik wil een fluitje!\" \"Koen?\" \"Net zo lang als Lisa! Test nog steeds de wind!\" \"Pim?\" \"Een kop kleiner! Baas over... iets!\"\n\n\"En jij, Mama?\" vroeg Lisa. Mama keek naar haar benige heupen. \"Ik leef op mijn vet en maak melk voor drie.\" \"Superheld,\" zei Koen. \"Zonder cape.\"\n\nToen zag Pim kleine pootafdrukjes die in de berensporen liepen. \"Wie is dat?\" Er loopt iemand nieuw achter de familie aan.",
   "event": {
    "kind": "update",
-   "title": "Ten weeks on the beach: lean, well, and waiting"
+   "title": "Tien weken op het strand: mager, gezond en wachten"
   }
  },
  {
   "date": "2026-11-11",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 69.2° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 69,2° W",
   "lat": 70.551,
   "lon": -69.151,
   "km": 4.4,
   "tempC": -22,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -256,23 +256,23 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Lisa finds the lost treasure",
-  "text": "\"My antler!\" wailed Pim. New snow had hidden it. Disaster!\n\nHe dug under Koen. Koen moved. He dug under Lisa. Lisa moved. He dug next to Mum's head. Mum gave him the look.\n\nLisa got up. She walked to one spot. Sniff. Dig. Out came the antler. \"How?\" gasped Pim. \"My nose,\" said Lisa. \"Bear noses find things deep under the snow.\"\n\nShe didn't even say \"told you\". Bosses don't need to. Pim hugged the antler. Then he buried it again.",
+  "title": "Lisa vindt de verloren schat",
+  "text": "\"Mijn gewei!\" jammerde Pim. Verse sneeuw had het verstopt. Ramp!\n\nHij groef onder Koen. Koen schoof op. Hij groef onder Lisa. Lisa schoof op. Hij groef naast Mama's kop. Mama gaf hem de blik.\n\nLisa stond op. Ze liep naar één plekje. Snuf. Graaf. Daar kwam het gewei. \"Hoe dan?\" hijgde Pim. \"Mijn neus,\" zei Lisa. \"Berenneuzen vinden dingen diep onder de sneeuw.\"\n\nZe zei niet eens \"zie je wel\". Bazen hoeven dat niet. Pim knuffelde het gewei. Toen begroef hij het weer.",
   "event": {
    "kind": "event",
-   "title": "Lisa digs up Pim's lost antler for him"
+   "title": "Lisa graaft Pims kwijte gewei voor hem op"
   }
  },
  {
   "date": "2026-11-12",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.0° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,0° W",
   "lat": 70.487,
   "lon": -69.02,
   "km": 8.7,
   "tempC": -22,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -280,14 +280,14 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "The polite fox",
-  "text": "Ten steps behind Pim trotted somebody small and white with a bushy tail. An arctic fox!\n\nWhen the bears stopped, the fox sat. Pim turned round. The fox looked at the sky and whistled. \"Are you following us?\" \"Me? No. Just walking. Same way.\"\n\n\"Foxes follow bears for the leftovers,\" said Koen. \"There are no leftovers,\" said Lisa. The fox smiled. \"Yet.\"\n\nFar over the bay flapped a big dark bird. Thursday. The eagle, keeping his calendar.",
+  "title": "Het beleefde vosje",
+  "text": "Tien stappen achter Pim draafde iets kleins en wits met een pluizige staart. Een poolvos!\n\nAls de beren stopten, ging de vos zitten. Pim draaide zich om. De vos keek naar de lucht en floot. \"Loop jij achter ons aan?\" \"Ik? Nee hoor. Ik wandel gewoon. Dezelfde kant op.\"\n\n\"Vossen volgen beren voor de restjes,\" zei Koen. \"Er zijn geen restjes,\" zei Lisa. De vos glimlachte. \"Nog niet.\"\n\nVer boven de baai flapte een grote donkere vogel. Donderdag. De zeearend, stipt volgens zijn agenda.",
   "notes": [
    {
     "after": 3,
-    "text": "Fox: ten steps behind Pim. Pim: suspicious of this."
+    "text": "Vos: tien stappen achter Pim. Pim: hier wantrouwig over."
    }
   ],
   "photos": [
@@ -298,17 +298,17 @@
   ],
   "event": {
    "kind": "event",
-   "title": "An arctic fox starts following the family"
+   "title": "Een poolvos gaat achter de familie aan lopen"
   }
  },
  {
   "date": "2026-11-13",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.1° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,1° W",
   "lat": 70.523,
   "lon": -69.1,
   "km": 5,
   "tempC": -18,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -316,25 +316,25 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Lisa stares down the fox",
-  "text": "The fox crept closer. Eight steps. Six steps. Lisa had had enough.\n\nShe walked back and stood in front of it. Head low. Staring. The stare of a big sister guarding the last biscuit. \"Ten steps,\" she said. \"That's the rule.\"\n\nThe fox looked at the sky. At its paws. At anything but Lisa. Then it backed off. One, two, three... ten.\n\nPim tried the stare too. The fox stared back. Pim blinked first. \"Staring is hard,\" he said.",
+  "title": "Lisa kijkt de vos weg",
+  "text": "De vos sloop dichterbij. Acht stappen. Zes stappen. Lisa had er genoeg van.\n\nZe liep terug en ging voor hem staan. Kop laag. Staren. De blik van een grote zus die het laatste koekje bewaakt. \"Tien stappen,\" zei ze. \"Dat is de regel.\"\n\nDe vos keek naar de lucht. Naar zijn poten. Naar alles behalve Lisa. Toen deinsde hij terug. Een, twee, drie... tien.\n\nPim probeerde de blik ook. De vos staarde terug. Pim knipperde als eerste. \"Staren is moeilijk,\" zei hij.",
   "notes": [
    {
     "after": 3,
-    "text": "Koen vs. wind: 1–15. The snow won. It always wins."
+    "text": "Koen tegen de wind: 1–15. De sneeuw won. Die wint altijd."
    }
   ]
  },
  {
   "date": "2026-11-14",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 68.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 68,9° W",
   "lat": 70.559,
   "lon": -68.907,
   "km": 8.2,
   "tempC": -18,
-  "weather": "dark, clear, aurora",
+  "weather": "donker, helder, noorderlicht",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -342,29 +342,29 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Sam takes the wobbly shortcut",
-  "text": "The bay was full of pancake ice: round plates as big as tables, with slush between. \"It looks like a floor,\" said Pim. \"It is not a floor,\" said Koen.\n\nZoom! Sam ran straight onto it. \"Shortcut!\" A pancake tipped. The next one sank. Splash, slip, splash! He made it across. Soaking wet. \"First!\"\n\nMum walked all the way round. It took ages. The family arrived dry and slightly bored.\n\nSam was already somewhere else, dripping proudly.",
+  "title": "Sam neemt de wiebelige binnendoorweg",
+  "text": "De baai lag vol pannenkoekijs: ronde borden zo groot als tafels, met prut ertussen. \"Het lijkt wel een vloer,\" zei Pim. \"Het is geen vloer,\" zei Koen.\n\nZoef! Sam rende er recht op. \"Binnendoorweg!\" Een pannenkoek kiepte om. De volgende zonk. Plons, glij, plons! Hij kwam aan de overkant. Kletsnat. \"Eerste!\"\n\nMama liep er helemaal omheen. Dat duurde eeuwen. De familie kwam droog aan, en een tikje verveeld.\n\nSam was alweer ergens anders, trots aan het druipen.",
   "notes": [
    {
     "after": 3,
-    "text": "Sam has arrived. Sam has crossed. Sam is wet. Sam has left."
+    "text": "Sam is er. Sam is over. Sam is nat. Sam is weg."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Sam crosses the bay on pancake ice, dripping"
+   "title": "Sam steekt de baai over op pannenkoekijs, druipnat"
   }
  },
  {
   "date": "2026-11-15",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.0° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,0° W",
   "lat": 70.546,
   "lon": -68.973,
   "km": 2.8,
   "tempC": -21,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -372,19 +372,19 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Mum the climbing frame",
-  "text": "Mum lay on her side in the snow. \"Five minutes' peace,\" she said.\n\nOn her back: Lisa. On her tummy: Koen, paws in the air. On her head: Pim. \"Giddy up!\"\n\nShe let them. For a whole hour.\n\nThen she rolled over. Flump! All three slid off into the snow, lay where they landed, and fell asleep. Mum smiled. \"Five minutes' peace.\" The fox curled up nearby with its fluffy tail over its nose, like a scarf."
+  "title": "Mama het klimrek",
+  "text": "Mama lag op haar zij in de sneeuw. \"Vijf minuten rust,\" zei ze.\n\nOp haar rug: Lisa. Op haar buik: Koen, poten in de lucht. Op haar kop: Pim. \"Hup, paardje!\"\n\nZe liet ze hun gang gaan. Een heel uur lang.\n\nToen rolde ze om. Floep! Alle drie gleden ze de sneeuw in, bleven liggen waar ze landden en vielen in slaap. Mama glimlachte. \"Vijf minuten rust.\" Het vosje rolde zich vlakbij op, met zijn pluizige staart over zijn neus, als een sjaal."
  },
  {
   "date": "2026-11-16",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 68.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 68,9° W",
   "lat": 70.603,
   "lon": -68.906,
   "km": 6.8,
   "tempC": -20,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -392,25 +392,25 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Koen gets a new hat",
-  "text": "The wind shoved round plates of ice up the beach. Crunch, grind, crunch, like a giant eating crisps.\n\n\"Why are they round?\" asked Pim. Koen studied one. \"Waves bump them together until their corners wear off. Like sweets rattling in a jar.\"\n\nHe leaned closer. Whoosh! A gust flipped a plate right onto his head. Like a hat.\n\n\"Report, Professor?\" asked Lisa. Koen, from under the hat: \"Round.\"",
+  "title": "Koen krijgt een nieuwe hoed",
+  "text": "De wind schoof ronde ijsborden het strand op. Krak, knars, krak, als een reus die chips eet.\n\n\"Waarom zijn ze rond?\" vroeg Pim. Koen bestudeerde er een. \"Golven laten ze tegen elkaar botsen tot de hoekjes eraf zijn. Net als snoepjes die in een pot rammelen.\"\n\nHij boog dichterbij. Woesj! Een vlaag kieperde een bord precies op zijn kop. Als een hoed.\n\n\"Verslag, Professor?\" vroeg Lisa. Koen, onder de hoed: \"Rond.\"",
   "notes": [
    {
     "after": 3,
-    "text": "Koen vs. wind: 1–16. Pancake ice: round. Koen: also round."
+    "text": "Koen tegen de wind: 1–16. Pannenkoekijs: rond. Koen: ook rond."
    }
   ]
  },
  {
   "date": "2026-11-17",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 68.8° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 68,8° W",
   "lat": 70.627,
   "lon": -68.824,
   "km": 4,
   "tempC": -18,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -418,19 +418,19 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Paw, lean, back",
-  "text": "Past the pancakes lay new ice: thin, dark grey, smooth as glass. \"Can we go?\" asked Pim.\n\nLisa's way: copy Mum exactly. Paw. Lean. Back. And count the creaks. Creak, creak. \"Two. Too many.\"\n\nKoen's way: \"Dark ice is thin ice. Thin ice bends. Test only the pale bits.\" He stopped at the very same spot as Lisa.\n\nPim tested a pancake that was already lying on the beach. Stomp! It held. \"I did it!\" He looked round for applause."
+  "title": "Poot, leunen, terug",
+  "text": "Voorbij de pannenkoeken lag nieuw ijs: dun, donkergrijs, glad als glas. \"Mogen we?\" vroeg Pim.\n\nLisa's manier: Mama precies nadoen. Poot. Leunen. Terug. En de krakjes tellen. Kraak, kraak. \"Twee. Te veel.\"\n\nKoens manier: \"Donker ijs is dun ijs. Dun ijs buigt. Test alleen de lichte stukken.\" Hij stopte op precies hetzelfde plekje als Lisa.\n\nPim testte een pannenkoek die al op het strand lag. Stamp! Hij hield. \"Gelukt!\" Hij keek rond of er geklapt werd."
  },
  {
   "date": "2026-11-18",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 68.8° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 68,8° W",
   "lat": 70.571,
   "lon": -68.754,
   "km": 6.7,
   "tempC": -17,
-  "weather": "dark, clear, aurora",
+  "weather": "donker, helder, noorderlicht",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -438,25 +438,25 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "One loud pop",
-  "text": "The family came towards the houses again. HONK, went the truck. Mum looked at the lights for a long time, like someone deciding if a party is worth it.\n\nThen: POP! A cracker went off high over the beach. \"Eek!\" said Pim. All four turned and walked away. The fox turned too, very offended.\n\n\"Why are we so restless?\" asked Lisa. Koen sniffed. \"Because we can feel the ice coming. Very soon.\"",
+  "title": "Eén harde knal",
+  "text": "De familie kwam weer bij de huizen. TOET, deed de auto. Mama keek lang naar de lichten, als iemand die nadenkt of een feestje de moeite waard is.\n\nToen: KNAL! Hoog boven het strand ging een rotje af. \"Iek!\" zei Pim. Alle vier draaiden ze om en liepen weg. Het vosje draaide ook om, heel beledigd.\n\n\"Waarom zijn we zo onrustig?\" vroeg Lisa. Koen snuffelde. \"Omdat we het ijs voelen komen. Heel binnenkort.\"",
   "notes": [
    {
     "after": 2,
-    "text": "Bears: restless. Town: restless. Fox: offended."
+    "text": "Beren: onrustig. Dorp: onrustig. Vos: beledigd."
    }
   ]
  },
  {
   "date": "2026-11-19",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 68.6° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 68,6° W",
   "lat": 70.491,
   "lon": -68.638,
   "km": 9.9,
   "tempC": -19,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -464,23 +464,23 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "The eagle walks on water",
-  "text": "The bay froze across in the night. Grey ice, smooth and dark, as far as you can see. \"Can we go now?\" asked Pim. \"Not with three young,\" said Mum.\n\nPim lay with his nose on the ice. \"I can see seals!\" He couldn't.\n\nThen the Thursday eagle landed far out on the new ice. Tap, tap. Showing off. \"Not fair,\" said Lisa.\n\n\"An eagle weighs about as much as a bag of potatoes,\" said Koen. \"A bear weighs as much as a piano. Eagles win this one.\"",
+  "title": "De zeearend loopt over het water",
+  "text": "Vannacht is de baai dichtgevroren. Grijs ijs, glad en donker, zo ver je kunt kijken. \"Mogen we nu?\" vroeg Pim. \"Niet met drie jongen,\" zei Mama.\n\nPim lag met zijn neus op het ijs. \"Ik zie zeehonden!\" Dat kon hij niet.\n\nToen landde de donderdagarend ver weg op het nieuwe ijs. Tik, tik. Opschepper. \"Niet eerlijk,\" zei Lisa.\n\n\"Een zeearend weegt ongeveer zoveel als een zak aardappels,\" zei Koen. \"Een beer weegt zoveel als een piano. Deze ronde is voor de arenden.\"",
   "event": {
    "kind": "update",
-   "title": "The bay freezes across; too thin for a family yet"
+   "title": "De baai vriest dicht; nog te dun voor een familie"
   }
  },
  {
   "date": "2026-11-20",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 68.8° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 68,8° W",
   "lat": 70.556,
   "lon": -68.779,
   "km": 8.9,
   "tempC": -17,
-  "weather": "overcast, light snow",
+  "weather": "bewolkt, lichte sneeuw",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -488,14 +488,14 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Sam goes first, and through",
-  "text": "Sam marched onto the new ice. \"Ice! Mine!\" It held. It bent. It bent more. CRACK! Splash!\n\nA big white head in a black hole. \"Not again,\" said Sam.\n\nEvery time he climbed out, the edge broke. So he swam to thicker ice, spread his legs wide like a starfish, and slid out on his belly. Swoosh. \"Ha!\"\n\n\"Spreading your weight,\" said Koen from the beach. \"He did it right.\" \"Second try,\" said Lisa. Then Sam tried again. Of course he did.",
+  "title": "Sam gaat eerst, en erdoor",
+  "text": "Sam marcheerde het nieuwe ijs op. \"IJs! Van mij!\" Het hield. Het boog. Het boog nog meer. KRAK! Plons!\n\nEen grote witte kop in een zwart gat. \"Niet weer,\" zei Sam.\n\nElke keer dat hij eruit klom, brak de rand. Dus zwom hij naar dikker ijs, spreidde zijn poten als een zeester en schoof er op zijn buik uit. Roetsj. \"Ha!\"\n\n\"Je gewicht spreiden,\" zei Koen vanaf het strand. \"Hij deed het goed.\" \"Tweede poging,\" zei Lisa. Toen probeerde Sam het nog eens. Natuurlijk.",
   "notes": [
    {
     "after": 3,
-    "text": "Sam: through the ice, out of the ice, over the ice. All before lunch."
+    "text": "Sam: door het ijs, uit het ijs, over het ijs. Allemaal vóór de lunch."
    }
   ],
   "photos": [
@@ -506,17 +506,17 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sam breaks through the new ice, swims, and makes it"
+   "title": "Sam zakt door het nieuwe ijs, zwemt, en redt het"
   }
  },
  {
   "date": "2026-11-21",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 69.0° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 69,0° W",
   "lat": 70.571,
   "lon": -69.009,
   "km": 8.7,
   "tempC": -21,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -524,25 +524,25 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Pim discovers sliding",
-  "text": "The ice by the beach was covered in frost flowers, tiny feathery crystals, like a field of little ferns. \"Pretty,\" said Pim.\n\nHe stepped onto it. Slip! Down he went. He got up. Slip! He looked at his paws. Then he slid again, on purpose. \"WHEEE!\"\n\nLisa stood at the edge, arms folded, so to speak. \"Recruits stay close to their Cadet.\" \"Wheee!\" said Pim, a bit closer.\n\nKoen caught the only puff of wind all day. It lasted one sneeze. \"Recorded.\"",
+  "title": "Pim ontdekt glijden",
+  "text": "Het ijs bij het strand zat vol ijsbloemen, piepkleine veertjes van kristal, als een veld met varentjes. \"Mooi,\" zei Pim.\n\nHij stapte erop. Glij! Daar ging hij. Hij stond op. Glij! Hij keek naar zijn poten. Toen gleed hij nog een keer, expres. \"JOEHOE!\"\n\nLisa stond aan de rand, armen over elkaar, zogezegd. \"Rekruten blijven dicht bij hun Cadet.\" \"Joehoe!\" zei Pim, een stukje dichterbij.\n\nKoen ving het enige zuchtje wind van de dag. Het duurde één nies. \"Vastgelegd.\"",
   "notes": [
    {
     "after": 3,
-    "text": "Koen vs. wind: 1–17."
+    "text": "Koen tegen de wind: 1–17."
    }
   ]
  },
  {
   "date": "2026-11-22",
-  "place": "land, Baffin Island near Clyde River, 70.6° N 68.8° W",
+  "place": "land, Baffineiland bij Clyde River, 70,6° N 68,8° W",
   "lat": 70.605,
   "lon": -68.83,
   "km": 7.6,
   "tempC": -22,
-  "weather": "dark, clear, aurora",
+  "weather": "donker, helder, noorderlicht",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -550,23 +550,23 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "See you soon, sun",
-  "text": "At noon the sun peeked over the hills. A thin orange line, like someone waving from a train.\n\n\"Bye, sun!\" said Lisa. \"Where's it going?\" asked Pim.\n\n\"Nowhere,\" said Koen. \"In winter our part of the Earth tilts away from it. It'll be back in late January.\"\n\n\"That's AGES,\" said Pim. Mum nuzzled him. \"Then we'll have the stars.\" The sun went down. Pim waved anyway, just in case it could see.",
+  "title": "Tot gauw, zon",
+  "text": "Om twaalf uur 's middags gluurde de zon over de heuvels. Een dun oranje streepje, als iemand die zwaait vanuit een trein.\n\n\"Dag, zon!\" zei Lisa. \"Waar gaat hij heen?\" vroeg Pim.\n\n\"Nergens,\" zei Koen. \"In de winter kantelt ons stukje aarde van de zon weg. Eind januari is hij terug.\"\n\n\"Dat is EEUWEN,\" zei Pim. Mama snuffelde aan hem. \"Dan hebben we de sterren.\" De zon ging onder. Pim zwaaide toch, voor het geval hij het kon zien.",
   "event": {
    "kind": "event",
-   "title": "Sam has a seal; the sun's last day at Clyde River"
+   "title": "Sam heeft een zeehond; de laatste zonnedag bij Clyde River"
   }
  },
  {
   "date": "2026-11-23",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.0° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,0° W",
   "lat": 70.542,
   "lon": -68.977,
   "km": 8.8,
   "tempC": -21,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -574,19 +574,19 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Chase in the blue noon",
-  "text": "No sun at all. At noon the sky went deep blue. The snow went blue. The bears went blue. \"We're living inside a blueberry!\" said Pim.\n\nThe cubs invented a game. Lisa runs. Koen chases Lisa. Pim chases Koen. Then Lisa turns and chases them all! Round and round Mum.\n\nThe fox joined in its own way: a little circle when they ran, sitting when they stopped.\n\n\"Who won?\" asked Pim. \"Everyone,\" said Lisa. \"That's the rule.\""
+  "title": "Tikkertje in de blauwe middag",
+  "text": "Helemaal geen zon. Om twaalf uur werd de lucht diepblauw. De sneeuw werd blauw. De beren werden blauw. \"We wonen in een bosbes!\" zei Pim.\n\nDe welpen bedachten een spel. Lisa rent. Koen zit achter Lisa aan. Pim zit achter Koen aan. Dan draait Lisa om en zit ze achter allemaal aan! Rondjes om Mama.\n\nHet vosje deed op zijn eigen manier mee: een rondje als zij renden, zitten als zij stopten.\n\n\"Wie heeft er gewonnen?\" vroeg Pim. \"Iedereen,\" zei Lisa. \"Dat is de regel.\""
  },
  {
   "date": "2026-11-24",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 68.9° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 68,9° W",
   "lat": 70.476,
   "lon": -68.865,
   "km": 8.4,
   "tempC": -20,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -594,19 +594,19 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Mum says \"I know, I know\"",
-  "text": "Glittery ice fog everywhere. The family wandered to the edge of town again, near the boats pulled up for winter.\n\nHONK. Mum looked at the truck the way you look at an alarm clock on a Saturday. \"I know, I know.\"\n\n\"Are we visiting?\" asked Pim. \"No,\" said Lisa. \"Mum's looking for the best spot to walk out on the ice. Town is just in the way.\"\n\n\"Bears often gather where the ice forms first,\" said Koen. \"And it's nearly here.\""
+  "title": "Mama zegt \"ja, ja, ik weet het\"",
+  "text": "Overal glinsterende ijsmist. De familie zwierf weer naar de rand van het dorp, bij de boten die voor de winter op de kant lagen.\n\nTOET. Mama keek naar de auto zoals jij op zaterdag naar de wekker kijkt. \"Ja, ja, ik weet het.\"\n\n\"Gaan we op visite?\" vroeg Pim. \"Nee,\" zei Lisa. \"Mama zoekt de beste plek om het ijs op te lopen. Het dorp zit gewoon in de weg.\"\n\n\"Beren verzamelen zich vaak waar het ijs het eerst komt,\" zei Koen. \"En het is er bijna.\""
  },
  {
   "date": "2026-11-25",
-  "place": "land, Baffin Island near Clyde River, 70.5° N 69.1° W",
+  "place": "land, Baffineiland bij Clyde River, 70,5° N 69,1° W",
   "lat": 70.507,
   "lon": -69.07,
   "km": 8.3,
   "tempC": -17,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -614,29 +614,29 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Pim packs his suitcase",
-  "text": "Nobody played today. Mum stood at the ice edge, facing out. \"Tomorrow,\" she said.\n\nPim went back and dug up his antler. He carried it to a flat rock above the beach. He looked at it for a long time.\n\n\"Are you bringing it?\" asked Lisa. Pim shook his head. \"It stays here. Safe. For later.\"\n\n\"Bears travel light,\" said Koen. \"Everything we need is under our fur.\" Pim patted the antler. \"Wait for me,\" he said.",
+  "title": "Pim pakt zijn koffer",
+  "text": "Niemand speelde vandaag. Mama stond aan de ijsrand en keek naar buiten. \"Morgen,\" zei ze.\n\nPim ging terug en groef zijn gewei op. Hij droeg het naar een platte steen boven het strand. Hij keek er heel lang naar.\n\n\"Neem je het mee?\" vroeg Lisa. Pim schudde zijn kop. \"Het blijft hier. Veilig. Voor later.\"\n\n\"Beren reizen licht,\" zei Koen. \"Alles wat we nodig hebben, zit onder onze vacht.\" Pim klopte op het gewei. \"Wacht op me,\" zei hij.",
   "notes": [
    {
     "after": 3,
-    "text": "Antler: left on a rock. Waiting."
+    "text": "Gewei: op een steen gelegd. Het wacht."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Pim leaves his caribou antler on the beach"
+   "title": "Pim laat zijn gewei achter op het strand"
   }
  },
  {
   "date": "2026-11-26",
-  "place": "fast ice off Clyde River, 70.3° N 68.5° W",
+  "place": "vast ijs bij Clyde River, 70,3° N 68,5° W",
   "lat": 70.303,
   "lon": -68.527,
   "km": 30.4,
   "tempC": -17,
-  "weather": "clear, wind 10 m/s",
+  "weather": "helder, wind 10 m/s",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -644,15 +644,15 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Four bears step onto the ice",
-  "previously": "Pim left his antler safe on a rock.",
-  "text": "Mum stopped at the edge of the new ice. Everyone looked at Koen. \"Report, Professor?\" asked Lisa.\n\nKoen pressed a paw on it. It bent, just a little. \"Bendy is fine. New sea ice holds tiny pockets of salty water. It bends before it breaks.\"\n\nMum walked out. And didn't stop! Lisa, Koen, then Pim, hurrying. The fox trotted behind. Above them the Thursday eagle circled once. About time!",
+  "title": "Vier beren stappen het ijs op",
+  "previously": "Pim liet zijn gewei veilig achter op een steen.",
+  "text": "Mama bleef staan aan de rand van het nieuwe ijs. Iedereen keek naar Koen. \"Verslag, Professor?\" vroeg Lisa.\n\nKoen drukte er een poot op. Het boog, een klein beetje. \"Buigen is prima. Nieuw zee-ijs zit vol piepkleine zakjes zout water. Het buigt voordat het breekt.\"\n\nMama liep het ijs op. En stopte niet! Lisa, Koen, en dan Pim, haastig. Het vosje draafde erachteraan. Boven hen cirkelde de donderdagarend één rondje. Werd tijd!",
   "notes": [
    {
     "after": 2,
-    "text": "Koen vs. wind: 1–18."
+    "text": "Koen tegen de wind: 1–18."
    }
   ],
   "photos": [
@@ -663,17 +663,17 @@
   ],
   "event": {
    "kind": "event",
-   "title": "The family walks out onto the new fast ice"
+   "title": "De familie wandelt het nieuwe ijs op"
   }
  },
  {
   "date": "2026-11-27",
-  "place": "fast ice off Clyde River, 70.5° N 68.0° W",
+  "place": "vast ijs bij Clyde River, 70,5° N 68,0° W",
   "lat": 70.476,
   "lon": -67.957,
   "km": 28.7,
   "tempC": -19,
-  "weather": "twilight, calm",
+  "weather": "schemer, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -681,19 +681,19 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Mum's first breathing hole",
-  "text": "Far out on the ice, Mum stopped at a small dark hole and stood very, very still.\n\n\"What is it?\" whispered Pim. \"A breathing hole,\" whispered Koen. \"Seals swim under the ice, but they need air. They keep little holes open with their claws.\"\n\n\"And now?\" \"Now we wait.\" \"How long?\" \"Long.\"\n\nPim lasted one minute. Then he threw himself on his belly and slid away, spinning slowly. Wheee! Lisa trotted after him, sighing like a babysitter."
+  "title": "Mama's eerste ademgat",
+  "text": "Ver op het ijs stopte Mama bij een klein donker gat en stond heel, heel stil.\n\n\"Wat is dat?\" fluisterde Pim. \"Een ademgat,\" fluisterde Koen. \"Zeehonden zwemmen onder het ijs, maar ze hebben lucht nodig. Ze houden kleine gaatjes open met hun nagels.\"\n\n\"En nu?\" \"Nu wachten we.\" \"Hoe lang?\" \"Lang.\"\n\nPim hield het één minuut vol. Toen plofte hij op zijn buik en gleed weg, langzaam rondjes draaiend. Joehoe! Lisa draafde hem achterna, zuchtend als een oppas."
  },
  {
   "date": "2026-11-28",
-  "place": "fast ice off Clyde River, 70.7° N 68.0° W",
+  "place": "vast ijs bij Clyde River, 70,7° N 68,0° W",
   "lat": 70.732,
   "lon": -67.973,
   "km": 28.4,
   "tempC": -19,
-  "weather": "dark, clear, aurora",
+  "weather": "donker, helder, noorderlicht",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -701,14 +701,14 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "The seal who ducked",
-  "text": "Mum lay flat beside the breathing hole. The cubs lay behind her. Shh.\n\nBloop! A seal popped up right under Mum's nose. Whiskers. Big eyes. It looked at Mum. Mum looked at it.\n\nAnd it ducked. Gone. \"RUDE!\" said Pim.\n\n\"Ringed seals have big eyes and sharp ears,\" said Koen. \"Catching one takes stillness. And luck.\" Mum put her chin back down. She has the stillness. She's waiting for the luck.",
+  "title": "De zeehond die dook",
+  "text": "Mama lag plat naast het ademgat. De welpen lagen achter haar. Ssst.\n\nBloep! Vlak onder Mama's neus kwam een zeehond boven. Snorharen. Grote ogen. Hij keek naar Mama. Mama keek naar hem.\n\nEn hij dook. Weg. \"ONBELEEFD!\" zei Pim.\n\n\"Ringelrobben hebben grote ogen en scherpe oren,\" zei Koen. \"Om er een te vangen heb je stilte nodig. En geluk.\" Mama legde haar kin weer neer. De stilte heeft ze. Nu nog het geluk.",
   "notes": [
    {
     "after": 3,
-    "text": "Koen vs. wind: 1–19."
+    "text": "Koen tegen de wind: 1–19."
    }
   ],
   "photos": [
@@ -719,17 +719,17 @@
   ],
   "event": {
    "kind": "event",
-   "title": "The young slide on new ice; first breathing holes"
+   "title": "Glijden op nieuw ijs; de eerste ademgaten"
   }
  },
  {
   "date": "2026-11-29",
-  "place": "fast ice off Clyde River, 70.7° N 67.8° W",
+  "place": "vast ijs bij Clyde River, 70,7° N 67,8° W",
   "lat": 70.706,
   "lon": -67.766,
   "km": 8.1,
   "tempC": -20,
-  "weather": "clear, calm",
+  "weather": "helder, windstil",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -737,40 +737,40 @@
   },
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Who sneezed?",
-  "text": "Same hole. Same stillness. The cubs lay behind Mum. Almost still.\n\nBloop. Whiskers. Nose. A breath. Mum's paw came up. And at exactly that moment... \"ACHOO!\"\n\nThe seal vanished. Gone.\n\n\"It was Koen,\" said Pim. \"It was Pim,\" said Koen. \"It was both of you,\" said Lisa, writing it down. Down in the water, the seal giggled. He's the seal who always escapes now. Twice!",
+  "title": "Wie niesde er?",
+  "text": "Zelfde gat. Zelfde stilte. De welpen lagen achter Mama. Bijna stil.\n\nBloep. Snorharen. Neus. Een ademhaling. Mama's poot ging omhoog. En precies op dat moment... \"HATSJOE!\"\n\nDe zeehond verdween. Weg.\n\n\"Het was Koen,\" zei Pim. \"Het was Pim,\" zei Koen. \"Het was jullie allebei,\" zei Lisa, en ze schreef het op. Beneden in het water giechelde de zeehond. Hij is nu de zeehond die altijd ontsnapt. Al twee keer!",
   "notes": [
    {
     "after": 3,
-    "text": "The seal who always escapes: two. Bears: none. Fox: hopeful."
+    "text": "De zeehond die altijd ontsnapt: twee. Beren: nul. Vos: hoopvol."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "The seal who always escapes, escapes"
+   "title": "De zeehond die altijd ontsnapt, ontsnapt"
   }
  },
  {
   "date": "2026-11-30",
-  "place": "fast ice off Clyde River, 70.8° N 67.6° W",
+  "place": "vast ijs bij Clyde River, 70,8° N 67,6° W",
   "lat": 70.816,
   "lon": -67.621,
   "km": 13.4,
   "tempC": -19,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "normal",
   "chapter": {
    "n": 1,
-   "title": "Camping on the Coast"
+   "title": "Kamperen aan de kust"
   },
-  "title": "Ninety days of waiting, done",
-  "text": "\"Season report,\" said Lisa, standing tall on the new ice.\n\n\"Names: four. Recruits: one. Antlers: one, waiting on a rock. Seals caught: none. Seals that giggled: one.\"\n\n\"Koen against the wind?\" Koen sighed. \"One win. Nineteen results.\" \"Results are good,\" said Mum.\n\nBehind them the land was dark. In front, the ice went on and on, under the stars. \"Tomorrow,\" said Pim, \"we start a new page.\" For once, he was exactly right.",
+  "title": "Negentig dagen wachten, klaar",
+  "text": "\"Seizoensverslag,\" zei Lisa, kaarsrecht op het nieuwe ijs.\n\n\"Namen: vier. Rekruten: één. Geweien: één, wachtend op een steen. Zeehonden gevangen: nul. Zeehonden die giechelden: één.\"\n\n\"Koen tegen de wind?\" Koen zuchtte. \"Eén winst. Negentien uitkomsten.\" \"Uitkomsten zijn goed,\" zei Mama.\n\nAchter hen lag het land in het donker. Voor hen ging het ijs maar door, onder de sterren. \"Morgen,\" zei Pim, \"beginnen we een nieuwe bladzijde.\" Voor één keer had hij helemaal gelijk.",
   "notes": [
    {
     "after": 3,
-    "text": "Koen vs. wind, season one: 1–19."
+    "text": "Koen tegen de wind, seizoen één: 1–19."
    }
   ],
   "photos": [

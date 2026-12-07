@@ -32,15 +32,15 @@ function json(body, status = 200) {
 // A post's title: its diary heading, or (while a month is still being written) the place without its coordinates.
 export function postTitle(e) {
   if (e.title) return e.title;
-  const p = String(e.place || '').replace(/,?\s*\d+(\.\d+)?° [NS] \d+(\.\d+)?° [EW]\s*$/, '').trim();
-  return p ? p[0].toUpperCase() + p.slice(1) : 'Field note';
+  const p = String(e.place || '').replace(/,?\s*\d+([.,]\d+)?° [NS] \d+([.,]\d+)?° [EW]\s*$/, '').trim();
+  return p ? p[0].toUpperCase() + p.slice(1) : 'Veldnotitie';
 }
 
 // The first lines of a post for the feed: its first paragraph of story (a time stamp, if any, dropped); else the
 // Previously line.
 export function excerpt(e, max = 160) {
   const story = String(e.text || '').split(/\n\s*\n/).map((t) => t.trim().replace(/^\d{2}:\d{2}\s+/, '')).find(Boolean);
-  let s = story || (e.previously ? `Previously ${e.previously}` : '');
+  let s = story || (e.previously ? `Eerder: ${e.previously}` : '');
   s = s.replace(/\s+/g, ' ').trim();
   if (s.length > max) s = `${s.slice(0, max).replace(/[\s,;:.]+\S*$/, '')}…`;
   return s;
@@ -67,11 +67,11 @@ export function handleApi(url, now = Date.now(), entries = ENTRIES) {
   const m = /^\/api\/day\/(\d{4}-\d{2}-\d{2})$/.exec(url.pathname);
   if (m) {
     const e = days.find((d) => d.date === m[1]);
-    if (!e) return json({ error: 'No entry for that day yet.' }, 404);
+    if (!e) return json({ error: 'Voor die dag is er nog geen verhaal.' }, 404);
     const { kind, ...rest } = e;
     return json({ ...rest, day: dayNumber(e.date) });
   }
-  return json({ error: 'Not found.' }, 404);
+  return json({ error: 'Niet gevonden.' }, 404);
 }
 
 // A diary photo is public/photos/<date>-<n>-<key>.webp, the key a hash of the file: its name is given out only
@@ -80,7 +80,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname.startsWith('/api/')) {
-      if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'GET only.' }, 405);
+      if (request.method !== 'GET' && request.method !== 'HEAD') return json({ error: 'Alleen GET.' }, 405);
       return handleApi(url);
     }
     return env.ASSETS.fetch(request);

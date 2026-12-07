@@ -1,16 +1,16 @@
 [
  {
   "date": "2026-12-01",
-  "place": "fast ice off Clyde River, 70.8° N 67.6° W",
+  "place": "vast ijs bij Clyde River, 70,8° N 67,6° W",
   "lat": 70.75,
   "lon": -67.6,
   "km": 7.4,
   "tempC": -24,
-  "weather": "clear, calm, blue noon",
+  "weather": "helder, windstil, blauwe middag",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice",
+   "title": "Logeerpartij op het ijs",
    "opens": true
   },
   "title": "Sleepover on the ice",
@@ -29,21 +29,21 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Day 91: the long night begins, four bears on new ice"
+   "title": "Dag 91: de lange nacht begint, vier beren op het ijs"
   }
  },
  {
   "date": "2026-12-02",
-  "place": "sea ice, 70.9° N 66.8° W",
+  "place": "zee-ijs, 70,9° N 66,8° W",
   "lat": 70.856,
   "lon": -66.845,
   "km": 30,
   "tempC": -29,
-  "weather": "clear, aurora",
+  "weather": "helder, noorderlicht",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Who bit Mum's ear in the night?",
   "text": "In the middle of the night, Mum jumped up. \"OW!\"\n\nThree cubs, all fast asleep. Very fast asleep. Too fast asleep.\n\n\"Who bit my ear?\" Lisa opened one eye. \"Not me. I was on duty.\" Koen opened one eye. \"Not me. I was asleep. Probably.\" Pim kept both eyes shut. \"I was guarding it,\" he mumbled.\n\nAbove them, green northern lights rippled across the sky. Mum lay down again, ear tucked away. Pim smiled in his sleep.",
@@ -56,12 +56,12 @@
  },
  {
   "date": "2026-12-03",
-  "place": "sea ice, 71.1° N 66.7° W",
+  "place": "zee-ijs, 71,1° N 66,7° W",
   "lat": 71.077,
   "lon": -66.737,
   "km": 24.8,
   "tempC": -25,
-  "weather": "overcast, wind 10 m/s",
+  "weather": "bewolkt, wind 10 m/s",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -69,7 +69,7 @@
   },
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Follow the leader",
   "text": "\"Follow me!\" said Lisa, and climbed over a ridge of ice. Crunch, crunch.\n\nKoen didn't follow. He made a loop downwind, nose first. \"Smells first, ridges later.\" Pim didn't follow either. He visited every lump of ice. \"Hello, lump. Hello, other lump.\"\n\nMum walked straight on. Three cubs, three paths, one Mum. They all caught up at the next stop. Mostly.\n\nIt was Thursday. Did the eagle come? Nobody noticed. Too busy.",
@@ -87,57 +87,57 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Tracks of four: all three young alive"
+   "title": "Sporen van vier: alle drie welpen zijn er"
   }
  },
  {
   "date": "2026-12-04",
-  "place": "sea ice, 71.2° N 66.5° W",
+  "place": "zee-ijs, 71,2° N 66,5° W",
   "lat": 71.172,
   "lon": -66.512,
   "km": 13.4,
   "tempC": -27,
-  "weather": "clear, calm, blue noon",
+  "weather": "helder, windstil, blauwe middag",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Three helpers not helping",
   "text": "Mum found a seal's breathing hole by smell and lay down beside it. Still. Silent. Waiting.\n\n\"Can we help?\" asked Pim. \"Yes,\" said Mum. \"By being still.\"\n\nThey sniffed the hole. They walked round it. Koen sneezed into it. Achoo! Pim sat on it. \"Is this helping?\"\n\n\"That's like sitting on the doorbell,\" said Koen. Mum got up, sighed the sigh of every parent, and walked to a hole far, far away.",
   "event": {
    "kind": "update",
-   "title": "Lean after the wait on land; three young fidget at holes"
+   "title": "Mager na het wachten; drie welpen wiebelen bij de gaten"
   }
  },
  {
   "date": "2026-12-05",
-  "place": "sea ice, 71.2° N 66.5° W",
+  "place": "zee-ijs, 71,2° N 66,5° W",
   "lat": 71.187,
   "lon": -66.473,
   "km": 2.1,
   "tempC": -20,
-  "weather": "storm, north wind 25 m/s, no visibility",
+  "weather": "storm, noordenwind 25 m/s, geen zicht",
   "kind": "storm",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Mum is the bed now",
   "text": "A big snowy storm! Mum lay down with her back to the wind. \"Everybody in!\"\n\nThree cubs snuggled against her tummy. Pim in the middle. \"Because I'm the smallest?\" \"Because I said so,\" said Lisa.\n\nSnow piled up on top, like a duvet. \"Snow is full of tiny air pockets,\" said Koen sleepily. \"It keeps the heat in.\"\n\n\"Five stars,\" mumbled Pim. \"Would sleep again.\" Outside the storm howled. Inside, four bears snored."
  },
  {
   "date": "2026-12-06",
-  "place": "sea ice, 71.2° N 66.5° W",
+  "place": "zee-ijs, 71,2° N 66,5° W",
   "lat": 71.217,
   "lon": -66.543,
   "km": 4.2,
   "tempC": -17,
-  "weather": "dark, light snow",
+  "weather": "donker, lichte sneeuw",
   "kind": "rest",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Mum's lie-in",
   "text": "The storm was over. Mum wanted a lie-in. \"Just one more hour,\" she said.\n\nPim climbed on her head. \"I'm the king!\" Koen slid down her shoulder. Swoosh. \"Testing the slope.\" Lisa stood by, very serious. \"Stop it, both of you.\"\n\nMum kept her eyes shut. Wobble, wobble.\n\nThen Lisa climbed on too. \"Inspecting,\" she said. Mum sighed. And tomorrow? Koen and Pim were whispering about a secret plan.",
@@ -150,16 +150,16 @@
  },
  {
   "date": "2026-12-07",
-  "place": "sea ice, 71.1° N 66.8° W",
+  "place": "zee-ijs, 71,1° N 66,8° W",
   "lat": 71.081,
   "lon": -66.795,
   "km": 17.6,
   "tempC": -18,
-  "weather": "dark, overcast",
+  "weather": "donker, bewolkt",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Major Lisa! (She skipped a few ranks)",
   "previously": "Koen and Pim had a secret plan.",
@@ -182,38 +182,38 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Lisa skips five ranks: Cadet to Major",
-   "rank": "Major"
+   "title": "Lisa slaat vijf rangen over: van Cadet naar Majoor",
+   "rank": "Majoor"
   }
  },
  {
   "date": "2026-12-08",
-  "place": "sea ice, 71.2° N 66.6° W",
+  "place": "zee-ijs, 71,2° N 66,6° W",
   "lat": 71.174,
   "lon": -66.607,
   "km": 12.4,
   "tempC": -18,
-  "weather": "clear, aurora",
+  "weather": "helder, noorderlicht",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Ten steps behind",
   "text": "\"Is the fox still following us?\" asked Pim. Lisa looked back. Ten steps behind: a small white fox, looking at the sky. \"Yes.\"\n\n\"Arctic foxes walk hundreds of miles over the sea ice in winter,\" said Koen, \"just to tidy up a bear's leftovers.\"\n\nPim marched back. \"I'm guarding the family from you!\" The fox looked at him. Pim is bigger than the fox. The fox is much better at this. It sat down and smiled. Pim sat down too. Neither moved."
  },
  {
   "date": "2026-12-09",
-  "place": "sea ice, 71.2° N 66.6° W",
+  "place": "zee-ijs, 71,2° N 66,6° W",
   "lat": 71.181,
   "lon": -66.581,
   "km": 1.2,
   "tempC": -23,
-  "weather": "dark, overcast",
+  "weather": "donker, bewolkt",
   "kind": "kill",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Dinner is served!",
   "text": "Splash! Crunch! Mum caught a ringed seal! \"DINNER!\"\n\nLisa dived in with no manners. Then she remembered, and made room for Pim. \"Recruits first. Well, second.\"\n\nPim ate as if he'd caught it himself. \"I helped,\" he said. \"You sat on a hole,\" said Lisa.\n\nKoen arrived late. \"I was checking the weather.\" \"And?\" \"Lovely weather for blubber.\" In winter a seal is wrapped in blubber, a thick coat of fat. For a bear, it's like cake, but warmer.",
@@ -225,21 +225,21 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Mum's first seal of the winter"
+   "title": "Mama's eerste zeehond van de winter"
   }
  },
  {
   "date": "2026-12-10",
-  "place": "sea ice, 71.2° N 66.6° W",
+  "place": "zee-ijs, 71,2° N 66,6° W",
   "lat": 71.208,
   "lon": -66.56,
   "km": 3.1,
   "tempC": -23,
-  "weather": "dark, clear, calm",
+  "weather": "donker, helder, windstil",
   "kind": "rest",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Head office comes to inspect",
   "text": "A big bird glided over the frozen bay. Broad wings. White tail. \"Head office!\" whispered Major Lisa. \"Everybody look busy.\"\n\nKoen looked busy measuring the wind. Pim looked busy spinning round and round. Thud. Pim sat down, dizzy.\n\n\"Actually, most eagles of his kind fly south for the winter,\" said Koen. The eagle circled once over Lisa, looked for a long time, and drifted off.\n\n\"He approved,\" said Lisa. \"He didn't say anything,\" said Pim. \"Exactly,\" said Lisa.",
@@ -251,33 +251,33 @@
   ],
   "event": {
    "kind": "event",
-   "title": "The Thursday eagle follows them out over the ice"
+   "title": "De donderdagarend volgt ze het ijs op"
   }
  },
  {
   "date": "2026-12-11",
-  "place": "sea ice, 71.4° N 66.6° W",
+  "place": "zee-ijs, 71,4° N 66,6° W",
   "lat": 71.378,
   "lon": -66.637,
   "km": 19.1,
   "tempC": -22,
-  "weather": "dark, clear, calm",
+  "weather": "donker, helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Stop, start, stop, start",
   "text": "Walking day. Lisa ran ahead. \"Ridge clear!\" Koen stopped. \"Wind check.\" Pim stopped. \"Interesting snow!\"\n\nMum stopped. Everybody caught up. Mum walked. Lisa ran ahead. Koen stopped. Pim stopped.\n\n\"Are we there yet?\" asked Pim. \"Where?\" said Mum. \"Anywhere.\"\n\nMum counted to three. Then to three again. That's the walk every parent knows: the walk of children who keep running off. The fox ten steps behind did it perfectly."
  },
  {
   "date": "2026-12-12",
-  "place": "sea ice, 71.3° N 66.3° W",
+  "place": "zee-ijs, 71,3° N 66,3° W",
   "lat": 71.3,
   "lon": -66.314,
   "km": 14.4,
   "tempC": -21,
-  "weather": "overcast, wind 10 m/s",
+  "weather": "bewolkt, wind 10 m/s",
   "kind": "normal",
   "cubs": {
    "count": 3,
@@ -285,7 +285,7 @@
   },
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Sam crashes the party",
   "text": "The family lay at a breathing hole. Mum flat as a rug. The cubs almost still. Shh.\n\nZOOM! Sam came racing across the ice. \"Seal! Mine!\" He jumped onto the hole. CRASH! Up he came with a seal. \"Ta-da!\"\n\n\"Very good,\" said Koen. \"And now every seal for miles has heard you. They feel thumps through the ice.\"\n\nSam was already gone. Nobody else ate today. A gust sat Koen down while he was explaining.",
@@ -297,41 +297,41 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sam on the ice at last: he charges in and grabs the seal"
+   "title": "Sam eindelijk op het ijs: hij stormt erop af en grijpt"
   }
  },
  {
   "date": "2026-12-13",
-  "place": "sea ice, 71.4° N 66.2° W",
+  "place": "zee-ijs, 71,4° N 66,2° W",
   "lat": 71.443,
   "lon": -66.215,
   "km": 16.2,
   "tempC": -25,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Pim tries to be Sam",
   "text": "Pim watched Sam zoom off. Then he zoomed too. \"I'm Sam! Zoom! Mine! Bye!\" He ran at a lump of snow. Crash! \"Ta-da!\"\n\n\"What did you catch?\" asked Lisa. Pim looked. Snow. \"A very good snow.\"\n\nLisa fetched him back. \"Can I be Sam again tomorrow?\" asked Pim. \"You can be Pim,\" said Lisa. \"Pim is good.\"\n\nPim thought about it. \"Pim,\" he decided, \"goes zoom too. A bit.\"",
   "event": {
    "kind": "event",
-   "title": "Sam's charge told to Naja: he goes zoom, she says"
+   "title": "Naja hoort van Sam: die gaat zoef, zegt ze"
   }
  },
  {
   "date": "2026-12-14",
-  "place": "sea ice, 72.0° N 65.3° W",
+  "place": "zee-ijs, 72,0° N 65,3° W",
   "lat": 71.954,
   "lon": -65.299,
   "km": 65.3,
   "tempC": -28,
-  "weather": "dark, light snow",
+  "weather": "donker, lichte sneeuw",
   "kind": "long",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "The ice road (with snacks)",
   "text": "\"Look!\" said Lisa. A long, smooth road of ice! A crack had frozen overnight into new ice. No bumps. No deep snow.\n\n\"Seals like new ice,\" said Koen. \"They make new breathing holes in it. It's a road with snack stops.\"\n\nOff they went, the longest, straightest walk yet. \"Are we there yet?\" asked Lisa. \"Are we there yet?\" asked Koen.\n\nPim didn't ask. Pim just sat down in the middle of the road. \"I'm there.\"",
@@ -349,37 +349,37 @@
   ],
   "event": {
    "kind": "event",
-   "title": "65.3 km in one day along a frozen lead"
+   "title": "65,3 km in één dag langs een bevroren wak"
   }
  },
  {
   "date": "2026-12-15",
-  "place": "sea ice, 72.1° N 65.1° W",
+  "place": "zee-ijs, 72,1° N 65,1° W",
   "lat": 72.126,
   "lon": -65.052,
   "km": 20.9,
   "tempC": -29,
-  "weather": "clear, aurora",
+  "weather": "helder, noorderlicht",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Koen tries to catch the sky",
   "text": "The northern lights came out, green with a pink edge. \"Can we catch them?\" asked Pim.\n\n\"No,\" said Koen. \"They glow far above where planes fly, where tiny bits from the Sun hit the air.\"\n\n\"Are you sure?\" Koen thought. \"A good scientist checks.\" He made one careful jump. Boing. \"Result: out of reach. As predicted.\"\n\nPim jumped too. Boing! He landed on Koen. \"Result,\" said Koen from underneath, \"Pim.\""
  },
  {
   "date": "2026-12-16",
-  "place": "sea ice, 72.0° N 65.4° W",
+  "place": "zee-ijs, 72,0° N 65,4° W",
   "lat": 72.033,
   "lon": -65.412,
   "km": 16.1,
   "tempC": -33,
-  "weather": "overcast, wind 10 m/s",
+  "weather": "bewolkt, wind 10 m/s",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Hot chocolate, bear style",
   "text": "The coldest day yet. The wind sneaked into every gap. \"Brrr,\" said Pim.\n\n\"Grown bears are wrapped so well that running makes them too hot,\" said Koen. \"But cubs are smaller. Small bodies cool down fast.\"\n\n\"So what do we do?\" \"We do this,\" said Mum. She lay down behind an ice wall. Three cubs squashed against her tummy and drank her rich, warm milk.\n\n\"Hot chocolate,\" sighed Pim. Mum lay there like a radiator with a fan club.",
@@ -391,37 +391,37 @@
   ],
   "event": {
    "kind": "update",
-   "title": "Coldest day: four bears tucked behind ridges"
+   "title": "Koudste dag: vier beren achter de ijsruggen"
   }
  },
  {
   "date": "2026-12-17",
-  "place": "sea ice, 72.1° N 65.5° W",
+  "place": "zee-ijs, 72,1° N 65,5° W",
   "lat": 72.078,
   "lon": -65.463,
   "km": 5.2,
   "tempC": -32,
-  "weather": "clear, calm, blue noon",
+  "weather": "helder, windstil, blauwe middag",
   "kind": "rest",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "The eagle marks the homework",
   "text": "At noon the sky was deep blue. Slow circles above the ice: the Thursday eagle!\n\nHe looked down at the family the way a teacher looks at homework. Lisa sat up straight. Koen stopped sniffing. Pim waved.\n\nThe eagle drifted off. \"What did we get?\" asked Pim. \"A B,\" said Lisa. \"Maybe a B plus,\" said Koen.\n\n\"I got an A,\" said Pim. \"I waved.\" Nobody could argue with that."
  },
  {
   "date": "2026-12-18",
-  "place": "sea ice, 72.1° N 65.7° W",
+  "place": "zee-ijs, 72,1° N 65,7° W",
   "lat": 72.135,
   "lon": -65.731,
   "km": 11.2,
   "tempC": -26,
-  "weather": "dark, light snow",
+  "weather": "donker, lichte sneeuw",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "The seal who heard a sneeze",
   "text": "Mum lay at a hole. A seal swam up. Closer. Closer...\n\n\"Ah... ah...\" Koen's nose wrinkled. \"Don't,\" whispered Lisa. \"ACHOO!\"\n\nWhoosh! The seal shot away. \"Seals hear brilliantly underwater,\" said Koen, wiping his nose. \"Even a tiny sneeze is a doorbell.\"\n\n\"That was not tiny,\" said Lisa. Down in the water, the seal giggled. Mum stood up. \"Same hole tomorrow,\" she said. \"And nobody sneezes.\"",
@@ -434,58 +434,58 @@
  },
  {
   "date": "2026-12-19",
-  "place": "sea ice, 72.2° N 65.6° W",
+  "place": "zee-ijs, 72,2° N 65,6° W",
   "lat": 72.23,
   "lon": -65.578,
   "km": 11.8,
   "tempC": -28,
-  "weather": "dark, overcast",
+  "weather": "donker, bewolkt",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "The fidgety helpers",
   "previously": "Koen sneezed and the seal escaped.",
   "text": "Same hole. Same Mum. Same stillness. \"Nobody sneeze,\" said Lisa. \"Nobody scratch.\"\n\nPim scratched. Koen looked round. Lisa checked who was looking. Wriggle, wriggle.\n\nBloop. The seal came up, saw three fidgety cubs, and went straight back down. Gone again!\n\n\"Like children in church,\" sighed Mum. Pim looked offended. \"I was very still. On the inside.\"",
   "event": {
    "kind": "event",
-   "title": "The seal who always escapes, escapes twice"
+   "title": "De zeehond die altijd ontsnapt, ontsnapt twee keer"
   }
  },
  {
   "date": "2026-12-20",
-  "place": "sea ice, 72.2° N 65.3° W",
+  "place": "zee-ijs, 72,2° N 65,3° W",
   "lat": 72.24,
   "lon": -65.258,
   "km": 10.9,
   "tempC": -27,
-  "weather": "dark, clear, calm",
+  "weather": "donker, helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "The great sitting-still contest",
   "previously": "the seal escaped twice.",
   "text": "A new hole. \"Contest,\" said Lisa. \"Who can sit still the longest?\"\n\nMum didn't twitch. Lisa didn't twitch. Koen didn't twitch. Pim didn't twitch, because Pim fell asleep. That counts.\n\nNo seal came. But nobody sneezed, nobody scratched, nobody sat on the hole. Lisa looked as proud as a girl who sat through a whole wedding speech. \"Winner,\" she whispered. \"All of us.\"",
   "event": {
    "kind": "update",
-   "title": "Twenty days: hunting in bouts, learning to wait"
+   "title": "Twintig dagen: jagen in rondes, leren wachten"
   }
  },
  {
   "date": "2026-12-21",
-  "place": "sea ice, 72.4° N 64.5° W",
+  "place": "zee-ijs, 72,4° N 64,5° W",
   "lat": 72.375,
   "lon": -64.494,
   "km": 29.9,
   "tempC": -27,
-  "weather": "dark, light snow",
+  "weather": "donker, lichte sneeuw",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "The sun turns round",
   "text": "Today is the shortest day of the year. \"Where's the sun?\" asked Pim. \"Still in bed,\" said Lisa.\n\n\"From tomorrow it starts creeping back,\" said Koen. \"A little more each day.\"\n\n\"Follow me!\" said Lisa, and set off east. Why east? Nobody knew. But Lisa said it first, so off they went.\n\nKoen sniffed the air. \"Wind tomorrow.\" He stretched his legs, like a runner before a race.",
@@ -498,16 +498,16 @@
  },
  {
   "date": "2026-12-22",
-  "place": "sea ice, 72.4° N 64.5° W",
+  "place": "zee-ijs, 72,4° N 64,5° W",
   "lat": 72.367,
   "lon": -64.547,
   "km": 2,
   "tempC": -20,
-  "weather": "storm, drifting snow, wind 20 m/s",
+  "weather": "storm, stuifsneeuw, wind 20 m/s",
   "kind": "storm",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Koen forecasts the storm",
   "text": "Koen sat down, facing the open sea. Sniff. Sniff. \"The wind has turned,\" he said. \"It smells of salt water. Storm coming.\"\n\n\"Report, Professor?\" asked Lisa. Koen lay down. \"That's my report.\"\n\nLisa looked at the clear sky. She looked at Koen. She lay down too. So did Mum. So did Pim, on Koen.\n\nHours later the storm came. The family let the snow cover them like a duvet. Koen was right. Koen was cosy.",
@@ -519,37 +519,37 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Koen forecasts the storm by the smell of the sea"
+   "title": "Koen ruikt de storm al aan de zee"
   }
  },
  {
   "date": "2026-12-23",
-  "place": "sea ice, 72.1° N 64.8° W",
+  "place": "zee-ijs, 72,1° N 64,8° W",
   "lat": 72.14,
   "lon": -64.812,
   "km": 26.9,
   "tempC": -21,
-  "weather": "ice fog",
+  "weather": "ijsmist",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Pim digs the wrong way",
   "text": "After the storm, Mum stood up and shook herself. Snow everywhere. Then she waited. \"Out you come!\"\n\nLisa popped out first. \"Weather: clear!\" Koen popped out next. \"Confirmed.\"\n\nNo Pim. Lisa dived back in. Dig, dig. There he was, happily digging deeper. \"Where are you going?\" \"Down,\" said Pim. \"To see what's there.\" \"More snow,\" said Lisa. \"Up you come.\"\n\nShe pushed him out like a cork. Pop!"
  },
  {
   "date": "2026-12-24",
-  "place": "sea ice, 72.2° N 65.0° W",
+  "place": "zee-ijs, 72,2° N 65,0° W",
   "lat": 72.172,
   "lon": -65.033,
   "km": 8.4,
   "tempC": -24,
-  "weather": "dark, light snow",
+  "weather": "donker, lichte sneeuw",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "The eagle's Christmas round",
   "text": "Christmas Eve! The Thursday eagle made one slow circle over the family, then left. Like a relative who pops in, says \"lovely\" and leaves before the washing-up.\n\n\"Will we get presents?\" asked Pim. \"Bears don't do presents,\" said Lisa.\n\nNo seal came to Mum's hole. Then Mum rolled onto her back. \"Present,\" she said. \"One warm tummy. Big enough for three.\"\n\nThree cubs piled on. Pim's eyes went wide. \"Bears DO do presents!\"",
@@ -568,16 +568,16 @@
  },
  {
   "date": "2026-12-25",
-  "place": "sea ice, 72.2° N 65.5° W",
+  "place": "zee-ijs, 72,2° N 65,5° W",
   "lat": 72.152,
   "lon": -65.46,
   "km": 14.7,
   "tempC": -22,
-  "weather": "dark, light snow",
+  "weather": "donker, lichte sneeuw",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Who gets more seals?",
   "text": "Christmas Day. Everyone was full. \"Who gets more seals?\" asked Pim. \"Sam or Mum?\"\n\n\"Sam is fast,\" said Lisa. \"He catches one and runs off for the next.\" \"Mum is slow,\" said Koen. \"She waits and waits.\"\n\n\"So Sam wins?\" Mum opened one eye. \"Ask me again in spring.\"\n\nPim thought about it. Fast. Slow. Fast. Slow. Then he fell asleep on the leftovers, which is a third way.",
@@ -590,108 +590,108 @@
  },
  {
   "date": "2026-12-26",
-  "place": "sea ice, 72.2° N 65.9° W",
+  "place": "zee-ijs, 72,2° N 65,9° W",
   "lat": 72.243,
   "lon": -65.9,
   "km": 18.1,
   "tempC": -25,
-  "weather": "dark, overcast",
+  "weather": "donker, bewolkt",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "School without a school",
   "text": "\"When do we go to school?\" asked Pim. \"You're in school,\" said Mum.\n\n\"Where's the classroom?\" \"Here.\" \"Where's the teacher?\" \"Me.\" \"Where's the homework?\" Mum lay down by a breathing hole. \"Watch. Copy. Get it wrong. Next time, lie still a bit longer.\"\n\nPim lay down. Lisa lay down. Koen lay down. Still. Still. Still.\n\n\"Cubs stay with their mum for more than two years,\" said Koen. \"Long school,\" said Pim. Mum would like a staff room.",
   "event": {
    "kind": "update",
-   "title": "First winter on the ice; heading back west"
+   "title": "Eerste winter op het ijs; op weg naar het westen"
   }
  },
  {
   "date": "2026-12-27",
-  "place": "sea ice, 72.1° N 66.6° W",
+  "place": "zee-ijs, 72,1° N 66,6° W",
   "lat": 72.077,
   "lon": -66.584,
   "km": 29.7,
   "tempC": -22,
-  "weather": "clear, aurora",
+  "weather": "helder, noorderlicht",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Three against Mum",
   "text": "Midday rest. \"Attack!\" shouted Lisa.\n\nLisa took Mum's neck, very serious, like a training exercise. Koen took her legs, giggling. Pim sat on her head. \"Surrender, Mum!\"\n\nMum gave one big, gentle shove. Flump. Flump. Flump. Three cubs in the snow.\n\n\"Mum wins,\" said Koen. \"She always wins,\" said Lisa. \"It was close,\" said Pim. Mum smiled. She lets them think it was close."
  },
  {
   "date": "2026-12-28",
-  "place": "sea ice, 72.1° N 66.5° W",
+  "place": "zee-ijs, 72,1° N 66,5° W",
   "lat": 72.077,
   "lon": -66.547,
   "km": 1.2,
   "tempC": -23,
-  "weather": "clear, aurora",
+  "weather": "helder, noorderlicht",
   "kind": "kill",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Dinner under the green lights",
   "text": "Splash! Another seal! The sky above glowed green with northern lights.\n\n\"Dinner with a disco,\" said Pim.\n\nLisa ate neatly. Pim ate with his whole head in. Koen looked up between bites. \"Mostly blubber,\" he said. \"The fat under the skin. It's full of energy, like a chocolate bar.\"\n\nTen steps away the fox waited, napkin on, for the second sitting. \"Leftovers?\" \"Later,\" said Lisa. \"Recruits first.\"",
   "event": {
    "kind": "event",
-   "title": "A second seal, nineteen days after the first"
+   "title": "Een tweede zeehond, negentien dagen na de eerste"
   }
  },
  {
   "date": "2026-12-29",
-  "place": "sea ice, 72.1° N 65.8° W",
+  "place": "zee-ijs, 72,1° N 65,8° W",
   "lat": 72.093,
   "lon": -65.813,
   "km": 25.2,
   "tempC": -23,
-  "weather": "clear, aurora",
+  "weather": "helder, noorderlicht",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Sam arrives just after dinner",
   "text": "Mum lay by her seal, full and happy. Then she sniffed. Up! \"Time to go.\" Off they went, fast.\n\n\"Why?\" asked Pim. \"Somebody bigger is coming,\" said Lisa. \"Mothers with cubs don't argue with males.\"\n\nOver the ridge came Sam, zooming. \"Dinner! Mine!\" He got a lovely breakfast from what was left.\n\n\"If he'd come slowly,\" said Koen, \"he might have been asked to dinner.\" Sam was too busy eating to hear."
  },
  {
   "date": "2026-12-30",
-  "place": "sea ice, 71.8° N 65.8° W",
+  "place": "zee-ijs, 71,8° N 65,8° W",
   "lat": 71.822,
   "lon": -65.832,
   "km": 30,
   "tempC": -26,
-  "weather": "dark, clear, calm",
+  "weather": "donker, helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "The family's report card",
   "text": "\"End-of-year report!\" said Lisa.\n\n\"Mum: thin, patient, gold star. Koen: three storms, three results, nose still up. Pim: smallest, busiest, thinks he's a grown-up.\" \"I AM a grown-up,\" said Pim.\n\n\"Lisa?\" asked Koen. Lisa coughed. \"Excellent. Obviously.\" \"Sam?\" \"Fast. Fed. Could be more fed.\"\n\n\"And the eagle?\" asked Pim. Everyone thought. \"Perfect attendance,\" said Mum. \"Many opinions.\"",
   "event": {
    "kind": "update",
-   "title": "Lean but working; about 175 kg, give or take"
+   "title": "Mager maar aan het werk; zo'n 175 kg, ongeveer"
   }
  },
  {
   "date": "2026-12-31",
-  "place": "sea ice, 72.0° N 65.3° W",
+  "place": "zee-ijs, 72,0° N 65,3° W",
   "lat": 72.043,
   "lon": -65.332,
   "km": 29.9,
   "tempC": -30,
-  "weather": "dark, clear, calm",
+  "weather": "donker, helder, windstil",
   "kind": "normal",
   "chapter": {
    "n": 2,
-   "title": "Sleepover on the Ice"
+   "title": "Logeerpartij op het ijs"
   },
   "title": "Happy New Year, bears!",
   "text": "The Thursday eagle flew over at noon, to see the old year out.\n\n\"A year ago,\" said Mum, \"you two were tiny. Blind, almost bald, the size of guinea pigs.\" \"We were NOT bald,\" said Lisa. \"A bit bald,\" said Koen.\n\n\"What was I?\" asked Pim. \"Somewhere else,\" said Mum, \"on your way to us.\"\n\nFar away, fireworks went up over a town. Pop! Fizz! \"Happy New Year!\" shouted Pim, at the stars.",
