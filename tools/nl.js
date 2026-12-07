@@ -46,7 +46,8 @@ export function placeNl(prefix, name, lat, lon) {
 }
 
 // The months whose posts are told in Dutch; the next part adds its months here (the test holds each to no English).
-export const DUTCH_MONTHS = ['2026-09', '2026-10', '2026-11', '2026-12', '2027-01', '2027-02', '2027-03'];
+export const DUTCH_MONTHS = ['2026-09', '2026-10', '2026-11', '2026-12', '2027-01', '2027-02', '2027-03', '2027-04',
+  '2027-05', '2027-06', '2027-07'];
 
 // Words that are English and never Dutch: a post, a caption or the page that holds one still has English in it.
 // ("of", "we", "is", "was", "had", "in", "over" and the like are Dutch words too, so they are not on the list.)
