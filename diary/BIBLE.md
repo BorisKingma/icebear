@@ -163,3 +163,13 @@ calls him small, smaller, a clown, or has him fall over or tumble.
 - Retold so far: September 2026 to January 2027 (tools/storybook.js, STORYBOOK_MONTHS). Retell a month, add it there,
   run `node tools/merge-paras.js <month>` and `node tools/check-diary.js <month>`, then `node tools/build-track.js`.
 - Titles pinned by tests stay (2 December: "Who bit Mum's ear in the night?").
+
+## Lisa and Koen are the heroes (§23, 2026-12-07)
+- When something goes wrong (Pim wanders off, a seal escapes, Sam rushes in, a big male, the current), Lisa's records
+  (she counts, remembers, leads) and Koen's reasoning (he thinks it out, calculates, invents) solve it, with effort:
+  a second try, practice, together. Mama follows her twins, Sam and Pim are the cast; never luck, never a grown-up.
+- The seal arc: 28 Nov Lisa notes why the seal dives, 29 Nov Koen invents "nose in the fur" against sneezing,
+  9 Dec the twins pick the hole, 20 Dec rota plus physics wins the sit-still contest. Pim's hikes end with the twins
+  finding him (29 Oct by the tide line, 18 to 20 Aug 2027 at the kelp beach).
+- tools/storybook.js `HEROES` lists the posts that show it; test/data.test.js holds them to both twins, Lisa's talent,
+  Koen's talent, effort and a good ending, and bans luck as a solver all year (`LUCK`).
