@@ -367,7 +367,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await shot(c, `july-photos-${width}`);
         await c.evaluate(`document.querySelector('#entry .photos button').click()`);
         await until(() => c.evaluate(`document.getElementById('viewer').open`), 'the photo viewer');
-        assert.match(await c.evaluate(`document.querySelector('.viewer .v-cap').textContent`), /Ashore.*beeld: gegenereerd/);
+        assert.match(await c.evaluate(`document.querySelector('.viewer .v-cap').textContent`), /Aan land.*beeld: gegenereerd/);
         await shot(c, `viewer-${width}`);
         await c.evaluate(`document.getElementById('v-close').click()`);
         assert.equal(await c.evaluate(`document.getElementById('viewer').open`), false);

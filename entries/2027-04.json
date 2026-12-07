@@ -23,7 +23,7 @@
   "photos": [
    {
     "src": "/photos/2027-04-01-1-041631d4b002957f.webp",
-    "caption": "Town, far away. Out on all that white ice, four bears are playing April Fool's tricks. The eagle wins."
+    "caption": "Het dorp, ver weg. Daarbuiten, op al dat witte ijs, halen vier beren aprilgrappen uit. De zeearend wint."
    }
   ]
  },
@@ -50,7 +50,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "A kill in the night, most likely a seal pup"
+   "title": "Een vangst in de nacht, waarschijnlijk een zeehondenjong"
   }
  },
  {
@@ -103,12 +103,12 @@
   "photos": [
    {
     "src": "/photos/2027-04-05-1-b409b65d5d9fed8e.webp",
-    "caption": "A hole in a drift, dug for no reason at all. Nobody home. Pim was very pleased with it anyway."
+    "caption": "Een gat in een sneeuwhoop, zomaar gegraven. Niemand thuis. Pim was er toch heel blij mee."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Pim takes a short hike of his own along a ridge"
+   "title": "Pim maakt een korte eigen tocht langs een ijsrug"
   }
  },
  {
@@ -150,7 +150,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "Two weeks after the capture: three kills since"
+   "title": "Twee weken na de vangst: sindsdien drie zeehonden"
   }
  },
  {
@@ -176,7 +176,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sam digs four drifts and gets one seal pup"
+   "title": "Sam graaft vier sneeuwhopen af en vangt één jong"
   }
  },
  {
@@ -203,7 +203,7 @@
   "photos": [
    {
     "src": "/photos/2027-04-09-1-d8e5fd82fcdc4131.webp",
-    "caption": "The same storm, seen from a window in town. Out on the ice: four bears in one heap, snoring."
+    "caption": "Dezelfde storm, gezien vanuit een raam in het dorp. Op het ijs: vier beren op één hoop, snurkend."
    }
   ]
  },
@@ -283,18 +283,18 @@
   "photos": [
    {
     "src": "/photos/2027-04-12-1-11446042a7d4dc92.webp",
-    "caption": "From the dog sled: Mum, Lisa and Koen at a seal cave. Pim is right behind Lisa, just out of the picture. Typical."
+    "caption": "Vanaf de hondenslee: Mama, Lisa en Koen bij een zeehondenhol. Pim staat vlak achter Lisa, net buiten beeld. Typisch."
    },
    {
     "src": "/photos/2027-04-12-2-db3b73b78302a86f.webp",
-    "caption": "The sled dogs, resting, pretending very hard they haven't noticed four bears."
+    "caption": "De sledehonden rusten en doen heel erg hun best om niet te zien dat er vier beren zijn."
    },
    {
     "src": "/photos/2027-04-12-3-b90ccef6cc57e4ed.webp",
-    "caption": "Koen up on his back legs, nose into the gust, working out where it will carry the seal skin. Pim was busy eating.",
+    "caption": "Koen op zijn achterpoten, neus in de vlaag, rekent uit waar de wind het zeehondenvel heen blaast. Pim was druk met eten.",
     "notes": [
      {
-      "text": "← the weather station",
+      "text": "← het weerstation",
       "x": 0.38,
       "y": 0.62
      }
@@ -303,7 +303,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "All four at a lair, seen from the sledge"
+   "title": "Alle vier bij een hol, gezien vanaf de slee"
   }
  },
  {
@@ -323,7 +323,7 @@
   "text": "Pim walked across the ice like he owned it. Chest out. Ears too big. Afraid of absolutely nothing.\n\n\"Why do you walk like that?\" asked Koen. \"Because I'm the biggest,\" said Pim. \"You're the youngest,\" said Lisa. \"Youngest AND biggest,\" said Pim.\n\nKoen thought about correcting him. Then he didn't.\n\nSoon Pim will have been with the family for half a year. He still thinks he's in charge. Nobody has had the heart to tell him.",
   "event": {
    "kind": "update",
-   "title": "Nearly half a year with the family: Pim, small, fearless"
+   "title": "Bijna een half jaar in de familie: Pim, klein en dapper"
   }
  },
  {
@@ -348,12 +348,12 @@
   "photos": [
    {
     "src": "/photos/2027-04-14-1-5e2c8c34d5f7a291.webp",
-    "caption": "Pim stalking a snow bunting like it's a seal, Lisa beside him. The bunting hopped one step left. Pim meant that."
+    "caption": "Pim besluipt een sneeuwgors alsof het een zeehond is, Lisa naast hem. De gors hupte één stapje opzij. Pim bedoelde dat."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Pim stalks a snow bunting as if it were a seal"
+   "title": "Pim besluipt een sneeuwgors alsof het een zeehond is"
   }
  },
  {
@@ -401,7 +401,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Fourth kill of April; Pim eats like the biggest"
+   "title": "Vierde vangst van april; Pim eet als de grootste"
   }
  },
  {
@@ -427,7 +427,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Naja draws all four, Pim one bunting short"
+   "title": "Naja tekent ze alle vier, Pim met één gors te weinig"
   }
  },
  {
@@ -474,12 +474,12 @@
   "photos": [
    {
     "src": "/photos/2027-04-19-1-ebf2ae53ecad7158.webp",
-    "caption": "Lisa digging her very own seal cave, Pim asleep on Mum like a hat. Then: SEAL!"
+    "caption": "Lisa graaft haar eigen zeehondenhol, Pim slaapt op Mama als een hoedje. En dan: ZEEHOND!"
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Lisa's first seal on her own, a pup from a lair"
+   "title": "Lisa's eerste eigen zeehond, een jong uit een hol"
   }
  },
  {
@@ -505,7 +505,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "The young ones play chase round a ridge all morning"
+   "title": "De jongen spelen de hele ochtend tikkertje om een ijsrug"
   }
  },
  {
@@ -525,7 +525,7 @@
   "text": "Koen pressed his ear to a crack. \"Listen!\"\n\nCreak. Groan. Then a long swooping trill, like a spaceship landing. \"Wooo-ooo-OOO!\"\n\n\"A ghost!\" said Pim. \"A bearded seal,\" said Koen. \"Boy seals sing in spring to impress the girls.\"\n\nPim pressed his ear to the ice too. Then he sang back: \"Wooo!\" The seal stopped. \"It's in love with me,\" said Pim. Koen didn't think so.",
   "event": {
    "kind": "update",
-   "title": "Fifth kill of April; Sam galloping their way"
+   "title": "Vijfde vangst van april; Sam galoppeert hun kant op"
   }
  },
  {
@@ -556,12 +556,12 @@
   "photos": [
    {
     "src": "/photos/2027-04-22-1-e695f1e3d2da10ca.webp",
-    "caption": "Sam digging into the seal cave from his side. He didn't sniff twice. Lisa waited. Lisa fumed."
+    "caption": "Sam graaft vanaf zijn kant het zeehondenhol in. Hij snoof niet twee keer. Lisa wachtte. Lisa kookte."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Sam jumps too soon at Lisa's lair, gets the pup"
+   "title": "Sam springt te vroeg bij Lisa's hol, krijgt het jong"
   }
  },
  {
@@ -625,7 +625,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "All four steady: Lisa a Lieutenant Colonel, Pim everywhere"
+   "title": "Alle vier stabiel: Lisa Luitenant-kolonel, Pim overal"
   }
  },
  {
@@ -646,7 +646,7 @@
   "photos": [
    {
     "src": "/photos/2027-04-26-1-3ea87f744980e37b.webp",
-    "caption": "The ice chart in town: the first cracks of open water along the coast. Spring is in a hurry. Like Sam."
+    "caption": "De ijskaart in het dorp: de eerste scheuren open water langs de kust. De lente heeft haast. Net als Sam."
    }
   ]
  },
@@ -673,7 +673,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sixth kill of April; a raven tries to share"
+   "title": "Zesde vangst van april; een raaf wil meedelen"
   }
  },
  {
@@ -699,7 +699,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Sam runs past a Kullorsuaq camp without stopping"
+   "title": "Sam rent zonder stoppen langs een kamp bij Kullorsuaq"
   }
  },
  {
@@ -725,7 +725,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "59.6 km in one day, Pim and all, to Melville Bay"
+   "title": "59,6 km op één dag, met Pim en al, naar de Melvillebaai"
   }
  },
  {

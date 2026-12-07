@@ -179,7 +179,7 @@ test('life events: one plain line on a day, at most one a day, all year, never f
   for (let i = 1; i < events.length; i++) {
     assert.ok(Date.parse(events[i].date) - Date.parse(events[i - 1].date) <= 14 * 864e5, `a gap after ${events[i - 1].date}`);
   }
-  assert.match(ENTRIES.find((e) => e.date === '2027-03-24').event.title, /^Collar check/);
+  assert.match(ENTRIES.find((e) => e.date === '2027-03-24').event.title, /^Halsbandcontrole/);
 });
 
 test('the year after part 2: April to July have their story beats on land and ice', () => {
