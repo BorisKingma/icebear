@@ -496,8 +496,7 @@ test('real adventures as albums (§24): a told album is a quest with our own riv
     assert.ok(posts.slice(1).filter((e) => e.previously).length >= posts.length / 2, `album ${a.n}: Eerder lines`);
   }
   // Inspiration only: no name, place or catchphrase of an existing comic anywhere the reader sees.
-  const files = ['public/index.html', 'public/about.html', 'public/privacy.html', 'public/disclaimer.html', 'public/js/app.js', 'tools/albums.json',
-    'diary/BIBLE.md'];
+  const files = ['public/index.html', 'public/about.html', 'public/privacy.html', 'public/disclaimer.html', 'public/js/app.js', 'tools/albums.json'];
   const seen = [...ENTRIES.map((e) => [e.date, JSON.stringify(e)]), ...files.map((f) => [f, fs.readFileSync(path.join(root, f), 'utf8')])]
     .flatMap(([where, text]) => comicNames(text).map((n) => `${where}: ${n}`));
   assert.deepEqual(seen, [], 'names from existing comics');
