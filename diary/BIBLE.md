@@ -3,7 +3,8 @@
 **In Dutch since §21 (2026-12-07, R3522).** The whole site and every post is Dutch, written as a funny Dutch
 children's book, not translated word for word. The narrator is **Tilly Sneeuwgras** (invented; no real person by
 that name found on the web), Mum is **Mama**, "Previously:" is **"Eerder: "**, the tally is **"Koen tegen de wind:
-2–33"**, Lisa's ranks are **Cadet, Majoor, Luitenant-kolonel, Kolonel, Generaal** (tools/storybook.js maps them to the
+2–33"**, Lisa's ranks are **Cadet, Soldaat, Korporaal, Sergeant, Luitenant, Kapitein, Majoor, Luitenant-kolonel, Kolonel,
+Generaal** (§22, every rung climbed; tools/storybook.js maps them to the
 English rungs), "Lisa's manier" / "Koens manier", "Verslag, Professor?", the eagle is the **donderdagarend** (a zeearend).
 Sound words: plof, plons, krak, boem, zoef, joehoe, pets, bonk. Place and weather in the facts strip are said in
 Dutch by tools/nl.js from the English plan. A month is added to `DUTCH_MONTHS` in tools/nl.js; the test then fails on
@@ -61,11 +62,17 @@ calls him small, smaller, a clown, or has him fall over or tumble.
   he finishes, the eagle is unimpressed, Mum is quietly proud. Curious, never smug. Retold so far (R3515): his posts
   on 6, 7, 9, 13, 18, 25, 28 to 30 Sep, 1, 4, 19 Oct, 5, 16, 26 Nov, 15, 22 Dec, 4, 13, 15 Jan, 7, 23 Feb, 3, 17 Mar,
   12 Apr, 3, 19, 22 May, 4, 13, 25 Jun, 4, 11 Jul, 10, 14, 27 Aug, 3, 21 Oct, 2, 6, 20 Nov. The tally "Koen vs. wind" runs from 0–0 on 7 Dec to 2–33 on 30 Nov). Lisa leads and explores and
-  rises in rank (§20, the owner, 2026-12-07): Cadet 6 Sep, then straight to **Major on 7 Dec** (the ceremony: Koen
-  computes the odds, Pim salutes with the wrong paw, Sam runs off before the answer, Mum sleeps, the eagle inspects as
-  "head office" on Thursday 10 Dec), Lieutenant Colonel 23 Feb, Colonel 9 Jun, General 30 Nov (the year's end).
+  rises in rank one rung at a time (§22, the owner, 2026-12-07: "Lisa heeft wel rangen doorlopen"; this replaces
+  §20's jump): Cadet 6 Sep, Soldaat 27 Sep (Sam is just too late), Korporaal 2 Oct (Koen measures the salute),
+  Sergeant 24 Oct (Pim's kelp medal), Luitenant Thu 5 Nov (the eagle inspects as "het hoofdkantoor"), Kapitein 24 Nov
+  (Mama says yes in her sleep), **Majoor on 7 Dec** (the biggest ceremony: everyone there, Sam on time for once; the
+  eagle inspects again on Thursday 10 Dec), Luitenant-kolonel 23 Feb, Kolonel 9 Jun, Generaal 30 Nov (the year's end).
+  Each promotion post has her evidence list ("Bewijs: ...") and the paperwork grows: one form, two, a pile, in
+  triplicate, a dossier as thick as Pim, the thickest dossier ever. Never a joke about skipping ranks.
   Between ranks she wins medals, not promotions (Ribbon of the Lead 28 Mar, the Golden Seal 19 Apr); no post after
-  a promotion gives her a lower rank (`lowerRanks` in tools/storybook.js, held by test/data.test.js). Posts with a
+  a promotion gives her a lower rank, none before it puts the higher rank before her name ("Kolonel" as the address
+  of a Luitenant-kolonel is right), and each promotion is one rung up `LISA_RANKS` (`lowerRanks`, `higherRanks`,
+  `ladderSteps` in tools/storybook.js, held by test/data.test.js). Posts with a
   joke for every age (a sound word, the twins, a grown-up wink) are listed in `FOR_EVERYBODY`. The rank rides on the day's life event (`"rank"` in tools/events.json); the page shows it as
   a badge beside her name in the timeline.
 - **The family's adventure** (the owner, 2026-12-02, project file §11 and §12): the family are the heroes; something
