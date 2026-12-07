@@ -414,7 +414,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.equal(await c.evaluate(`document.querySelectorAll('#life-list .ev').length`), 8);
         await c.evaluate(`document.getElementById('life-more').click()`);
         assert.ok(await c.evaluate(`document.querySelectorAll('#life-list .ev').length`) > 8);
-        assert.equal(await c.evaluate(`document.querySelector('#life-list .ev[data-date="2027-10-15"] .rank')?.textContent`), 'Field Marshal', "Lisa's rank beside her name on the timeline");
+        assert.equal(await c.evaluate(`document.querySelector('#life-list .ev[data-date="2027-10-15"] .rank')?.textContent`), 'Colonel',"Lisa's rank beside her name on the timeline");
         await shot(c, `family-november-${width}`);
         await c.evaluate(`history.replaceState(null, '', '/')`);
       }

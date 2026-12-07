@@ -7,7 +7,7 @@ import { km, onLand, iceAt } from '../public/js/geo.js';
 import { ENTRIES } from '../entries/index.js';
 import { FIRST_DAY, diaryToday } from '../src/worker.js';
 import { photoKey, refresh } from '../tools/key-photos.js';
-import { STORYBOOK_MONTHS, storyShape } from '../tools/storybook.js';
+import { STORYBOOK_MONTHS, storyShape, LADDER, lowerRanks, FOR_EVERYBODY, SOUNDS, WINKS } from '../tools/storybook.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const land = JSON.parse(fs.readFileSync(path.join(root, 'public/data/land.json'), 'utf8')).polygons;
@@ -228,8 +228,7 @@ test('Lisa and Koen in the margin: notes, the tally against the wind, and the ra
   }
   // Lisa's ranks, in order, each on its day's life event.
   const ranks = ENTRIES.filter((e) => e.event?.rank).map((e) => [e.date, e.event.rank]);
-  assert.deepEqual(ranks.map(([, r]) => r.split(' (')[0]), ['Cadet', 'Private', 'Corporal', 'Lieutenant of the Ridge', 'Captain', 'Major', 'Colonel', 'Brigadier', 'General', 'Field Marshal']);
-  assert.equal(Object.fromEntries(ranks)['2027-04-19'], 'Major', 'Major after her first seal on her own');
+  assert.deepEqual(ranks.map(([, r]) => r), ['Cadet', 'Major', 'Lieutenant Colonel', 'Colonel', 'General']);
   for (const [date, rank] of ranks) {
     const e = ENTRIES.find((x) => x.date === date);
     assert.ok([e.text, ...(e.notes || []).map((n) => n.text)].join(' ').includes(rank.split(' (')[0]), `${date}: the diary names the rank ${rank}`);
@@ -358,4 +357,34 @@ test('adventures like a funny children\'s book (§19): the animals talk, one thr
   // The check itself: a field report with a human explaining and no animal speaking fails it.
   assert.deepEqual(storyShape('Kunuk read the tracks. Kunuk said the cub had jumped.\n\nThe sea, the eagle and Sam were there too.'),
     ['no animal speaks', 'humans named 2 times (Kunuk): a cameo at most', 'three threads or more: Sam, eagle, human']);
+});
+
+test('Major Lisa (§20): Cadet to Major on 7 December, General at the year\'s end, never a lower rank after', () => {
+  const ranks = ENTRIES.filter((e) => e.event?.rank).map((e) => [e.date, e.event.rank]);
+  assert.deepEqual(ranks, LADDER);
+  const today = ENTRIES.find((e) => e.date === '2026-12-07');
+  assert.match(today.title, /\bMajor Lisa\b/);
+  assert.match(today.text, /\bCadet\b[^]*\bMajor\b/, 'straight from Cadet to Major');
+  for (const who of ['Koen', 'Pim', 'Sam', 'Mum']) assert.match(today.text, new RegExp(`\\b${who}\\b`), `${who} at the ceremony`);
+  assert.match(ENTRIES.find((e) => e.date === '2026-12-10').text, /\beagle\b[^]*\bLisa\b/, 'the eagle inspects the new Major on Thursday');
+  // Every word of a post, its notes, its photos' captions and the notes drawn on them.
+  for (const e of ENTRIES) {
+    const all = [e.title, e.text, ...(e.notes || []).map((n) => n.text), ...(e.photos || []).flatMap((p) => [p.caption, ...(p.notes || []).map((n) => n.text)]), e.event?.title || ''].join('\n');
+    assert.deepEqual(lowerRanks(e.date, all), [], `${e.date} "${e.title}" gives Lisa a lower rank`);
+  }
+  // The checker itself.
+  assert.deepEqual(lowerRanks('2027-01-26', 'Corporal Lisa first at the table. Captain Pim on the floe.'), ['Corporal']);
+  assert.deepEqual(lowerRanks('2026-12-07', 'Cadet Lisa is now Major Lisa'), []);
+  // Fun for everybody: a sound for the little ones, the twins for older kids, a wink for the grown-ups, all seasons.
+  for (const date of FOR_EVERYBODY) {
+    const e = ENTRIES.find((x) => x.date === date);
+    const all = [e.text, ...(e.notes || []).map((n) => n.text)].join('\n');
+    assert.match(e.text, SOUNDS, `${date}: a sound word`);
+    assert.ok(/\bLisa\b/.test(e.text) && /\bKoen\b/.test(e.text), `${date}: both twins`);
+    assert.match(all, WINKS, `${date}: a grown-up wink`);
+  }
+  assert.ok(FOR_EVERYBODY.length >= 12);
+  for (const months of [['09', '10', '11'], ['12', '01', '02'], ['03', '04', '05'], ['06', '07', '08']]) {
+    assert.ok(FOR_EVERYBODY.some((d) => months.includes(d.slice(5, 7))), `a post for everybody in months ${months}`);
+  }
 });

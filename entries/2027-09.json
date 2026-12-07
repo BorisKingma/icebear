@@ -282,24 +282,23 @@
    "n": 6,
    "title": "Summer Camp on the Beach"
   },
-  "title": "General Lisa waits",
-  "text": "The family walked along the rocky shore. Mum. Lisa. Pim. And Koen, a little way back.\n\nKoen was thin. Ribs showing, head low. He was walking slowly.\n\nLisa stopped on the rocks and waited until he caught up. Then she walked on, and stopped, and waited again. \"Why are we going slowly?\" asked Pim.\n\n\"Because we go at the pace of the family,\" said Lisa. Pim went back and walked beside Koen the rest of the day.",
+  "title": "Colonel Lisa waits",
+  "text": "The family walked along the rocky shore. Mum. Lisa. Pim. And Koen, a little way back, thin and slow.\n\nLisa stopped and waited until he caught up. Then she walked on, and stopped, and waited. Lisa had counted: waiting worked every time. \"Why are we so slow?\" asked Pim.\n\n\"Because we go at the pace of the family,\" said Lisa. \"Actually,\" puffed Koen, \"a bear who walks slowly saves fat.\" \"Then I'm saving loads,\" said Pim, and plonked down beside him. Bump.\n\nPim walked beside Koen all day.",
   "notes": [
    {
     "after": 3,
-    "text": "Lisa promoted: General. For waiting, not for leading."
+    "text": "Colonel Lisa's new rule: the family goes at Koen's pace."
    }
   ],
   "photos": [
    {
     "src": "/photos/2027-09-14-1-e4165d9e4e6335cf.webp",
-    "caption": "Mum, General Lisa, and thin Koen a little behind, keeping up. Pim is just out of view, beside Koen, where he stayed."
+    "caption": "Mum, Colonel Lisa, and thin Koen a little behind, keeping up. Pim is just out of view, beside Koen, where he stayed."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Koen thin and lagging; Lisa waits, Pim beside him",
-   "rank": "General"
+   "title": "Koen thin and lagging; Lisa waits, Pim beside him"
   }
  },
  {

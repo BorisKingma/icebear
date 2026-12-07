@@ -145,7 +145,7 @@
   "notes": [
    {
     "after": 3,
-    "text": "Lisa: Captain (acting). Koen: chief scientist. Pim: chief eater."
+    "text": "Lisa: Lieutenant Colonel. Koen: chief scientist. Pim: chief eater."
    }
   ],
   "event": {
@@ -463,12 +463,12 @@
    "n": 4,
    "title": "The Seal Buffet"
   },
-  "title": "Major Lisa catches her first seal",
-  "text": "Lisa sniffed a drift. She sniffed again. \"There,\" she said. And she started to dig, all by herself.\n\nMum didn't help. Mum didn't even look. That's trust.\n\nHead in. Head out. Head in. Then Lisa popped up with something small and grey in her mouth. Her very first seal pup, all by herself!\n\n\"Report, Professor?\" said Koen, grinning. Lisa held her head high. Mum gave her a long sniff. That's a promotion. Major!",
+  "title": "Lisa's first seal, all her own",
+  "text": "Lisa sniffed a drift. Sniff. Sniff. Sniff. \"There,\" she said. Lisa had counted: three sniffs, then dig. It always worked for Mum.\n\n\"Seal pups hide in snow dens on the ice,\" said Koen. \"Warm air leaks out, and a nose finds it.\" Same answer, different road.\n\nHead in. Head out. Crunch! Lisa popped up with her very first seal pup, all by herself!\n\nMum gave her a long sniff. \"Is that a promotion?\" asked Lisa. \"A medal,\" said Koen. \"Promotions need paperwork.\"",
   "notes": [
    {
     "after": 3,
-    "text": "Lisa promoted: Major. First seal on her own."
+    "text": "Lisa awarded: the Golden Seal. Her first seal on her own."
    }
   ],
   "photos": [
@@ -479,8 +479,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Lisa's first seal on her own, a pup from a lair",
-   "rank": "Major"
+   "title": "Lisa's first seal on her own, a pup from a lair"
   }
  },
  {
@@ -496,12 +495,12 @@
    "n": 4,
    "title": "The Seal Buffet"
   },
-  "title": "Major Lisa's first order",
-  "text": "\"Major Lisa's first order,\" said Lisa. \"Everybody: chase me!\"\n\nThey chased her round a ridge. Then round again. Pim fell over, and got up, and kept chasing. Koen took a shortcut. \"Geometry,\" he said.\n\n\"That's cheating,\" said Lisa. \"That's maths,\" said Koen.\n\nMum lay in the sun and watched. A whole morning of chasing. Nobody caught Lisa, but everybody was very tired, which was the real plan.",
+  "title": "Lisa's order of the day: chase me!",
+  "text": "\"Order of the day,\" said Lisa. \"Everybody: chase me!\"\n\nThey chased her round a ridge. Then round again. Flump! Pim fell over, got up, and kept chasing. Koen took a shortcut. \"Geometry,\" said Koen.\n\n\"That's cheating,\" said Lisa. \"That's maths,\" said Koen.\n\nMum lay in the sun and watched, like a meeting that could have been a nap. Nobody caught Lisa, but everybody was very tired, which was the real plan.",
   "notes": [
    {
     "after": 3,
-    "text": "Major Lisa's first order: everyone, chase me."
+    "text": "Lieutenant Colonel Lisa's order of the day: everyone, chase me."
    }
   ],
   "event": {
@@ -617,7 +616,7 @@
    "title": "The Seal Buffet"
   },
   "title": "Everyone's fine, everyone's growing",
-  "text": "Lisa made her report. \"Mum: eating well. Me: a Major, with my own seal. Koen: one point against the wind.\"\n\n\"And a notebook full of theories,\" said Koen.\n\n\"Pim: small, everywhere, asleep in the middle of things.\" Pim opened one eye. \"I heard that.\" Then he closed it again.\n\nMum yawned. The whole family, healthy and growing, strong for the spring.",
+  "text": "Lisa made her report. \"Mum: eating well. Me: a Lieutenant Colonel, with my own seal. Koen: one point against the wind.\"\n\n\"And a notebook full of theories,\" said Koen.\n\n\"Pim: small, everywhere, asleep in the middle of things.\" Pim opened one eye. \"I heard that.\" Then he closed it again.\n\nMum yawned. The whole family, healthy and growing, strong for the spring.",
   "notes": [
    {
     "after": 3,
@@ -626,7 +625,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "All four steady: Lisa a Major, Pim everywhere"
+   "title": "All four steady: Lisa a Lieutenant Colonel, Pim everywhere"
   }
  },
  {
@@ -747,7 +746,7 @@
   "notes": [
    {
     "after": 3,
-    "text": "April: Koen vs. wind 1–16. Lisa, Major. Pim, recruit."
+    "text": "April: Koen vs. wind 1–16. Lisa, Lieutenant Colonel. Pim, recruit."
    }
   ]
  }

@@ -13,7 +13,7 @@
    "title": "Summer Camp on the Beach"
   },
   "title": "Who gets the warm side?",
-  "text": "The family lay in a day bed all night, saving fat.\n\nIn the small hours, something wriggled. Something climbed right over Mum and squeezed in between her and the warm side of the bed.\n\n\"Pim,\" said General Lisa, \"that was my spot.\" \"It was empty,\" said Pim. \"I was in it.\"\n\n\"You were in it a bit,\" said Pim, and fell asleep. Lisa let it pass. This once.",
+  "text": "The family lay in a day bed all night, saving fat.\n\nIn the small hours, something wriggled. Something climbed right over Mum and squeezed in between her and the warm side of the bed.\n\n\"Pim,\" said Colonel Lisa, \"that was my spot.\" \"It was empty,\" said Pim. \"I was in it.\"\n\n\"You were in it a bit,\" said Pim, and fell asleep. Lisa let it pass. This once.",
   "event": {
    "kind": "update",
    "title": "Day 305: a day bed, and a heap of bears saving fat"
@@ -41,13 +41,13 @@
   "notes": [
    {
     "after": 3,
-    "text": "Four bears, three sets. Pim travels inside the General's boots."
+    "text": "Four bears, three sets. Pim travels inside the Colonel's boots."
    }
   ],
   "photos": [
    {
     "src": "/photos/2027-10-02-1-2719bf244cb10c5c.webp",
-    "caption": "One big set, two smaller. Look closer: tiny prints inside Lisa's. Pim, travelling in the General's boots."
+    "caption": "One big set, two smaller. Look closer: tiny prints inside Lisa's. Pim, travelling in the Colonel's boots."
    }
   ],
   "event": {
@@ -105,7 +105,7 @@
   "notes": [
    {
     "after": 3,
-    "text": "Field Marshal exam, part one: march all night and tell nobody why."
+    "text": "General's exam, part one: march all night and tell nobody why."
    }
   ],
   "event": {
@@ -292,11 +292,11 @@
   },
   "title": "One, two, three... four!",
   "previously": "nobody had seen the family for days.",
-  "text": "A helicopter came in low over the snowy slope. Below it: Mum with her collar. Lisa in front, nearly Mum's size, nose up.\n\nThen Koen, in Mum's prints. Thin, but walking, head up, keeping pace.\n\nAnd out from under Mum's chin popped Pim, a whole autumn rounder. He stood up and glared at the helicopter. \"Go away. We're busy.\" Then he bumped Koen with his head. All four!",
+  "text": "A helicopter came in low over the snowy slope. Below it: Mum with her collar. Lisa in front, nearly Mum's size, nose up, as if she had called the meeting.\n\nThen Koen, in Mum's prints. Thin, but walking, head up. \"Actually,\" said Koen, \"walking in Mum's prints saves energy. Packed snow.\"\n\nAnd out from under Mum's chin popped Pim, a whole autumn rounder. Pop! Pim glared at the helicopter. \"Go away. We're busy.\" Then he bumped Koen with his head. All four!",
   "notes": [
    {
     "after": 2,
-    "text": "Lisa promoted: Field Marshal. In front, as ever. Baton to follow."
+    "text": "Colonel Lisa in front, as ever. The General's baton: on order."
    },
    {
     "after": 2,
@@ -309,7 +309,7 @@
     "caption": "Lisa in front, then Mum, then Koen, walking well! Pim is under Mum's chin, glaring at the helicopter. Grr.",
     "notes": [
      {
-      "text": "Field Marshal Lisa ↓",
+      "text": "Colonel Lisa ↓",
       "x": 0.7,
       "y": 0.22
      },
@@ -323,8 +323,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "All four from the air: Koen thin, Lisa in front",
-   "rank": "Field Marshal"
+   "title": "All four from the air: Koen thin, Lisa in front"
   }
  },
  {
@@ -341,7 +340,7 @@
    "title": "Summer Camp on the Beach"
   },
   "title": "Lisa restores order",
-  "text": "After yesterday, the family lay down. Big day. Then Pim climbed on Koen. Koen let him. Lisa climbed on both of them, to restore order.\n\n\"Field Marshal, you're squashing us,\" said Koen. \"I'm in charge,\" said Lisa. \"From up here.\"\n\n\"Did you see me tell off the helicopter?\" asked Pim.\n\n\"Everyone saw,\" said Koen. \"It left very quickly.\" Pim was very pleased with himself all afternoon."
+  "text": "After yesterday, the family lay down. Big day. Then Pim climbed on Koen. Koen let him. Lisa climbed on both of them, to restore order.\n\n\"Colonel, you're squashing us,\" said Koen. \"I'm in charge,\" said Lisa. \"From up here.\"\n\n\"Did you see me tell off the helicopter?\" asked Pim.\n\n\"Everyone saw,\" said Koen. \"It left very quickly.\" Pim was very pleased with himself all afternoon."
  },
  {
   "date": "2027-10-17",
@@ -357,7 +356,7 @@
    "title": "Summer Camp on the Beach"
   },
   "title": "Battery saver",
-  "text": "Another day in the same bed. Mum saving her fat, the cubs close by. \"Koen, how are you doing?\" asked Lisa.\n\n\"A resting bear burns fat very slowly,\" said Koen. \"Like a phone on battery saver. Every lazy day helps.\"\n\n\"Then I order a lazy day,\" said Lisa.\n\n\"Yes, Field Marshal,\" said Koen. Pim saluted from his back, which is not how you salute, but it was very lazy, so it counted."
+  "text": "Another day in the same bed. Mum saving her fat, the cubs close by. \"Koen, how are you doing?\" asked Lisa.\n\n\"A resting bear burns fat very slowly,\" said Koen. \"Like a phone on battery saver. Every lazy day helps.\"\n\n\"Then I order a lazy day,\" said Lisa.\n\n\"Yes, Colonel,\" said Koen. Pim saluted from his back, which is not how you salute, but it was very lazy, so it counted."
  },
  {
   "date": "2027-10-18",
@@ -377,7 +376,7 @@
   "notes": [
    {
     "after": 3,
-    "text": "Field Marshal Lisa's orders for the week: lie still, wait."
+    "text": "Colonel Lisa's orders for the week: lie still, wait."
    }
   ]
  },
@@ -617,7 +616,7 @@
    "title": "Summer Camp on the Beach"
   },
   "title": "The chain of command",
-  "text": "\"Who's in charge?\" asked Pim. \"Mum,\" said Lisa. \"Then me.\" \"Then me?\" asked Pim.\n\n\"Then the Professor.\" \"Then me?\"\n\n\"Then you,\" said Lisa. \"In charge of who?\" Lisa thought. \"Yourself.\"\n\nPim stood up straight. \"Yes, Field Marshal!\" He was in charge of himself for the whole afternoon, and it went very well.",
+  "text": "\"Who's in charge?\" asked Pim. \"Mum,\" said Lisa. \"Then me.\" \"Then me?\" asked Pim.\n\n\"Then the Professor.\" \"Then me?\"\n\n\"Then you,\" said Lisa. \"In charge of who?\" Lisa thought. \"Yourself.\"\n\nPim stood up straight. \"Yes, Colonel!\" He was in charge of himself for the whole afternoon, and it went very well.",
   "notes": [
    {
     "after": 3,
@@ -659,7 +658,7 @@
   "notes": [
    {
     "after": 3,
-    "text": "October: a Field Marshal, a professor, a recruit. All present."
+    "text": "October: a Colonel, a professor, a recruit. All present."
    }
   ],
   "event": {

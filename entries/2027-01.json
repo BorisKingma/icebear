@@ -257,18 +257,17 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Corporal Lisa, reporting for duty",
-  "text": "The family walked all day and half the night. The longest march of the month!\n\nLisa led the whole way, chin up. \"Left, right, left, right!\" Koen read the wind like a newspaper. Pim said the march was nothing and fell asleep standing up.\n\nAt last Mum stopped. Koen stood on a block of ice. \"For leading the long march, Lisa is now a Corporal!\"\n\nLisa saluted. Pim saluted, half asleep. Mum was already snoring.",
+  "title": "Major Lisa's very long march",
+  "text": "The family walked all day and half the night. The longest march of the month! \"Left, right, left, right!\" called Major Lisa.\n\n\"Left,\" said Pim. \"Left again.\" Plonk. Pim fell asleep standing up, and Koen propped him up.\n\nLisa counted the steps. Koen worked it out instead. \"Our big paws spread our weight like snowshoes, so we don't sink. No steps wasted.\"\n\nAt last Mum stopped. Lisa filled in the march report. Koen stamped it with a snowy paw. Mum was already snoring.",
   "notes": [
    {
     "after": 3,
-    "text": "Lisa promoted: Corporal. For the long march."
+    "text": "Longest march: led by Major Lisa. Paperwork: stamped."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "60.9 km in a day; Lisa made Corporal (in absentia)",
-   "rank": "Corporal (in absentia)"
+   "title": "60.9 km in a day; Major Lisa leads the long march"
   }
  },
  {
@@ -285,7 +284,7 @@
    "title": "Sleepover on the Ice"
   },
   "title": "Koen tries to eat the steam",
-  "text": "Open water! Steam curled off the sea. \"Sea smoke,\" said Koen. \"The sea is warmer than the air above it.\"\n\n\"Is it warm?\" asked Pim. \"Let's find out.\" Koen opened his mouth. Chomp. Nothing. Chomp. Nothing.\n\n\"Result?\" asked Corporal Lisa. \"Bites: zero,\" said Koen. \"Theory: still correct.\"\n\nPim growled at the steam. Grrr. The steam kept steaming. \"It's not scared of me,\" said Pim. \"It's not scared of anything,\" said Koen. \"It's steam.\"",
+  "text": "Open water! Steam curled off the sea. \"Sea smoke,\" said Koen. \"The sea is warmer than the air above it.\"\n\n\"Is it warm?\" asked Pim. \"Let's find out.\" Koen opened his mouth. Chomp. Nothing. Chomp. Nothing.\n\n\"Result?\" asked Major Lisa. \"Bites: zero,\" said Koen. \"Theory: still correct.\"\n\nPim growled at the steam. Grrr. The steam kept steaming. \"It's not scared of me,\" said Pim. \"It's not scared of anything,\" said Koen. \"It's steam.\"",
   "event": {
    "kind": "update",
    "title": "Fair to good; Koen explains the sea smoke"
@@ -549,12 +548,12 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Dinner is served, Corporal first",
-  "text": "Crunch! A seal at last! \"Corporal first,\" said Lisa, and pushed in.\n\nKoen sat where the wind blew the smell straight up his nose. \"Mmm, data.\" Pim squeezed in under Mum's chin.\n\nAnd at a polite distance: the fox. A bit closer than last time. \"Arctic foxes follow polar bears in winter,\" said Koen, \"for scraps.\"\n\n\"Like a very patient dog that isn't ours,\" said Lisa. The fox wagged. Just a little.",
+  "title": "Dinner is served, Major first",
+  "text": "Crunch! A seal at last! \"Majors first,\" said Lisa, and pushed in. \"Actually,\" said Koen, \"the wind puts me first. It blows the smell straight up my nose. Mmm, data.\"\n\nPim squeezed in under Mum's chin. Squish.\n\nAnd at a polite distance: the fox. A bit closer than last time. \"Arctic foxes follow polar bears in winter,\" said Koen, \"for scraps.\"\n\n\"Like a very patient dog that isn't ours,\" said Lisa. The fox wagged. Just a little.",
   "notes": [
    {
     "after": 3,
-    "text": "Corporal Lisa first at the table. Rank has privileges."
+    "text": "Major Lisa first at the table. Rank has privileges."
    }
   ],
   "event": {

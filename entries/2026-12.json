@@ -161,13 +161,17 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Lisa is promoted",
+  "title": "Major Lisa! (She skipped a few ranks)",
   "previously": "Koen and Pim had a secret plan.",
-  "text": "Koen stood on an ice block and cleared his throat. \"Ahem.\" Pim stood next to him, puffed up.\n\n\"Lisa has looked after a recruit for weeks,\" said Koen. \"She checks every ridge. She takes everything seriously.\" \"Even naps!\" said Pim.\n\n\"So she is now a Private!\" Lisa saluted. With a paw. She almost fell over. \"Can I have a rank?\" asked Pim. \"Too small,\" said Lisa. \"Bigger next year.\"",
+  "text": "Koen climbed an ice block. \"Ahem. Evidence, please.\" Lisa read her list. \"Ridges checked: all. Recruits lost: none. Naps supervised: lots.\"\n\n\"Then Cadet Lisa is now... Major Lisa!\" said Koen. \"Skipping that many ranks is statistically remarkable. I checked twice.\"\n\nPim saluted with the wrong paw. Then the other wrong paw. Bonk! Right on his nose. Sam zoomed past. \"What's a Major?\" Sam was gone before the answer.\n\nMum slept through it, a paw over her nose for warmth. \"Fine,\" said Major Lisa. \"Head office inspects on Thursday.\"",
   "notes": [
    {
-    "after": 2,
-    "text": "Lisa passes out: Private. Koen vs. wind, season two: 0–0."
+    "after": 3,
+    "text": "Lisa promoted: Major. Straight from Cadet. Koen checked twice."
+   },
+   {
+    "after": 3,
+    "text": "Koen vs. wind, season two: 0–0."
    }
   ],
   "photos": [
@@ -178,8 +182,8 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Lisa passes out as a Private; Koen starts season two",
-   "rank": "Private"
+   "title": "Lisa skips five ranks: Cadet to Major",
+   "rank": "Major"
   }
  },
  {
@@ -237,8 +241,14 @@
    "n": 2,
    "title": "Sleepover on the Ice"
   },
-  "title": "Guess who followed us onto the ice",
-  "text": "A big bird glided over the frozen bay. Broad wings. White tail.\n\n\"It's the eagle!\" shouted Pim. \"But it's Thursday out here too!\" \"It's Thursday everywhere,\" said Koen.\n\n\"Most eagles of his kind fly south for the winter,\" said Lisa. \"Why is he here?\" The eagle circled once, looked down at the family, and drifted off.\n\n\"He came to check on us,\" said Pim, very proud. \"He came to judge us,\" said Lisa. Both were probably right.",
+  "title": "Head office comes to inspect",
+  "text": "A big bird glided over the frozen bay. Broad wings. White tail. \"Head office!\" whispered Major Lisa. \"Everybody look busy.\"\n\nKoen looked busy measuring the wind. Pim looked busy spinning round and round. Thud. Pim sat down, dizzy.\n\n\"Actually, most eagles of his kind fly south for the winter,\" said Koen. The eagle circled once over Lisa, looked for a long time, and drifted off.\n\n\"He approved,\" said Lisa. \"He didn't say anything,\" said Pim. \"Exactly,\" said Lisa.",
+  "notes": [
+   {
+    "after": 3,
+    "text": "Inspection by the eagle: passed. Probably."
+   }
+  ],
   "event": {
    "kind": "event",
    "title": "The Thursday eagle follows them out over the ice"
@@ -328,7 +338,7 @@
   "notes": [
    {
     "after": 3,
-    "text": "Private Lisa first across every ridge. Pim first to sit down."
+    "text": "Major Lisa first across every ridge. Pim first to sit down."
    }
   ],
   "photos": [
@@ -688,7 +698,7 @@
   "notes": [
    {
     "after": 3,
-    "text": "Standings at year's end: Koen vs. wind 0–3. Lisa: Private, keen."
+    "text": "Standings at year's end: Koen vs. wind 0–3. Lisa: Major, keen."
    }
   ],
   "photos": [

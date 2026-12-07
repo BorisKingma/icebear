@@ -297,7 +297,7 @@
    "title": "Summer Camp on the Beach"
   },
   "title": "Lisa inspects the front",
-  "text": "\"Inspection,\" said Lisa, and marched down to the shore.\n\nThe others followed. The Field Marshal looked at the new ice. It was grey and dark.\n\n\"Not ready,\" she said. \"New sea ice is grey,\" said Koen. \"It turns white as it gets thicker.\"\n\n\"Like toast,\" said Pim. \"But backwards.\" They marched back up the beach. The front was not ready. But it was getting whiter."
+  "text": "\"Inspection,\" said Lisa, and marched down to the shore.\n\nThe others followed. The Colonel looked at the new ice. It was grey and dark.\n\n\"Not ready,\" she said. \"New sea ice is grey,\" said Koen. \"It turns white as it gets thicker.\"\n\n\"Like toast,\" said Pim. \"But backwards.\" They marched back up the beach. The front was not ready. But it was getting whiter."
  },
  {
   "date": "2027-11-16",
@@ -334,7 +334,7 @@
   "notes": [
    {
     "after": 3,
-    "text": "Lisa a step ahead on the new ice. Field Marshals lead from the front."
+    "text": "Lisa a step ahead on the new ice. Colonels lead from the front."
    }
   ],
   "photos": [
@@ -391,7 +391,7 @@
    },
    {
     "after": 3,
-    "text": "Lisa stands guard while the troops eat. Field Marshal duties."
+    "text": "Lisa stands guard while the troops eat. Colonel duties."
    }
   ],
   "photos": [
@@ -638,7 +638,7 @@
    "title": "Hello Again, Ice!"
   },
   "title": "Nobody dares tell Lisa",
-  "text": "Lisa wanted to go further. Mum didn't. \"Koen,\" whispered Pim, \"will we always be together?\"\n\nKoen thought. \"Cubs usually go off on their own at about two and a half. That's Lisa and me, next year. You're younger. You'll stay with Mum longer.\"\n\nPim looked at Lisa. \"Who'll look after me?\" \"Mum,\" said Koen. \"And you'll be the big one, then.\"\n\nNobody has told the Field Marshal yet. Nobody dares.",
+  "text": "Lisa wanted to go further. Mum didn't. \"Koen,\" whispered Pim, \"will we always be together?\"\n\nKoen thought. \"Cubs usually go off on their own at about two and a half. That's Lisa and me, next year. You're younger. You'll stay with Mum longer.\"\n\nPim looked at Lisa. \"Who'll look after me?\" \"Mum,\" said Koen. \"And you'll be the big one, then.\"\n\nNobody has told the Colonel yet. Nobody dares.",
   "event": {
    "kind": "update",
    "title": "Lisa and Koen's last winter with her, likely"
@@ -661,12 +661,12 @@
    "n": 7,
    "title": "Hello Again, Ice!"
   },
-  "title": "A year ends in tracks of four",
-  "text": "A whole year. Far away, Maren looked at her map and smiled: today the family walked right back to where this story started on the ice.\n\nRound a breathing hole in the new snow lay tracks of four: one big, two middling, one small, hopping in and out of a middling set.\n\n\"We're back where we began,\" said Koen. \"Again!\" said Pim.\n\nLisa looked at all of them. \"All present,\" she said. And off they went, into another winter.",
+  "title": "A year ends with a General",
+  "text": "Far away, Maren smiled at her map. Round a breathing hole lay tracks of four: one big, two middling, one small, hopping in and out of a middling set.\n\n\"We're back where we began,\" said Koen. \"Actually, so is the ice. Sea ice melts and freezes again every year.\" \"Again!\" said Pim. Wheee! He slid into Lisa. Bonk.\n\nMum gave Lisa the longest sniff of the year. General Lisa! \"Paperwork?\" asked Koen. \"Done,\" said Lisa. \"In triplicate.\"\n\n\"All present,\" said the General. And off they went, into another winter.",
   "notes": [
    {
     "after": 3,
-    "text": "Koen vs. wind: 2–33. Lisa: Field Marshal. All four with her."
+    "text": "Lisa promoted: General. Koen vs. wind: 2–33. All four with her."
    }
   ],
   "photos": [
@@ -681,7 +681,8 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Day 365: tracks of four, 26 km from the first fix"
+   "title": "Day 365: tracks of four, and Lisa made General",
+   "rank": "General"
   }
  }
 ]

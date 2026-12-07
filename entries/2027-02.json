@@ -447,15 +447,15 @@
    "n": 3,
    "title": "The Big Walk to Greenland"
   },
-  "title": "All three! Seen from the air",
-  "text": "The plane came back, high above. One wide circle. No swooping.\n\nLisa climbed the tallest pressure ridge first and stood there, inspecting it. Pim scrambled after her and a gust sat him down. \"Told you,\" said Koen, from a sheltered spot, working out how a plane stays up.\n\nUp in the plane, somebody cheered: all three cubs, safe and sound.\n\nThat evening, Mum gave Lisa a long sniff. Everybody understood. Lisa was now Lieutenant of the Ridge.",
+  "title": "Seen from the air: Lieutenant Colonel Lisa",
+  "text": "The plane came back, high above. Lisa climbed the tallest pressure ridge and stood there, chin up, as if it was her ridge. Pim scrambled after her. Whoosh! A gust sat Pim down.\n\n\"Actually,\" said Koen, from a sheltered spot, \"the wind is slower near the ground. Sit low, stay put.\" Pim stayed put.\n\nThat evening Mum gave Lisa a long sniff. Everybody understood. Major Lisa was now a Lieutenant Colonel. \"Is that higher?\" asked Pim. \"Longer,\" said Koen. \"And higher.\"",
   "notes": [
    {
-    "after": 3,
-    "text": "Lisa promoted: Lieutenant of the Ridge. In person, this time."
+    "after": 2,
+    "text": "Lisa promoted: Lieutenant Colonel. Longer name, same Lisa."
    },
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen vs. wind: 0–10. Witnessed from the air."
    }
   ],
@@ -487,8 +487,8 @@
   ],
   "event": {
    "kind": "event",
-   "title": "From the air: all four; Lisa Lieutenant of the Ridge",
-   "rank": "Lieutenant of the Ridge"
+   "title": "From the air: all four; Lisa Lieutenant Colonel",
+   "rank": "Lieutenant Colonel"
   }
  },
  {

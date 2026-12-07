@@ -188,8 +188,8 @@
   },
   "2026-12-07": {
    "kind": "event",
-   "title": "Lisa passes out as a Private; Koen starts season two",
-   "rank": "Private"
+   "title": "Lisa skips five ranks: Cadet to Major",
+   "rank": "Major"
   },
   "2026-12-09": {
    "kind": "event",
@@ -261,8 +261,7 @@
   },
   "2027-01-12": {
    "kind": "event",
-   "title": "60.9 km in a day; Lisa made Corporal (in absentia)",
-   "rank": "Corporal (in absentia)"
+   "title": "60.9 km in a day; Major Lisa leads the long march"
   },
   "2027-01-13": {
    "kind": "update",
@@ -338,8 +337,8 @@
   },
   "2027-02-23": {
    "kind": "event",
-   "title": "From the air: all four; Lisa Lieutenant of the Ridge",
-   "rank": "Lieutenant of the Ridge"
+   "title": "From the air: all four; Lisa Lieutenant Colonel",
+   "rank": "Lieutenant Colonel"
   },
   "2027-02-24": {
    "kind": "event",
@@ -411,8 +410,7 @@
   },
   "2027-03-28": {
    "kind": "event",
-   "title": "Lisa first across a lead, Pim in her prints; Koen slides",
-   "rank": "Captain (acting) of the lead"
+   "title": "Lisa first across a lead, Pim in her prints; Koen slides"
   },
   "2027-03-29": {
    "kind": "event",
@@ -464,8 +462,7 @@
   },
   "2027-04-19": {
    "kind": "event",
-   "title": "Lisa's first seal on her own, a pup from a lair",
-   "rank": "Major"
+   "title": "Lisa's first seal on her own, a pup from a lair"
   },
   "2027-04-20": {
    "kind": "event",
@@ -481,7 +478,7 @@
   },
   "2027-04-25": {
    "kind": "update",
-   "title": "All four steady: Lisa a Major, Pim everywhere"
+   "title": "All four steady: Lisa a Lieutenant Colonel, Pim everywhere"
   },
   "2027-04-27": {
    "kind": "event",
@@ -626,8 +623,7 @@
   },
   "2027-07-27": {
    "kind": "event",
-   "title": "All four ashore; Lisa first up, Pim made it",
-   "rank": "Brigadier"
+   "title": "All four ashore; Lisa first up, Pim made it"
   },
   "2027-07-28": {
    "kind": "event",
@@ -707,8 +703,7 @@
   },
   "2027-09-14": {
    "kind": "event",
-   "title": "Koen thin and lagging; Lisa waits, Pim beside him",
-   "rank": "General"
+   "title": "Koen thin and lagging; Lisa waits, Pim beside him"
   },
   "2027-09-15": {
    "kind": "update",
@@ -752,8 +747,7 @@
   },
   "2027-10-15": {
    "kind": "event",
-   "title": "All four from the air: Koen thin, Lisa in front",
-   "rank": "Field Marshal"
+   "title": "All four from the air: Koen thin, Lisa in front"
   },
   "2027-10-20": {
    "kind": "event",
@@ -833,7 +827,8 @@
   },
   "2027-11-30": {
    "kind": "event",
-   "title": "Day 365: tracks of four, 26 km from the first fix"
+   "title": "Day 365: tracks of four, and Lisa made General",
+   "rank": "General"
   }
  }
 }
