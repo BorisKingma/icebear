@@ -162,7 +162,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
             facesTop: top('.faces'), cardTop: top('#cards .card'), bg: getComputedStyle(document.body).backgroundColor,
             pics: [...document.querySelectorAll('.faces img')].every((i) => i.complete && i.naturalWidth > 0) }; })()`);
         assert.match(g.h, /Goedemorgen/);
-        assert.deepEqual(g.names, ['Mama', 'Cadet Lisa', 'Koen', 'Pim', 'Sam', 'De zeearend']);
+        assert.deepEqual(g.names, ['Mama', 'Kapitein Lisa', 'Koen', 'Pim', 'Sam', 'De zeearend']);
         assert.ok(g.facesTop < 800 && g.facesTop < g.cardTop, 'the family first, then the story');
         assert.ok(g.pics, 'the portraits load');
         assert.equal(g.bg, 'rgb(247, 252, 255)', 'a bright page, also in the polar night');

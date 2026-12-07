@@ -7,7 +7,7 @@ import { km, onLand, iceAt } from '../public/js/geo.js';
 import { ENTRIES } from '../entries/index.js';
 import { FIRST_DAY, diaryToday } from '../src/worker.js';
 import { photoKey, refresh } from '../tools/key-photos.js';
-import { STORYBOOK_MONTHS, storyShape, LADDER, RANKS, rung, lowerRanks, FOR_EVERYBODY, SOUNDS, WINKS } from '../tools/storybook.js';
+import { STORYBOOK_MONTHS, storyShape, LADDER, LISA_RANKS, RANKS, rung, lowerRanks, higherRanks, ladderSteps, FOR_EVERYBODY, SOUNDS, WINKS } from '../tools/storybook.js';
 import { DUTCH_MONTHS, englishWords } from '../tools/nl.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -229,7 +229,7 @@ test('Lisa and Koen in the margin: notes, the tally against the wind, and the ra
   }
   // Lisa's ranks, in order, each on its day's life event.
   const ranks = ENTRIES.filter((e) => e.event?.rank).map((e) => [e.date, e.event.rank]);
-  assert.deepEqual(ranks.map(([, r]) => r), ['Cadet', 'Majoor', 'Luitenant-kolonel', 'Kolonel', 'Generaal']);
+  assert.deepEqual(ranks.map(([, r]) => r), LISA_RANKS);
   for (const [date, rank] of ranks) {
     const e = ENTRIES.find((x) => x.date === date);
     // In Dutch (§21), or in English in a month still to be told in Dutch.
@@ -362,22 +362,51 @@ test('adventures like a funny children\'s book (§19): the animals talk, one thr
     ['no animal speaks', 'humans named 2 times (Kunuk): a cameo at most', 'three threads or more: Sam, eagle, human']);
 });
 
-test('Major Lisa (§20): Cadet to Major on 7 December, General at the year\'s end, never a lower rank after', () => {
+test('Lisa climbs every rank (§22): Cadet to Majoor on 7 December, one rung at a time, never down, never skipped', () => {
   const ranks = ENTRIES.filter((e) => e.event?.rank).map((e) => [e.date, e.event.rank]);
   assert.deepEqual(ranks, LADDER);
+  assert.deepEqual(ladderSteps(ranks), [], 'each promotion one rung up Lisa\'s ladder');
+  assert.deepEqual(LADDER.filter(([d]) => d <= '2026-12-07').map(([, r]) => r), ['Cadet', 'Soldaat', 'Korporaal', 'Sergeant', 'Luitenant', 'Kapitein', 'Majoor']);
+  for (const [rank, month] of [['Cadet', '09'], ['Sergeant', '10'], ['Kapitein', '11']]) {
+    assert.equal(LADDER.find(([, r]) => r === rank)[0].slice(5, 7), month, `${rank} in month ${month}`);
+  }
+  // Each promotion from Soldaat to Majoor is its own post: the rank in the title, Lisa's evidence, a paperwork pile
+  // that grows, and a different family ceremony.
+  const ceremony = { Soldaat: /\bSam\b/, Korporaal: /\bKoen\b[^]*\bgroet/i, Sergeant: /\bPim\b[^]*\bkelp|kelp[^]*\bPim\b/i, Luitenant: /\barend\b/, Kapitein: /\bMama\b[^]*\bsliep|slaap/i };
+  for (const [date, rank] of LADDER.slice(1, 7)) {
+    const e = ENTRIES.find((x) => x.date === date);
+    const all = [e.text, ...(e.notes || []).map((n) => n.text)].join('\n');
+    assert.match(e.title, new RegExp(`\\b${rank} Lisa\\b`), `${date}: the title names ${rank} Lisa`);
+    assert.match(e.text, /\b[Bb]ewijs/, `${date}: Lisa's evidence`);
+    assert.match(all, /papierwerk|formulier|dossier|drievoud/i, `${date}: the paperwork`);
+    assert.match(e.text, SOUNDS, `${date}: a sound word for the little ones`);
+    if (ceremony[rank]) assert.match(e.text, ceremony[rank], `${date}: the ${rank} ceremony`);
+  }
   const today = ENTRIES.find((e) => e.date === '2026-12-07');
   assert.match(today.title, /\bMajoor Lisa\b/);
-  assert.match(today.text, /\bCadet\b[^]*\bMajoor\b/, 'straight from Cadet to Majoor');
+  assert.match(today.text, /\bKapitein\b[^]*\bMajoor\b/, 'from Kapitein to Majoor');
   for (const who of ['Koen', 'Pim', 'Sam', 'Mama']) assert.match(today.text, new RegExp(`\\b${who}\\b`), `${who} at the ceremony`);
   assert.match(ENTRIES.find((e) => e.date === '2026-12-10').text, /\barend\b[^]*\bLisa\b/, 'the eagle inspects the new Majoor on Thursday');
   // Every word of a post, its notes, its photos' captions and the notes drawn on them.
+  const jump = /(sloeg|slaat|slaan|overslaan)[^.!?]*\brangen\b[^.!?]*\bover|rangen over(slaan|geslagen)|rechtstreeks van|in één sprong|straight from|skipp/i;
   for (const e of ENTRIES) {
     const all = [e.title, e.text, ...(e.notes || []).map((n) => n.text), ...(e.photos || []).flatMap((p) => [p.caption, ...(p.notes || []).map((n) => n.text)]), e.event?.title || ''].join('\n');
     assert.deepEqual(lowerRanks(e.date, all), [], `${e.date} "${e.title}" gives Lisa a lower rank`);
+    assert.deepEqual(higherRanks(e.date, all), [], `${e.date} "${e.title}" gives Lisa a rank before she earned it`);
+    assert.doesNotMatch(all, jump, `${e.date}: no joke about skipping ranks`);
   }
+  const lisaCard = fs.readFileSync(path.join(root, 'public/index.html'), 'utf8').match(/<b id="lisa-name">([^<]*)<\/b><span>([^<]*)<\/span>/);
+  assert.equal(lisaCard[1], 'Majoor Lisa', 'the page ships with her rank of today');
+  assert.doesNotMatch(lisaCard[2], jump, 'the family card: no jump');
+  assert.match(lisaCard[2], /Cadet[^]*Majoor/, 'the family card: the climb');
   // The checker itself.
   assert.deepEqual(lowerRanks('2027-01-26', 'Corporal Lisa first at the table. Captain Pim on the floe.'), ['Corporal']);
-  assert.deepEqual(lowerRanks('2026-12-07', 'Cadet Lisa is now Major Lisa'), []);
+  assert.deepEqual(lowerRanks('2026-12-07', 'Kapitein Lisa is now Majoor Lisa'), []);
+  assert.deepEqual(lowerRanks('2026-10-11', 'Cadet Lisa keurt de nieuwe'), ['Cadet']);
+  assert.deepEqual(higherRanks('2026-11-20', 'Majoor Lisa voorop'), ['Majoor']);
+  assert.deepEqual(higherRanks('2027-10-15', 'Kolonel Lisa voorop. De staf van de Generaal: besteld.'), []);
+  assert.deepEqual(ladderSteps([['2026-09-06', 'Cadet'], ['2026-12-07', 'Majoor']]), ['2026-12-07: Majoor (expected Soldaat)']);
+  assert.deepEqual(ladderSteps([['2026-09-06', 'Cadet'], ['2026-09-27', 'Soldaat'], ['2026-10-02', 'Cadet']]), ['2026-10-02: Cadet (expected Korporaal)']);
   // Fun for everybody: a sound for the little ones, the twins for older kids, a wink for the grown-ups, all seasons.
   for (const date of FOR_EVERYBODY) {
     const e = ENTRIES.find((x) => x.date === date);

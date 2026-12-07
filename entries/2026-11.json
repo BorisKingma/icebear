@@ -116,14 +116,19 @@
    "n": 1,
    "title": "Kamperen aan de kust"
   },
-  "title": "Sneeuw die huppelt",
-  "text": "Een koude wind liet de sneeuw in kleine witte riviertjes over de grond rennen.\n\nKoen legde zijn neus helemaal op de grond. \"Kijk! Elk korreltje huppelt, en tikt een ander los, en dat huppelt ook.\" Hup, hup, hup.\n\n\"Waarom lig je?\" vroeg Pim. \"Onder de windstoten is de wind het traagst,\" zei Koen. Pim ging staan om te kijken. Woesj! Om ging hij. \"Hé!\"\n\nOp de rug zat de donderdagarend, die met zijn gezicht een laag cijfer liet zien.",
+  "title": "Luitenant Lisa en het hoofdkantoor",
+  "text": "Donderdag. Lisa stond al vroeg klaar op de rug. \"Bewijs voor Luitenant: kust bewaakt, Pim thuisgebracht, gewei ingeschreven. Papierwerk: in drievoud.\"\n\nDaar kwam de donderdagarend. Hij landde op een rots en keek. Lang. \"Het hoofdkantoor keurt,\" fluisterde Koen. \"Arenden zien veel scherper dan beren. Hij ziet elk foutje.\"\n\nLisa groette. De arend knipperde één keer. \"Eén keer knipperen betekent ja,\" zei Koen. \"Denk ik.\" \"Luitenant Lisa!\" juichte Pim. Woesj, weg was de arend. Vast tevreden.",
   "notes": [
    {
-    "after": 3,
-    "text": "Koen tegen de wind: 1–14. Sneeuw huppelt. Pim rolt."
+    "after": 2,
+    "text": "Keuring door het hoofdkantoor: één knipoog. Geldig, volgens Koen."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Lisa wordt Luitenant; de donderdagarend keurt",
+   "rank": "Luitenant"
+  }
  },
  {
   "date": "2026-11-06",
@@ -527,7 +532,7 @@
    "title": "Kamperen aan de kust"
   },
   "title": "Pim ontdekt glijden",
-  "text": "Het ijs bij het strand zat vol ijsbloemen, piepkleine veertjes van kristal, als een veld met varentjes. \"Mooi,\" zei Pim.\n\nHij stapte erop. Glij! Daar ging hij. Hij stond op. Glij! Hij keek naar zijn poten. Toen gleed hij nog een keer, expres. \"JOEHOE!\"\n\nLisa stond aan de rand, armen over elkaar, zogezegd. \"Rekruten blijven dicht bij hun Cadet.\" \"Joehoe!\" zei Pim, een stukje dichterbij.\n\nKoen ving het enige zuchtje wind van de dag. Het duurde één nies. \"Vastgelegd.\"",
+  "text": "Het ijs bij het strand zat vol ijsbloemen, piepkleine veertjes van kristal, als een veld met varentjes. \"Mooi,\" zei Pim.\n\nHij stapte erop. Glij! Daar ging hij. Hij stond op. Glij! Hij keek naar zijn poten. Toen gleed hij nog een keer, expres. \"JOEHOE!\"\n\nLisa stond aan de rand, armen over elkaar, zogezegd. \"Rekruten blijven dicht bij hun Luitenant.\" \"Joehoe!\" zei Pim, een stukje dichterbij.\n\nKoen ving het enige zuchtje wind van de dag. Het duurde één nies. \"Vastgelegd.\"",
   "notes": [
    {
     "after": 3,
@@ -596,8 +601,19 @@
    "n": 1,
    "title": "Kamperen aan de kust"
   },
-  "title": "Mama zegt \"ja, ja, ik weet het\"",
-  "text": "Overal glinsterende ijsmist. De familie zwierf weer naar de rand van het dorp, bij de boten die voor de winter op de kant lagen.\n\nTOET. Mama keek naar de auto zoals jij op zaterdag naar de wekker kijkt. \"Ja, ja, ik weet het.\"\n\n\"Gaan we op visite?\" vroeg Pim. \"Nee,\" zei Lisa. \"Mama zoekt de beste plek om het ijs op te lopen. Het dorp zit gewoon in de weg.\"\n\n\"Beren verzamelen zich vaak waar het ijs het eerst komt,\" zei Koen. \"En het is er bijna.\""
+  "title": "Kapitein Lisa, benoemd door een slapende Mama",
+  "text": "Overal glinsterende ijsmist. Lisa had haar dossier klaar, zo dik als Pim. \"Bewijs: Pim nooit kwijt. Vos weggekeken. Schat teruggevonden.\"\n\nAlleen Mama mocht een Kapitein benoemen. Dat was de regel. Lisa's regel. Maar Mama sliep, diep en langzaam. Zo spaart een ijsbeer haar vet zolang er nog geen ijs is.\n\n\"Mama? Mag ik Kapitein worden?\" vroeg Lisa. Mama deed geen oog open. \"Ja, ja, ik weet het,\" mompelde Mama. \"Dat telt,\" zei Koen. \"Ik heb het opgezocht.\" Pim klapte. Snurk.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Benoemd door Mama, in haar slaap. Telt, volgens het reglement."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Lisa wordt Kapitein; Mama zegt ja in haar slaap",
+   "rank": "Kapitein"
+  }
  },
  {
   "date": "2026-11-25",

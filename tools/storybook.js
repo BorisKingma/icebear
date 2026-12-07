@@ -23,12 +23,21 @@ export function storyShape(text) {
   return problems;
 }
 
-// §20 (the owner, 2026-12-07): Lisa jumps from Cadet straight to Major on 7 December, then climbs to General at the
-// year's end. Every rank an army knows, lowest first; Lisa's own ladder is the dates below.
-// §21: in Dutch army terms since 7 December 2026 (the same ladder, rung for rung, in RANKS_NL).
+// §22 (the owner, 2026-12-07: "Lisa heeft wel rangen doorlopen"): Lisa climbs every rung from Cadet to Majoor on
+// 7 December, then to Generaal at the year's end. Every rank an army knows, lowest first, in English and (§21) in
+// Dutch army terms, rung for rung; Lisa's own ladder is LISA_RANKS, climbed on the dates in LADDER.
 export const RANKS = ['Cadet', 'Private', 'Corporal', 'Sergeant', 'Lieutenant', 'Captain', 'Major', 'Lieutenant Colonel', 'Colonel', 'Brigadier', 'General', 'Field Marshal'];
 export const RANKS_NL = ['Cadet', 'Soldaat', 'Korporaal', 'Sergeant', 'Luitenant', 'Kapitein', 'Majoor', 'Luitenant-kolonel', 'Kolonel', 'Brigadegeneraal', 'Generaal', 'Veldmaarschalk'];
-export const LADDER = [['2026-09-06', 'Cadet'], ['2026-12-07', 'Majoor'], ['2027-02-23', 'Luitenant-kolonel'], ['2027-06-09', 'Kolonel'], ['2027-11-30', 'Generaal']];
+export const LISA_RANKS = ['Cadet', 'Soldaat', 'Korporaal', 'Sergeant', 'Luitenant', 'Kapitein', 'Majoor', 'Luitenant-kolonel', 'Kolonel', 'Generaal'];
+export const LADDER = [['2026-09-06', 'Cadet'], ['2026-09-27', 'Soldaat'], ['2026-10-02', 'Korporaal'], ['2026-10-24', 'Sergeant'],
+  ['2026-11-05', 'Luitenant'], ['2026-11-24', 'Kapitein'], ['2026-12-07', 'Majoor'], ['2027-02-23', 'Luitenant-kolonel'],
+  ['2027-06-09', 'Kolonel'], ['2027-11-30', 'Generaal']];
+
+// The steps of a list of promotions ([date, rank], in date order) that do not go up exactly one rung of Lisa's
+// ladder from Cadet: a rank that goes down, stays, or skips one.
+export function ladderSteps(promotions) {
+  return promotions.flatMap(([date, rank], i) => (LISA_RANKS.indexOf(rank) === i ? [] : [`${date}: ${rank} (expected ${LISA_RANKS[i] ?? 'no more'})`]));
+}
 // A rank's rung on the ladder, in either language.
 export const rung = (r) => (RANKS_NL.includes(r) ? RANKS_NL.indexOf(r) : RANKS.indexOf(r));
 const RANK_WORD = new RegExp(`\\b(${[...RANKS, ...RANKS_NL].sort((a, b) => b.length - a.length).join('|')})\\b(?![-\\w])(?!\\s+(Pim|Koen|Sam))`, 'g');
@@ -41,9 +50,18 @@ export function lowerRanks(date, words) {
   return [...words.matchAll(RANK_WORD)].map((m) => m[1]).filter((r) => rung(r) < rung(held[1]));
 }
 
+// The ranks above Lisa's own that a post puts before her name before she earned them ("Majoor Lisa" in November).
+// Only the title before her name: a dream ("de staf van de Generaal: besteld") or the army's way of addressing a
+// Luitenant-kolonel ("Kolonel") is not a promotion.
+const RANK_LISA = new RegExp(`\\b(${[...RANKS, ...RANKS_NL].sort((a, b) => b.length - a.length).join('|')})\\s+Lisa\\b`, 'g');
+export function higherRanks(date, words) {
+  const held = LADDER.filter(([d]) => d <= date).at(-1);
+  return [...words.matchAll(RANK_LISA)].map((m) => m[1]).filter((r) => !held || rung(r) > rung(held[1]));
+}
+
 // §20: posts with a joke for every age: slapstick and sound words for the little ones, the twins' two methods for
 // older kids, a wink for the grown-ups (paperwork on the ice, "actually", meetings, the eagle as head office).
 export const FOR_EVERYBODY = ['2026-12-07', '2026-12-10', '2027-01-12', '2027-01-26', '2027-02-23', '2027-03-28', '2027-04-19',
   '2027-04-20', '2027-06-09', '2027-07-27', '2027-09-14', '2027-10-15', '2027-11-30'];
-export const SOUNDS = /\b(bonk|thud|plonk|squish|crunch|whoosh|wheee+|bump|flump|boing|splash|splat|pop|plof|plons|boem|bam|krak|kraak|knars|zoef|joehoe|woesj|roetsj|pats|pets|klets|floep|hatsjoe|knak|boink)\b/i;
+export const SOUNDS = /\b(bonk|thud|plonk|squish|crunch|whoosh|wheee+|bump|flump|boing|splash|splat|pop|plof|plons|boem|bam|krak|kraak|knars|zoef|joehoe|woesj|roetsj|pats|pets|klets|floep|hatsjoe|knak|boink|flats|snurk)\b/i;
 export const WINKS = /\b(head office|actually|paperwork|stamped|in triplicate|filed|meeting|minutes|in writing|statistically|hoofdkantoor|eigenlijk|papierwerk|formulier|gestempeld|in drievoud|vergadering|notulen|op papier|statistisch|dossier|agendapunt)\b/i;

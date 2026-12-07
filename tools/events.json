@@ -50,6 +50,11 @@
    "kind": "event",
    "title": "Sam als eerste bij een dode narwal, en weer weg"
   },
+  "2026-09-27": {
+   "kind": "event",
+   "title": "Lisa wordt Soldaat; Sam is net te laat",
+   "rank": "Soldaat"
+  },
   "2026-09-29": {
    "kind": "event",
    "title": "Alle drie zwemmen samen over een stille baai"
@@ -57,6 +62,11 @@
   "2026-09-30": {
    "kind": "update",
    "title": "Een maand aan de kust: alle drie gezond, nog geen ijs"
+  },
+  "2026-10-02": {
+   "kind": "event",
+   "title": "Lisa wordt Korporaal; Koen meet de groet",
+   "rank": "Korporaal"
   },
   "2026-10-03": {
    "kind": "event",
@@ -106,6 +116,11 @@
    "kind": "update",
    "title": "Mama nog lekker rond; Pim houdt de anderen bij"
   },
+  "2026-10-24": {
+   "kind": "event",
+   "title": "Lisa wordt Sergeant, met Pims kelpmedaille",
+   "rank": "Sergeant"
+  },
   "2026-10-27": {
    "kind": "event",
    "title": "Pims eerste tocht: alleen langs de kust"
@@ -125,6 +140,11 @@
   "2026-11-03": {
    "kind": "event",
    "title": "Sam graaft in twee minuten het beste bed, en het is nat"
+  },
+  "2026-11-05": {
+   "kind": "event",
+   "title": "Lisa wordt Luitenant; de donderdagarend keurt",
+   "rank": "Luitenant"
   },
   "2026-11-07": {
    "kind": "event",
@@ -158,6 +178,11 @@
    "kind": "event",
    "title": "Sam heeft een zeehond; de laatste zonnedag bij Clyde River"
   },
+  "2026-11-24": {
+   "kind": "event",
+   "title": "Lisa wordt Kapitein; Mama zegt ja in haar slaap",
+   "rank": "Kapitein"
+  },
   "2026-11-25": {
    "kind": "event",
    "title": "Pim laat zijn gewei achter op het strand"
@@ -188,7 +213,7 @@
   },
   "2026-12-07": {
    "kind": "event",
-   "title": "Lisa slaat vijf rangen over: van Cadet naar Majoor",
+   "title": "Majoor Lisa: de grootste ceremonie, rang voor rang verdiend",
    "rank": "Majoor"
   },
   "2026-12-09": {

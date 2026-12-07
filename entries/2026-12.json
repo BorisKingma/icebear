@@ -161,13 +161,13 @@
    "n": 2,
    "title": "Logeerpartij op het ijs"
   },
-  "title": "Majoor Lisa! (Ze sloeg een paar rangen over)",
+  "title": "Majoor Lisa! De grootste ceremonie ooit",
   "previously": "Koen en Pim hadden een geheim plan.",
-  "text": "Koen klom op een ijsblok. \"Ahum. Bewijs, graag.\" Lisa las haar lijstje voor. \"Ruggen gecontroleerd: allemaal. Rekruten kwijt: geen. Dutjes bewaakt: heel veel.\"\n\n\"Dan is Cadet Lisa vanaf nu... Majoor Lisa!\" zei Koen. \"Zoveel rangen overslaan is statistisch opmerkelijk. Twee keer nagerekend.\"\n\nPim salueerde met de verkeerde poot. Toen met de andere verkeerde poot. Bonk! Recht op zijn neus. Sam zoefde voorbij. \"Wat is een Majoor?\" Sam was weg voor het antwoord kwam.\n\nMama sliep er dwars doorheen. \"Goed,\" zei Majoor Lisa. \"Donderdag komt het hoofdkantoor keuren.\"",
+  "text": "Koen klom op een ijsblok. \"Bewijs!\" Lisa sleepte het dikste dossier ooit erbij. \"Ruggen gecontroleerd: allemaal. Rekruten kwijt: geen. Rangen: netjes doorlopen.\"\n\nKoen mat haar groet met een ijspegel. \"Recht. Zes keer bevorderd, nooit een rang overgeslagen. Statistisch opmerkelijk.\"\n\nPim salueerde met de verkeerde poot. Bonk! Op zijn neus. Sam remde. \"Deze keer ben ik erbij!\" zei Sam. Zelfs Mama deed één oog open.\n\n\"Kapitein Lisa is vanaf nu... Majoor Lisa!\" riep Koen. Joehoe! Het gejuich rolde ver over het ijs. In koude, stille lucht draagt geluid extra ver.",
   "notes": [
    {
     "after": 3,
-    "text": "Lisa bevorderd: Majoor. Rechtstreeks van Cadet. Koen rekende na."
+    "text": "Lisa bevorderd: Majoor. Rang voor rang. Dossier: zwaarder dan Pim."
    },
    {
     "after": 3,
@@ -182,7 +182,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Lisa slaat vijf rangen over: van Cadet naar Majoor",
+   "title": "Majoor Lisa: de grootste ceremonie, rang voor rang verdiend",
    "rank": "Majoor"
   }
  },

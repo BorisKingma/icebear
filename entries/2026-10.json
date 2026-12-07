@@ -42,14 +42,19 @@
    "n": 1,
    "title": "Kamperen aan de kust"
   },
-  "title": "Lisa doet boodschappen",
-  "text": "Lisa vond een lange sliert kelp, dat glibberige zeewier. \"Voorraad!\" Ze sleepte het het strand op. Hijs. Hijs. Flats.\n\n\"Mama! Ik heb boodschappen gedaan!\"\n\nMama kwam naar beneden, nam beleefd één hap en kauwde. En kauwde. \"Heerlijk, schat.\" Toen ging ze weer naar bed.\n\n\"Ze vond het geweldig,\" zei Lisa tegen Koen. Koen keek naar de kelp. Koen keek naar Mama, die al snurkte. \"Gegevens onduidelijk,\" zei hij.",
+  "title": "Korporaal Lisa en de scheve groet",
+  "text": "Lisa sleepte een lange sliert kelp, glibberig zeewier, het strand op. Hijs. Flats. \"Bewijs! Voorraad gehaald, rotsen bewaakt, Koen nooit kwijtgeraakt.\" Haar papierwerk groeide: twee formulieren nu.\n\n\"Korporaal Lisa,\" zei Koen plechtig. \"Groet maar.\" Lisa groette. Koen hield zijn kop schuin. \"Hoek: scheef. Nog een keer.\" Lisa groette weer. \"Recht als een vlaggenstok. Goedgekeurd.\"\n\nMama nam beleefd één hap kelp. Beren eten soms zeewier, maar er zit bijna niets in. \"Heerlijk, schat,\" zei Mama. Snurk.",
   "notes": [
    {
-    "after": 3,
-    "text": "Kelp bezorgd: één sliert. Kelp gegeten: één hap."
+    "after": 2,
+    "text": "Groet gemeten door Koen. Poging twee: goedgekeurd."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Lisa wordt Korporaal; Koen meet de groet",
+   "rank": "Korporaal"
+  }
  },
  {
   "date": "2026-10-03",
@@ -283,12 +288,12 @@
    "n": 1,
    "title": "Kamperen aan de kust"
   },
-  "title": "Cadet Lisa keurt de nieuwe",
+  "title": "Korporaal Lisa keurt de nieuwe",
   "text": "\"Dit is mijn taak,\" zei Lisa. Niemand had het haar gevraagd. Dat hoeft ook nooit.\n\nZe marcheerde over het strand als een juf door de gang. Het welpje ging plat liggen, kin op de stenen, en maakte zich piepklein.\n\nSnuf. Snuf. Lisa liep er één keer omheen. \"Oren: twee. Poten: vier. Manieren: goed.\"\n\nZe marcheerde terug naar Mama. \"Keuring geslaagd.\" Toen viel ze meteen in slaap. Keuren is vermoeiend.",
   "notes": [
    {
     "after": 3,
-    "text": "Verslag van Cadet Lisa: één klein beertje gekeurd. Voldoende."
+    "text": "Verslag van Korporaal Lisa: één klein beertje gekeurd. Voldoende."
    }
   ]
  },
@@ -381,7 +386,7 @@
   "notes": [
    {
     "after": 2,
-    "text": "Een Cadet met een rekruut is nog steeds een Cadet. Alleen drukker."
+    "text": "Korporaal met een rekruut: nog steeds Korporaal. Alleen drukker."
    }
   ],
   "photos": [
@@ -647,8 +652,19 @@
    "n": 1,
    "title": "Kamperen aan de kust"
   },
-  "title": "Koning van het rotsblok",
-  "text": "Een enorm rond rotsblok, zo hoog als Mama. Lisa klom naar boven. \"Ik ben de koning!\" \"Koningin,\" zei Koen. \"Koningin!\" zei Lisa.\n\nPim kreeg zijn voorpoten op de top. Lisa schoof op. \"Jij mag prins zijn.\" Toen sloop Koen achterom. Duw! Allebei rolden ze eraf. \"De professor wint!\"\n\nZe speelden een uur lang, met de slapende Mama als opstapje. Pim viel er het vaakst af. Pim stond ook het snelst weer op."
+  "title": "Sergeant Lisa en de kelpmedaille",
+  "text": "Een rond rotsblok, zo hoog als Mama: een podium! Lisa klom erop. \"Bewijs,\" zei Lisa. \"Rekruut opgevangen: Pim. Rekruut kwijtgeraakt: nooit. Papierwerk: een hele stapel.\"\n\n\"Bevorderd tot Sergeant!\" riep Koen. Pim kwam aangewaggeld met een sliert kelp en hing hem om Lisa's nek. \"Een medaille!\" zei Pim trots. Pets. Nat en koud.\n\nHet water parelde zo van Lisa's vacht af. Ijsberenvacht is een beetje vettig, net een regenjas. Lisa droeg haar medaille de hele middag.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Medaille ontworpen door Pim. Smaak: zout."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Lisa wordt Sergeant, met Pims kelpmedaille",
+   "rank": "Sergeant"
+  }
  },
  {
   "date": "2026-10-25",
