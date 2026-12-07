@@ -11,6 +11,12 @@ import path from 'node:path';
 import { spawn, execFileSync } from 'node:child_process';
 import { serve } from '../tools/serve.js';
 import { WWF_ADOPT_URL } from '../public/js/config.js';
+import { englishWords } from '../tools/nl.js';
+
+// §21: every word a reader sees, hears from a screen reader or gets in a tab's title, in Dutch.
+const WORDS_ON_PAGE = `[document.title, document.documentElement.lang, document.body.innerText,
+  ...[...document.querySelectorAll('[aria-label], [alt], [title]')].map((e) => [e.getAttribute('aria-label'), e.getAttribute('alt'), e.getAttribute('title')].join(' ')),
+  document.querySelector('meta[name=description]').content].join(' ')`;
 
 const CHROME = ['chromium', 'chromium-browser', 'google-chrome'].find((c) => {
   try { execFileSync('which', [c], { stdio: 'ignore' }); return true; } catch { return false; }
@@ -141,13 +147,13 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.equal(f.view, 'feed');
         assert.equal(f.n, 8, 'a first batch of eight posts');
         assert.equal(f.date, '2026-12-02', 'the newest post first');
-        assert.match(f.when, /^2 December 2026 · Day 92/);
-        assert.equal(f.chapter, 'Chapter 2 · Sleepover on the Ice');
-        assert.equal(f.title, "Who bit Mum's ear in the night?");
+        assert.match(f.when, /^2 december 2026 · Dag 92/);
+        assert.equal(f.chapter, 'Hoofdstuk 2 · Logeerpartij op het ijs');
+        assert.equal(f.title, "Wie beet Mama 's nachts in haar oor?");
         assert.ok(f.excerpt.length > 20, 'its first lines');
         if (width === 390) assert.ok(f.isNew, 'an unread post is marked New'); // (read at 390, it is no longer New at 360)
         assert.equal(f.mapShown, 'none', 'the feed comes without the big map');
-        assert.deepEqual(f.nav, ['Map', 'The family', 'About']);
+        assert.deepEqual(f.nav, ['Kaart', 'De familie', 'Over']);
         assert.ok(f.scrollW <= width, `no sideways scroll at ${width}: ${f.scrollW}`);
         // The family greets you first: a bright greeting, six portraits in a swipe row, then today's story.
         const g = await c.evaluate(`(() => { const faces = [...document.querySelectorAll('.faces li')];
@@ -155,12 +161,12 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           return { h: document.getElementById('feed-h').textContent, names: faces.map((li) => li.querySelector('b').textContent),
             facesTop: top('.faces'), cardTop: top('#cards .card'), bg: getComputedStyle(document.body).backgroundColor,
             pics: [...document.querySelectorAll('.faces img')].every((i) => i.complete && i.naturalWidth > 0) }; })()`);
-        assert.match(g.h, /Good morning/);
-        assert.deepEqual(g.names, ['Mum', 'Cadet Lisa', 'Koen', 'Pim', 'Sam', 'The eagle']);
+        assert.match(g.h, /Goedemorgen/);
+        assert.deepEqual(g.names, ['Mama', 'Cadet Lisa', 'Koen', 'Pim', 'Sam', 'De zeearend']);
         assert.ok(g.facesTop < 800 && g.facesTop < g.cardTop, 'the family first, then the story');
         assert.ok(g.pics, 'the portraits load');
         assert.equal(g.bg, 'rgb(247, 252, 255)', 'a bright page, also in the polar night');
-        assert.doesNotMatch(await c.evaluate(`document.querySelector('.feed-intro').textContent`), /Aputsiaq/, 'Mum, not her hard name, in the intro');
+        assert.doesNotMatch(await c.evaluate(`document.querySelector('.feed-intro').textContent`), /Aputsiaq/, 'Mama, not her hard name, in the intro');
         await shot(c, `home-${width}`);
         await c.evaluate(`document.querySelector('#cards .card').scrollIntoView({ block: 'start' })`);
         await imagesIn(c, 'the first photos');
@@ -188,6 +194,10 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.ok(all.every(([, img, map]) => img !== map), 'every card has a photo or a map thumbnail');
         assert.ok(all.some(([, , map]) => map), 'a day without a photo shows the map of that day');
         assert.ok(seen.size > 60, `the cards were on screen while scrolling (${seen.size})`);
+        // All 92 cards on the page, from day 1 to today: no English word anywhere on it (§21).
+        const feedWords = await c.evaluate(WORDS_ON_PAGE);
+        assert.match(feedWords, / nl /, 'lang="nl"');
+        assert.deepEqual(englishWords(feedWords), [], 'English on the feed');
         // A map thumbnail: the track up to that day and the day's dot.
         const t = await c.evaluate(`(() => { const s = document.querySelector('.card[data-date="2026-11-15"] .thumb'); return {
           track: s.querySelector('.m-track').getAttribute('d').split('L').length, dot: !!s.querySelector('.m-today'), land: !!s.querySelector('use[href="#t-land"]') }; })()`);
@@ -199,7 +209,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         }
         // The first chapter's friends in the feed, each with a photo that loads when scrolled into view: the
         // Thursday eagle (3 September), Sam's debut (16 September) and Pim walking behind Lisa (15 October).
-        for (const [date, who] of [['2026-09-03', /eagle/i], ['2026-09-16', /yellow tag|Sam/i], ['2026-10-15', /Lisa|recruit|small/i]]) {
+        for (const [date, who] of [['2026-09-03', /zeearend/i], ['2026-09-16', /oormerk|Sam/i], ['2026-10-15', /Lisa|rekruut|welpje/i]]) {
           await c.evaluate(`document.querySelector('.card[data-date="${date}"]').scrollIntoView({ block: 'center' })`);
           await imagesIn(c, `the ${date} photo`);
           const k = await c.evaluate(`(() => { const k = document.querySelector('.card[data-date="${date}"]');
@@ -215,7 +225,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         // Tap the newest card: the whole post, with the map.
         await c.evaluate(`scrollTo(0, 0)`);
         await tapEl(c, '#cards .card .pic');
-        await until(() => c.evaluate(`document.body.dataset.view === 'post' && document.getElementById('e-date').textContent === '2 December 2026'`), 'the tapped post');
+        await until(() => c.evaluate(`document.body.dataset.view === 'post' && document.getElementById('e-date').textContent === '2 december 2026'`), 'the tapped post');
         await until(() => c.evaluate(`document.getElementById('e-text').innerText.split(/\\s+/).length > 5`), 'its text');
         const s = await c.evaluate(`({
           hash: location.hash,
@@ -240,27 +250,28 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           photoOnTop: document.querySelectorAll('#e-lead img').length === 1 && !!(document.getElementById('e-lead').compareDocumentPosition(document.getElementById('e-text')) & Node.DOCUMENT_POSITION_FOLLOWING),
         })`);
         assert.equal(s.hash, '#2026-12-02');
-        assert.equal(s.title, "Who bit Mum's ear in the night?");
-        assert.match(s.day, /Day 92 · today/);
+        assert.equal(s.title, "Wie beet Mama 's nachts in haar oor?");
+        assert.match(s.day, /Dag 92 · vandaag/);
         assert.ok(s.words > 40 && s.words < 160, `a short story: ${s.words} words`);
-        assert.equal(s.chapter, 'Chapter 2 · Sleepover on the Ice');
+        assert.equal(s.chapter, 'Hoofdstuk 2 · Logeerpartij op het ijs');
         assert.equal(s.prevShown, 'none', 'a story that stands on its own has no Previously line');
         // The day's numbers sit in a small strip under the story, never in it (§14).
         assert.equal(s.stamps, false, 'no times, degrees or km in the story');
         assert.ok(s.factsAfter, 'the facts strip comes after the story');
-        assert.match(s.facts, /sea ice, 70\.9° N 66\.8° W[\s\S]*30 km since yesterday[\s\S]*−29 °C, clear, aurora/i);
+        assert.match(s.facts, /zee-ijs, 70,9° N 66,8° W[\s\S]*30 km sinds gisteren[\s\S]*−29 °C, helder, noorderlicht/i);
         assert.equal(s.photos, 1, 'the day has its photo');
         assert.ok(s.photoOnTop, 'the photo sits above the story, as in a picture book (§19)');
         assert.equal(s.track, 92, 'track has one point a day');
         assert.equal(s.dots, 92);
         assert.ok(s.land > 1000, 'coastline drawn');
         assert.ok(s.mapH >= 290 && s.mapH <= 380, `map height ${s.mapH}`);
-        assert.equal(s.back, '‹ All posts', 'a clear way back to the feed');
+        assert.equal(s.back, '‹ Alle verhalen', 'a clear way back to the feed');
         assert.ok(s.scrollW <= width, `no sideways scroll at ${width}: ${s.scrollW}`);
         assert.equal(s.next, true, 'today has no later day');
         assert.ok(s.adopt.length >= 2);
         for (const [href, target, rel] of s.adopt) { assert.equal(href, WWF_ADOPT_URL); assert.equal(target, '_blank'); assert.equal(rel, 'noopener'); }
-        assert.equal(s.note, "This takes you to WWF's own site. icebear is not part of WWF.");
+        assert.equal(s.note, 'Je gaat dan naar de eigen site van het WWF. icebear hoort niet bij het WWF.');
+        assert.deepEqual(englishWords(await c.evaluate(WORDS_ON_PAGE)), [], 'English on the post');
         await shot(c, `post-${width}`);
 
         // Tap a dot: that day opens.
@@ -269,19 +280,19 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         const dotDate = await c.evaluate(`fetch('/api/days').then((r) => r.json()).then((b) => b.days[${dot.i}].date)`);
         await tap(c, dot.x, dot.y);
         await until(() => c.evaluate(`location.hash === '#${dotDate}'`), 'the tapped day');
-        assert.equal(await c.evaluate(`document.getElementById('e-day').textContent.match(/Day (\\d+)/)[1]`), String(dot.i + 1));
+        assert.equal(await c.evaluate(`document.getElementById('e-day').textContent.match(/Dag (\\d+)/)[1]`), String(dot.i + 1));
 
         // Earlier and later, in the blog's first chapter: from 21 October, opened by a deep link.
         await c.evaluate(`location.hash = '#2026-10-21'`);
-        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '21 October 2026'`), 'a deep link');
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '21 oktober 2026'`), 'a deep link');
         await c.evaluate(`document.getElementById('prev').click()`);
-        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '20 October 2026'`), 'earlier');
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '20 oktober 2026'`), 'earlier');
         await c.evaluate(`document.getElementById('next').click()`);
         await c.evaluate(`document.getElementById('next').click()`);
-        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '22 October 2026'`), 'later');
-        assert.match(await c.evaluate(`document.getElementById('e-day').textContent`), /Day 51/);
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '22 oktober 2026'`), 'later');
+        assert.match(await c.evaluate(`document.getElementById('e-day').textContent`), /Dag 51/);
         assert.equal(await c.evaluate(`location.hash`), '#2026-10-22');
-        assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Chapter 1 · Camping on the Coast/);
+        assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Hoofdstuk 1 · Kamperen aan de kust/);
 
         // Back to the feed: the newest card on top again, the 2nd no longer New.
         await c.evaluate(`document.getElementById('back').click()`);
@@ -291,8 +302,8 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
 
         // A deep link opens its post.
         await c.send('Page.navigate', { url: `http://127.0.0.1:${port}/#2026-12-01` });
-        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent === '1 December 2026' && document.body.dataset.view === 'post'`), 'the deep link');
-        assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Chapter 2 · Sleepover on the Ice · begins/);
+        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent === '1 december 2026' && document.body.dataset.view === 'post'`), 'the deep link');
+        assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Hoofdstuk 2 · Logeerpartij op het ijs · begint/);
 
         // The family, one tap away: its life events, newest first, none after today; a tap opens that day.
         await tapEl(c, '#nav-family');
@@ -300,10 +311,11 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         const life = await c.evaluate(`[...document.querySelectorAll('#life-list .ev')].map((b) => b.dataset.date)`);
         assert.deepEqual(life, [...life].sort().reverse(), 'the newest life event first');
         assert.ok(life.every((d) => d <= '2026-12-02'), 'no life event after today');
+        assert.deepEqual(englishWords(await c.evaluate(WORDS_ON_PAGE)), [], 'English on the family page');
         await shot(c, `family-${width}`);
         await c.evaluate(`document.querySelector('#life-list .ev').click()`);
         await until(() => c.evaluate(`document.body.dataset.view === 'post' && location.hash === '#${life[0]}'`), 'the life event day');
-        assert.match(await c.evaluate(`document.getElementById('e-life').textContent`), /^Life event: /);
+        assert.match(await c.evaluate(`document.getElementById('e-life').textContent`), /^Mijlpaal: /);
 
         // The map, one tap away: the whole track; a tap on a dot opens that day.
         await tapEl(c, '#nav-map');
@@ -313,7 +325,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await shot(c, `map-${width}`);
         const dot2 = await c.evaluate(LONELY_DOT);
         await tap(c, dot2.x, dot2.y);
-        await until(() => c.evaluate(`document.body.dataset.view === 'post' && document.getElementById('e-day').textContent.startsWith('Day ${dot2.i + 1}')`), 'the day of the dot on the map');
+        await until(() => c.evaluate(`document.body.dataset.view === 'post' && document.getElementById('e-day').textContent.startsWith('Dag ${dot2.i + 1}')`), 'the day of the dot on the map');
         await c.evaluate(`history.replaceState(null, '', '/')`);
       }
 
@@ -331,7 +343,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           await c.send('Emulation.setEmulatedMedia', { features: [] });
         }
         await tapEl(c, '#cards .card .pic');
-        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('27 July 2027')`), 'the July day');
+        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('27 juli 2027')`), 'the July day');
         // The photos load lazily: bring them near the screen first (a longer entry puts them further down).
         await c.evaluate(`document.getElementById('e-photos').scrollIntoView()`);
         await until(() => c.evaluate(`[...document.querySelectorAll('#entry .photos img')].length === 2
@@ -343,9 +355,9 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           scrollW: document.documentElement.scrollWidth,
         })`);
         assert.equal(p.dots, 329);
-        assert.match(p.place, /^land, Baffin Island/);
+        assert.match(p.place, /^land, Baffineiland/);
         assert.equal(p.caps.length, 2);
-        for (const cap of p.caps) assert.match(cap, /image: generated$/);
+        for (const cap of p.caps) assert.match(cap, /beeld: gegenereerd$/);
         assert.ok(p.scrollW <= width, `no sideways scroll at ${width}: ${p.scrollW}`);
         // A later photo cannot be found: its plain name answers 404 and only its day's entry (404 today) names the file.
         assert.equal(await c.evaluate(`fetch('/photos/2027-07-30-1.webp').then((r) => r.status)`), 404, 'a later photo is not served');
@@ -355,7 +367,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await shot(c, `july-photos-${width}`);
         await c.evaluate(`document.querySelector('#entry .photos button').click()`);
         await until(() => c.evaluate(`document.getElementById('viewer').open`), 'the photo viewer');
-        assert.match(await c.evaluate(`document.querySelector('.viewer .v-cap').textContent`), /Ashore.*image: generated/);
+        assert.match(await c.evaluate(`document.querySelector('.viewer .v-cap').textContent`), /Ashore.*beeld: gegenereerd/);
         await shot(c, `viewer-${width}`);
         await c.evaluate(`document.getElementById('v-close').click()`);
         assert.equal(await c.evaluate(`document.getElementById('viewer').open`), false);
@@ -370,7 +382,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
       for (const width of [390, 360]) {
         await c.send('Emulation.setDeviceMetricsOverride', { width, height: 800, deviceScaleFactor: 2, mobile: true });
         await c.send('Page.navigate', { url: `http://127.0.0.1:${port3}/?w=${width}#2027-11-19` });
-        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('19 November 2027')`), 'the November day');
+        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('19 november 2027')`), 'the November day');
         await c.evaluate(`document.getElementById('e-lead').scrollIntoView()`);
         await until(() => c.evaluate(`[...document.querySelectorAll('#entry .photos img')].length === 1
           && document.querySelector('#entry .photos img').complete && document.querySelector('#entry .photos img').naturalWidth === 1200`), 'the November photo to load', 10000);
@@ -386,11 +398,11 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
           scrollW: document.documentElement.scrollWidth,
         })`);
         await shot(c, `november-${width}`);
-        assert.match(n.day, /Day 444/);
-        assert.match(n.place, /^(sea ice|fast ice)/);
+        assert.match(n.day, /Dag 444/);
+        assert.match(n.place, /^(zee-ijs|vast ijs)/);
         assert.equal(n.dots, 444);
-        assert.match(n.cubs.at(-1), /all four/, "the 19th's sighting is of the whole family");
-        assert.match(n.cap, /A seal at last.*image: generated$/);
+        assert.match(n.cubs.at(-1), /^19 november 2027: de welpen gezien$/, "the 19th's sighting on the map");
+        assert.match(n.cap, /A seal at last.*beeld: gegenereerd$/);
         // Maren's pencil: margin notes under their lines, a note over the photo.
         assert.equal(n.margin.length, 2);
         assert.match(n.margin[0], /^Koen at dinner/);
@@ -399,15 +411,15 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.ok(n.scrollW <= width, `no sideways scroll at ${width}: ${n.scrollW}`);
         assert.deepEqual(await c.evaluate(CLIPPED_LABELS), [], `labels cut at the map's edge at ${width}`);
         assert.equal(await c.evaluate(`fetch('/api/day/2027-11-20').then((r) => r.status)`), 404, 'the 20th is not served yet');
-        assert.equal(await c.evaluate(`document.getElementById('lisa-name').textContent`), 'Colonel Lisa', "Lisa's card carries her rank of today");
+        assert.equal(await c.evaluate(`document.getElementById('lisa-name').textContent`), 'Kolonel Lisa', "Lisa's card carries her rank of today");
         // Earlier from the 19th is the 18th, still on the ice.
         await c.evaluate(`document.getElementById('prev').click()`);
-        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '18 November 2027'`), 'the 18th');
-        assert.match(await c.evaluate(`document.getElementById('e-place').textContent`), /^(sea ice|fast ice)/);
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '18 november 2027'`), 'the 18th');
+        assert.match(await c.evaluate(`document.getElementById('e-place').textContent`), /^(zee-ijs|vast ijs)/);
         // The 17th opens the last chapter.
         await c.evaluate(`document.getElementById('prev').click()`);
-        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '17 November 2027'`), 'the 17th');
-        assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Chapter \d · Hello Again, Ice! · begins$/);
+        await until(() => c.evaluate(`document.getElementById('e-date').textContent === '17 november 2027'`), 'the 17th');
+        assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Hoofdstuk \d · Hallo ijs, daar zijn we weer! · begint$/);
         await shot(c, `chapter-${width}`);
         // Lisa's rank beside her name on the family's timeline, and the older events behind "Show all".
         await c.evaluate(`document.getElementById('nav-family').click()`);
@@ -415,7 +427,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         assert.equal(await c.evaluate(`document.querySelectorAll('#life-list .ev').length`), 8);
         await c.evaluate(`document.getElementById('life-more').click()`);
         assert.ok(await c.evaluate(`document.querySelectorAll('#life-list .ev').length`) > 8);
-        assert.equal(await c.evaluate(`document.querySelector('#life-list .ev[data-date="2027-10-15"] .rank')?.textContent`), 'Colonel',"Lisa's rank beside her name on the timeline");
+        assert.equal(await c.evaluate(`document.querySelector('#life-list .ev[data-date="2027-10-15"] .rank')?.textContent`), 'Kolonel',"Lisa's rank beside her name on the timeline");
         await shot(c, `family-november-${width}`);
         await c.evaluate(`history.replaceState(null, '', '/')`);
       }
@@ -438,7 +450,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         await sleep(300);
         await shot(c, 'desktop-feed-july-scrolled');
         await c.send('Page.navigate', { url: `http://127.0.0.1:${port2}/#2027-07-27` });
-        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('27 July 2027')`), 'the desktop post');
+        await until(() => c.evaluate(`document.getElementById('e-date')?.textContent.includes('27 juli 2027')`), 'the desktop post');
         await shot(c, 'desktop-post-july');
         await c.send('Emulation.setEmulatedMedia', { features: [] });
       }
