@@ -411,9 +411,9 @@
    "n": 6,
    "title": "Zomerkamp op het strand"
   },
-  "title": "Mama gaat hem halen",
+  "title": "De tweeling op speurtocht",
   "previously": "Pim ging in zijn eentje op een lange tocht over een rug.",
-  "text": "De volgende ochtend stond Mama op en liep naar het oosten. Snel. De hele dag. \"Zitten we achter hem aan?\" vroeg Lisa.\n\n\"We halen hem op,\" zei Mama, \"zoals na een logeerpartij.\"\n\nLisa marcheerde voorop. Koen snuffelde naar Pims spoor. \"Hij ging hierheen,\" zei Koen. \"En hij is bij elke steen blijven snuffelen.\"\n\n\"Dat is hem,\" zei Lisa.",
+  "text": "De volgende ochtend: nog geen Pim. \"Speurtocht,\" zei Lisa. \"Ik leid.\"\n\nLisa's manier: zijn sporen aflopen en tellen. \"Bij elke steen stopt hij. Bij elke plas ook.\" Koens manier: de wind snuiven. \"De wind komt van zee. Pim loopt altijd met zijn neus in de wind. Dus hij gaat naar de kust.\"\n\nOp de kale rotsen verdween het spoor. \"Kwijt,\" zei Lisa. \"Niet kwijt,\" zei Koen. \"Gewoon naar de kust, zoals de som zegt.\" Lisa liep door. Mama volgde haar tweeling.",
   "event": {
    "kind": "event",
    "title": "58,5 km naar het oosten, richting Scott Inlet, waar Pim ging"
@@ -433,11 +433,11 @@
    "title": "Zomerkamp op het strand"
   },
   "title": "Waar is iedereen?",
-  "text": "Donderdag. Mama draaide terug naar het westen, langzaam, snuffelend.\n\n\"We hebben hem niet gevonden,\" zei Lisa. \"Hij vindt ons wel,\" zei Koen.\n\nEn de arend kwam ook niet. \"Iedereen is kwijt,\" zei Lisa boos. \"De rekruut. De arend. Wie is de volgende?\"\n\n\"Ik, als je zo snel blijft marcheren,\" zei Koen. Lisa ging langzamer. Een klein beetje.",
+  "text": "Donderdag. Nog geen Pim, en de arend kwam ook niet. \"Iedereen is kwijt,\" zei Lisa boos. \"De rekruut. De arend. Wie is de volgende?\"\n\n\"Ik, als je zo snel blijft marcheren,\" zei Koen. Lisa ging langzamer. Toen dacht Koen na. \"Wat eet Pim het liefst?\" \"Kelp,\" zei Lisa meteen. \"Staat in mijn lijst.\"\n\n\"En waar ligt de meeste kelp?\" Lisa wist het. \"Het strand bij de grote rots.\" \"Dan gaan we er samen heen,\" zei Koen. \"En wachten we.\"",
   "notes": [
    {
-    "after": 3,
-    "text": "De arend: laat. Pim: weg. Lisa: telt ze allebei."
+    "after": 2,
+    "text": "De arend: laat. Pim: weg. Lisa: telt ze allebei. Koen: weet waar."
    }
   ]
  },
@@ -455,12 +455,12 @@
    "title": "Zomerkamp op het strand"
   },
   "title": "Een veertje voor de familie",
-  "previously": "Pim ging op een lange tocht, en de familie ging zoeken.",
-  "text": "Op het strand bij de kelp kwam er een kleine beer aandraven met iets in zijn bek. PIM!\n\nPim legde het voor hun poten neer. Een witte meeuwenveer, netjes en schoon. \"Ik heb iets voor jullie meegenomen. Uit de wereld.\"\n\nLisa besnuffelde hem van neus tot staart. Koen besprong hem meteen. Boven de kliffen vloog de arend langs, een dag te laat. Geen spijt.",
+  "previously": "Pim ging op een lange tocht, en de tweeling ging zoeken.",
+  "text": "Op het strand bij de kelp lag de tweeling te wachten. Precies volgens plan. Daar kwam een kleine beer aandraven met iets in zijn bek. PIM!\n\n\"Hoe wisten jullie dat ik hier kwam?\" vroeg Pim. \"Lijst,\" zei Lisa. \"Som,\" zei Koen.\n\nPim legde een witte meeuwenveer voor hun poten. \"Ik heb iets meegenomen. Uit de wereld.\" Lisa besnuffelde hem van neus tot staart. Koen besprong hem meteen. Boven de kliffen vloog de arend langs, een dag te laat.",
   "notes": [
    {
     "after": 2,
-    "text": "Pims tocht: klaar. Souvenir: één veer. Familie: vier."
+    "text": "Pims tocht: klaar. Souvenir: één veer. Gevonden: volgens plan."
    }
   ],
   "photos": [

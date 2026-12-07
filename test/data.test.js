@@ -7,7 +7,7 @@ import { km, onLand, iceAt } from '../public/js/geo.js';
 import { ENTRIES } from '../entries/index.js';
 import { FIRST_DAY, diaryToday } from '../src/worker.js';
 import { photoKey, refresh } from '../tools/key-photos.js';
-import { STORYBOOK_MONTHS, storyShape, LADDER, LISA_RANKS, RANKS, rung, lowerRanks, higherRanks, ladderSteps, FOR_EVERYBODY, SOUNDS, WINKS } from '../tools/storybook.js';
+import { STORYBOOK_MONTHS, storyShape, LADDER, LISA_RANKS, RANKS, rung, lowerRanks, higherRanks, ladderSteps, FOR_EVERYBODY, SOUNDS, WINKS, HEROES, LISA_TALENT, KOEN_TALENT, EFFORT, LUCK, GLOOM } from '../tools/storybook.js';
 import { DUTCH_MONTHS, englishWords } from '../tools/nl.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -440,4 +440,30 @@ test('in Dutch (§21): the months told in Dutch carry no English, and the facts 
   // The checker knows English when it sees it, and leaves Dutch alone.
   assert.deepEqual(englishWords('"Who bit my ear?" said Mum.'), ['who', 'my', 'said']);
   assert.deepEqual(englishWords('"Wie beet er in mijn oor?" zei Mama. Het was donderdag, de wind is op de zee.'), []);
+});
+
+test('Lisa and Koen are the heroes (§23): their talent and effort solve the problem, it ends well, never by luck', () => {
+  const byDate = Object.fromEntries(ENTRIES.map((e) => [e.date, e]));
+  // A dozen posts or more, in every season, where the twins solve it: Lisa's records, Koen's reasoning, and effort.
+  assert.ok(HEROES.length >= 12, `${HEROES.length} hero posts`);
+  const seasons = { autumn: ['09', '10', '11'], winter: ['12', '01', '02'], spring: ['03', '04', '05'], summer: ['06', '07', '08'] };
+  for (const [season, months] of Object.entries(seasons)) {
+    assert.ok(HEROES.some((d) => months.includes(d.slice(5, 7))), `${season}: a post where the twins save the day`);
+  }
+  for (const date of HEROES) {
+    const { text, title } = byDate[date];
+    assert.ok(/\bLisa\b/.test(text) && /\bKoen\b/.test(text), `${date} "${title}": both twins`);
+    assert.match(text, LISA_TALENT, `${date} "${title}": Lisa remembers, counts or leads`);
+    assert.match(text, KOEN_TALENT, `${date} "${title}": Koen reasons it out`);
+    assert.match(text, EFFORT, `${date} "${title}": they keep at it or work together`);
+    assert.doesNotMatch(text.split(/\n\s*\n/).at(-1), GLOOM, `${date} "${title}": ends well`);
+  }
+  // Nowhere in the year does luck solve it, and the old endings where a grown-up or luck saved the day are gone.
+  for (const e of ENTRIES) assert.doesNotMatch(e.text, LUCK, `${e.date} "${e.title}": solved by luck`);
+  for (const old of [/Nu nog het geluk/, /Mama heeft altijd een plan/, /Verder at er niemand vandaag/, /"Mama wint," zei Koen/, /"We halen hem op," zei Mama/]) {
+    assert.ok(!ENTRIES.some((e) => old.test(e.text)), `an old ending: ${old}`);
+  }
+  // The check itself: a post where Mama solves it alone and luck ends it fails.
+  const mamaAlone = 'Mama vond het gat. Mama ving de zeehond. "Geluk gehad," zei Pim.';
+  assert.ok(!LISA_TALENT.test(mamaAlone) && !KOEN_TALENT.test(mamaAlone) && LUCK.test(mamaAlone));
 });

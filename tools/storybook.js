@@ -59,6 +59,18 @@ export function higherRanks(date, words) {
   return [...words.matchAll(RANK_LISA)].map((m) => m[1]).filter((r) => !held || rung(r) > rung(held[1]));
 }
 
+// §23 (the owner, 2026-12-07: "Maak de verhalen dat lisa en koen de helden zijn en het altijd goed komt door hun
+// talent en inzet"): the posts where a problem is solved by Lisa's records and Koen's reasoning, with effort, and
+// ends well; before R3524 Mama, Sam or luck solved these. Luck never solves a post anywhere in the year.
+export const HEROES = ['2026-10-21', '2026-10-25', '2026-10-29', '2026-11-03', '2026-11-14', '2026-11-28', '2026-11-29',
+  '2026-12-09', '2026-12-12', '2026-12-20', '2026-12-27', '2027-02-19', '2027-03-10', '2027-03-29', '2027-07-24',
+  '2027-08-18', '2027-08-19', '2027-08-20'];
+export const LISA_TALENT = /\b(telde|tel|geteld|gecontroleerd|lijst|kende|wist het|noteren|schreef|rooster|kaart|proefgaatjes|aantikken|onthouden|bekeek|Lisa's manier|gezien)\b/i;
+export const KOEN_TALENT = /\b(rekende|som|dacht|theorie|natuurkunde|uitvinding|proef|snoof|Koens manier)\b/i;
+export const EFFORT = /\b(nog een keer|nog eentje|opnieuw|tweede poging|tweede keer|samen|tegelijk|geoefend|oefen\w*|de hele dag|speurtocht|plan)\b/i;
+export const LUCK = /\b(en geluk|het geluk|geluk (hebben|gehad|had)|toevallig|per toeval|bij toeval|puur geluk)\b/i;
+export const GLOOM = /\b(niemand at|mislukt|verloren|gaf (het )?op|gaven (het )?op|te laat voor)\b/i;
+
 // §20: posts with a joke for every age: slapstick and sound words for the little ones, the twins' two methods for
 // older kids, a wink for the grown-ups (paperwork on the ice, "actually", meetings, the eagle as head office).
 export const FOR_EVERYBODY = ['2026-12-07', '2026-12-10', '2027-01-12', '2027-01-26', '2027-02-23', '2027-03-28', '2027-04-19',

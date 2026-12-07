@@ -567,11 +567,11 @@
    "title": "Kamperen aan de kust"
   },
   "title": "Sam gaat netjes zitten",
-  "text": "Zoef! Sam kwam om de kaap en botste bijna tegen de familie op.\n\nPim marcheerde recht op hem af. \"Halt! Wie daar?\" Sam is ongeveer tien keer zo groot als hij.\n\nLisa duwde Pim met haar schouder terug. Mama ging staan. \"Hmpf.\"\n\nEn Sam ging zitten. Netjes. \"Sorry. Verkeerde vergadering.\" Toen zoefde hij weg. Pim liep de hele ochtend te paraderen. \"Zagen jullie dat? Hij liep weg voor MIJ.\"",
+  "text": "Zoef! Sam kwam om de kaap, recht op de familie af. Pim marcheerde naar voren. \"Halt! Wie daar?\"\n\n\"Sam stopt altijd voor eten,\" zei Lisa. \"Drie keer gezien.\" Koen rekende. \"En hij rent met de wind mee. Dus hij ruikt alleen wat vóór hem ligt.\"\n\nLisa legde haar kelp midden op Sams pad. Koen duwde Pim achter een rots, uit de wind. Sam remde. Snuf. \"Kelp! Van mij!\" Hij ging netjes zitten om te eten.\n\n\"Plan geslaagd,\" zei Lisa. \"Hij stopte voor MIJ,\" zei Pim. Niemand sprak hem tegen.",
   "notes": [
    {
     "after": 3,
-    "text": "Sam: één keer gaan zitten. Persoonlijk record."
+    "text": "Sam: één keer gaan zitten. Geregeld door de tweeling."
    }
   ],
   "event": {
@@ -684,7 +684,7 @@
    "title": "Kamperen aan de kust"
   },
   "title": "Nog één heuveltje",
-  "text": "Pim klom op een heuveltje. Aan de andere kant: een heel nieuw dal! \"Dat is allemaal van mij om aan te snuffelen!\"\n\nLisa kwam boven, keek, en draaide om. Pim zette nog twee stapjes naar beneden aan de andere kant. \"Nog heel even kijken...\"\n\nVer beneden maakte Mama één laag geluid. \"Mmmf.\"\n\nPim draaide zich om en kwam zo hard terugrennen dat hij het laatste stuk rolde, precies tot aan haar poten. \"Tadaa! Ik ben terug!\" Het zachte roepje van een berenmoeder draagt heel ver."
+  "text": "Pim klom op een heuveltje. Aan de andere kant: een heel nieuw dal! \"Allemaal van mij!\" En weg was hij.\n\nLisa bekeek zijn sporen. \"Hij stopt bij elke steen. Dus nog dichtbij.\" Koen snoof. \"De wind waait naar het dal. Die draagt ons roepen naar hem toe.\"\n\n\"PIM!\" riepen ze samen. Niks. Koen schoof op, precies in de wind. \"Nog een keer.\" \"PIM!\"\n\nBeneden ging een kopje omhoog. Pim rende zo hard terug dat hij het laatste stuk rolde. \"Tadaa! Ik vond jullie!\" Lisa knipoogde naar Koen."
  },
  {
   "date": "2026-10-26",
@@ -790,18 +790,18 @@
    "n": 1,
    "title": "Kamperen aan de kust"
   },
-  "title": "Pim komt thuis met een gewei",
+  "title": "Lisa en Koen vinden Pim",
   "previously": "Pim was op bezoek bij een ijsberg.",
-  "text": "Lisa ging op haar bultje staan. Er kwam iets kleins langs de kust, dat iets groots meesleepte. \"PIM!\"\n\nHij trok een oud rendiergewei achter zich aan, langer dan hijzelf. \"Kijk wat ik heb gevonden! Rendieren gooien ze elk jaar af, en dit is van mij!\"\n\nLisa besnuffelde hem van top tot teen. Mama besnuffelde hem heel lang. Boven op de rots telde de donderdagarend. Weer vier.",
+  "text": "Lisa had een lijst. \"Pim gaat nooit de zee in.\" Koen had een theorie. \"Bij eb is het strand breed. Dan loopt hij langs het water naar huis.\"\n\nDus liepen ze het water af. Eerste bocht: niks. Tweede bocht: niks. \"Nog eentje,\" zei Koen. Lisa knikte.\n\nAchter de derde bocht trok een kleine beer iets groots door het zand. \"PIM!\" Een oud rendiergewei. \"Rendieren gooien ze elk jaar af, en dit is van mij!\"\n\nBoven op de rots telde de donderdagarend. Weer vier.",
   "notes": [
    {
-    "after": 2,
-    "text": "Pims expeditie: één nacht, één ijsberg, één gewei. Terug."
+    "after": 3,
+    "text": "Pims expeditie: één ijsberg, één gewei. Gevonden in drie bochten."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Pim komt thuis met een rendiergewei"
+   "title": "Lisa en Koen vinden Pim, met een rendiergewei"
   }
  },
  {
