@@ -203,7 +203,7 @@ test('part 3: August to November ashore, a hard autumn that both yearlings survi
   assert.ok(!ENTRIES.some((e) => e.date >= '2027-10-03' && e.date <= '2027-10-14' && e.cubs), 'no sighting from 3 to 14 October');
   assert.ok(byDate['2027-10-02'].cubs && byDate['2027-10-15'].cubs && byDate['2027-11-19'].cubs && byDate['2027-11-30'].cubs);
   assert.match(byDate['2027-10-15'].text, /Koen/);
-  assert.match(byDate['2027-11-30'].text, /tracks of four/i);
+  assert.match(byDate['2027-11-30'].text, /tracks of four|sporen van vier/i);
   for (const e of ENTRIES) assert.doesNotMatch(e.text, /yearling (is|was) (lost|dead|gone)|lost the (smaller|small) one|one yearling now/i, `${e.date}: no lost yearling`);
   assert.ok(km(ENTRIES.at(-1), ENTRIES.find((e) => e.date === '2026-12-01')) < 30, 'the year on the ice ends near where it began');
 });
@@ -281,7 +281,7 @@ test('Sam, Pim and the Thursday eagle: named on their days, on the life-events t
   assert.ok(titles(/\bPim\b/).length >= 12, 'Pim on the timeline from October');
   assert.ok(titles(/eagle|arend/i).some((d) => d < '2026-09-10'), 'the eagle on the timeline from its first Thursday');
   assert.ok(titles(/eagle|arend/i).includes('2027-09-16'), 'the day the eagle comes close');
-  assert.match(ENTRIES.find((e) => e.date === '2027-09-16').text, /eagle/);
+  assert.match(ENTRIES.find((e) => e.date === '2027-09-16').text, /eagle|arend/);
   assert.match(ENTRIES.find((e) => e.date === '2027-11-21').text, /Sam/);
   // A white-tailed eagle in the distance, once a week, on Thursdays.
   const thursdays = ENTRIES.filter((e) => new Date(e.date).getUTCDay() === 4);
