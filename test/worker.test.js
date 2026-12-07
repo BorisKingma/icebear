@@ -67,8 +67,8 @@ test('the feed gets a title, chapter, first photo and first lines per day, only 
   assert.equal(body.days.length, 92);
   const dec2 = body.days.at(-1);
   assert.equal(dec2.date, '2026-12-02');
-  assert.equal(dec2.title, "Who bit Mum's ear in the night?");
-  assert.deepEqual(dec2.chapter, { n: 2, title: 'Sleepover on the Ice' });
+  assert.equal(dec2.title, "Wie beet Mama 's nachts in haar oor?");
+  assert.deepEqual(dec2.chapter, { n: 2, title: 'Logeerpartij op het ijs' });
   assert.match(dec2.photo, /^\/photos\/2026-12-02-1-[0-9a-f]{16}\.webp$/);
   assert.ok(dec2.excerpt.length > 20 && dec2.excerpt.length <= 161, dec2.excerpt);
   assert.ok(body.days.every((d) => typeof d.title === 'string' && d.title.length > 0 && typeof d.excerpt === 'string'));
@@ -91,8 +91,8 @@ test('the feed gets a title, chapter, first photo and first lines per day, only 
 test('a life event is listed with its day and never before', async () => {
   // 3 December's tracks of three: not on the 2nd, there from 06:00 UTC on the 3rd, and on the day itself.
   const titles = async (iso) => (await get('/api/days', at(iso))).body.days.filter((d) => d.event).map((d) => d.event.title);
-  assert.ok(!(await titles('2026-12-03T05:59:00Z')).includes('Tracks of four: all three young alive'));
-  assert.ok((await titles('2026-12-03T06:00:00Z')).includes('Tracks of four: all three young alive'));
+  assert.ok(!(await titles('2026-12-03T05:59:00Z')).includes('Sporen van vier: alle drie welpen zijn er'));
+  assert.ok((await titles('2026-12-03T06:00:00Z')).includes('Sporen van vier: alle drie welpen zijn er'));
   assert.equal((await get('/api/day/2026-12-03', at('2026-12-03T06:00:00Z'))).body.event.kind, 'event');
   const jan = (await get('/api/days', at('2027-01-10T07:00:00Z'))).body.days;
   assert.ok(jan.filter((d) => d.event).length >= 10);

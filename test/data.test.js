@@ -7,7 +7,8 @@ import { km, onLand, iceAt } from '../public/js/geo.js';
 import { ENTRIES } from '../entries/index.js';
 import { FIRST_DAY, diaryToday } from '../src/worker.js';
 import { photoKey, refresh } from '../tools/key-photos.js';
-import { STORYBOOK_MONTHS, storyShape, LADDER, lowerRanks, FOR_EVERYBODY, SOUNDS, WINKS } from '../tools/storybook.js';
+import { STORYBOOK_MONTHS, storyShape, LADDER, RANKS, rung, lowerRanks, FOR_EVERYBODY, SOUNDS, WINKS } from '../tools/storybook.js';
+import { DUTCH_MONTHS, englishWords } from '../tools/nl.js';
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const land = JSON.parse(fs.readFileSync(path.join(root, 'public/data/land.json'), 'utf8')).polygons;
@@ -68,7 +69,7 @@ test('every post is one small story: 40 to 90 words, short paragraphs, no markdo
     for (const p of e.photos || []) assert.ok(p.caption.length <= 140 && !/\d/.test(p.caption), `${e.date}: a light caption`);
   }
   // Tilly introduces herself on day 1, and Maren stays in the story as the scientist.
-  assert.match(ENTRIES[0].text, /Tilly Snowgrass/);
+  assert.match(ENTRIES[0].text, /Tilly (Snowgrass|Sneeuwgras)/);
   const avg = ENTRIES.reduce((s, e) => s + words(e.text), 0) / ENTRIES.length;
   assert.ok(avg >= 50 && avg <= 85, `${Math.round(avg)} words a day on average`);
   // Maren's old first-person diary lines do not come back: "I have decided", "my coffee", "my notebook".
@@ -89,7 +90,7 @@ test('every post has its own title (the feed must not show a later day\'s title 
 test('only the invented cast is named', () => {
   // Lisa and Koen, the yearlings, Sam the lone young male and Pim the adopted cub are the owner's own choice
   // (2026-12-02): the one exception to invented names.
-  const cast = ['Tilly', 'Snowgrass', 'Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak', 'Kunuk', 'Lisa', 'Koen', 'Sam', 'Pim'];
+  const cast = ['Tilly', 'Snowgrass', 'Sneeuwgras', 'Maren', 'Holt', 'Aqqaluk', 'Naja', 'Ida', 'Pipaluk', 'Jens', 'Bjarne', 'Aputsiaq', 'Tagak', 'Kunuk', 'Lisa', 'Koen', 'Sam', 'Pim'];
   const ranks = ['Private', 'Corporal', 'Lieutenant', 'Captain', 'Major', 'Colonel', 'Brigadier', 'General', 'Field', 'Marshal'];
   // Capitalised words that are not at a sentence start and not places, months or common words.
   const known = new Set([...cast, ...ranks, 'BB-117', 'Upernavik', 'Clyde', 'River', 'Baffin', 'Bay', 'Island', 'Greenland', 'Copenhagen',
@@ -218,7 +219,7 @@ test('Lisa and Koen in the margin: notes, the tally against the wind, and the ra
   // Koen vs. wind: the score only goes up within a season; season one on the coast ends 1–19 on 30 November 2026,
   // season two on the ice ends 2–33.
   const scores = (list) => list.flatMap((e) => [e.text, ...(e.notes || []).map((n) => n.text)])
-    .flatMap((t) => [...t.matchAll(/Koen vs\. wind:? (\d+)[–-](\d+)/g)].map((m) => [Number(m[1]), Number(m[2])]));
+    .flatMap((t) => [...t.matchAll(/Koen (?:vs\.|tegen de) wind:? (\d+)[–-](\d+)/g)].map((m) => [Number(m[1]), Number(m[2])]));
   for (const [tally, end] of [[scores(ENTRIES.filter((e) => e.date < '2026-12-01')), [1, 19]], [scores(ENTRIES.filter((e) => e.date >= '2026-12-01')), [2, 33]]]) {
     assert.ok(tally.length >= 8, `${tally.length} scores`);
     for (let i = 1; i < tally.length; i++) {
@@ -228,10 +229,12 @@ test('Lisa and Koen in the margin: notes, the tally against the wind, and the ra
   }
   // Lisa's ranks, in order, each on its day's life event.
   const ranks = ENTRIES.filter((e) => e.event?.rank).map((e) => [e.date, e.event.rank]);
-  assert.deepEqual(ranks.map(([, r]) => r), ['Cadet', 'Major', 'Lieutenant Colonel', 'Colonel', 'General']);
+  assert.deepEqual(ranks.map(([, r]) => r), ['Cadet', 'Majoor', 'Luitenant-kolonel', 'Kolonel', 'Generaal']);
   for (const [date, rank] of ranks) {
     const e = ENTRIES.find((x) => x.date === date);
-    assert.ok([e.text, ...(e.notes || []).map((n) => n.text)].join(' ').includes(rank.split(' (')[0]), `${date}: the diary names the rank ${rank}`);
+    // In Dutch (§21), or in English in a month still to be told in Dutch.
+    const all = [e.text, ...(e.notes || []).map((n) => n.text)].join(' ');
+    assert.ok(all.includes(rank) || all.includes(RANKS[rung(rank)]), `${date}: the diary names the rank ${rank}`);
   }
   // Notes drawn over photos sit inside the picture.
   const photoNotes = ENTRIES.flatMap((e) => (e.photos || []).flatMap((p) => p.notes || []));
@@ -254,17 +257,17 @@ test('no entry text or position ships in the public files', () => {
 
 test('a family adventure: seven chapters, a short "Previously" line or none, and no lesson spelled out', () => {
   const chapters = [...new Map(ENTRIES.map((e) => [e.chapter?.n, e.chapter?.title])).entries()];
-  assert.deepEqual(chapters, [[1, 'Camping on the Coast'], [2, 'Sleepover on the Ice'], [3, 'The Big Walk to Greenland'], [4, 'The Seal Buffet'],
-    [5, 'Splash Season'], [6, 'Summer Camp on the Beach'], [7, 'Hello Again, Ice!']], 'the chapters, in order, each a run of days');
+  assert.deepEqual(chapters, [[1, 'Kamperen aan de kust'], [2, 'Logeerpartij op het ijs'], [3, 'De grote wandeling naar Groenland'], [4, 'Het zeehondenbuffet'],
+    [5, 'Spetterseizoen'], [6, 'Zomerkamp op het strand'], [7, 'Hallo ijs, daar zijn we weer!']], 'the chapters, in order, each a run of days');
   assert.deepEqual(ENTRIES.filter((e) => e.chapter.opens).map((e) => e.date),
     ['2026-09-02', '2026-12-01', '2027-02-19', '2027-03-15', '2027-05-07', '2027-07-27', '2027-11-17'], 'a chapter opens on its first day only');
   for (const e of ENTRIES) {
     // "Previously" is one short sentence, or dropped when the story stands on its own (§14).
     if (e.previously) assert.ok(!e.previously.includes('\n') && words(e.previously) <= 18, `${e.date}: one short "Previously" line`);
-    assert.ok(!e.text.startsWith('Previously'), `${e.date}: the Previously line is kept apart from the text`);
+    assert.ok(!/^(Previously|Eerder)/.test(e.text), `${e.date}: the Previously line is kept apart from the text`);
     // The stories show it; the reader draws the lesson (the owner, 2026-12-02).
     const all = [e.previously, e.text, ...(e.notes || []).map((n) => n.text), ...(e.photos || []).map((p) => p.caption)].join(' ');
-    assert.doesNotMatch(all, /\blessons?\b|\bmoral\b|lesson learned/i, `${e.date}: a lesson spelled out`);
+    assert.doesNotMatch(all, /\blessons?\b|\bmoral\b|lesson learned|\bmoraal\b|les geleerd/i, `${e.date}: a lesson spelled out`);
   }
 });
 
@@ -276,13 +279,13 @@ test('Sam, Pim and the Thursday eagle: named on their days, on the life-events t
   const titles = (re) => ENTRIES.filter((e) => re.test(e.event?.title || '')).map((e) => e.date);
   assert.ok(titles(/^Sam\b/).length >= 15, 'Sam on the timeline through the year');
   assert.ok(titles(/\bPim\b/).length >= 12, 'Pim on the timeline from October');
-  assert.ok(titles(/eagle/i).some((d) => d < '2026-09-10'), 'the eagle on the timeline from its first Thursday');
-  assert.ok(titles(/eagle/i).includes('2027-09-16'), 'the day the eagle comes close');
+  assert.ok(titles(/eagle|arend/i).some((d) => d < '2026-09-10'), 'the eagle on the timeline from its first Thursday');
+  assert.ok(titles(/eagle|arend/i).includes('2027-09-16'), 'the day the eagle comes close');
   assert.match(ENTRIES.find((e) => e.date === '2027-09-16').text, /eagle/);
   assert.match(ENTRIES.find((e) => e.date === '2027-11-21').text, /Sam/);
   // A white-tailed eagle in the distance, once a week, on Thursdays.
   const thursdays = ENTRIES.filter((e) => new Date(e.date).getUTCDay() === 4);
-  const seen = thursdays.filter((e) => /eagle/i.test(e.text));
+  const seen = thursdays.filter((e) => /eagle|arend/i.test(e.text));
   assert.ok(seen.length >= thursdays.length * 0.75, `the eagle on ${seen.length} of ${thursdays.length} Thursdays`);
   // After Pim joins, a sighting of the family counts him in.
   for (const e of ENTRIES.filter((x) => x.cubs && x.date > '2026-10-15')) assert.match(e.cubs.how, /Pim|three|four|young|tracks/i, `${e.date}: ${e.cubs.how}`);
@@ -295,15 +298,15 @@ test('the first chapter: on the Baffin Island coast until the freeze-up, then ou
   assert.equal(coast.length, 90, 'on 1 December the blog is in its 91st day');
   // Sam from September, the adoption on 15 October, and a picture on about one day in five or more.
   assert.ok(coast.filter((e) => /\bSam\b/.test(e.text)).length >= 6, 'Sam visits every week or two');
-  assert.match(coast.find((e) => e.date === '2026-10-15').text, /recruit/);
+  assert.match(coast.find((e) => e.date === '2026-10-15').text, /recruit|rekruut/);
   assert.ok(coast.filter((e) => e.photos?.length).length >= 15, 'the chapter has its photos');
 });
 
 test('Koen the professor (§17): his card says so, and his science runs through every season', () => {
   const html = fs.readFileSync(path.join(root, 'public/index.html'), 'utf8');
-  assert.match(html, /<b>Koen<\/b><span>The professor\./, "Koen's family card");
+  assert.match(html, /<b>Koen<\/b><span>De professor\./, "Koen's family card");
   // A post shows him smart when he works something out: an experiment, a theory, a result, a report.
-  const smart = /\bKoen\b[^]*\b(experiment|theory|result|data|research|worked out|works out|knew why|knows|explained|Professor|scientist|measur\w+|control|evidence)\b/i;
+  const smart = /\bKoen\b[^]*\b(experiment|theory|result|data|research|worked out|works out|knew why|knows|explained|Professor|scientist|measur\w+|control|evidence|proef|theorie|hypothese|uitkomst|gegevens|onderzoek|rekende|uitgerekend|nagerekend|wetenschap\w*|meet|meten|controle|bewijs|voorspel\w*)\b/i;
   const posts = ENTRIES.filter((e) => smart.test(e.text));
   assert.ok(posts.length >= 30, `${posts.length} posts show Koen smart`);
   const seasons = { autumn: ['09', '10', '11'], winter: ['12', '01', '02'], spring: ['03', '04', '05'], summer: ['06', '07', '08'] };
@@ -312,20 +315,20 @@ test('Koen the professor (§17): his card says so, and his science runs through 
     assert.ok(n >= 5, `${season}: ${n} posts show Koen smart`);
   }
   // The family asks him: Lisa's "Report, Professor?" turns up more than once.
-  assert.ok(ENTRIES.filter((e) => /Report, Professor\?/.test(e.text)).length >= 3, 'Lisa asks the professor');
+  assert.ok(ENTRIES.filter((e) => /(Report|Verslag), Professor\?/.test(e.text)).length >= 3, 'Lisa asks the professor');
 });
 
 test('Lisa and Koen are twins with two methods, Pim the youngest (§18)', () => {
   const html = fs.readFileSync(path.join(root, 'public/index.html'), 'utf8');
   const about = fs.readFileSync(path.join(root, 'public/about.html'), 'utf8');
   const card = (name) => html.match(new RegExp(`<b(?: id="[^"]*")?>(?:\\w+ )?${name}</b><span>([^<]*)</span>`))[1];
-  assert.match(card('Koen'), /twin/i, "Koen's card");
-  assert.match(card('Lisa'), /twin/i, "Lisa's card");
-  assert.match(card('Pim'), /youngest/i, "Pim's card");
+  assert.match(card('Koen'), /tweeling/i, "Koen's card");
+  assert.match(card('Lisa'), /tweeling/i, "Lisa's card");
+  assert.match(card('Pim'), /jongste/i, "Pim's card");
   // Nothing calls Koen smaller or clumsy: no sentence names him and then makes him small, a clown or a tumbler, or
   // calls a cub small and then names him (what a sentence says about Pim, up to the next comma, does not count).
-  const words = String.raw`smaller|smallest|small (?:bear|cub|one|yearling)|little (?:bear|cub|one|professor)|tiny (?:bear|cub)|runt|clums\w*|clown\w*|fell over|falls over|fell off|tumbl\w*|upside down|rolled all the way|silly`;
-  const unkind = new RegExp(String.raw`\bKoen\b[^.!?]*\b(${words})\b|\b(small|smaller|smallest|little|tiny) (cub|one|bear|yearling)\b[^.!?]*\bKoen\b`, 'i');
+  const words = String.raw`smaller|smallest|small (?:bear|cub|one|yearling)|little (?:bear|cub|one|professor)|tiny (?:bear|cub)|runt|clums\w*|clown\w*|fell over|falls over|fell off|tumbl\w*|upside down|rolled all the way|silly|kleiner|kleinste|klein(?:e)? (?:beer|beertje|welp|welpje|professor)|onhandig\w*|klunz\w*|clown\w*|viel om|valt om|struikel\w*|ondersteboven|buitel\w*|dommig`;
+  const unkind = new RegExp(String.raw`\bKoen\b[^.!?]*\b(${words})\b|\b(small|smaller|smallest|little|tiny|kleine|kleinste) (cub|one|bear|yearling|welpje|beertje|beer)\b[^.!?]*\bKoen\b`, 'i');
   const texts = [card('Koen'), ...about.replace(/<[^>]+>/g, ' ').split(/(?<=[.!?])\s+/)];
   for (const e of ENTRIES) {
     texts.push(e.title || '', e.event?.title || '', ...(e.notes || []).map((n) => n.text));
@@ -335,7 +338,7 @@ test('Lisa and Koen are twins with two methods, Pim the youngest (§18)', () => 
   const found = texts.filter((s) => unkind.test(s.replace(/\bPim\b[^,.;]*/g, '')));
   assert.deepEqual(found, [], 'sentences that make Koen small or clumsy');
   // The same problem solved two ways: Lisa tries and counts, Koen reasons it out, in every season.
-  const both = ENTRIES.filter((e) => /Lisa's way/.test(e.text) && /Koen's way/.test(e.text));
+  const both = ENTRIES.filter((e) => /Lisa's (way|manier)/.test(e.text) && /Koen's way|Koens manier/.test(e.text));
   assert.ok(both.length >= 12, `${both.length} posts show both methods`);
   const seasons = { autumn: ['09', '10', '11'], winter: ['12', '01', '02'], spring: ['03', '04', '05'], summer: ['06', '07', '08'] };
   for (const [season, months] of Object.entries(seasons)) {
@@ -363,10 +366,10 @@ test('Major Lisa (§20): Cadet to Major on 7 December, General at the year\'s en
   const ranks = ENTRIES.filter((e) => e.event?.rank).map((e) => [e.date, e.event.rank]);
   assert.deepEqual(ranks, LADDER);
   const today = ENTRIES.find((e) => e.date === '2026-12-07');
-  assert.match(today.title, /\bMajor Lisa\b/);
-  assert.match(today.text, /\bCadet\b[^]*\bMajor\b/, 'straight from Cadet to Major');
-  for (const who of ['Koen', 'Pim', 'Sam', 'Mum']) assert.match(today.text, new RegExp(`\\b${who}\\b`), `${who} at the ceremony`);
-  assert.match(ENTRIES.find((e) => e.date === '2026-12-10').text, /\beagle\b[^]*\bLisa\b/, 'the eagle inspects the new Major on Thursday');
+  assert.match(today.title, /\bMajoor Lisa\b/);
+  assert.match(today.text, /\bCadet\b[^]*\bMajoor\b/, 'straight from Cadet to Majoor');
+  for (const who of ['Koen', 'Pim', 'Sam', 'Mama']) assert.match(today.text, new RegExp(`\\b${who}\\b`), `${who} at the ceremony`);
+  assert.match(ENTRIES.find((e) => e.date === '2026-12-10').text, /\barend\b[^]*\bLisa\b/, 'the eagle inspects the new Majoor on Thursday');
   // Every word of a post, its notes, its photos' captions and the notes drawn on them.
   for (const e of ENTRIES) {
     const all = [e.title, e.text, ...(e.notes || []).map((n) => n.text), ...(e.photos || []).flatMap((p) => [p.caption, ...(p.notes || []).map((n) => n.text)]), e.event?.title || ''].join('\n');
@@ -387,4 +390,26 @@ test('Major Lisa (§20): Cadet to Major on 7 December, General at the year\'s en
   for (const months of [['09', '10', '11'], ['12', '01', '02'], ['03', '04', '05'], ['06', '07', '08']]) {
     assert.ok(FOR_EVERYBODY.some((d) => months.includes(d.slice(5, 7))), `a post for everybody in months ${months}`);
   }
+});
+
+test('in Dutch (§21): the months told in Dutch carry no English, and the facts strip, chapters and timeline are Dutch', () => {
+  // The owner, 2026-12-07: "Maak het Nederlands". The months told in Dutch so far (tools/nl.js); the rest follow.
+  const dutch = ENTRIES.filter((e) => DUTCH_MONTHS.includes(e.date.slice(0, 7)));
+  assert.ok(dutch.length >= 120, `${dutch.length} posts in Dutch`);
+  // Every day the site has served or will serve before the next part is told is Dutch: no gap in the months.
+  assert.equal(DUTCH_MONTHS[0], FIRST_DAY.slice(0, 7));
+  for (const e of dutch) {
+    const words = [e.title, e.previously, e.text, ...(e.notes || []).map((n) => n.text), e.event?.title, e.chapter.title,
+      ...(e.photos || []).flatMap((p) => [p.caption, ...(p.notes || []).map((n) => n.text)])].filter(Boolean).join('\n');
+    assert.deepEqual(englishWords(words), [], `${e.date} "${e.title}"`);
+    assert.doesNotMatch(words, /\bMum\b|Snowgrass|\bvs\.|Previously/, `${e.date}: Mama, Tilly Sneeuwgras, tegen, Eerder`);
+  }
+  // The facts strip of every day: a Dutch place (with a decimal comma) and Dutch weather.
+  for (const e of ENTRIES) {
+    assert.match(e.place, /^(land|zee-ijs|vast ijs)\b.*\d+,\d° N \d+,\d° W$/, `${e.date}: ${e.place}`);
+    assert.deepEqual(englishWords(`${e.place} ${e.weather}`), [], `${e.date}: ${e.weather}`);
+  }
+  // The checker knows English when it sees it, and leaves Dutch alone.
+  assert.deepEqual(englishWords('"Who bit my ear?" said Mum.'), ['who', 'my', 'said']);
+  assert.deepEqual(englishWords('"Wie beet er in mijn oor?" zei Mama. Het was donderdag, de wind is op de zee.'), []);
 });
