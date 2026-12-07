@@ -157,7 +157,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
       await c.send('Emulation.setTouchEmulationEnabled', { enabled: true });
       await c.send('Page.navigate', { url: `http://127.0.0.1:${port}/` });
 
-      // The feed: the newest post on top, with its photo, date, day, chapter, title and first lines.
+      // The feed: the newest post on top, with its photo, date, day, album, where today is in it, title and first lines.
       await until(() => c.evaluate(`document.querySelectorAll('#cards .card').length >= 8`), 'the feed');
       const f = await c.evaluate(`(() => { const k = document.querySelector('#cards .card'); return {
         view: document.body.dataset.view,
@@ -165,6 +165,9 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
         date: k.dataset.date,
         when: k.querySelector('.card-when').textContent,
         chapter: k.querySelector('.card-ch').textContent,
+        run: k.querySelector('.album-run')?.textContent,
+        beads: [...k.querySelectorAll('.album-run i')].map((b) => b.className || '-').join(' '),
+        runs: document.querySelectorAll('#cards .album-run').length,
         title: k.querySelector('h2').textContent,
         excerpt: k.querySelector('.card-ex').textContent,
         isNew: !k.querySelector('.new-tag').hidden,
@@ -176,7 +179,10 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
       assert.equal(f.n, 8, 'a first batch of eight posts');
       assert.equal(f.date, '2026-12-02', 'the newest post first');
       assert.match(f.when, /^2 december 2026 · Dag 92/);
-      assert.equal(f.chapter, 'Hoofdstuk 2 · Logeerpartij op het ijs');
+      assert.equal(f.chapter, 'Album 9 · Het geheim van de zeehondengaten');
+      assert.equal(f.run, 'Dag 3 van 13 van dit avontuur', 'today\'s place in the album (§24)');
+      assert.equal(f.beads, 'done done now - - - - - - - - - -', 'one bead a day, today ringed');
+      assert.equal(f.runs, 1, 'only the newest card carries the album run');
       assert.equal(f.title, "Wie beet Mama 's nachts in haar oor?");
       assert.ok(f.excerpt.length > 20, 'its first lines');
       if (width === 390) assert.ok(f.isNew, 'an unread post is marked New'); // (read at 390, it is no longer New at 360)
@@ -281,7 +287,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
       assert.equal(s.title, "Wie beet Mama 's nachts in haar oor?");
       assert.match(s.day, /Dag 92 · vandaag/);
       assert.ok(s.words > 40 && s.words < 160, `a short story: ${s.words} words`);
-      assert.equal(s.chapter, 'Hoofdstuk 2 · Logeerpartij op het ijs');
+      assert.equal(s.chapter, 'Album 9 · Het geheim van de zeehondengaten · dag 3 van 13');
       assert.equal(s.prevShown, 'none', 'a story that stands on its own has no Previously line');
       // The day's numbers sit in a small strip under the story, never in it (§14).
       assert.equal(s.stamps, false, 'no times, degrees or km in the story');
@@ -320,7 +326,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
       await until(() => c.evaluate(`document.getElementById('e-date').textContent === '22 oktober 2026'`), 'later');
       assert.match(await c.evaluate(`document.getElementById('e-day').textContent`), /Dag 51/);
       assert.equal(await c.evaluate(`location.hash`), '#2026-10-22');
-      assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Hoofdstuk 1 · Kamperen aan de kust/);
+      assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Album 5 · Pim en de ijsberg van verre · dag 3 van 12$/);
 
       // Back to the feed: the newest card on top again, the 2nd no longer New.
       await c.evaluate(`document.getElementById('back').click()`);
@@ -331,7 +337,7 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
       // A deep link opens its post.
       await c.send('Page.navigate', { url: `http://127.0.0.1:${port}/#2026-12-01` });
       await until(() => c.evaluate(`document.getElementById('e-date')?.textContent === '1 december 2026' && document.body.dataset.view === 'post'`), 'the deep link');
-      assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Hoofdstuk 2 · Logeerpartij op het ijs · begint/);
+      assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Album 9 · Het geheim van de zeehondengaten · dag 2 van 13$/);
 
       // The family, one tap away: its life events, newest first, none after today; a tap opens that day.
       await tapEl(c, '#nav-family');
@@ -444,10 +450,10 @@ test('the page works in a real browser at 390 and 360 px', { skip: !CHROME && 'n
       await c.evaluate(`document.getElementById('prev').click()`);
       await until(() => c.evaluate(`document.getElementById('e-date').textContent === '18 november 2027'`), 'the 18th');
       assert.match(await c.evaluate(`document.getElementById('e-place').textContent`), /^(zee-ijs|vast ijs)/);
-      // The 17th opens the last chapter.
+      // The 17th is a page of the last album but one.
       await c.evaluate(`document.getElementById('prev').click()`);
       await until(() => c.evaluate(`document.getElementById('e-date').textContent === '17 november 2027'`), 'the 17th');
-      assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Hoofdstuk \d · Hallo ijs, daar zijn we weer! · begint$/);
+      assert.match(await c.evaluate(`document.getElementById('e-chapter').textContent`), /^Album \d+ · Hallo ijs, daar zijn we weer! · dag 7 van 9$/);
       await shot(c, `chapter-${width}`);
       // Lisa's rank beside her name on the family's timeline, and the older events behind "Show all".
       await c.evaluate(`document.getElementById('nav-family').click()`);

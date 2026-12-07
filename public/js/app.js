@@ -666,8 +666,6 @@ function card(d, i, read, first) {
   const ch = document.createElement('p');
   ch.className = 'eyebrow card-ch';
   ch.textContent = d.album ? `Album ${d.album.n} · ${d.album.title}` : 'Veldnotitie';
-  // The newest post shows where today is in its album (§24): one bead a day, today's filled in.
-  if (first && d.album) ch.after(albumRun(d.album));
   const t = document.createElement('h2');
   t.textContent = d.title;
   const ex = document.createElement('p');
@@ -676,7 +674,8 @@ function card(d, i, read, first) {
   ex.hidden = !d.excerpt;
   const more = document.createElement('span');
   more.className = 'card-go'; more.textContent = first ? 'Lees het verhaal →' : 'Lees ›';
-  body.append(when, ch, t, ex, more);
+  // The newest post shows where today is in its album (§24): one bead a day, today's ringed.
+  body.append(when, ch, ...(first && d.album ? [albumRun(d.album)] : []), t, ex, more);
   a.append(pic, body);
   li.append(a);
   return li;

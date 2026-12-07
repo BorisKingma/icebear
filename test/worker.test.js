@@ -62,13 +62,13 @@ test('a day names its photos only once the day has come', async () => {
   }
 });
 
-test('the feed gets a title, chapter, first photo and first lines per day, only for days that have come', async () => {
+test('the feed gets a title, album, first photo and first lines per day, only for days that have come', async () => {
   const { body } = await get('/api/days', at('2026-12-02T07:00:00Z'));
   assert.equal(body.days.length, 92);
   const dec2 = body.days.at(-1);
   assert.equal(dec2.date, '2026-12-02');
   assert.equal(dec2.title, "Wie beet Mama 's nachts in haar oor?");
-  assert.deepEqual(dec2.chapter, { n: 2, title: 'Logeerpartij op het ijs' });
+  assert.deepEqual(dec2.album, { n: 9, title: 'Het geheim van de zeehondengaten', day: 3, of: 13 });
   assert.match(dec2.photo, /^\/photos\/2026-12-02-1-[0-9a-f]{16}\.webp$/);
   assert.ok(dec2.excerpt.length > 20 && dec2.excerpt.length <= 161, dec2.excerpt);
   assert.ok(body.days.every((d) => typeof d.title === 'string' && d.title.length > 0 && typeof d.excerpt === 'string'));
