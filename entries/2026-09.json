@@ -20,10 +20,10 @@
    "opens": true
   },
   "title": "Hallo! Maak kennis met een heel pluizige familie",
-  "text": "Hoi, ik ben Tilly Sneeuwgras. Dit is een ijsberenmoeder met twee welpen. Ze wachten op een strand tot de zee bevriest.\n\nMama draagt een gloednieuwe halsband. Piep. Die vertelt een satelliet waar ze is.\n\n\"Is dat een ketting?\" vroeg een van de welpen. \"Het is sieraad voor wetenschappers,\" zei Mama.\n\nHet andere welpje klom op Mama's rug. \"Ik ben de langste beer van de wereld!\" Wiebel. Plof. \"De op een na langste.\" Nog geen ijs. Dus ze wachten. Wij ook!",
+  "text": "Hoi, ik ben Tilly Sneeuwgras. Dit is een ijsberenmoeder met twee welpen: een klimwelpje en een snuffelwelpje. Ze wachten op een strand tot de zee bevriest. Mama draagt een gloednieuwe halsband. Piep. Die vertelt een satelliet waar ze is.\n\nWachten duurt hier maanden. Dan heb je een goed wachtplekje nodig: uit de wind, rustig, en dicht bij de zee. \"Waar is het beste plekje?\" vroeg het klimwelpje.\n\nOp een rots landde een raaf. Roddelraaf. \"Het beste plekje van de kust? Dat hebben de Pochpoten. En die delen niet!\" Nog geen ijs. Wel een avontuur.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Dag één. Koffie: genoeg. Beren: drie. Natte sneeuw: alles."
    }
   ],
@@ -58,10 +58,11 @@
    "of": 11
   },
   "title": "Een zeearend die verkeerd is afgeslagen",
-  "text": "Een grote bruine vogel landde op de rots boven het strand.\n\n\"Wie is dat?\" fluisterde het klimwelpje. \"Een zeearend,\" zei Mama. \"Die wonen veel zuidelijker. Hij is verdwaald.\" \"Ik ben niet verdwaald,\" zei het gezicht van de arend. \"Ik ben op ontdekkingsreis.\"\n\nHet snuffelwelpje stak zijn neus omhoog. \"Hij ruikt naar vis en opscheppen.\"\n\nDe arend staarde. De welpen staarden. Mama gaapte. \"Let niet op hem. Hij gaat wel.\" Hij ging ook. Heel langzaam, zodat iedereen kon kijken.",
+  "previously": "de familie zoekt een goed wachtplekje aan de kust.",
+  "text": "De familie liep langs de kust, op zoek. Op een rots boven het strand landde een grote bruine vogel. \"Een zeearend,\" zei Mama. \"Die wonen veel zuidelijker. Hij is verdwaald.\"\n\n\"Ik ben niet verdwaald,\" zei het gezicht van de arend. \"Ik ben op ontdekkingsreis.\" Het snuffelwelpje stak zijn neus omhoog. \"Hij ruikt naar vis en opscheppen.\"\n\n\"Weet jij het beste plekje?\" vroeg het klimwelpje. De arend staarde. Toen vloog hij weg, heel langzaam, zodat iedereen kon kijken. \"Hij weet het,\" zei het snuffelwelpje. \"Maar hij zegt het niet.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Zeearend: staat niet op mijn lijstje. Zeearend: kan het niks schelen."
    }
   ],
@@ -91,14 +92,19 @@
    "day": 3,
    "of": 11
   },
-  "title": "De grote zandrace",
-  "text": "\"Wie het eerst bij de golven is!\" riep het klimwelpje. \"Wie het eerst terug is!\" riep het snuffelwelpje.\n\nPlons, rennen. Plons, rennen. Een rots op, een rots af, om Mama heen en terug.\n\nToen gingen ze stoeien in het zand. Rollen, rollen, rollen. \"Ik win!\" \"Nee, ik win!\" Mama trok één wenkbrauw op. \"Wie het eerst wegloopt, wint.\" Beide welpen liepen precies tegelijk weg.\n\nStoeien is hoe jonge beren hun spieren trainen. En hun ruziemaken.",
+  "title": "Het strand van de Pochpoten",
+  "previously": "de arend zei niks, en de familie zoekt verder.",
+  "text": "Om de kaap lag een prachtig zandstrand. Daarop: een hele rij grote beren, borst vooruit. De Pochpoten. \"Ons strand,\" zeiden ze. \"Wij waren hier eerst. Wij zijn de grootsten. Wij zijn de mooisten.\"\n\nHet klimwelpje en het snuffelwelpje keken naar het zand. \"Wie het eerst bij de golven is!\" Plons, rennen. Plons, rennen. Toen stoeien. Rollen, rollen. \"Ik win!\" \"Nee, ik win!\"\n\n\"Kleintjes,\" snoven de Pochpoten. Mama draaide zich om en liep weg, de welpen achter haar aan. Met een grote club maak je geen ruzie. Je zoekt een beter plekje.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Race: gelijkspel. Ruzie: ook gelijkspel."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "De Pochpoten: een hele rij beren op het beste strand"
+  }
  },
  {
   "date": "2026-09-05",
@@ -120,10 +126,11 @@
    "of": 11
   },
   "title": "De zeewierhoed",
-  "text": "\"Ik heb honger,\" zei het snuffelwelpje. \"Drink je melk,\" zei Mama. \"Jij hebt toch ook honger!\" \"Ik leef op mijn vet. Ik ben een wandelende broodtrommel.\"\n\nDat klopt: Mama kan maanden zonder zeehond, op haar eigen vet.\n\nHet klimwelpje vond een hoop glibberig zeewier en zette het op haar hoofd. \"Kijk! Een kroon!\" Drup. Drup. \"Een heel natte kroon.\"\n\n\"Koningin van het strand,\" zei Mama. \"En nu graag afzetten. Het stinkt.\"",
+  "previously": "het strand van de Pochpoten is bezet, dus de familie zoekt verder.",
+  "text": "\"Ik heb honger,\" zei het snuffelwelpje. \"Drink je melk,\" zei Mama. \"Ik leef op mijn vet. Ik ben een wandelende broodtrommel.\" Dat klopt: Mama kan maanden zonder zeehond.\n\nHet klimwelpje zette een hoop zeewier op haar hoofd. \"Een kroon!\" Drup. Toen kwamen er drie vossen aangedribbeld. De Sluipstaartjes. \"Een plekje zoeken?\" fluisterden ze. \"Verderop ligt een groot, stil strand. Helemaal leeg.\"\n\n\"Waarom zeggen jullie dat?\" vroeg het snuffelwelpje. \"Omdat we aardig zijn,\" zeiden de vossen, en ze glimlachten. Vossen zijn heel goed in glimlachen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Zeewier: één hoed. Mode: twijfelachtig."
    }
   ]
@@ -148,14 +155,15 @@
    "of": 11
   },
   "title": "De welpen krijgen namen",
-  "text": "In het dorp tekende een meisje dat Naja heet de beren, en ze gaf ze namen.\n\nMama heet Aputsiaq, dat betekent sneeuwvlok. Het klimwelpje is Lisa. Haar tweelingbroer, de snuffelaar, is Koen.\n\n\"Lisa,\" zei Lisa, om het te proberen. \"Klinkt als iemand die de baas is.\" \"Koen,\" zei Koen. \"Klinkt als iemand die dingen weet.\"\n\n\"En ik ben nog steeds Mama,\" zei Mama. \"Mooi,\" zei Lisa. \"Dan ben ik de baas over de rest.\"",
+  "previously": "de Sluipstaartjes wijzen naar een groot, stil strand.",
+  "text": "In het dorp tekende een meisje dat Naja heet de beren, en ze gaf ze namen. Mama heet Aputsiaq, dat betekent sneeuwvlok. Het klimwelpje is Lisa. Haar tweelingbroer, de snuffelaar, is Koen.\n\n\"Lisa,\" zei Lisa. \"Klinkt als iemand die de baas is.\" \"Koen,\" zei Koen. \"Klinkt als iemand die dingen weet.\"\n\n\"Dan doen we het zo,\" zei Lisa. \"Ik probeer elk plekje uit en onthoud wat werkt.\" \"En ik denk uit waar de wind niet kan komen,\" zei Koen. Mama gaapte. Een plan met namen. Dat klonk al heel wat beter.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–0. Het onderzoek is geopend."
    },
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa, Cadet. Voor de meeste rotsen als eerste beklommen."
    }
   ],
@@ -185,10 +193,11 @@
    "of": 11
   },
   "title": "Koen tegen de wind, ronde één",
-  "text": "\"Vraag,\" zei Koen. \"Als ik heel rechtop ga staan, duwt de wind dan harder?\" \"Dat kun je maar op één manier weten,\" zei Lisa.\n\nKoen ging staan. Woesj! Boem. Billen. \"Hypothese klopt. Een lange beer is een zeil.\"\n\nHij ging nog een keer staan, voor de zekerheid. Woesj. Boem. Billen. \"Twee keer bevestigd.\"\n\nLisa lag laag achter Mama en werd nergens heen geduwd. \"Ik ben een heel klein zeil,\" zei ze. \"Genoteerd,\" zei Koen vanuit het zand.",
+  "previously": "Lisa en Koen hebben namen, en een plan.",
+  "text": "\"Vraag,\" zei Koen. \"Als ik heel rechtop ga staan, duwt de wind dan harder?\" \"Dat kun je maar op één manier weten,\" zei Lisa.\n\nKoen ging staan. Woesj! Boem. Billen. \"Hypothese klopt. Een lange beer is een zeil.\" Hij ging nog een keer staan, voor de zekerheid. Woesj. Boem. \"Twee keer bevestigd.\"\n\nLisa lag laag achter Mama en werd nergens heen geduwd. \"Dus ons plekje moet laag liggen,\" zei ze, en ze onthield het. \"Genoteerd,\" zei Koen vanuit het zand.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–1. Proef één. Herhaald. Prima gegevens."
    }
   ]
@@ -212,14 +221,19 @@
    "day": 7,
    "of": 11
   },
-  "title": "Sneeuw op een sneeuwvlok",
-  "text": "De eerste sneeuwvlokken van de herfst vielen op Mama, wier naam sneeuwvlok betekent. \"Sneeuw op een sneeuwvlok!\" giechelde Lisa. Ze hapte naar een vlok. Hap. Raak, in één keer.\n\nKoen hapte ook. Hap, mis. Hap, mis. \"Ik mis niet. Ik meet hoe snel ze vallen.\"\n\n\"Waarom is je vacht wit?\" vroeg Lisa. \"Is hij niet,\" zei Koen. \"Elke haar is doorzichtig en hol. Hij lijkt alleen wit, net als sneeuw.\"\n\nLisa keek heel lang naar haar poot.",
+  "title": "Het stille strand snurkt",
+  "previously": "Koen weet nu dat het plekje laag moet liggen.",
+  "text": "De eerste sneeuwvlokken van de herfst vielen. De familie kwam bij het grote, stille strand van de vossen. Het was niet leeg. Er lag een enorme bruine berg op. De berg deed één oog open.\n\n\"MIJN strand,\" bromde de berg. \"Ik ben Snorrebaas. Weg.\" Lisa telde zijn slagtanden. Twee. Lange. \"Hij is niet stil,\" zei ze. \"Hij snurkt.\"\n\nAchter een rots giechelden de Sluipstaartjes. Koen hapte naar een sneeuwvlok, mis, en zei: \"Een strand waar een walrus op ligt, is van de walrus. Dat weet zelfs ik zonder proef.\" Ze liepen door.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de sneeuwvlokken: onofficieel. Geen scheidsrechter."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Het stille strand van de vossen is van Snorrebaas"
+  }
  },
  {
   "date": "2026-09-09",
@@ -241,10 +255,11 @@
    "of": 11
   },
   "title": "Het veertje dat ontsnapte",
-  "text": "Koen hield een kiezel en een meeuwenveer omhoog. \"Wat valt sneller in een storm?\" \"De kiezel,\" zei Lisa. \"Dat weet iedereen.\"\n\nPlok, deed de kiezel. Recht naar beneden. Woesj, deed de veer. Het strand op, om de rots heen, over de heuvel.\n\n\"Licht en pluizig vangt veel lucht,\" zei Koen, en hij rende achter zijn bewijs aan. Het bewijs ging gewoon door.\n\nHij kwam zonder terug. \"De proef,\" zei hij, \"was een groot succes.\"",
+  "previously": "het stille strand was van Snorrebaas, en de vossen lachten.",
+  "text": "Storm! Koen hield een kiezel en een meeuwenveer omhoog. \"Wat valt sneller in de storm?\" \"De kiezel,\" zei Lisa. Plok, deed de kiezel. Woesj, deed de veer, het strand op, over de grindbult. Koen rende erachteraan.\n\nAchter de bult stond hij stil. De veer lag er. Stil. \"Lisa! Hier waait het niet!\" Lisa kwam, ging liggen, en voelde. \"Geen wind,\" zei ze. \"Een heel klein beetje motregen.\"\n\n\"De wind gaat over de bult heen,\" zei Koen. \"Erachter is het luw.\" Lisa krabde een streep in het grind. \"Kandidaat nummer een.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–3. Kiezel: gebleven. Veer: geëmigreerd."
    }
   ],
@@ -256,7 +271,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Koens eerste proef: een kiezel en een veer in de storm"
+   "title": "Koens veer vindt het luwe plekje achter de grindbult"
   }
  },
  {
@@ -279,10 +294,11 @@
    "of": 11
   },
   "title": "Tikkertje met de zee",
-  "text": "\"De zee zit achter ons aan!\" riep Lisa. Golf erin: rennen, rennen, rennen! Golf eruit: achterna, achterna!\n\nToen kwam er een grote golf. Lisa sprong op een rots. Koen niet. Plons!\n\nHij kwam eruit en schudde zich als een natte hond. \"Ik wilde weten hoe koud het was.\" \"En?\" \"Heel.\"\n\nHoog op de rots zat de zeearend weer. Vorige donderdag. Deze donderdag. \"Hij heeft een agenda,\" zei Koen. \"Net een tandarts,\" zei Lisa.",
+  "previously": "achter de grindbult waait het niet, ontdekte de veer.",
+  "text": "Lisa testte het plekje de hele dag. Liggen. Opstaan. Liggen. \"Droog. Laag. Uit de wind.\" Koen keek naar de zee, vlakbij. \"En dichtbij het water, voor als het ijs komt.\"\n\nToen speelden ze tikkertje met de golven. Golf erin: rennen! Golf eruit: achterna! Een grote golf. Lisa sprong op een rots. Koen niet. Plons! \"Ik wilde weten hoe koud het was.\" \"En?\" \"Heel.\"\n\nHoog op de rots zat de zeearend weer. Vorige donderdag. Deze donderdag. \"Hij heeft een agenda,\" zei Koen. \"Net een tandarts,\" zei Lisa.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Zee tegen Koen: één golf. Koen tegen zee: één prachtige rilling."
    }
   ]
@@ -302,8 +318,9 @@
    "day": 10,
    "of": 11
   },
-  "title": "Mama's spaarstand",
-  "text": "Mama liep een stukje. Mama ging liggen. Mama liep een stukje. Mama ging liggen.\n\n\"Waarom zo langzaam?\" vroeg Lisa. \"Spaarstand,\" zei Mama. \"Elke stap kost vet. Geen ijs, geen zeehonden, dus ik spaar.\"\n\nKoen at een kraaiheidebes. \"Is dit avondeten?\" \"Voor een ijsbeer,\" zei Mama, \"is dat alsof je het papieren zakje opeet in plaats van de boterham.\"\n\nKoen at er toch nog een. \"Onderzoek.\"",
+  "title": "Mama's keuring",
+  "previously": "Lisa testte het plekje achter de bult, en het is goed.",
+  "text": "\"Nu moet Mama het nog goedkeuren,\" zei Lisa. Mama liep een stukje. Mama ging liggen. Achter de bult. Ze bleef liggen. \"Spaarstand,\" zei ze. \"Elke stap kost vet.\" Lisa en Koen keken elkaar aan. Goedgekeurd!\n\nDie middag landde Roddelraaf. \"Nieuws! Het strand van de Pochpoten ligt open naar het noorden. Ze zitten in de storm te bibberen!\" Koen knikte. \"Een mooi strand is niet altijd een luw strand.\"\n\nKoen at een kraaiheidebes. \"Is dit avondeten?\" \"Voor een ijsbeer,\" zei Mama, \"is dat het papieren zakje, niet de boterham.\"",
   "event": {
    "kind": "update",
    "title": "Leven op vet: een magere moeder, twee drukke welpen"
@@ -328,11 +345,12 @@
    "day": 11,
    "of": 11
   },
-  "title": "Achterom",
-  "text": "Lisa stond boven op een grindbult. \"Dit is mijn heuvel. Niemand komt erop.\" Koen klom omhoog. Duw! Naar beneden gleed hij. Hij klom omhoog. Duw! Weer naar beneden.\n\n\"Theorie,\" zei Koen. \"Ze bewaakt de voorkant. Niet de achterkant.\" Hij sloop achterom. Sprong!\n\nSamen rolden ze naar beneden, giechelend in berentaal, helemaal tot onderaan. Knars.\n\n\"Ik ben nog steeds de baas,\" zei Lisa met haar poten in de lucht. \"Natuurlijk,\" zei Koen. Mama keek als een ouder langs het voetbalveld.",
+  "title": "Feest op de bult",
+  "previously": "Mama ging liggen achter de bult, en bleef liggen.",
+  "text": "Lisa stond boven op de grindbult. \"Dit is mijn heuvel. Mijn plekje. Niemand komt erop.\" Koen klom omhoog. Duw! Naar beneden gleed hij. \"Theorie,\" zei Koen. \"Ze bewaakt de voorkant. Niet de achterkant.\" Hij sloop achterom. Sprong!\n\nSamen rolden ze naar beneden, giechelend, tot onderaan. Knars. \"Ik ben nog steeds de baas,\" zei Lisa met haar poten in de lucht. \"Natuurlijk,\" zei Koen.\n\nDie avond was het feest. Een handvol bevroren kraaiheidebesjes, een luwe kuil, en de storm die over hun hoofd heen blies. Achter een rots keken drie vossen jaloers toe.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Ritjes de bult af: Koen twee, Lisa nul, samen één."
    }
   ]

@@ -1,7 +1,7 @@
 {
  "note": "§24 (the owner, 2026-12-08): the year is a series of adventures, like the albums of a comic: each a quest of 7 to 14 daily posts that ends with a feast on the ice. Each album runs from its date to the day before the next one. tools/build-track.js gives every day its album, its day in the album and the album's length; the page shows the title and where the day is in it. An album marked told is written as a quest from start to feast (diary/BIBLE.md, §24); the others still carry the posts of §15 to §23 under their album title until they are retold.",
  "albums": [
-  { "from": "2026-09-02", "title": "Lisa en Koen en de pluizige familie" },
+  { "from": "2026-09-02", "title": "Lisa en Koen en de pluizige familie", "told": true },
   { "from": "2026-09-13", "title": "Het raadsel van de snelle voetstappen" },
   { "from": "2026-09-27", "title": "De grote glijbaanrace" },
   { "from": "2026-10-09", "title": "Een rekruut op het strand" },

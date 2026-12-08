@@ -490,7 +490,9 @@ test('real adventures as albums (§24): a told album is a quest with our own riv
     assert.ok(cast.length >= 3, `album ${a.n} "${a.title}": its rivals and side characters (${cast.join(', ')})`);
     // Every page moves it on and the bears talk; the twins carry it; the last page is the feast on the ice.
     for (const e of posts) assert.match(e.text, /"[^"]+"/, `${e.date}: the bears talk`);
-    assert.ok(posts.filter((e) => /\bLisa\b/.test(e.text) && /\bKoen\b/.test(e.text)).length >= posts.length * 0.75, `album ${a.n}: Lisa and Koen lead it`);
+    // Before Naja names them (6 September 2026) the twins are the climbing cub and the sniffing cub.
+    const twins = (e) => (/\bLisa\b/.test(e.text) && /\bKoen\b/.test(e.text)) || (e.date < '2026-09-06' && /klimwelpje/.test(e.text) && /snuffelwelpje/.test(e.text));
+    assert.ok(posts.filter(twins).length >= posts.length * 0.75, `album ${a.n}: Lisa and Koen lead it`);
     assert.match(posts.at(-1).text, /\bfeest/i, `album ${a.n}: it closes with a feast`);
     // On the ice; on land in summer the feast stays a feast: while the family waits ashore for the ice (from the
     // swim in late July to the freeze-up in late November) an album may close with its feast on the beach.
