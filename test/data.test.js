@@ -491,7 +491,11 @@ test('real adventures as albums (§24): a told album is a quest with our own riv
     for (const e of posts) assert.match(e.text, /"[^"]+"/, `${e.date}: the bears talk`);
     assert.ok(posts.filter((e) => /\bLisa\b/.test(e.text) && /\bKoen\b/.test(e.text)).length >= posts.length * 0.75, `album ${a.n}: Lisa and Koen lead it`);
     assert.match(posts.at(-1).text, /\bfeest/i, `album ${a.n}: it closes with a feast`);
-    assert.ok(!posts.at(-1).place.startsWith('land'), `album ${a.n}: the feast is on the ice`);
+    // On the ice; on land in summer the feast stays a feast: while the family waits ashore for the ice (from the
+    // swim in late July to the freeze-up in late November) an album may close with its feast on the beach.
+    const last = posts.at(-1);
+    const ashoreSeason = last.date.slice(5) >= '07-25' && last.date.slice(5) <= '11-25';
+    assert.ok(!last.place.startsWith('land') || ashoreSeason, `album ${a.n}: the feast is on the ice`);
     // From the second page on, a one-sentence "Eerder" says where the album stands.
     assert.ok(posts.slice(1).filter((e) => e.previously).length >= posts.length / 2, `album ${a.n}: Eerder lines`);
   }
