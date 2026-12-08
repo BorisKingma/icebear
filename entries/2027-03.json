@@ -258,16 +258,16 @@
    "opens": true
   },
   "title": "Donderdag, en geen zeearend?",
-  "text": "Mama draaide weer naar het oosten. Waar ze zich ook zorgen over had gemaakt, dat lag nu ver achter hen.\n\nHet was donderdag. Lisa keek omhoog. Geen arend. Pim keek omhoog. Geen arend. Koen rekende. \"Hij is laat.\"\n\nZe wachtten. En wachtten. \"Misschien is hij het vergeten,\" zei Pim verdrietig. \"Arenden vergeten niks,\" zei Lisa. \"Dan heeft hij het druk,\" zei Pim.\n\nTegen de avond nog steeds geen arend. Lisa maakte een aantekening: \"Arend: afwezig. Reden: onbekend. Onderzoek: loopt.\"",
+  "text": "Roddelraaf landde op een ijsrug. \"Nieuws! Nieuws! Het zeehondenbuffet is open! Achter de Kreukelmuur! Zeehondenjongen in sneeuwholen, voor wie ze vindt. En de Pochpoten zijn al onderweg. Al onderweg!\"\n\n\"Een buffet,\" zei Pim. \"Met toetjes?\" \"Met blubber,\" zei Koen. \"Dat is het toetje.\" Lisa trok een streep in de sneeuw. \"Doel: de Kreukelmuur. Voor de Pochpoten. Mars!\"\n\nHet was donderdag. Lisa keek omhoog. Geen arend. Koen rekende. \"Hij is laat.\" Tegen de avond nog steeds niks. Lisa noteerde: \"Arend: afwezig. Onderzoek: loopt.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Nog steeds geen arend. Klacht ingediend bij niemand. Nog."
    }
   ],
   "event": {
    "kind": "update",
-   "title": "Terug naar het oosten na de lange mars, weer jagen"
+   "title": "Roddelraaf: het zeehondenbuffet is open, op naar het oosten"
   }
  },
  {
@@ -286,11 +286,11 @@
    "of": 10
   },
   "title": "De zeearend komt modieus te laat",
-  "previously": "op donderdag kwam de zeearend niet.",
-  "text": "Pim vond een gaatje in het ijs met rijp langs de rand. \"Wat is dit?\" \"Het ademgat van een zeehond,\" zei Koen. \"Warme zeehondenadem bevriest op de rand. Vanochtend was hier een zeehond.\"\n\nToen wees Lisa omhoog. \"DAAR!\"\n\nDe arend! Een hele dag te laat. Op een vrijdag. Hij draaide één rondje, zei geen sorry, en vloog weg.\n\n\"Heel onbeleefd,\" zei Lisa. \"Heel modieus,\" zei Koen.",
+  "previously": "Roddelraaf zegt dat het zeehondenbuffet open is, en de Pochpoten zijn al onderweg.",
+  "text": "Pim vond een gaatje in het ijs met rijp langs de rand. \"Wat is dit?\" \"Het ademgat van een zeehond,\" zei Koen. \"Warme adem bevriest op de rand. En waar ademgaten zijn, liggen de holen niet ver weg.\"\n\nLisa tekende het op haar kaart. \"Gat één. Richting: de Kreukelmuur. Klopt.\"\n\nToen wees ze omhoog. \"DAAR!\" De arend! Een hele dag te laat. Op een vrijdag. Hij draaide één rondje, zei geen sorry, en vloog weg. \"Heel onbeleefd,\" zei Lisa. \"Heel modieus,\" zei Koen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Te laat. Op een vrijdag. Dit is de aantekening."
    }
   ],
@@ -317,7 +317,8 @@
    "of": 10
   },
   "title": "De berenpolonaise",
-  "text": "Er kwam nevel aanrollen. Het ijs en de lucht smolten samen tot één groot grijs laken.\n\n\"Ik zie niks,\" zei Pim. \"Pak mijn staart vast,\" zei Lisa. Pim pakte Lisa's staart. Koen pakte die van Pim. Mama ging voorop, neus vooruit.\n\n\"Beren kunnen in de mist de weg ruiken,\" zei Koen. \"We hebben geen ogen nodig.\"\n\nZo liepen ze de hele dag. Een polonaise van beren, wiebelend door het grijs. Pim neuriede de hele weg."
+  "previously": "op weg naar het buffet vond Pim het eerste ademgat.",
+  "text": "Er rolde nevel aan. Het ijs en de lucht werden één grijs laken. \"Ik zie niks,\" zei Pim. \"Pak mijn staart vast,\" zei Lisa. Pim pakte Lisa's staart, Koen die van Pim. Mama ging voorop.\n\n\"Beren ruiken de weg,\" zei Koen. \"We hebben geen ogen nodig.\" Zo liepen ze, een polonaise van beren.\n\nErgens in het grijs klonk gestamp. \"Rechtsaf!\" riep Moeder Pochpoot. \"Nee, linksaf!\" riepen haar zonen. Lisa telde de stappen van het gestamp. \"Ze lopen in een rondje,\" fluisterde ze. Pim neuriede zachtjes verder."
  },
  {
   "date": "2027-03-14",
@@ -335,7 +336,8 @@
    "of": 10
   },
   "title": "Pim heeft groot nieuws",
-  "text": "Pim werd wakker uit zijn dutje. Hij keek om zich heen. Een heel nieuw stuk ijs! Groter dan het vorige!\n\n\"MAMA! MAMA! Kijk! IJs!\" Mama keek. Het was ijs.\n\n\"Lisa! Koen! Er is ijs!\" Lisa keek. \"Bevestigd. IJs.\" Koen keek. \"Klopt. Bevroren zeewater.\"\n\nPim was zo blij dat hij er drie keer in rolde. Jonge beren worden wakker met energie voor tien. Net als de meeste kinderen. Net als de meeste grote mensen na pannenkoeken."
+  "previously": "in de mist liepen de Pochpoten in een rondje.",
+  "text": "Pim werd wakker uit zijn dutje. Een heel nieuw stuk ijs! Groter dan het vorige! \"MAMA! Kijk! IJs!\" Mama keek. Het was ijs.\n\n\"Lisa! Koen! Er is ijs!\" \"Bevestigd. IJs,\" zei Lisa. \"Klopt. Bevroren zeewater,\" zei Koen.\n\nToen trok de mist op, en daar stonden de Pochpoten, vlak naast hen, een beetje duizelig. \"Wij zijn er bijna,\" zei Moeder Pochpoot. \"Wij lopen hier omdat wij dat willen.\" Ze liepen weg. Naar het verkeerde noorden. Pim rolde van blijdschap drie keer door de sneeuw."
  },
  {
   "date": "2027-03-15",
@@ -353,7 +355,8 @@
    "of": 10
   },
   "title": "Verstoppertje onder de sneeuw",
-  "text": "Mama liep nu langzamer, neus laag, snuffelend aan elke sneeuwhoop. \"Wat zoekt ze?\" vroeg Pim.\n\n\"Zeehondenjongen,\" zei Koen. \"Zeehondenmoeders graven kleine sneeuwholen boven op het ijs. Daarbinnen worden hun baby's geboren, verstopt.\"\n\n\"Verstoppertje!\" zei Pim. \"Daar ben ik goed in.\"\n\nLisa snuffelde aan een hoop. Pim snuffelde er daarna aan, heel serieus. \"Niks,\" zei hij. \"Niks,\" zei Lisa. \"Maar nu weten we hoe niks ruikt.\""
+  "previously": "de Pochpoten liepen naar het verkeerde noorden.",
+  "text": "Mama liep langzamer, neus laag, snuffelend aan elke sneeuwhoop. \"Wat zoekt ze?\" vroeg Pim.\n\n\"Het buffet,\" zei Koen. \"Zeehondenmoeders graven sneeuwholen boven op het ijs, tegen een rug, waar de sneeuw diep ligt. Daarbinnen liggen hun jongen, verstopt.\"\n\n\"Verstoppertje!\" zei Pim. \"Daar ben ik goed in.\" Hij snuffelde aan een hoop, heel serieus. \"Niks,\" zei hij. \"Niks,\" zei Lisa, en ze schreef het op. \"Maar nu weten we hoe niks ruikt.\" Achter hen keken drie puntoortjes over een rug. De Sluipstaartjes. Die wilden óók naar het buffet."
  },
  {
   "date": "2027-03-16",
@@ -371,10 +374,11 @@
    "of": 10
   },
   "title": "Snuffelen, steigeren, neerploffen",
-  "text": "Mama rook een zeehondenhol. Ze ging op haar achterpoten staan, zo hoog als een huis, en plofte met allebei haar voorpoten neer. KRAK!\n\nNiks. Het zeehondje was weg. Ze probeerde de volgende hoop.\n\n\"Lisa's manier,\" zei Lisa. \"Elke hoop proberen.\" \"Koens manier,\" zei Koen. \"Eerst snuffelen naar de warmste geur.\"\n\nPims manier: steigeren, neerploffen, omvallen. Hij deed het tien keer. Het was het leukste spel dat hij ooit had gespeeld.",
+  "previously": "de Sluipstaartjes volgen de familie naar het buffet.",
+  "text": "Mama rook een hol. Ze ging op haar achterpoten staan, zo hoog als een huis, en plofte neer. KRAK! Niks. Het zeehondje was weg.\n\n\"Lisa's manier,\" zei Lisa. \"Elke hoop proberen, en bijhouden welke leeg was.\" \"Koens manier,\" zei Koen. \"Eerst snuffelen naar de warmste geur.\"\n\nPims manier: steigeren, neerploffen, omvallen. Tien keer. De Sluipstaartjes keken toe en klapten bijna.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Weer laag stuivende sneeuw. Koen tegen de wind: 0–13."
    }
   ],
@@ -399,7 +403,8 @@
    "of": 10
   },
   "title": "Koen springt op niks",
-  "text": "Mama sprong op een sneeuwhoop met een zeehond eronder. Koen sprong, heel voorzichtig, op een hoop er vlak naast. Met niks eronder.\n\n\"Waarom spring jij op niks?\" vroeg Lisa. \"Dat heet een controle,\" zei Koen. \"Je test de lege ook. Voor de zekerheid.\"\n\nLisa dacht erover na. \"Sprongen vandaag: veel. Zeehonden: twee. Controles: één.\" Ze knikte. \"Goedgekeurd.\"\n\nPim sprong op Koen. Dat stond niet in het plan."
+  "previously": "de familie oefent het springen op sneeuwholen.",
+  "text": "Mama sprong op een hoop. Koen sprong, heel voorzichtig, op een hoop er vlak naast. Met niks eronder. \"Waarom spring jij op niks?\" vroeg Lisa. \"Een controle,\" zei Koen. \"Je test de lege ook.\"\n\nLisa knikte. \"Goedgekeurd.\" Toen keek ze op. Daar was hij: de Kreukelmuur, een eindeloze muur van verfrommeld ijs.\n\nEn ervoor stonden de Pochpoten. Ze stampten op elke hoop die ze zagen. BOEM. BOEM. \"Het buffet is van ons!\" Koen fronste. \"Zo hoort elk zeehondje ze aankomen.\""
  },
  {
   "date": "2027-03-18",
@@ -417,7 +422,8 @@
    "of": 10
   },
   "title": "Het feestmaal begint!",
-  "text": "Mama groef en groef. Toen stopte ze, en bleef de hele dag op één plek. Dat betekent maar één ding.\n\n\"Het eerste zeehondenjong van de lente!\" zei Lisa. \"Feestmaal!\"\n\n\"Zeehondenjongen zijn vooral blubber,\" zei Koen, \"een dikke laag vet. Precies wat beren nodig hebben.\" \"Toetje eerst!\" zei Pim.\n\nOm twaalf uur zweefde de donderdagarend voorbij, precies op tijd, en keek niet eens naar ze. Vergeven dan maar.",
+  "previously": "de Pochpoten stampen voor de Kreukelmuur op elke sneeuwhoop.",
+  "text": "\"Waar stampen zij niet?\" vroeg Koen. Lisa keek op haar kaart. \"Achter de muur. Daar zijn ze nooit geweest.\" \"En daar ligt de diepste sneeuw,\" dacht Koen hardop. \"Daar wonen de holen.\"\n\nZe klommen samen over de ruggen, stil als sneeuw. Mama snoof, sprong, en bleef de hele dag op één plek. Het eerste zeehondenjong van de lente! \"Zeehondenjongen zijn vooral blubber,\" zei Koen. \"Toetje eerst!\" zei Pim.\n\nOm twaalf uur zweefde de donderdagarend voorbij, precies op tijd. Vergeven dan maar.",
   "photos": [
    {
     "src": "/photos/2027-03-18-1-94db434a101f033c.webp",
@@ -445,10 +451,11 @@
    "of": 10
   },
   "title": "Sam graaft een heel groot gat",
-  "text": "Overal vloog sneeuw. Daaronder: Sam, gravend bij een oud zeehondenhol. \"Bijna!\"\n\nHij groef de hele ochtend. Een enorm gat. Niks erin. \"Die zeehond is allang verhuisd,\" zei Koen. \"Het ruikt oud.\"\n\nSam stopte. Hij snoof één keer. Toen liep hij een stukje verder, plofte op een andere hoop, en had in een flits zijn zeehondje.\n\n\"Eerste zeehond van de dag!\" riep hij. Sam kwam. Sam groef. Sam at. Sam is een werkwoord.",
+  "previously": "achter de Kreukelmuur vond de familie het eerste hol.",
+  "text": "Overal vloog sneeuw. Daaronder: Sam. \"Bijna!\" Hij groef de hele ochtend. Een enorm gat. Niks erin. \"Die zeehond is allang verhuisd,\" zei Koen. \"Het ruikt oud.\"\n\nSam stopte. Hij snoof één keer, plofte op een andere hoop, en had in een flits zijn zeehondje. \"Eerste!\" Sam kwam. Sam groef. Sam at. Sam is een werkwoord.\n\nLisa zag nog iets. \"De Pochpoten lopen zich vast in de ruggen. Ze hebben nog niks gegeten.\" Koen keek naar de grijze lucht. \"En morgen wordt het licht plat. Dan zie je geen bult meer.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Gat gegraven door Sam: heel groot. Zeehond erin: geen. Inzet: totaal."
    }
   ],
@@ -472,8 +479,13 @@
    "day": 10,
    "of": 10
   },
-  "title": "Koen legt plat licht uit",
-  "text": "Wolken verstopten de zon. De sneeuw zag er helemaal plat uit. Pim liep recht tegen een bult die hij niet had gezien. Bonk.\n\n\"Plat licht,\" zei Koen. \"Geen zon, geen schaduwen. Geen schaduwen, geen bulten.\"\n\n\"Er was echt een bult,\" zei Pim, vanaf de grond.\n\nLisa stapte eromheen. \"Notitie: op bewolkte dagen volg je Koens neus, niet je ogen.\" Koen keek tevreden. Pim botste toch tegen de volgende."
+  "title": "Het buffet is geopend!",
+  "previously": "morgen wordt het licht plat, en de Pochpoten zitten vast in de ruggen.",
+  "text": "Wolken verstopten de zon. Alles werd plat en wit. Bonk! \"Er was echt een bult,\" zei Pim, vanaf de grond. Verderop: bonk, bonk, bonk. Drie Pochpoten, tegen drie bulten.\n\n\"Plat licht,\" zei Koen. \"Geen schaduwen, dus geen bulten. Volg je neus, niet je ogen.\" \"En volg mijn kaart,\" zei Lisa. \"Twaalf hopen geteld. Drie roken warm.\" Samen leidden ze iedereen erheen, ook de beduusde Pochpoten.\n\nDrie hopen, drie sprongen van Mama. Het buffet was geopend: een feest op het ijs onder de witte lucht. De Pochpoten kregen een hapje. De Sluipstaartjes de restjes. Roddelraaf vertelde het twee keer na.",
+  "event": {
+   "kind": "event",
+   "title": "Het zeehondenbuffet: drie holen, drie vangsten, feest"
+  }
  },
  {
   "date": "2027-03-21",
@@ -492,10 +504,10 @@
    "opens": true
   },
   "title": "Er komt een helikopter",
-  "text": "Ver weg in het dorp stond een rode helikopter op de sneeuw, klaar om te gaan. \"Wat is dat voor geluid?\" vroeg Pim, oren omhoog.\n\n\"Nog niks,\" zei Koen. \"Maar er komen binnenkort mensen. Om Mama's halsband te controleren.\"\n\n\"Doet het pijn?\" vroeg Pim. \"Nee,\" zei Lisa. \"Ik ben erbij. Het staat in mijn rooster.\"\n\nPim voelde zich meteen beter. Hij wist niet wat een rooster was, maar het klonk heel veilig.",
+  "text": "Roddelraaf kwam aangevlogen, veren overeind. \"Een rode vogel! In het dorp! Hij komt beren halen! Beren halen!\" De Pochpoten hoorden het en renden weg naar het zuiden. Ze lieten zelfs hun zeehondengaten bij de Blauwe Rug achter.\n\n\"Doet het pijn?\" vroeg Pim, oren plat. Koen dacht na. \"Het is een helikopter. Mensen komen Mama's halsband controleren. Ze halen niemand. Ze meten.\"\n\n\"Ik ben erbij,\" zei Lisa. \"Het staat in mijn rooster.\" Pim voelde zich meteen beter. Hij wist niet wat een rooster was, maar het klonk heel veilig.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "De raaf inspecteerde de helikopter. Er zat niks in dat hij kon dragen."
    }
   ],
@@ -526,7 +538,8 @@
    "of": 11
   },
   "title": "Lisa's lijstje",
-  "text": "\"Morgen, of overmorgen, komt de helikopter,\" zei Lisa. \"Lijstje.\"\n\n\"Eén: bij Mama blijven. Twee: niet weglopen. Drie: geen wetenschappers bijten.\" Ze keek naar Pim. \"Vooral drie.\"\n\n\"Waarom zou ik een wetenschapper bijten?\" vroeg Pim. \"Jij beet in Koens staart,\" zei Lisa. \"Twee keer,\" zei Koen.\n\nPim beloofde het. Toen oefende hij niet-bijten op Koens staart. Twee keer."
+  "previously": "Roddelraaf jaagt de Pochpoten weg met een verhaal over de helikopter.",
+  "text": "\"Morgen, of overmorgen, komt de helikopter,\" zei Lisa. \"Lijstje. Eén: bij Mama blijven. Twee: niet weglopen. Drie: geen wetenschappers bijten.\" Ze keek naar Pim. \"Vooral drie.\"\n\n\"Waarom zou ik een wetenschapper bijten?\" vroeg Pim. \"Jij beet in Koens staart,\" zei Lisa. \"Twee keer,\" zei Koen.\n\n\"En vier,\" zei Koen. \"De Pochpoten zijn weg. Hun gaten bij de Blauwe Rug zijn vrij.\" Lisa schreef het erbij. \"Na de controle: de Blauwe Rug.\" Pim beloofde alles. Toen oefende hij niet-bijten op Koens staart. Twee keer."
  },
  {
   "date": "2027-03-23",
@@ -544,7 +557,8 @@
    "of": 11
   },
   "title": "De nacht ervoor",
-  "text": "\"Gaan ze naar mijn poten kijken?\" vroeg Koen. \"Waarschijnlijk,\" zei Lisa. \"Mooi. Ik wil mijn poten laten meten. Voor de wetenschap.\"\n\nPim kon niet slapen. \"Wat als ik te klein ben?\" \"Je bent precies goed voor jou,\" zei Mama. Het was de langste zin die ze die hele week had gezegd.\n\nPim kroop dicht tegen haar aan. Lisa aan de ene kant, Koen aan de andere. Al snel snurkte iedereen. Zelfs de piekeraar."
+  "previously": "na de controle wil de familie naar de vrije gaten bij de Blauwe Rug.",
+  "text": "\"Gaan ze naar mijn poten kijken?\" vroeg Koen. \"Waarschijnlijk,\" zei Lisa. \"Mooi. Ik wil ze laten meten. Voor de wetenschap.\"\n\nPim kon niet slapen. \"Wat als ik te klein ben?\" \"Je bent precies goed voor jou,\" zei Mama. Het was de langste zin die ze die hele week had gezegd.\n\nPim kroop dicht tegen haar aan. Lisa aan de ene kant, Koen aan de andere. Achter een sneeuwhoop lagen de Sluipstaartjes, ook wakker, ook nieuwsgierig. Al snel snurkte iedereen. Zelfs de piekeraar."
  },
  {
   "date": "2027-03-24",
@@ -567,7 +581,7 @@
   },
   "title": "Echte beren! Geen stippen!",
   "previously": "de beren wachtten op de halsbandcontrole.",
-  "text": "Wop-wop-wop! De helikopter kwam. Mama deed even een slaperig dutje, en de welpen ook.\n\nDe mensen werkten snel en voorzichtig: meten, een plukje haar, een snelle controle van de halsband. \"Koens poten zijn enorm,\" zei een van hen. \"Ooit worden het borden.\"\n\nToen werd iedereen wakker, een voor een, op volgorde van rang. \"Volgens rooster,\" zei Lisa, een tikje wiebelig.",
+  "text": "Wop-wop-wop! De helikopter kwam. Mama deed even een slaperig dutje, en de welpen ook. Precies zoals Koen had gezegd.\n\nDe mensen werkten snel en voorzichtig: meten, een plukje haar, een snelle controle van de halsband. \"Koens poten zijn enorm,\" zei een van hen. \"Ooit worden het borden.\"\n\nToen vloog de helikopter weg, en werd iedereen wakker, een voor een, op volgorde van rang. \"Volgens rooster,\" zei Lisa, een tikje wiebelig. \"Niemand gehaald,\" zei Koen. \"Theorie bevestigd.\"",
   "notes": [
    {
     "after": 2,
@@ -605,10 +619,11 @@
    "of": 11
   },
   "title": "Sam zat aantekeningen te maken",
-  "text": "Boven op een ijsrug zat een jonge beer, heel stil, te kijken. Geel oormerk in zijn oor. Sam!\n\n\"Zat jij te kijken?\" vroeg Lisa. \"Misschien,\" zei Sam. \"Deed het pijn?\" \"Helemaal niet,\" zei Pim. \"Ik heb nu oorbellen.\"\n\nDe donderdagarend vloog over, hoog en langzaam. Sam keek hem na. Toen sprintte hij naar het noorden, om ergens de eerste te zijn.\n\nDe welpen friemelden de hele nacht aan hun nieuwe oormerkjes, als kinderen met nieuwe oorbellen.",
+  "previously": "de halsbandcontrole is voorbij, en niemand is gehaald.",
+  "text": "Boven op een ijsrug zat een jonge beer, heel stil, te kijken. Geel oormerk in zijn oor. Sam! \"Zat jij te kijken?\" vroeg Lisa. \"Misschien,\" zei Sam. \"Deed het pijn?\" \"Helemaal niet,\" zei Pim. \"Ik heb nu oorbellen.\"\n\nVer in het zuiden stonden de Pochpoten nog steeds te trillen. \"Komt die vogel terug?\" riepen ze. \"Nee,\" riep Koen. \"Hij komt pas over een jaar.\"\n\nDe donderdagarend vloog over, hoog en langzaam. Sam keek hem na. Toen sprintte hij naar het noorden, om ergens de eerste te zijn.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Oormerken: Sam één, Lisa twee, Koen twee, Pim twee. Sam komt erachter."
    }
   ],
@@ -633,10 +648,11 @@
    "of": 11
   },
   "title": "Wie kauwde er op Mama's halsband?",
-  "text": "Mama liep vandaag een heel eind, sterk en gestaag. De controle was ze alweer vergeten.\n\nToen zag Lisa iets. Op Mama's halsband: een klein bijtplekje. Veel te klein voor Mama.\n\n\"Verdachten,\" zei Lisa. \"Ik: nee. Koen?\" \"Ik kauw alleen op gegevens,\" zei Koen. Ze keken allebei naar Pim.\n\nPim keek naar de lucht. \"Is dat de zeearend?\" Het was de zeearend niet. Het was niet eens donderdag.",
+  "previously": "Sam zag de controle, en de Pochpoten trillen nog in het zuiden.",
+  "text": "Op weg naar de Blauwe Rug zag Lisa iets. Op Mama's halsband: een klein bijtplekje. Veel te klein voor Mama.\n\n\"Verdachten,\" zei Lisa. \"Ik: nee. Koen?\" \"Ik kauw alleen op gegevens,\" zei Koen. Ze keken allebei naar Pim.\n\nPim keek naar de lucht. \"Is dat de zeearend?\" Het was de zeearend niet. Het was niet eens donderdag. \"Het onderzoek loopt,\" zei Lisa streng.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Verdachten: Lisa (inspectie), Koen (verveeld), Pim (alles)."
    }
   ],
@@ -661,7 +677,8 @@
    "of": 11
   },
   "title": "Mama's geheime dutjesplek",
-  "text": "Mama vond een kuil tussen twee ijsruggen, uit de wind, warm in de zon. Ze ging liggen. \"Van mij,\" zei ze.\n\n\"Verstoppen we ons?\" vroeg Pim. \"We rusten,\" zei Lisa. \"We zonnebaden,\" zei Koen. \"Zwarte huid slurpt de zon op, zelfs onder een witte vacht.\"\n\nPim ging op zijn rug liggen, buik naar de lucht. \"Zonnebaad ik?\" \"Je doet het perfect,\" zei Koen.\n\nDe kuil werd lekker warm. Vier beren, diep in slaap, de hele middag."
+  "previously": "iemand kauwde op Mama's halsband, en Pim keek naar de lucht.",
+  "text": "Mama vond een kuil tussen twee ijsruggen, warm in de zon, en ging liggen. Koen bekeek het bijtplekje heel goed. \"Te klein voor Pim. Smalle, scherpe tandjes. Ik denk: vossentandjes.\"\n\n\"Bewijs,\" zei Lisa. Ze volgde de pootjes in de sneeuw. Achter de kuil zat het kleinste Sluipstaartje. \"Hij rook naar vis,\" piepte het. \"Tijdens het dutje.\"\n\nPim was vrijgesproken. Hij ging van blijdschap op zijn rug liggen, buik naar de zon. \"Zwarte huid slurpt de zon op, zelfs onder een witte vacht,\" zei Koen. Vier beren, diep in slaap, de hele middag."
  },
  {
   "date": "2027-03-28",
@@ -683,14 +700,15 @@
    "of": 11
   },
   "title": "Lisa steekt als eerste over. Natuurlijk",
-  "text": "Verderop lag een scheur, bedekt met dun nieuw ijs. \"Lisa's manier,\" zei Lisa. \"Ik ga eerst. Ik test. Jullie volgen.\"\n\n\"Koens manier,\" zei Koen. \"Plat liggen. Een platte beer drukt minder op het ijs.\" Dus ging Lisa plat liggen. Zelfde antwoord, andere weg.\n\nZe stak over. Pim volgde in haar voetstappen. Toen Mama. Toen Koen, op zijn buik. Joehoe! \"Minder wrijving,\" zei hij, en hij gleed recht tegen Mama aan. Boem.\n\nDie avond besnuffelde Mama Lisa. \"Het Lint van het Wak,\" zei Lisa, en ze borg het op.",
+  "previously": "het kleinste Sluipstaartje beet in de halsband, en Pim is vrijgesproken.",
+  "text": "Voor de Blauwe Rug lag een scheur, bedekt met dun nieuw ijs. \"Lisa's manier,\" zei Lisa. \"Ik ga eerst. Ik test. Jullie volgen.\" \"Koens manier,\" zei Koen. \"Plat liggen. Een platte beer drukt minder op het ijs.\" Dus ging Lisa plat. Zelfde antwoord, andere weg.\n\nZe stak over. Pim volgde in haar voetstappen. Toen Mama. Toen Koen, op zijn buik. Joehoe! \"Minder wrijving,\" zei hij, en hij gleed recht tegen Mama aan. Boem.\n\nDie avond besnuffelde Mama Lisa. \"Het Lint van het Wak,\" zei Lisa, en ze borg het op.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa onderscheiden: het Lint van het Wak. Gearchiveerd in drievoud."
    },
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–14. De wind duwde hem tegen Mama, dus telt."
    }
   ],
@@ -736,10 +754,11 @@
    "of": 11
   },
   "title": "De zeehond die altijd ontsnapt",
-  "text": "Koen en Pim vonden een ademgat. Plons! Iets vertrok met grote haast. \"De zeehond die altijd ontsnapt,\" zei Koen.\n\n\"Waarheen?\" vroeg Lisa. Koen dacht na. \"Zeehonden houden lang hun adem in, maar niet eindeloos. Naar het dichtstbijzijnde gat.\" Lisa kende alle gaten. \"Die bij de blauwe rug.\"\n\nSamen brachten ze Mama erheen. Bloep! Daar kwam de ontsnapper boven. Hij keek heel verbaasd en dook weer.\n\nMama bleef liggen. Even later kwam er een tweede zeehond naar hetzelfde gat. Plons! Krak! Avondeten. \"Die had onze kaart niet,\" zei Lisa.",
+  "previously": "de familie is over het wak, bij de Blauwe Rug.",
+  "text": "Plons! Bij het eerste gat vertrok iets met grote haast. \"De zeehond die altijd ontsnapt,\" zei Koen. \"Waarheen?\" vroeg Lisa. Koen dacht na. \"Zeehonden houden lang hun adem in, maar niet eindeloos. Naar het dichtstbijzijnde gat.\"\n\nLisa kende alle gaten van de Blauwe Rug. Ze telde ze af. \"Gat vier.\" Samen brachten ze Mama erheen. Bloep! Daar kwam de ontsnapper boven. Hij keek heel verbaasd en dook weer.\n\nMama bleef liggen. Even later kwam er een tweede zeehond naar hetzelfde gat. Plons! Krak! Avondeten. \"Die had onze kaart niet,\" zei Lisa. Ver weg hoorden de Pochpoten het, en ze kwamen voorzichtig terug.",
   "event": {
    "kind": "event",
-   "title": "De tweeling voorspelt het gat; een derde vangst"
+   "title": "De tweeling voorspelt het gat bij de Blauwe Rug: vangst"
   }
  },
  {
@@ -758,7 +777,8 @@
    "of": 11
   },
   "title": "Naja tekent de hele familie",
-  "text": "Ver weg in het dorp maakte een meisje een tekening van de familie. Mama. Lisa een stap voorop. Pim er vlak achter, kin omhoog. Koen achteraan, neus in de wind.\n\nOp het ijs niesde Koen. \"Iemand denkt aan ons,\" zei Pim. \"Zo werkt niezen niet,\" zei Koen.\n\n\"Iemand tekent ons,\" zei Lisa. \"Met mij voorop.\" Koen zuchtte. Op de tekening stond hij precies waar hij graag stond.",
+  "previously": "dankzij de kaart van de tweeling ving Mama de zeehond, en de Pochpoten komen terug.",
+  "text": "Roddelraaf kwam met nieuws uit het dorp. \"Een tekening! Van jullie! Een meisje heeft jullie getekend!\" In het dorp maakte Naja een tekening van de familie. Mama. Lisa een stap voorop. Pim er vlak achter. Koen achteraan, neus in de wind.\n\n\"Met mij voorop,\" zei Lisa tevreden. Koen zuchtte, maar op de tekening stond hij precies waar hij graag stond.\n\nDe Pochpoten stonden te luisteren. \"En wij?\" vroeg Moeder Pochpoot. \"Staan wij er ook op?\" \"Jullie waren in het zuiden,\" zei Roddelraaf. \"In het zuiden!\"",
   "notes": [
    {
     "after": 2,
@@ -791,17 +811,18 @@
    "day": 11,
    "of": 11
   },
-  "title": "De winter opgeteld, met een glimlach",
-  "text": "De laatste dag van maart. Lisa maakte haar verslag.\n\n\"Lopen: veel. Zeehonden: een paar. Stormen: meerdere. Beren: vier. Elke dag.\" Ze keek naar Pim. \"Rekruut: nog steeds hier.\"\n\n\"Kolonel,\" zei Koen, \"de zon blijft nu tot in de avond op.\" \"Mooi,\" zei Lisa. \"Meer licht, meer jagen.\"\n\n\"Meer glijden,\" zei Pim, en hij klom ergens op waar hij niet op mocht. Mama zuchtte, en glimlachte.",
+  "title": "Feest bij de Blauwe Rug",
+  "previously": "de Pochpoten zijn terug bij de Blauwe Rug, en willen ook op een tekening.",
+  "text": "\"Rapport,\" zei Lisa. \"Helikopter: gekomen en gegaan. Bijter: gevonden. Gaten van de Blauwe Rug: geteld. Beren: vier. Elke dag.\" Koen rekende. \"En de zon blijft nu tot in de avond op. Meer licht, meer jagen.\"\n\nDie avond ving Mama nog een zeehond bij gat vier, en het werd feest op het ijs. De Pochpoten mochten mee-eten, als ze beloofden niet te stampen. Ze stampten bijna niet. Het kleinste Sluipstaartje kreeg een restje. Op afstand.\n\n\"Meer glijden,\" zei Pim, en hij klom ergens op waar hij niet op mocht. Mama zuchtte, en glimlachte.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa: Luitenant-kolonel. Koen tegen de wind: 0–14."
    }
   ],
   "event": {
    "kind": "update",
-   "title": "De winter opgeteld: acht vangsten, alle vier samen"
+   "title": "Feest bij de Blauwe Rug, alle vier samen"
   }
  }
 ]
