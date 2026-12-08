@@ -172,16 +172,16 @@
    "opens": true
   },
   "title": "Volg die neus",
-  "text": "Het feest was op. Buiken rommelden alweer. Grrrommel.\n\n\"Welke kant is het eten op?\" vroeg Pim. Mama stak haar neus omhoog. Snuf. Snuf. \"Die kant.\"\n\n\"Een ijsbeer kan een zeehond van heel ver ruiken, zelfs onder de sneeuw,\" zei Koen. \"Onze neus is een kaart, een menukaart en een wekker.\"\n\nDaar marcheerden ze. Lisa voorop. Koen snuffelend. Pim op een drafje met zijn korte pootjes. Boven hen cirkelde de donderdagarend, precies op tijd.",
+  "text": "Het feest was op. Buiken rommelden alweer. Grrrommel. Toen landde Roddelraaf. \"Nieuws! Nieuws! De Pochpoten hebben de Zeehondenstad gevonden. Daar wemelt het van de zeehonden. Waar? Dat zeggen ze niet. Dat zeggen ze niet!\"\n\n\"Dan zoeken we hem zelf,\" zei Lisa. Koen stak zijn neus omhoog. \"Een ijsbeer kan een zeehond van heel ver ruiken, zelfs onder de sneeuw. Onze neus is een kaart, een menukaart en een wekker.\"\n\nDaar marcheerden ze. Lisa voorop. Koen snuffelend. Pim op een drafje met zijn korte pootjes. Boven hen cirkelde de donderdagarend, precies op tijd.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pims pootjes: korter, twee keer zoveel stappen, een paar klachten."
    }
   ],
   "event": {
    "kind": "update",
-   "title": "Het feest is op; de neus zoekt verder naar het noorden"
+   "title": "Roddelraaf: de Pochpoten kennen de Zeehondenstad"
   }
  },
  {
@@ -200,7 +200,8 @@
    "of": 12
   },
   "title": "Stil zijn, met een plan",
-  "text": "Mama stond naast een ademgat. Doodstil. Pim hield het één minuut vol. Toen zweefde er een sneeuwvlok voorbij. Sprong! Plons, weg zeehond.\n\n\"Ik heb het gezien,\" zei Lisa. \"Drie keer gesprongen, drie keer weg.\" Koen dacht na. \"Geluid gaat onder water heel goed. Elke sprong klinkt daar als een trom.\"\n\nDus oefenden ze samen. Lisa telde zachtjes tot honderd. Koen leerde Pim plat liggen, buik op de sneeuw: dan kraakt er niks.\n\nTweede poging. Stil. Stiller. KRAK! Mama had haar zeehond. \"Honderd tellen lang,\" fluisterde Lisa trots. Pim fluisterde mee."
+  "previously": "De familie volgt de neus naar de Zeehondenstad.",
+  "text": "Onderweg stond Mama naast een ademgat. Doodstil. Pim hield het één minuut vol. Toen zweefde er een sneeuwvlok voorbij. Sprong! Plons, weg zeehond.\n\n\"Ik heb het gezien,\" zei Lisa. \"Drie keer gesprongen, drie keer weg.\" Koen dacht na. \"Geluid gaat onder water heel goed. Elke sprong klinkt daar als een trom.\"\n\nDus oefenden ze samen. Lisa telde zachtjes tot honderd. Koen leerde Pim plat liggen, buik op de sneeuw: dan kraakt er niks.\n\nTweede poging. Stil. Stiller. KRAK! Mama had haar zeehond. \"Honderd tellen lang,\" fluisterde Lisa trots. Pim fluisterde mee."
  },
  {
   "date": "2027-01-09",
@@ -217,8 +218,9 @@
    "day": 3,
    "of": 12
   },
-  "title": "Eten met een roze stoomshow",
-  "text": "Plons! Krak! Eindelijk een zeehond! \"ETEN!\"\n\nVlakbij dampte een scheur in het ijs roze in het ochtendlicht. \"Zeerook,\" zei Koen. \"Het water is warmer dan de lucht, dus het dampt. Net soep.\"\n\n\"Ik heb liever de zeehond,\" zei Pim, en hij kroop onder Mama's kin. Zijn lievelingsplekje.\n\nEen vosje zat vlakbij, heel beleefd, en deed alsof hij geen honger had. \"Heb jij honger?\" vroeg Pim. \"Ik? Nee hoor,\" zei de vos. Zijn buik rommelde.",
+  "title": "Volg de rook",
+  "previously": "Een zeehond onderweg, dankzij honderd stille tellen.",
+  "text": "Mama at. De Sluipstaartjes zaten vlakbij, heel beleefd. \"Hebben jullie honger?\" vroeg Pim. \"Wij? Nee hoor,\" zei de grootste vos. Zijn buik rommelde.\n\n\"Weten jullie waar de Zeehondenstad is?\" vroeg Lisa. De vossen keken elkaar aan. \"Volg de rook,\" fluisterden ze, pakten een restje en weg waren ze.\n\nKoen fronste. \"Rook? Op het ijs brandt niks.\" Lisa zette op haar lijst: Aanwijzing één, rook. Pim snuffelde overal. \"Ik ruik niks.\" \"Dat,\" zei Koen, \"is ook een uitkomst.\"",
   "photos": [
    {
     "src": "/photos/2027-01-09-1-a5b701b301d67d9f.webp",
@@ -227,7 +229,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Een zeehond bij de wakken: familiediner"
+   "title": "De Sluipstaartjes verklappen: volg de rook"
   }
  },
  {
@@ -246,10 +248,11 @@
    "of": 12
   },
   "title": "Sam wil nog een keer opscheppen. Twee keer.",
-  "text": "Zoef! Sam stormde op de zeehond van de familie af. \"Restjes? Van mij?\" Mama ging staan. \"HMPF.\" Sam zoefde weg.\n\nZoef! Sam stormde weer. \"Nu?\" Mama ging staan. \"HMPF!\" Harder. Weg was hij.\n\nToen was Mama klaar, rekte zich uit en liep weg. \"Nu,\" zei ze.\n\nSam kreeg de botten en een grote grijns. \"Ik ben hier zo goed in,\" zei hij kauwend. Pim keek naar hem als een fan naar een popster. \"Hij is hier zo goed in,\" zei Pim. Lisa rolde met haar ogen.",
+  "previously": "De vossen zeggen: volg de rook naar de Zeehondenstad.",
+  "text": "Zoef! Sam stormde op de zeehond van de familie af. \"Restjes? Van mij?\" Mama ging staan. \"HMPF.\" Sam zoefde weg. Zoef! Sam stormde weer. \"Nu?\" \"HMPF!\" Harder. Weg was hij.\n\nToen was Mama klaar en liep weg. \"Nu,\" zei ze. Sam kreeg de botten en een grote grijns. \"Zeehondenstad? Ik ben er eerst!\" Hij rende tegen de wind in, recht de verkeerde kant op.\n\n\"Wie tegen de wind in rent, ruikt alleen zichzelf,\" zei Koen. Pim keek Sam na als een fan naar een popster. Lisa rolde met haar ogen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam is er. Sam is weggejaagd. Sam is er."
    }
   ],
@@ -274,7 +277,8 @@
    "of": 12
   },
   "title": "Heeft een ijsrug een achterkant?",
-  "text": "Een muur van gebroken ijsblokken stond in de weg. Een kruiende ijsrug! \"Twee ijsplaten botsen en stapelen op,\" zei Koen. \"Een file in slow motion.\"\n\nLisa's manier: drie wegen omhoog proberen en de stevige onthouden. Koens manier: kijken hoe de blokken hellen, en het uitredeneren. Zelfde route. Alweer.\n\nSamen klommen ze naar de top. \"Wij zijn goed,\" zei Lisa. \"Wij zijn heel goed,\" zei Koen.\n\nPim stond al aan de andere kant. \"Hallo! IJsruggen HEBBEN een achterkant!\""
+  "previously": "Sam rende weg; de familie zoekt nog steeds de rook.",
+  "text": "Een muur van gebroken ijsblokken stond in de weg. Een kruiende ijsrug! \"Twee ijsplaten botsen en stapelen op,\" zei Koen. \"Een file in slow motion.\"\n\nLisa's manier: drie wegen omhoog proberen en de stevige onthouden. Koens manier: kijken hoe de blokken hellen, en het uitredeneren. Zelfde route. Alweer.\n\nSamen klommen ze naar de top. \"Wij zijn goed,\" zei Lisa. \"Wij zijn heel goed,\" zei Koen. Pim stond al aan de andere kant. \"Hallo! IJsruggen HEBBEN een achterkant!\""
  },
  {
   "date": "2027-01-12",
@@ -292,6 +296,7 @@
    "of": 12
   },
   "title": "De heel lange mars van Majoor Lisa",
+  "previously": "Over de ijsrug, nog steeds op zoek naar de rook.",
   "text": "De familie liep de hele dag en de halve nacht. De langste mars van de maand! \"Links, rechts, links, rechts!\" riep Majoor Lisa.\n\n\"Links,\" zei Pim. \"Weer links.\" Plof. Pim viel staand in slaap, en Koen hield hem overeind.\n\nLisa telde de stappen. Koen rekende het liever uit. \"Onze grote poten verdelen ons gewicht als sneeuwschoenen, dus we zakken niet weg. Geen stap verspild.\"\n\nEindelijk stopte Mama. Lisa vulde het marsformulier in. Koen stempelde het met een sneeuwpoot. Mama snurkte al.",
   "notes": [
    {
@@ -319,8 +324,9 @@
    "day": 7,
    "of": 12
   },
-  "title": "Koen probeert de damp op te eten",
-  "text": "Open water! Damp krulde van de zee omhoog. \"Zeerook,\" zei Koen. \"De zee is warmer dan de lucht erboven.\"\n\n\"Is het warm?\" vroeg Pim. \"Dat gaan we uitzoeken.\" Koen deed zijn bek open. Hap. Niks. Hap. Niks.\n\n\"Uitkomst?\" vroeg Majoor Lisa. \"Happen: nul,\" zei Koen. \"Theorie: klopt nog steeds.\"\n\nPim gromde naar de damp. Grrr. De damp bleef dampen. \"Hij is niet bang voor me,\" zei Pim. \"Hij is nergens bang voor,\" zei Koen. \"Het is damp.\"",
+  "title": "Rook zonder vuur",
+  "previously": "Na de lange mars ziet de familie iets dampen aan de rand van de lucht.",
+  "text": "Daar krulde damp omhoog uit het ijs. \"Rook!\" riep Pim. \"Zeerook,\" zei Koen. \"De zee is warmer dan de lucht erboven, dus het dampt. Rook op het ijs betekent: open water.\"\n\n\"En bij open water ademen zeehonden,\" zei Lisa. Ze keek op haar lijst. \"Aanwijzing één: opgelost. Daar is de Zeehondenstad!\"\n\nPim gromde naar de damp. Grrr. De damp bleef dampen. \"Hij is niet bang voor me,\" zei Pim. \"Hij is nergens bang voor,\" zei Koen. \"Het is damp.\"",
   "event": {
    "kind": "update",
    "title": "Redelijk tot goed; Koen legt de zeerook uit"
@@ -342,7 +348,8 @@
    "of": 12
   },
   "title": "De zeearend op het ijsblok",
-  "text": "Mama wachtte eeuwen bij een ademgat. Toen: sprong! Plons. Geen zeehond.\n\n\"De meeste jachten mislukken,\" zei Mama, \"zelfs bij grote beren.\" \"Heb ik geniesd?\" vroeg Koen. \"Nee.\" \"Heb ik geholpen?\" vroeg Pim. \"Nee.\" \"Mooi,\" zei Lisa.\n\nHoog op een ijsblok zat de donderdagarend te kijken. Hij keek niet erg onder de indruk.\n\n\"Hij denkt dat hij het beter kan,\" fluisterde Pim. \"Dan had hij veel grotere voeten nodig,\" fluisterde Koen.",
+  "previously": "Zeerook wijst de weg naar de Zeehondenstad.",
+  "text": "Op weg naar de rook wachtte Mama eeuwen bij een ademgat. Sprong! Plons. Geen zeehond. \"De meeste jachten mislukken,\" zei Mama, \"zelfs bij grote beren.\" \"Heb ik geniesd?\" vroeg Koen. \"Nee.\" \"Heb ik geholpen?\" vroeg Pim. \"Nee.\" \"Mooi,\" zei Lisa.\n\nHoog op een ijsblok zat de donderdagarend te kijken. Hij keek niet erg onder de indruk. \"Hij denkt dat hij het beter kan,\" fluisterde Pim. \"Dan had hij veel grotere voeten nodig,\" fluisterde Koen.\n\nVer weg liepen drie grote stippen naar de rook. Lisa telde. \"Drie. Groot. Pochpoten.\"",
   "photos": [
    {
     "src": "/photos/2027-01-14-1-d17e56ddb90f371d.webp",
@@ -366,10 +373,11 @@
    "of": 12
   },
   "title": "Sneeuwvlokken op een sneeuwvlok",
-  "text": "Het sneeuwde de hele dag. \"Mama's naam, Aputsiaq, betekent sneeuwvlokje,\" zei Lisa. \"Dus het sneeuwt op een sneeuwvlok!\"\n\nKoen ving een vlok op zijn neus en ging scheel kijken. \"Zes armen.\" Nog een. \"Zes armen. Elk sneeuwkristal heeft zes kanten. Dat is de vorm waar bevroren water van houdt.\"\n\nHij wilde het net plechtig bekendmaken, toen Pim voorover boog en de sneeuwvlok van zijn neus at. Slurp.\n\n\"De gegevens zijn weg,\" zei Koen. \"De uitkomst blijft staan.\"",
+  "previously": "De Pochpoten zijn ook op weg naar de rook.",
+  "text": "Het sneeuwde de hele dag. \"Mama's naam, Aputsiaq, betekent sneeuwvlokje,\" zei Lisa. \"Dus het sneeuwt op een sneeuwvlok!\"\n\nKoen ving een vlok op zijn neus en ging scheel kijken. \"Zes armen.\" Nog een. \"Zes armen. Elk sneeuwkristal heeft zes kanten. Dat is de vorm waar bevroren water van houdt.\" Pim boog voorover en at de vlok van zijn neus. Slurp.\n\nToen keek Lisa op. Overal sneeuw. Nergens rook. \"Waar is de Zeehondenstad?\" Niemand wist het.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Weer volgens Koen: lichte sneeuw, zeskantig. Klopt."
    }
   ]
@@ -390,7 +398,8 @@
    "of": 12
   },
   "title": "De wind schrijft op de sneeuw",
-  "text": "\"Kijk,\" zei Koen. \"De wind heeft op de sneeuw geschreven.\" Harde ribbels, allemaal dezelfde kant op.\n\n\"Wat staat er?\" vroeg Pim. \"Welke kant hij op waaide. Hiermee kun je de weg vinden, zelfs zonder sterren.\"\n\nLisa volgde de ribbels in een kaarsrechte lijn. \"Net een kaart!\" Pim volgde ze zijwaarts, en terug, en weer zijwaarts. \"Wat zegt mijn lijn?\" Koen keek ernaar. \"Er staat: spelen.\""
+  "previously": "Door de sneeuw is de rook verdwenen.",
+  "text": "\"Kijk,\" zei Koen. \"De wind heeft op de sneeuw geschreven.\" Harde ribbels, allemaal dezelfde kant op. \"Ze wijzen hoe de wind waaide.\"\n\n\"Gisteren kwam de wind precies van de rook af,\" zei Lisa. \"Dat heb ik onthouden.\" Koen knikte. \"Dan lopen we de ribbels af, tegen de wind in. Dat is de weg.\"\n\nLisa volgde de ribbels in een kaarsrechte lijn. Pim volgde ze zijwaarts, en terug, en weer zijwaarts. \"Wat zegt mijn lijn?\" Koen keek ernaar. \"Er staat: spelen.\""
  },
  {
   "date": "2027-01-17",
@@ -408,7 +417,8 @@
    "of": 12
   },
   "title": "Een potlood voor spelen",
-  "text": "\"Wat doen we vandaag?\" vroeg Pim. \"Lopen,\" zei Mama.\n\nLisa liep. Koen liep, en joeg toen een windvlaag na. Pim liep, rende, rolde, slipte en liep weer. Wiebel, wiebel, zigzag.\n\n\"Als iemand onze route zou tekenen,\" zei Koen, \"had hij een speciaal potlood nodig. Eentje voor spelen.\" \"Dan hebben we heel veel potloden nodig,\" zei Lisa.\n\nOm twaalf uur gloeide het zuiden oranje op. \"De zon komt terug!\" fluisterde Pim. Iedereen deed alsof hij niet opgewonden was."
+  "previously": "Lisa en Koen volgen de ribbels in de sneeuw terug naar de rook.",
+  "text": "Lisa liep. Koen liep, en joeg toen een windvlaag na. Pim liep, rende, rolde, slipte en liep weer. Wiebel, wiebel, zigzag.\n\n\"Als iemand onze route zou tekenen,\" zei Koen, \"had hij een speciaal potlood nodig. Eentje voor spelen.\" \"Dan hebben we heel veel potloden nodig,\" zei Lisa.\n\nToen gloeide het zuiden oranje op, en daar, onder dat licht, krulde weer damp omhoog. \"De rook!\" fluisterde Pim. \"En de zon komt terug!\" Bij de rook stonden drie grote beren. De Pochpoten waren er al."
  },
  {
   "date": "2027-01-18",
@@ -425,8 +435,9 @@
    "day": 12,
    "of": 12
   },
-  "title": "Tik, tik, nog niet",
-  "text": "Dun nieuw ijs lag over een scheur. Donker en glimmend. \"Kunnen we erover?\" vroeg Pim.\n\nTik, tik. Lisa testte het met één poot. \"Nog niet.\" Koen keek naar de kleur. \"Donker is dun. Dun buigt. Nog niet.\"\n\n\"Wanneer dan?\" \"Als het dikker is.\"\n\nPim tikte er ook op. Tik. \"Nog niet,\" zei hij, heel wijs, en liep met de rest om. Toen keek hij nog één keer achterom. \"Volgende keer, ijs.\"",
+  "title": "Feest in de Zeehondenstad",
+  "previously": "De Pochpoten staan al bij de Zeehondenstad.",
+  "text": "De Zeehondenstad was een scheur vol nieuw ijs, donker en glimmend. \"Van ons!\" brulden de Pochpoten, en ze stormden erop. KRAK! PLONS! Drie Pochpoten in het water. Ze krabbelden eruit, druipend en mopperend.\n\nLisa tikte met één poot. Tik, tik. \"Hier nog niet.\" Koen keek naar de kleur. \"Donker is dun. Dun buigt. Wit is dik. Dus: we lopen om, naar de witte rand.\" Daar, aan de dikke kant, ademden de zeehonden. Samen hielden ze de wacht. Plons! Krak! Mama had er een.\n\nDie avond was het feest op het ijs. De Pochpoten kregen ook een hapje, om op te drogen. Pim tikte op het donkere ijs. \"Volgende keer, ijs.\"",
   "photos": [
    {
     "src": "/photos/2027-01-18-1-dcf8f910af6c300a.webp",
@@ -434,8 +445,8 @@
    }
   ],
   "event": {
-   "kind": "update",
-   "title": "Rustige dagen naar het oosten; vier beren op goed geluk"
+   "kind": "event",
+   "title": "Feest in de Zeehondenstad, aan de witte rand"
   }
  },
  {
@@ -551,7 +562,7 @@
   "text": "Twee weken zonder zeehond. Iedereen had honger. \"Ik heb ZO'N honger,\" zei Pim. \"Ik kan een hele ijsberg op.\"\n\n\"De melkbar is open,\" zei Mama, en ze ging liggen.\n\n\"IJsberenmelk is superromig,\" zei Koen. \"Romiger dan slagroom.\" \"Minder praten,\" zei Lisa. \"Meer drinken.\"\n\nSlurp, slurp, slurp. Pim was de luidste. Toen stond Mama op en liep verder. Zij weet waar het eten woont. Waarschijnlijk.",
   "event": {
    "kind": "update",
-   "title": "Veertien dagen zonder zeehond; volhouden"
+   "title": "Een week zonder zeehond; volhouden"
   }
  },
  {
