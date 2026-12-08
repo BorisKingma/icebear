@@ -210,10 +210,10 @@
    "opens": true
   },
   "title": "Sam moet een trein halen",
-  "text": "Langs de kust kwam een jonge beer aan, snel lopend, neus omlaag, alsof hij een trein moest halen. Geel oormerk. Sam!\n\nHij ging recht op de strandpicknick af. Mama stond op en liep met haar familie rustig de andere kant op. Geen gedoe.\n\n\"Waarom blijven we niet even hallo zeggen?\" vroeg Pim. \"Sam heeft het druk,\" zei Lisa. \"Sam heeft het altijd druk.\"\n\nAchter hen bereikte Sam de zeehond. \"Eerste!\" riep hij.",
+  "text": "Langs de kust kwam een jonge beer aan, snel lopend, neus omlaag, alsof hij een trein moest halen. Geel oormerk. Sam! Hij rende recht op de restjes van het strandfeest af. \"Eerste!\" riep hij.\n\nPim keek hem bewonderend na. \"Sam gaat overal als eerste heen. Ik wil ook ergens de eerste zijn.\" \"Waar dan?\" vroeg Lisa.\n\n\"Bij het ijs,\" zei Pim. \"Het ijs komt het eerst aan de kop van het fjord,\" zei Koen. \"Rivierwater bevriest sneller, en de koude wind komt van de bergen.\" Pim knikte heel langzaam. Hij onthield het. Te goed.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam is gezien. Sam is alweer weg. Sam is een werkwoord."
    }
   ],
@@ -237,8 +237,9 @@
    "day": 2,
    "of": 12
   },
-  "title": "Pim doet het rustig aan",
-  "text": "Koen was nog steeds dun en liep langzaam. Pim, die meestal vooruit rent om aan elke steen te snuffelen, liep vlak naast hem.\n\n\"Je mag wel vooruit rennen, Pim,\" zei Koen. \"Dat wil ik niet,\" zei Pim. \"Waarom niet?\"\n\nPim dacht na. \"Omdat ik van hieruit alles kan zien waar jij over nadenkt.\"\n\nKoen lachte. \"Dat zijn heel veel dingen.\" \"Weet ik,\" zei Pim blij. \"Ik leer.\""
+  "title": "Een, twee, drie, vier",
+  "previously": "Pim wil ergens de eerste zijn, net als Sam.",
+  "text": "Elke avond telde Lisa de familie, voor het slapen. \"Mama: een. Ik: twee. Professor: drie.\" Dan riep Pim het hardst van allemaal: \"VIER!\"\n\n\"Waarom tel je ons elke avond?\" vroeg Pim. \"Omdat ik het wil weten,\" zei Lisa. \"Een familie die je niet telt, raak je kwijt.\" \"We zijn er toch altijd allemaal?\" \"Daarom tel ik,\" zei Lisa. \"Zodat het zo blijft.\"\n\nKoen keek naar Pim. Pim keek naar het zuiden, waar het fjord lag. Koen schreef iets op in zijn hoofd: proefpersoon Pim, onrustig."
  },
  {
   "date": "2027-10-11",
@@ -255,8 +256,13 @@
    "day": 3,
    "of": 12
   },
-  "title": "Bij Pim is het meestal een steen",
-  "text": "Gestaag lopen, met kleine pauzes. Elke pauze was Pim.\n\n\"Pim, wat is het nu weer?\" riep Lisa. \"Een steen!\" \"En nu?\" \"Een andere steen!\"\n\n\"Jonge beren ontdekken alles,\" zei Koen. \"Snuffelen en voelen. Zo leren ze de wereld kennen.\"\n\n\"Ik heb geleerd dat alle stenen anders zijn,\" zei Pim. \"En allemaal steen.\""
+  "title": "Waar is vier?",
+  "previously": "Pim keek de hele avond naar het zuiden.",
+  "text": "\"Mama: een. Ik: twee. Professor: drie.\" Stilte. Geen \"vier\". Pims plekje in het bed was koud.\n\nLisa rende rond het bed. \"Kleine sporen. Naar het zuiden. Ik ken zijn pas: hij stopt bij elke steen.\" Koen dacht na. \"Hij gaat naar de kop van het fjord. Daar zei ik dat het ijs eerst komt. Mijn schuld.\"\n\n\"Niet schuld,\" zei Lisa. \"Plan.\" Mama snoof de lucht en liep al. De hele dag volgden ze de kleine sporen. Bij elke steen een stop. \"Hij is het,\" zei Lisa. \"Zeker weten.\"",
+  "event": {
+   "kind": "event",
+   "title": "Pim alleen op tocht naar het fjord; de familie volgt"
+  }
  },
  {
   "date": "2027-10-12",
@@ -273,8 +279,9 @@
    "day": 4,
    "of": 12
   },
-  "title": "Pim zit zijn schaduw achterna",
-  "text": "Een heldere nacht met maanlicht. Pim kon niet slapen.\n\nHij stond op. Er bewoog iets zwarts naast hem. Hij sprong. Het sprong. Hij rende. Het rende. \"KOEN! Er zit iets achter me aan!\"\n\n\"Dat is je schaduw,\" zei Koen slaperig. \"Sneeuw kaatst het maanlicht zo goed terug dat poolnachten heel licht kunnen zijn. Licht genoeg voor schaduwen.\"\n\nPim keek naar zijn schaduw. Zijn schaduw keek naar hem. \"Zullen we een wedstrijdje doen?\" vroeg hij."
+  "title": "De sporenstampers",
+  "previously": "de familie volgt Pims kleine sporen naar het zuiden.",
+  "text": "Die ochtend was het spoor weg. Overal pootjes, kriskras door elkaar. Op een rots zaten drie pluimstaarten. De Sluipstaartjes. \"Oeps,\" zeiden ze. \"Wij liepen hier gewoon wat rondjes.\"\n\nLisa telde de sporen. \"Vossen, vossen, vossen. Geen Pim.\" Koen keek naar de helling. \"Een kleine beer loopt bergaf. Bergaf is makkelijker. En bergaf ligt het fjord.\" \"Dus we nemen de kortste weg erheen,\" zei Lisa. \"Jouw som, mijn benen.\"\n\nDie nacht scheen de maan zo fel op de sneeuw dat ze hun eigen schaduw zagen. \"Sneeuw kaatst het maanlicht terug,\" zei Koen. \"Goed. Dan zoeken we door.\""
  },
  {
   "date": "2027-10-13",
@@ -291,8 +298,15 @@
    "day": 5,
    "of": 12
   },
-  "title": "Tellen tot vier",
-  "text": "De familie lag in hun geul, ver van iedereen, te wachten op het ijs.\n\n\"Lisa,\" zei Pim, \"ik kan niet slapen. Wil je ons tellen?\" \"Mama: een,\" zei Lisa. \"Ik: twee. Professor: drie. Jij: vier.\"\n\n\"Nog een keer,\" zei Pim. \"Mama, ik, Professor, jij. Een, twee, drie, vier.\" \"Nog een keer.\"\n\nBij de vijfde keer sliep Pim. Bij de zesde Lisa ook. Koen telde in plaats daarvan de sterren.",
+  "title": "Een steen die snurkt",
+  "previously": "de Sluipstaartjes stampten het spoor plat, maar Koen weet de richting.",
+  "text": "Op het strand lag een grote bruine steen. De steen snurkte. Snorrebaas! Op zijn kop zat een klein rond pootafdrukje.\n\n\"Er heeft iets op mijn hoofd gestaan,\" bromde Snorrebaas. \"Iets kleins. Het zei: mooie steen. En toen ging het naar het zuiden. Naar die opscheppers.\"\n\n\"De Pochpoten,\" zei Lisa. Ze telde op haar poten. \"Pim loopt een dag voor ons uit.\" Koen rekende. \"Maar wij lopen rechtdoor en hij bij elke steen even niet. Morgen halen we hem in.\" \"Dan lopen we morgen de hele dag,\" zei Lisa.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Snorrebaas, gebruikt als steen. Hij geeft het cijfer: onvoldoende."
+   }
+  ],
   "photos": [
    {
     "src": "/photos/2027-10-13-1-6e56890061a0be6e.webp",
@@ -315,8 +329,13 @@
    "day": 6,
    "of": 12
   },
-  "title": "Verstoppertje, berenversie",
-  "text": "Niemand had de familie in dagen en dagen gezien. Verstoppertje ging heel goed voor de beren.\n\n\"Winnen we?\" vroeg Pim. \"We spelen niet,\" zei Lisa.\n\n\"We spelen een beetje,\" zei Koen. \"We zijn heel moeilijk te zien. Witte vacht op witte sneeuw.\"\n\nBoven de baai kwam en ging de donderdagarend, alsof hij allang wist waar ze waren. Morgen kwam er iets luids kijken."
+  "title": "Een rekruut voor de Pochpoten",
+  "previously": "Pim ging naar het zuiden, langs de kaap van de Pochpoten.",
+  "text": "Donderdag. Hoog in de lucht draaide de arend rondjes, steeds boven één plek. \"Arenden cirkelen boven wat ze interessant vinden,\" zei Koen. \"Daar.\" De familie liep de hele dag erheen.\n\nOp de kaap stonden de Pochpoten in een rij. Borst vooruit, kop omhoog. En helemaal aan het eind: een kleine beer die precies hetzelfde deed. Pim!\n\n\"Onze nieuwe rekruut,\" zei Moeder Pochpoot. \"Hij staat al bijna zo trots als wij. Hij blijft.\" Pim keek niet om. Hij oefende trots staan. Lisa keek naar Koen. Koen keek naar Lisa. Ze hadden een plan nodig. Een goed plan.",
+  "event": {
+   "kind": "event",
+   "title": "De tweeling vindt Pim in de rij van de Pochpoten"
+  }
  },
  {
   "date": "2027-10-15",
@@ -338,8 +357,8 @@
    "of": 12
   },
   "title": "Een, twee, drie... vier!",
-  "previously": "niemand had de familie in dagen gezien.",
-  "text": "Er kwam een helikopter laag over de besneeuwde helling. Daaronder: Mama met haar halsband. Lisa voorop, bijna zo groot als Mama, neus omhoog, alsof zij de vergadering had uitgeschreven.\n\nDan Koen, in Mama's sporen. Dun, maar lopend, kop omhoog. \"Eigenlijk,\" zei Koen, \"spaart lopen in Mama's sporen energie. Platgestampte sneeuw.\"\n\nEn onder Mama's kin vandaan floepte Pim, een hele herfst ronder. Pop! Pim keek boos naar de helikopter. \"Ga weg. Wij hebben het druk.\" Toen gaf hij Koen een kopje. Alle vier!",
+  "previously": "Pim staat bij de Pochpoten in de rij en kijkt niet om.",
+  "text": "Koen voelde de lucht. \"Windstil en koud. Dan draagt geluid heel ver, eigenlijk verder dan ooit.\" Lisa knikte. \"Dan doen we wat altijd werkt.\" Ze ging rechtop staan, alsof zij de vergadering had uitgeschreven.\n\n\"MAMA: EEN! IK: TWEE! PROFESSOR: DRIE!\" Het galmde over de hele kaap. Pims oren gingen recht omhoog. Zijn poten liepen al voor hij nadacht. \"VIEEEER!\"\n\nHij rende de rij uit en floepte onder Mama's kin. Pop! Precies toen kwam er een helikopter laag over. Pim keek er boos naar. \"Ga weg. Wij hebben het druk.\" Daarboven zagen ze ze allemaal: alle vier!",
   "notes": [
    {
     "after": 2,
@@ -370,7 +389,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Alle vier vanuit de lucht: Koen dun, Lisa voorop"
+   "title": "Lisa telt, Pim roept vier: alle vier vanuit de lucht"
   }
  },
  {
@@ -388,8 +407,9 @@
    "day": 8,
    "of": 12
   },
-  "title": "Lisa herstelt de orde",
-  "text": "Na gisteren ging de familie liggen. Grote dag. Toen klom Pim op Koen. Koen liet hem. Lisa klom op allebei, om de orde te herstellen.\n\n\"Kolonel, je plet ons,\" zei Koen. \"Ik ben de baas,\" zei Lisa. \"Van hierboven.\"\n\n\"Zagen jullie hoe ik de helikopter de les las?\" vroeg Pim.\n\n\"Iedereen zag het,\" zei Koen. \"Hij was heel snel weg.\" Pim was de hele middag heel tevreden met zichzelf."
+  "title": "Wat Pim heeft gezien",
+  "previously": "Lisa telde, en Pim riep \"vier\" en kwam terug.",
+  "text": "De familie lag op een hoop om bij te komen. Pim bovenop Koen, Lisa bovenop allebei. \"Kolonel, je plet ons,\" zei Koen. \"Ik tel beter van hierboven,\" zei Lisa.\n\n\"Pim,\" vroeg Koen, \"heb je het ijs gezien?\" \"Nee,\" zei Pim. \"Maar ik heb gezien dat de wereld heel groot is. En dat jullie dan heel ver weg zijn.\" Hij dacht na. \"Ik heb ook op een steen gestaan die snurkte.\"\n\nLisa schreef het in haar dossier: Pim, terug. Iets wijzer. Iets platter, want zij lag erop."
  },
  {
   "date": "2027-10-17",
@@ -407,7 +427,8 @@
    "of": 12
   },
   "title": "Spaarstand",
-  "text": "Weer een dag in hetzelfde bed. Mama spaarde haar vet, de welpen dicht bij haar. \"Koen, hoe gaat het?\" vroeg Lisa.\n\n\"Een rustende beer verbrandt heel langzaam vet,\" zei Koen. \"Net een telefoon in de spaarstand. Elke luie dag helpt.\"\n\n\"Dan beveel ik een luie dag,\" zei Lisa.\n\n\"Ja, Kolonel,\" zei Koen. Pim salueerde op zijn rug, en zo salueer je niet, maar het was heel lui, dus het telde."
+  "previously": "de familie is weer met z'n vieren, en moe.",
+  "text": "Weer een dag in hetzelfde bed. De zoektocht was lang geweest, en Koen was nog dun. \"Koen, hoe gaat het?\" vroeg Lisa.\n\n\"Een rustende beer verbrandt heel langzaam vet,\" zei Koen. \"Net een telefoon in de spaarstand. Elke luie dag helpt.\" \"Dan beveel ik een luie dag,\" zei Lisa.\n\nToen kwamen de Pochpoten voorbij. \"Jullie rekruut mag altijd terugkomen,\" zei Moeder Pochpoot. \"Hij staat heel mooi.\" \"Dank je,\" zei Pim. Hij salueerde, op zijn rug. Zo salueer je niet, maar het was heel lui, dus het telde."
  },
  {
   "date": "2027-10-18",
@@ -425,10 +446,11 @@
    "of": 12
   },
   "title": "Het ijsrugverslag",
-  "text": "De familie liep naar het oosten, naar het stuk kust waar het ijs het eerst komt.\n\nHalverwege klom Lisa op een hoge rug. \"Wacht hier,\" beval ze. Ze wachtten. Pim kwam vast te zitten in een sneeuwhoop. Koen groef hem uit.\n\nLisa kwam terug. \"Verslag: er is meer kust. Dan zee. Nog geen ijs.\"\n\n\"Goed verslag,\" zei Koen. \"Dank je,\" zei Lisa. \"Orders voor deze week: stilliggen, wachten.\"",
+  "previously": "de Pochpoten zijn vriendelijk geworden, een beetje.",
+  "text": "De familie liep naar het oosten. Halverwege klom Lisa op een hoge rug. \"Wacht hier,\" beval ze. Ze wachtten. Pim kwam vast te zitten in een sneeuwhoop. Koen groef hem uit.\n\nLisa kwam terug. \"Verslag: hier nog geen ijs. Niets.\" Koen keek naar de bergen en voelde de wind. \"Kou van de bergen, zoet water uit de rivier. Bij het fjord komt het eerst. Daar moeten we zijn.\" \"Waar Pim heen wilde,\" zei Lisa. \"Hij had gelijk,\" zei Koen. \"Alleen niet alleen.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 1,
     "text": "Orders van Kolonel Lisa voor deze week: stilliggen, wachten."
    }
   ]
@@ -449,7 +471,8 @@
    "of": 12
   },
   "title": "Mama wordt een heuvel",
-  "text": "Zware sneeuw. De familie rustte in een geul.\n\nMama ging liggen. Pim klom aan de ene kant omhoog en gleed aan de andere kant naar beneden. Joehoe! En nog een keer.\n\n\"Mama, jij bent de beste heuvel,\" zei Pim. Koen klom ook omhoog, voorzichtig, en ging bovenop zitten. \"Ik meet het uitzicht,\" zei hij.\n\nMama bewoog niet. Een geduldige, warme, ademende heuvel, met iemand die aan de ene kant afglijdt en aan de andere kant opklimt. Elke ouder is er een geweest."
+  "previously": "Koen zegt dat het ijs het eerst bij het fjord komt.",
+  "text": "Zware sneeuw. Mama ging liggen. Pim klom aan de ene kant omhoog en gleed aan de andere kant naar beneden. Joehoe! En nog een keer.\n\nKoen klom ook omhoog, voorzichtig, en ging bovenop zitten. \"Ik meet het uitzicht,\" zei hij. \"Morgen een lange tocht naar het fjord. Ik voel me sterk genoeg.\" Lisa telde zijn stappen naar boven. \"Drie meer dan vorige week. Klopt.\"\n\nMama bewoog niet. Een geduldige, warme, ademende heuvel. Elke ouder is er een geweest."
  },
  {
   "date": "2027-10-20",
@@ -467,7 +490,8 @@
    "of": 12
   },
   "title": "Vetijs!",
-  "text": "Koen bleef staan aan de kust. \"Kijk!\"\n\nOp het water lag een dun, olieachtig velletje dat met de golven meewiebelde. \"Is dat ijs?\" vroeg Pim.\n\n\"Vetijs,\" zei Koen. \"Het allereerste. Vetijs, dan een buigzaam vel, dan pannenkoeken, dan ijs waar een beer op kan lopen. Net een recept.\"\n\nPim zette er één poot op. Plop. Er dwars doorheen. \"Nog niet,\" zei Lisa. \"Maar het is begonnen!\"",
+  "previously": "de familie trekt samen naar de kop van het fjord.",
+  "text": "Ze liepen van het donker tot het donker. Aan de kop van het fjord lag op het water een dun, olieachtig velletje. \"Is dat ijs?\" vroeg Pim.\n\n\"Vetijs,\" zei Koen. \"Het allereerste. Dan pannenkoeken, dan ijs waar een beer op kan lopen.\" Lisa wees. \"Pim. Jij wilde de eerste zijn.\" Pim zette er één poot op. Plop. Er dwars doorheen. \"Ik ben de eerste die erdoorheen zakt!\" riep hij trots.\n\nDie avond was het feest. Geen eten, wel vier beren aan het water. \"Een,\" zei Lisa. \"Twee, drie,\" zeiden Mama en Koen. \"VIER!\" riep Pim, het hardst van allemaal.",
   "photos": [
    {
     "src": "/photos/2027-10-20-1-dddc66dbacc26f34.webp",
@@ -476,7 +500,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "59,3 km westwaarts, terug langs de kust naar Scott Inlet"
+   "title": "59,3 km samen naar het fjord: het eerste vetijs"
   }
  },
  {
