@@ -15,7 +15,8 @@
    "of": 12
   },
   "title": "Wie krijgt de warme kant?",
-  "text": "De familie lag de hele nacht in een bed, vet te sparen.\n\nMidden in de nacht wriemelde er iets. Er klom iets helemaal over Mama heen en wurmde zich tussen haar en de warme kant van het bed.\n\n\"Pim,\" zei Kolonel Lisa, \"dat was mijn plekje.\" \"Het was leeg,\" zei Pim. \"Ik lag erin.\"\n\n\"Je lag er een beetje in,\" zei Pim, en hij viel in slaap. Lisa liet het gaan. Deze ene keer.",
+  "previously": "de Pochpoten hebben een kaart met één baai; de tweeling heeft er drie.",
+  "text": "De familie lag de hele nacht in een bed, vet te sparen. Midden in de nacht klom er iets over Mama heen en wurmde zich naar de warme kant.\n\n\"Pim,\" zei Kolonel Lisa, \"dat was mijn plekje.\" \"Het was leeg,\" zei Pim. \"Ik lag erin,\" zei Lisa. \"Je lag er een beetje in,\" zei Pim, en hij viel in slaap.\n\nKoen deed één oog open. \"Warmte gaat altijd naar het koudste plekje,\" fluisterde hij. \"Pim is gewoon natuurkunde.\" Lisa liet het gaan. Deze ene keer.",
   "event": {
    "kind": "update",
    "title": "Dag 305: een bed, en een hoop beren die vet sparen"
@@ -41,10 +42,11 @@
    "of": 12
   },
   "title": "Een voetstap in een voetstap",
-  "text": "Verse sneeuw! De familie liep over een rug en liet sporen achter: één groot spoor, twee kleinere sporen.\n\nMaar drie sporen? Kijk beter. In Lisa's voetstappen zaten piepkleine voetstapjes, een stempel in een stempel.\n\n\"Pim, waarom huppel je?\" vroeg Lisa. \"Jouw voetstappen zijn al platgestampt,\" zei Pim. \"Dan hoef ik niet door nieuwe sneeuw te duwen.\"\n\n\"Slim,\" zei Koen. \"Lui,\" zei Lisa. Pim zei dat dat op zijn leeftijd hetzelfde is.",
+  "previously": "de familie wacht in een bed op de storm die eten aan land brengt.",
+  "text": "Verse sneeuw! De familie liep over een rug. Maar drie sporen voor vier beren? In Lisa's voetstappen zaten piepkleine voetstapjes, een stempel in een stempel.\n\n\"Pim, waarom huppel je?\" vroeg Lisa. \"Jouw voetstappen zijn al platgestampt,\" zei Pim. \"Dan hoef ik niet door nieuwe sneeuw te duwen.\" \"Slim,\" zei Koen. \"Lui,\" zei Lisa.\n\nAchter hen snuffelden drie pluimstaarten in de sporen. De Sluipstaartjes. \"Ze volgen ons,\" zei Koen. \"Ze willen onze kaart,\" zei Lisa. \"Die zit in mijn hoofd. Succes.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Vier beren, drie sporen. Pim reist in de laarzen van de Kolonel."
    }
   ],
@@ -75,7 +77,8 @@
    "of": 12
   },
   "title": "Koen dient een weerbericht in",
-  "text": "De wind jankte de hele nacht. De familie bleef knus in bed.\n\nBij het ochtendgloren ging Koen naar buiten om te meten, zoals de wetenschapper van de familie hoort te doen. Hij kwam terug met rijp op zijn snorharen.\n\n\"Verslag, Professor?\" vroeg Lisa. \"Uit het noorden. Elke dag kouder. De zee verliest snel warmte.\"\n\n\"Dus?\" \"Dus er komt ijs,\" zei Koen. Pim ging rechtop zitten. \"Nu?\" \"Binnenkort,\" zei Koen. Pim ging weer liggen, om sneller te wachten."
+  "previously": "de Sluipstaartjes volgen de familie, op zoek naar de kaart.",
+  "text": "De wind jankte de hele nacht. Bij het ochtendgloren ging Koen naar buiten om te meten. Hij kwam terug met rijp op zijn snorharen.\n\n\"Verslag, Professor?\" vroeg Lisa. \"Storm uit het noorden. Alles wat in zee drijft, gaat nu naar het zuiden.\" Lisa keek op haar kaart in haar hoofd. \"Dan de baai helemaal aan het eind. Daar blaast hij recht naar binnen.\"\n\n\"Gaan we nu?\" vroeg Pim. \"Na de storm,\" zei Koen. \"Eerst moet de zee haar werk doen.\" Pim ging weer liggen, om sneller te wachten."
  },
  {
   "date": "2027-10-04",
@@ -93,7 +96,8 @@
    "of": 12
   },
   "title": "Niksdoen, briljant",
-  "text": "Mama's derde dag op dezelfde plek. \"Waarom gaan we nergens heen?\" vroeg Pim. \"Elke wandeling die je niet maakt, is een maaltijd die je niet nodig hebt,\" zei Koen.\n\nDus lag Pim heel stil. Hij maakte geen wandeling. Hij zette geen stap. Hij snuffelde niet eens.\n\n\"Hoe lang moet ik niks doen?\" fluisterde hij. \"Tot het ijs er is,\" zei Lisa.\n\nPim zuchtte. Niksdoen, zo blijkt, is heel hard werken."
+  "previously": "Koen zegt dat de noordenstorm alles naar de baai aan het eind duwt.",
+  "text": "Mama's derde dag op dezelfde plek. \"Waarom gaan we nergens heen?\" vroeg Pim. \"Elke wandeling die je niet maakt, is een maaltijd die je niet nodig hebt,\" zei Koen.\n\nDus lag Pim heel stil. Hij zette geen stap. Hij snuffelde niet eens. \"Hoe lang nog?\" fluisterde hij. \"Tot de storm op is,\" zei Lisa. \"Ik heb geteld: nog één nacht.\"\n\nPim zuchtte. Niksdoen, zo blijkt, is heel hard werken."
  },
  {
   "date": "2027-10-05",
@@ -111,16 +115,17 @@
    "of": 12
   },
   "title": "Een geheime missie",
-  "text": "Die nacht stond Mama op en liep naar het noorden, in een rechte lijn, de hele nacht.\n\n\"Waar gaan we heen?\" vroeg Pim. \"Op missie,\" zei Lisa, die het ook niet wist maar het een mooi woord vond.\n\n\"Welke missie?\" \"Geheim,\" zei Lisa. Koen stak zijn neus omhoog. \"Ik denk dat Mama eten ruikt op een strand. Beren ruiken eten van heel ver weg.\"\n\n\"Geheime etensmissie,\" zei Pim, en hij marcheerde sneller. \"Mijn lievelingssoort.\"",
+  "previously": "de storm is bijna op, en de baai aan het eind wacht.",
+  "text": "Die nacht ging de storm liggen. Mama stond op, snoof en liep naar het noorden. \"Mama ruikt het ook!\" zei Koen. \"Beren ruiken eten van heel ver weg.\" \"En het is de kant van mijn kaart,\" zei Lisa. \"Drie baaien en dan de laatste.\"\n\n\"Waar gaan we heen?\" vroeg Pim. \"Op missie,\" zei Lisa. \"Welke missie?\" \"Geheim.\" \"Geheime etensmissie,\" zei Pim, en hij marcheerde sneller. \"Mijn lievelingssoort.\"\n\nZe liepen de hele nacht. Ver achter hen, de andere kant op, hoorden ze de Pochpoten. \"Onze baai! Onze baai!\" Ze liepen naar hun ene baai.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Generaalsexamen, deel één: nachtmars, en niemand zeggen waarom."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "58,2 km recht naar het noorden, onverklaard"
+   "title": "58,2 km 's nachts naar de laatste baai op Lisa's kaart"
   }
  },
  {
@@ -139,7 +144,12 @@
    "of": 12
   },
   "title": "Picknick op het strand",
-  "text": "Aan het eind van de kust lag een oude dode zeehond op het strand. Mama had hem van kilometers ver geroken.\n\nVier beren rond één zeehond. Veel ellebogen.\n\n\"Niet duwen,\" zei Lisa, duwend. \"Ik duw niet, ik leun,\" zei Pim.\n\nKoen at langzaam. \"Beren op het land eten alles wat ze vinden. Een zeehond, een stukje walvis. Alles helpt.\" Hij nam nog een hap. \"Dit helpt heel veel.\""
+  "previously": "de familie liep de hele nacht naar de laatste baai op Lisa's kaart.",
+  "text": "Aan het eind van de laatste baai, precies waar Koens wind hem had neergelegd, lag een oude zeehond, aangespoeld door de storm. \"Kaart,\" zei Lisa. \"Natuurkunde,\" zei Koen. \"Neus,\" zei Mama.\n\nVier beren rond één zeehond. Veel ellebogen. \"Niet duwen,\" zei Lisa, duwend. \"Ik duw niet, ik leun,\" zei Pim.\n\nKoen at langzaam. \"Beren aan land eten wat de zee ze geeft. Alles helpt.\" Hij nam nog een hap. \"Dit helpt heel veel.\" Op een rots zaten de Sluipstaartjes. Ze wachtten beleefd. Bijna.",
+  "event": {
+   "kind": "event",
+   "title": "Een aangespoelde zeehond, precies waar Koen het zei"
+  }
  },
  {
   "date": "2027-10-07",
@@ -157,7 +167,8 @@
    "of": 12
   },
   "title": "De zeearend gaat kijken",
-  "text": "Een koude wind sneed de sneeuw in lange vinnen. Koenweer. De familie lag laag in een geul, uit het zicht. Niemand had ze in dagen gezien.\n\nToen, hoog boven het water: de donderdagarend. Hij draaide twee langzame rondjes boven de geul. \"Hij komt kijken hoe het met ons gaat,\" zei Pim.\n\n\"Arenden kunnen dingen zien van heel hoog,\" zei Koen. \"Hun ogen zijn veel scherper dan de onze.\"\n\n\"Dus hij weet waar we zijn,\" zei Pim. \"Mooi. Iemand moet het weten.\""
+  "previously": "de familie vond een aangespoelde zeehond, precies waar de kaart zei.",
+  "text": "Een koude wind sneed de sneeuw in lange vinnen. De familie lag laag in een geul, uit het zicht, buiken vol. Niemand had ze in dagen gezien. Lisa hield de wacht bij de baai. Koen sliep met een tevreden gezicht.\n\nToen, hoog boven het water: de donderdagarend. Hij draaide twee langzame rondjes boven de geul. \"Hij komt kijken hoe het met ons gaat,\" zei Pim. \"Arenden zien veel scherper dan wij,\" zei Koen. \"Hij ziet zelfs dat jij een snor van zeehond hebt.\"\n\n\"Mooi,\" zei Pim. \"Iemand moet het weten.\""
  },
  {
   "date": "2027-10-08",
@@ -175,7 +186,12 @@
    "of": 12
   },
   "title": "Nog een bordje, graag",
-  "text": "Mama liep terug naar de strandpicknick. De familie volgde, likkend aan hun lippen.\n\n\"Hoe wist ze nog waar het was?\" vroeg Pim. \"Beren onthouden heel goed waar ze eten hebben gevonden,\" zei Koen.\n\n\"Ik ook,\" zei Pim. \"Ik onthoud elke snack.\"\n\nLisa bewaakte de zeehond alsof zij hem had gevonden. Koen at langzaam en voorzichtig. Pim probeerde het hele ding in zijn eentje weg te slepen. Hij kwam één stap ver."
+  "previously": "de familie rust uit bij de baai, met volle buiken.",
+  "text": "Die avond vierden ze feest bij de zeehond. Toen kwamen de Pochpoten de baai in, mager en moe. \"Onze baai was leeg,\" zei Moeder Pochpoot. \"Hij keek de verkeerde kant op,\" zei Koen vriendelijk. \"De wind blies eruit.\"\n\nLisa keek naar Mama. Mama knikte half, in haar slaap. \"Eén bordje per Pochpoot,\" zei Lisa. \"En de restjes voor de Sluipstaartjes.\" Iedereen at. Niemand duwde. Bijna niemand.\n\nPim probeerde de rest helemaal alleen weg te slepen. Hij kwam één stap ver. Plof. \"Feest,\" zuchtte hij tevreden, en hij viel ernaast in slaap.",
+  "event": {
+   "kind": "event",
+   "title": "Strandfeest met een bordje voor elke Pochpoot"
+  }
  },
  {
   "date": "2027-10-09",

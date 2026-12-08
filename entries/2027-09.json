@@ -684,10 +684,10 @@
    "opens": true
   },
   "title": "De kaart van de tweeling",
-  "text": "\"Hoe weet Mama altijd waar ze heen moet?\" vroeg Pim. \"Ze onthoudt het,\" zei Lisa. \"Elk strand, elke heuvel. Dus ik ook.\"\n\nKoen dacht er natuurkunde bij. \"Zoet water bevriest makkelijker dan zout water. Dus bij een riviertje komt het ijs het eerst.\"\n\nZe zochten de hele dag de kust af. Eerste baai: diep en donker. Mis. Tweede baai: ondiep, met een riviertje. \"Hier,\" zeiden ze tegelijk.\n\nPim liep achter ze om de kaart te leren. Tegen de avond wist hij waar elke plas was. Dat is een begin.",
+  "text": "Roddelraaf landde op een steen. \"Nieuws! De Pochpoten hebben een geheime kaart! Van waar de zee na een storm eten op het strand gooit! Ze vinden het eerst!\" Koen keek naar zijn dunne poten. Eten kon hij goed gebruiken.\n\n\"Dan maken wij onze eigen kaart,\" zei Lisa. \"Ik onthoud elk strand, elke baai. Dat doe ik al een jaar.\" Koen dacht er natuurkunde bij. \"Wat drijft, gaat met de wind mee. Dus na een storm ligt alles aan het eind van de baai waar de wind naartoe blaast.\"\n\nZe zochten samen de hele dag de kust af. Eerste baai: diep, en de wind blies eruit. Mis. Tweede baai: ondiep, met de wind erin. \"Hier,\" zeiden ze tegelijk. Pim liep erachteraan om de kaart te leren.",
   "event": {
-   "kind": "update",
-   "title": "Dun maar lopend, alle vier; Pim nooit ver van Koen"
+   "kind": "event",
+   "title": "Roddelraaf: de Pochpoten hebben een geheime strandkaart"
   }
  },
  {
@@ -706,7 +706,8 @@
    "of": 12
   },
   "title": "Koen stoeit terug",
-  "text": "Lichte sneeuw. Pim sprong op Koen. \"Hebbes!\"\n\nKoen duwde terug. Pim rolde door de verse sneeuw. Koen sprong. Pim sprong. Overal sneeuw.\n\n\"Koen stoeit!\" riep Pim. \"Hij wint!\" \"Jonge beren stoeien alleen als ze zich goed voelen,\" zei Lisa, die met een grote grijns toekeek.\n\nHet was het beste nieuws van de week. Pim verloor elke ronde en was over allemaal dolblij."
+  "previously": "de tweeling maakt een kaart van waar de zee na een storm eten brengt.",
+  "text": "Lichte sneeuw. Lisa tekende de tweede baai in haar dossier. Toen sprong Pim op Koen. \"Hebbes!\"\n\nKoen duwde terug. Pim rolde door de verse sneeuw. Koen sprong. Pim sprong. Overal sneeuw. \"Koen stoeit!\" riep Pim. \"Hij wint!\"\n\n\"Jonge beren stoeien alleen als ze zich goed voelen,\" zei Lisa, met een grote grijns. Ze schreef het erbij, onder de baai: Koen, stoeit. Het beste nieuws van de week. Pim verloor elke ronde en was over allemaal dolblij."
  },
  {
   "date": "2027-09-29",
@@ -724,7 +725,8 @@
    "of": 12
   },
   "title": "Wiens idee was het?",
-  "text": "De familie treuzelde de hele ochtend in een klein rondje. Toen, laat op de dag, besliste iemand, en daar gingen ze naar het oosten.\n\n\"Het was mijn idee,\" zei Lisa, voorop. \"Het was Mama's idee,\" zei Koen.\n\n\"Het was mijn idee dat het Mama's idee was,\" zei Lisa.\n\nPim dacht er heel lang over na. \"Ik volg gewoon de beer voor me,\" zei hij. Dat was Lisa. Die Mama volgde.",
+  "previously": "de kaart groeit, en Koen voelt zich beter.",
+  "text": "Op een grindtong stond een houten hut, wit van de rijp. \"Mensen,\" zei Lisa, en ze zette er een kruisje bij op de kaart. \"Omlopen.\" De familie liep er met een grote boog omheen, naar het oosten.\n\n\"Het was mijn idee,\" zei Lisa, voorop. \"Het was Mama's idee,\" zei Koen. \"Het was mijn idee dat het Mama's idee was,\" zei Lisa.\n\nPim dacht er heel lang over na. \"Ik volg gewoon de beer voor me,\" zei hij. Dat was Lisa. Die Mama volgde. De kaart had nu drie baaien en één kruisje.",
   "photos": [
    {
     "src": "/photos/2027-09-29-1-2057b292d2b59dbc.webp",
@@ -748,10 +750,11 @@
    "of": 12
   },
   "title": "Het rapport van de zeearend",
-  "text": "De familie lag in de zon. De zee was nog steeds open.\n\nDonderdag, en de arend kwam, hoog boven het water, precies op tijd.\n\n\"Rapport,\" zei Lisa. \"Arend: kwam deze maand elke donderdag behalve één. Haalde die in op vrijdag.\"\n\n\"Cijfer?\" vroeg Koen. \"Voldoende. Kan beter.\" De arend vloog weg. Pim zwaaide. \"Tot volgende donderdag!\"",
+  "previously": "Lisa's kaart heeft drie baaien en een hut om te omlopen.",
+  "text": "Donderdag, en de arend kwam, hoog boven het water, precies op tijd. \"Rapport,\" zei Lisa. \"Arend: kwam deze maand elke donderdag behalve één. Haalde die in op vrijdag. Cijfer: voldoende.\"\n\nToen marcheerden de Pochpoten voorbij. \"Wij hebben de beste kaart,\" zei Moeder Pochpoot. \"In ons hoofd. Wij hebben de grootste hoofden.\" \"Hoeveel baaien staan erop?\" vroeg Koen. De Pochpoten telden. Ze kwamen niet verder dan één.\n\nPim zwaaide de arend na. \"Tot volgende donderdag!\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind, eind september: 1–27. Volhouden, Professor."
    }
   ],

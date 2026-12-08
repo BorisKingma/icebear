@@ -855,8 +855,8 @@
    "title": "Noorderlichtfeest; Pim geeft Koen een kiezel"
   },
   "2027-09-27": {
-   "kind": "update",
-   "title": "Dun maar lopend, alle vier; Pim nooit ver van Koen"
+   "kind": "event",
+   "title": "Roddelraaf: de Pochpoten hebben een geheime strandkaart"
   },
   "2027-09-30": {
    "kind": "update",
@@ -872,7 +872,15 @@
   },
   "2027-10-05": {
    "kind": "event",
-   "title": "58,2 km recht naar het noorden, onverklaard"
+   "title": "58,2 km 's nachts naar de laatste baai op Lisa's kaart"
+  },
+  "2027-10-06": {
+   "kind": "event",
+   "title": "Een aangespoelde zeehond, precies waar Koen het zei"
+  },
+  "2027-10-08": {
+   "kind": "event",
+   "title": "Strandfeest met een bordje voor elke Pochpoot"
   },
   "2027-10-09": {
    "kind": "event",
