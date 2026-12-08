@@ -95,7 +95,7 @@
    "opens": true
   },
   "title": "Appèl op het ijs",
-  "text": "\"Appèl!\" zei Lisa. \"Mama?\" \"Hier,\" zei Mama, rond en vol na een maand zeehondenjongen.\n\n\"Professor?\" \"Aanwezig. Schrift vol.\" \"Pim?\" Pim dronk melk bij Mama. \"Mmf.\"\n\n\"Pim, jij bent de baas over niks,\" zei Lisa.\n\n\"Ik ben de baas over de melk,\" zei Pim. IJsberenmoeders kunnen hun welpen meer dan twee jaar melk geven. Pim is van plan elke dag daarvan te gebruiken.",
+  "text": "\"Appèl!\" zei Lisa. \"Mama?\" \"Hier,\" zei Mama, rond en vol na het feest. \"Professor?\" \"Aanwezig. Schrift vol.\" \"Pim?\" Pim dronk melk bij Mama. \"Mmf.\" IJsberenmoeders geven hun welpen soms meer dan twee jaar melk. Pim is van plan elke dag daarvan te gebruiken.\n\nToen landde Roddelraaf op een sneeuwhoop. \"Nieuws! Nieuws! Er loopt een reus door de baai. Het grootste mannetje van het noorden. En reuzen houden niet van welpen in de buurt!\"\n\nHet werd heel stil. Lisa pakte haar lijstje. \"Nieuw agendapunt,\" zei ze. \"De reus.\" Koen keek naar de wind. \"Eerst weten waar hij is. Dan pas rennen.\"",
   "event": {
    "kind": "update",
    "title": "Mama zo'n 20 tot 30 kg zwaarder; Pim de baas"
@@ -117,7 +117,8 @@
    "of": 12
   },
   "title": "De buikslee",
-  "text": "Verse sneeuwhopen en een steile helling. Koen klom naar boven, ging op zijn buik liggen en zette af. Joehoe!\n\nBeneden sprong hij op. \"Buik is sneller dan poten. Minder van mij raakt de sneeuw, dus minder wrijving.\"\n\nPim klom naar boven. Joehoe! Lisa klom naar boven en klokte ze allebei. \"Nog een keer,\" zei ze. \"Voor de administratie.\"\n\nWetenschappers hebben echt gezien dat ijsberen voor de lol van besneeuwde hellingen glijden. Mama liep door. Ze haalden haar rennend in, onder de sneeuw."
+  "previously": "Roddelraaf zegt dat er een reus door de baai loopt.",
+  "text": "\"Als hij komt, moeten we snel zijn,\" zei Lisa. \"Oefenen.\" Verse sneeuwhopen, een steile helling. Koen klom naar boven, ging op zijn buik liggen en zette af. Joehoe!\n\nBeneden sprong hij op. \"Buik is sneller dan poten. Minder van mij raakt de sneeuw, dus minder wrijving.\" Pim klom naar boven. Joehoe! Lisa klokte ze allebei. \"Nog een keer. Voor de administratie.\"\n\nOp de volgende heuvel stonden de Pochpoten te kijken. \"Glijden is voor baby's,\" riep Moeder Pochpoot. \"Wij rennen gewoon.\" Haar zonen renden gewoon. Plof, plof, op hun neus. Wetenschappers hebben echt gezien dat ijsberen voor de lol van hellingen glijden. Rennen op een helling: minder."
  },
  {
   "date": "2027-05-06",
@@ -135,10 +136,11 @@
    "of": 12
   },
   "title": "De top van Mama",
-  "text": "Mama ging liggen voor een dutje. Een slapende moeder is een berg.\n\n\"De top is van mij,\" zei Lisa, en ze ging erop staan. Koen nam de windkant, voor de wetenschap. Pim klom in het midden, gleed eraf, klom weer en viel halverwege in slaap.\n\nToen zeilde de donderdagarend over, vleugels wijd, witte staart stralend. Hij draaide één rondje boven de Mamaberg. \"Keurt hij ons?\" vroeg Pim slaperig.\n\n\"Ja,\" zei Koen. \"Elke donderdag.\"",
+  "previously": "de familie oefent ontsnappen, voor als de reus komt.",
+  "text": "Mama ging liggen voor een dutje. Een slapende moeder is een berg. \"Uitkijkpost,\" zei Lisa, en ze ging op de top staan. Koen nam de windkant, neus omhoog. Pim klom in het midden, gleed eraf, klom weer en viel halverwege in slaap.\n\n\"Iets gezien?\" vroeg Koen. \"Pochpoten links. Sluipstaartjes rechts. Geen reus.\" \"Ik ruik ook geen reus,\" zei Koen. \"Twee meetmethoden, één antwoord.\"\n\nToen zeilde de donderdagarend over, witte staart stralend, en draaide één rondje boven de Mamaberg. \"Keurt hij ons?\" vroeg Pim slaperig. \"Ja,\" zei Koen. \"Elke donderdag.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Arend: keuring geslaagd. Berg: niet wakker geworden."
    }
   ]
@@ -163,7 +165,8 @@
    "of": 12
   },
   "title": "Heel grote voetstappen",
-  "text": "Pim vond de voetstappen het eerst. \"Er heeft iemand in onze sporen gelopen. Iemand enorms.\"\n\nLisa mat het met haar eigen poot en telde: twee keer. \"Een volwassen mannetje.\" Koen rekende. \"Scherpe randjes, dus vers. Hij loopt met de wind mee, dus hij ruikt ons nog niet.\"\n\n\"Plan?\" vroeg Mama. \"Over het harde ijs, daar blijven geen sporen,\" zei Lisa. \"En tegen de wind in,\" zei Koen. \"Dan ruiken wij hém.\"\n\nPims eerste stap: midden in een sneeuwhoop. Plof. Tweede keer goed. Weg waren ze, zonder één spoor.",
+  "previously": "vanaf de Mamaberg was er nog geen reus te zien.",
+  "text": "Pim vond de voetstappen het eerst. \"Er heeft iemand in onze sporen gelopen. Iemand enorms.\" Roddelraaf had gelijk.\n\nLisa mat het spoor met haar eigen poot en telde: twee keer. \"Een volwassen mannetje.\" Koen rekende. \"Scherpe randjes, dus vers. Hij loopt met de wind mee, dus hij ruikt ons nog niet.\"\n\n\"Plan?\" vroeg Mama. \"Over het harde ijs, daar blijven geen sporen,\" zei Lisa. \"En tegen de wind in,\" zei Koen. \"Dan ruiken wij hém, en hij ons niet.\"\n\nPims eerste stap: midden in een sneeuwhoop. Plof. Tweede keer goed. Weg waren ze, zonder één spoor.",
   "photos": [
    {
     "src": "/photos/2027-05-07-1-e07df658de5471c5.webp",
@@ -191,10 +194,11 @@
    "of": 12
   },
   "title": "Sam doet niks (briljant)",
-  "text": "Sam zat op een ijsrug toen het grote mannetje voorbij kwam slenteren.\n\nSam, die altijd de eerste is. Sam, die over elke scheur racet. Sam deed iets wat hij nog nooit had gedaan. Hij zat heel stil. Hij bewoog niet. Hij knipperde niet eens.\n\nHet grote mannetje liep voorbij en verdween. Sam blies zijn adem uit. \"Was dat stilzitten? Daar ben ik goed in!\"\n\nHier in mei blijft de zon de hele nacht op, dus Sam moest zijn stilzitten op klaarlichte dag doen.",
+  "previously": "de familie is zonder sporen weggeglipt, maar de reus is dichtbij.",
+  "text": "De Pochpoten hoorden het nieuws en vluchtten. Luid. BOEM, BOEM, BOEM. \"Wij zijn niet bang!\" riepen ze, rennend. De reus keek hun kant op en slenterde erachteraan.\n\nSam zat op een ijsrug toen de reus voorbijkwam. Sam, die altijd de eerste is. Sam, die over elke scheur racet. Sam deed iets wat hij nog nooit had gedaan. Hij zat heel stil. Hij knipperde niet eens.\n\nDe reus liep voorbij. Sam blies zijn adem uit. \"Was dat stilzitten? Daar ben ik goed in!\" Hier in mei gaat de zon 's nachts niet meer onder, dus Sam moest stilzitten op klaarlichte dag.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam, voor één keer niet de eerste. Schrijf de datum op."
    }
   ],
@@ -225,7 +229,8 @@
    "of": 12
   },
   "title": "Stap in de stappen",
-  "text": "Mama liep. En liep. \"Zijn we er al?\" vroeg Pim. \"Nee.\" \"Zijn we er al?\" \"Nee.\"\n\nPims pootjes werden moe. Koen dacht na. \"In zachte sneeuw zak je weg, dat kost kracht. In Mama's stappen is de sneeuw al platgedrukt.\"\n\nPim probeerde het. Hij sprong en miste er één. Plof, tot zijn oren in de sneeuw.\n\nToen telde Lisa de maat: \"Links, rechts, Mama-stap!\" Tweede poging. Links, rechts, Mama-stap. Pim haalde de avond. \"Met deze snelheid,\" zei Koen, \"is het grote mannetje morgen heel ver achter ons.\"",
+  "previously": "de reus volgt het gestamp van de Pochpoten, en de familie gaat de andere kant op.",
+  "text": "\"Westwaarts,\" zei Lisa. \"Ver, en vandaag nog.\" Mama liep. En liep. \"Zijn we er al?\" vroeg Pim. \"Nee.\" \"Zijn we er al?\" \"Nee.\"\n\nPims pootjes werden moe. Koen dacht na. \"In zachte sneeuw zak je weg, dat kost kracht. In Mama's stappen is de sneeuw al platgedrukt.\"\n\nPim probeerde het. Hij sprong en miste er één. Plof, tot zijn oren in de sneeuw. Toen telde Lisa de maat: \"Links, rechts, Mama-stap!\" Tweede poging. Links, rechts, Mama-stap. Pim haalde de avond. \"Met deze snelheid,\" zei Koen, \"is de reus morgen heel ver achter ons.\"",
   "event": {
    "kind": "event",
    "title": "54 km recht naar het westen, weg van het mannetje"
@@ -247,10 +252,11 @@
    "of": 12
   },
   "title": "Zijn we er al? (deel twee)",
-  "text": "Weer een lange, rechte wandeling. IJsberen kunnen dagenlang lopen met bijna geen rust, en Mama bewees het.\n\n\"Mijn pootjes zijn kort,\" zei Pim. \"Je pootjes zijn prima,\" zei Lisa. \"Links, rechts. Links, rechts.\"\n\n\"Links, rechts,\" zei Pim. \"Links, links, rechts. Klopt dat?\"\n\nKoen liep naast hem en legde uit dat elke stap één stap verder van de grote voetstappen was. Dat vond Pim fijn. Hij zette de volgende stappen extra hard.",
+  "previously": "de familie loopt in één dag ver naar het westen, weg van de reus.",
+  "text": "Weer een lange, rechte wandeling. IJsberen kunnen dagenlang lopen met bijna geen rust, en Mama bewees het. \"Mijn pootjes zijn kort,\" zei Pim. \"Je pootjes zijn prima,\" zei Lisa. \"Links, rechts.\"\n\n\"Links, rechts,\" zei Pim. \"Links, links, rechts. Klopt dat?\"\n\nAchter hen draafde een rijtje Sluipstaartjes, keurig in Mama's stappen. \"Zij doen het ook,\" zei Pim trots. \"Zij hebben het van mij.\" Koen legde uit dat elke stap één stap verder van de reus was. Pim zette de volgende stappen extra hard.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pims pootjes: kort. Pims mening over zijn pootjes: heel lang."
    }
   ],
@@ -281,7 +287,8 @@
    "of": 12
   },
   "title": "De rustplaats",
-  "text": "Eindelijk ging Mama langzamer. Een stop. Een rondje. Nog een stop. \"Waarom stoppen we?\" vroeg Lisa.\n\nMama keek naar Pim. Pim lag plat op het ijs met alle vier zijn poten uitgestrekt, als een kleedje.\n\n\"O,\" zei Lisa. \"Rustpauze voor de rekruut.\" \"Ik ben niet moe,\" zei Pim, met zijn ogen dicht. \"Ik luister naar het ijs.\"\n\nKoen ging ook liggen. \"IJs maakt mooie geluiden als je luistert,\" zei hij. \"Gekraak en getingel.\" Al snel lag iedereen te luisteren. Met de ogen dicht."
+  "previously": "twee dagen lopen, en de reus ligt ver achter hen.",
+  "text": "Eindelijk ging Mama langzamer. Pim lag plat op het ijs met vier poten uitgestrekt, als een kleedje. \"Ik ben niet moe,\" zei hij, met zijn ogen dicht. \"Ik luister naar het ijs.\"\n\nKoen ging ook liggen, oor op het ijs. \"Geluid reist goed door ijs. Als de reus kwam, hoorden we hem.\" Stil. Alleen gekraak en getingel.\n\nToen landde Roddelraaf. \"Nieuws! De reus is naar het noorden! Hij volgt een vrouwtje zonder welpen.\" \"Logisch,\" zei Koen. \"Een moeder met welpen wil niks van hem weten.\" Lisa streepte iets door. \"Agendapunt reus: afgehandeld.\""
  },
  {
   "date": "2027-05-12",
@@ -299,10 +306,11 @@
    "of": 12
   },
   "title": "Lisa telt koppen",
-  "text": "Twee dagen gewoon lopen, en nergens een spoor van het grote mannetje. Pfoe.\n\nLisa telde elke ochtend de koppen. \"Mama: één. Professor: één. Rekruut: één. Ik: één.\"\n\n\"Waarom tel je jezelf?\" vroeg Pim. \"Voor als ik kwijt ben,\" zei Lisa.\n\nKoen dacht erover na. \"Dat is eigenlijk heel goede wetenschap,\" zei hij. \"Controleer altijd het voor de hand liggende.\" Grote zussen houden de telling bij. Vraag het maar aan iedereen die er een heeft.",
+  "previously": "de reus is weg, maar al dat lopen maakt honger.",
+  "text": "Lisa telde elke ochtend de koppen. \"Mama: één. Professor: één. Rekruut: één. Ik: één.\" \"Waarom tel je jezelf?\" vroeg Pim. \"Voor als ik kwijt ben.\"\n\nToen telde ze iets anders. \"Zeehonden deze week: nul.\" Pims buik knorde. Grrrr. \"Mijn buik telt mee,\" zei hij.\n\nVer weg stampten de Pochpoten weer op elke bult. BOEM. \"Zij vinden ook niks,\" zei Koen. \"Stampen waarschuwt de zeehonden. Dat hadden we in april al bewezen.\" Lisa sloeg haar lijstje om. \"Nieuw agendapunt: eten.\"",
   "event": {
    "kind": "update",
-   "title": "Weer gewoon lopen; van het grote mannetje geen nieuws"
+   "title": "De reus gaat naar het noorden; nu nog eten vinden"
   }
  },
  {
@@ -321,10 +329,11 @@
    "of": 12
   },
   "title": "Pim besluipt een meeuw",
-  "text": "Er kwamen plassen op het ijs. Meeuwen stonden erin alsof ze de eigenaar waren.\n\nPim ging plat op zijn buik. Billen wiebelen. Sluipen. Sluipen. De meeuw gaapte.\n\n\"Pim,\" fluisterde Koen, \"een meeuw kan vliegen.\" \"Ik ook,\" zei Pim. \"Bijna.\"\n\nToen vloog de donderdagarend heel hoog over. De meeuw ging er meteen vandoor. Pim stond trots op. \"Zagen jullie dat? Hij rende weg voor mij.\"",
+  "previously": "een week zonder zeehond, en een knorrende Pim.",
+  "text": "Er kwamen plassen op het ijs. Meeuwen stonden erin alsof ze de eigenaar waren. Pim ging plat op zijn buik. Sluipen. Sluipen. De meeuw gaapte. \"Pim,\" fluisterde Koen, \"een meeuw kan vliegen.\" \"Ik ook,\" zei Pim. \"Bijna.\"\n\nToen vloog de donderdagarend heel hoog over. De meeuwen gingen ervandoor. Pim stond trots op. \"Ze rennen weg voor mij.\"\n\nLisa keek waar de meeuwen hadden gestaan. \"Daar staan ze elke dag. Drie dagen genoteerd.\" Koen dacht. \"Meeuwen staan graag bij een scheur. En zeehonden ademen bij een scheur.\" Ze keken elkaar aan. \"Morgen,\" zei Lisa.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pim tegen de meeuwen: geen stand bijgehouden. Pim zegt dat hij wint."
    }
   ]
@@ -345,7 +354,8 @@
    "of": 12
   },
   "title": "Eindelijk eten",
-  "text": "Al dat lopen maakt een familie hongerig. Mama stopte bij een zeehondengat en wachtte. En wachtte. Toen PLONS, KRAK! Een zeehond!\n\n\"Aan tafel,\" zei Lisa, die al aan tafel zat.\n\nPim wurmde zich onder haar kin. Koen ging netjes zitten. \"Een ijsbeer kan in één maaltijd een groot deel van zijn eigen gewicht eten,\" zei hij.\n\n\"Hoe groot?\" vroeg Pim. \"Alsof jij twintig pizza's eet.\" Pims ogen werden heel groot. \"Uitdaging aangenomen.\"",
+  "previously": "de meeuwen wijzen een scheur aan, en de tweeling denkt dat daar zeehonden ademen.",
+  "text": "Lisa liep langs de scheur en telde de gaten. \"Vier. Gat twee ruikt naar vis.\" Koen stond benedenwinds. \"Gat twee. Klopt.\" Mama ging bij gat twee liggen en wachtte. En wachtte.\n\nPLONS, KRAK! Een zeehond! \"Aan tafel,\" zei Lisa, die al aan tafel zat.\n\n\"Een ijsbeer kan in één maaltijd een groot deel van zijn eigen gewicht eten,\" zei Koen. \"Hoe groot?\" vroeg Pim. \"Alsof jij twintig pizza's eet.\" Pims ogen werden heel groot. \"Uitdaging aangenomen.\" Achter een ijsrug kwamen vier puntoren omhoog. De Sluipstaartjes hadden het ook gezien.",
   "photos": [
    {
     "src": "/photos/2027-05-14-1-6c67cd72bc68ac70.webp",
@@ -372,8 +382,9 @@
    "day": 12,
    "of": 12
   },
-  "title": "Wie krijgt de laatste hap?",
-  "text": "Tweede ontbijt. Derde ontbijt. In de lente eten ijsberen het meest, om vet op te bouwen voor de hongerige zomer.\n\nEindelijk was er nog maar één hap over. Lisa nam hem. Pim pakte hem van Lisa af. Lisa liet hem. \"Rantsoen voor de rekruut,\" zei ze, alsof het in de regels stond.\n\nKoen had het niet eens geprobeerd. Hij keek naar een wolk in de vorm van een zeehond. \"Niks gekregen,\" zei hij. \"Het was het waard.\"",
+  "title": "Feest bij de meeuwenscheur",
+  "previously": "dankzij Lisa's telling en Koens neus is er eindelijk een zeehond.",
+  "text": "Tweede ontbijt. Derde ontbijt. Feest bij de meeuwenscheur! In de lente eten ijsberen het meest, om vet op te bouwen voor de hongerige zomer.\n\nDe Pochpoten kwamen aangesjokt, voor één keer stil. \"Hoe vonden jullie die?\" vroeg Moeder Pochpoot. \"Meeuwen geteld,\" zei Lisa. \"Theorie,\" zei Koen. De Pochpoten kregen een hapje. De Sluipstaartjes kregen de restjes. Roddelraaf kreeg niks, en vertelde dat aan iedereen.\n\nEén hap bleef over. Lisa nam hem. Pim pakte hem van Lisa af. Lisa liet hem. \"Rantsoen voor de rekruut,\" zei ze, alsof het in de regels stond.",
   "event": {
    "kind": "update",
    "title": "Mama dikker dan ooit; Pim vooral eetlust"
