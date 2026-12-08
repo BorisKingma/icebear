@@ -515,13 +515,17 @@
    "opens": true
   },
   "title": "De langste dag",
-  "text": "Het was de langste dag van het jaar. Hier ging de zon helemaal niet onder.\n\n\"Wanneer is het bedtijd?\" vroeg Pim. \"Als de zon ondergaat,\" zei Lisa.\n\n\"In de zomer gaat de zon niet onder,\" zei Koen. \"Hij draait de hele nacht rondjes langs de hemel.\" Pims ogen begonnen te stralen. \"Dus bedtijd is afgelast?\"\n\nMama gaapte, ging liggen en deed haar ogen dicht. Bedtijd was niet afgelast. Bedtijd was wanneer Mama het zei.",
+  "text": "Het was de langste dag van het jaar. Hier ging de zon helemaal niet onder. \"Wanneer is het bedtijd?\" vroeg Pim. \"In de zomer gaat de zon niet onder,\" zei Koen. \"Hij draait de hele nacht rondjes langs de hemel.\"\n\nRoddelraaf landde op de schots. \"Nieuws! Al het ijs smelt. Behalve één: de Grote Schots, midden in de baai. Die blijft het langst. Snorrebaas zegt dat hij van hem is.\"\n\nLisa keek naar hun eigen schots, die elke dag kleiner werd. \"Dan gaan we naar de Grote Schots.\" Koen knikte. \"Dik ijs smelt het laatst. Logisch.\" Mama gaapte en deed haar ogen dicht. Bedtijd was wanneer Mama het zei.",
   "photos": [
    {
     "src": "/photos/2027-06-21-1-bafa6467f9f9ca2a.webp",
     "caption": "Ver weg in het dorp is de langste dag een feest: een vlag aan elk huis. De beren bleven gewoon op."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Roddelraaf: de Grote Schots blijft het langst"
+  }
  },
  {
   "date": "2027-06-22",
@@ -539,7 +543,8 @@
    "of": 12
   },
   "title": "De rolband",
-  "text": "Mist en windstil, maar de familie kwam ver zonder veel te lopen. \"Waarom gaan we zo snel?\" vroeg Pim.\n\n\"Een zeestroming,\" zei Koen. \"Die duwt de schotsen langs de Canadese kant van de baai naar het zuiden. We staan op een lopende band.\"\n\n\"Net een rolpad!\" zei Pim, en hij rende achteruit om het sneller te laten gaan.\n\nDat deed het niet. Maar hij was daarna heel moe, en dat was volgens Mama bijna net zo goed."
+  "previously": "de familie wil naar de Grote Schots, midden in de baai.",
+  "text": "Mist en windstil, maar ze kwamen ver zonder veel te lopen. \"Waarom gaan we zo snel?\" vroeg Pim. \"Een zeestroming,\" zei Koen. \"Die duwt de schotsen langs de kant van Canada naar het zuiden. We staan op een rolband.\"\n\n\"Maar de Grote Schots ligt in het midden,\" zei Lisa. \"Niet in het zuiden.\" Ze tekende een pijl in de sneeuw. \"We nemen de rolband een stukje mee. Dan stappen we eraf.\"\n\n\"Net een rolpad!\" zei Pim, en hij rende achteruit om het sneller te laten gaan. Dat deed het niet. Maar hij was daarna heel moe, en dat was volgens Mama bijna net zo goed."
  },
  {
   "date": "2027-06-23",
@@ -561,10 +566,11 @@
    "of": 12
   },
   "title": "Pim wipt even bij de buren langs",
-  "text": "De familie sliep op een grote schots in de zon. Allemaal? Niet helemaal.\n\nPim was naar de volgende schots gesprongen om op ontdekking te gaan. Hij snuffelde aan elke bult. Hij likte aan een ijspegel. Hij vond een veertje en hield het.\n\nToen Lisa wakker werd, telde ze. \"Mama, Professor, ik.\" Stilte. \"Pim?\"\n\n\"HIER!\" Pim kwam met het veertje over de spleet teruggesprongen. \"Ik ben naar het buitenland geweest!\" Hij kroop tegen Lisa aan alsof hij nooit weg was geweest.",
+  "previously": "de familie rijdt een stukje mee op de zeestroming.",
+  "text": "De familie sliep op de schots in de zon. Allemaal? Niet helemaal. Pim was naar de volgende schots gesprongen. Hij likte aan een ijspegel. Hij vond een veertje. Toen stak er een gedraaide tand uit het water. \"Zoek je de Grote Schots?\" vroeg Draaitand. \"Kijk waar de meeuwen draaien.\"\n\nToen Lisa wakker werd, telde ze. \"Mama, Professor, ik.\" Stilte. \"Pim?\"\n\n\"HIER!\" Pim kwam met het veertje teruggesprongen. \"Ik ben naar het buitenland geweest! En ik heb de weg!\" Lisa schreef het op: meeuwen. Koen keek omhoog. \"Meeuwen draaien boven vis. Vis zit bij ijs. Klopt.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pims tocht: één schots. Lisa's dutje: afgelast."
    }
   ],
@@ -589,7 +595,8 @@
    "of": 12
   },
   "title": "Sams afhaallunch",
-  "text": "Aan de overkant van het water had Sam een zeehond, helemaal voor zichzelf. Hij at snel en keek tussen elke hap om zich heen.\n\n\"Waarom eet hij zo?\" vroeg Pim.\n\n\"Jonge mannetjes raken hun eten vaak kwijt aan grotere beren,\" zei Koen. \"Dus ze schrokken.\" \"Net als staand lunchen,\" zei Lisa.\n\nDe donderdagarend landde op een brok ijs vlak bij Sam en keek. Sam schrokte sneller. De arend kreeg niks, en keek alsof hij dat al had verwacht.",
+  "previously": "Pim kreeg van Draaitand een tip: zoek de meeuwen.",
+  "text": "Aan de overkant van het water had Sam een zeehond, helemaal voor zichzelf. Hij at snel en keek tussen elke hap om zich heen. \"Ik ben straks als eerste op de Grote Schots!\" riep hij met volle mond.\n\n\"Waarom eet hij zo?\" vroeg Pim. \"Jonge mannetjes raken hun eten vaak kwijt aan grotere beren,\" zei Koen. \"Dus ze schrokken.\" \"Net als staand lunchen,\" zei Lisa. \"Op een vergadering.\"\n\nDe donderdagarend landde op een brok ijs vlak bij Sam en keek. Sam schrokte sneller. Toen zwom hij weg, de verkeerde kant op. Lisa schreef het op: Sam gaat zuid. Meeuwen zitten west.",
   "event": {
    "kind": "event",
    "title": "Sam heeft een zeehond, alleen op zijn eigen schots"
@@ -611,10 +618,11 @@
    "of": 12
   },
   "title": "Drie manieren om een noordenwind te begroeten",
-  "text": "Een harde noordenwind. Iedereen moest op de schots blijven staan.\n\nLisa's manier: in mei was ze een keer omvergeblazen. Dat wist ze nog. Ze ging zitten.\n\nKoens manier: \"Leun in de wind tot hij je ophoudt. Houd één achterpoot klaar, want wind stopt altijd,\" zei Koen. Hij leunde. De wind stopte. Hij bleef staan.\n\nPims manier: hij ging plat liggen als een kleedje en liet de rest zich er zorgen over maken.",
+  "previously": "Sam ging de verkeerde kant op; de familie volgt de meeuwen.",
+  "text": "Een harde noordenwind. Iedereen moest op de schots blijven staan.\n\nLisa's manier: in mei was ze een keer omvergeblazen. Dat wist ze nog. Ze ging zitten. Koens manier: \"Leun in de wind tot hij je ophoudt. Houd één achterpoot klaar, want wind stopt altijd.\" Hij leunde. De wind stopte. Hij bleef staan. Bijna.\n\nPims manier: hij ging plat liggen als een kleedje en liet de rest zich er zorgen over maken. Ver weg dreven de Pochpoten voorbij op een losse schots. \"Wij laten ons brengen!\" riepen ze. Zoef, naar het zuiden.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Noordenwind op de schotsen. Koen tegen de wind: 1–20."
    }
   ]
@@ -635,7 +643,8 @@
    "of": 12
   },
   "title": "De roltrap de verkeerde kant op",
-  "text": "Het ijs dreef naar het zuiden. Mama liep naar het noorden. Het ijs dreef weer naar het zuiden. Mama liep weer naar het noorden.\n\n\"We lopen de roltrap naar beneden op,\" zei Lisa.\n\n\"Klopt,\" zei Koen. \"Onze snelheid min die van het ijs. Vandaag: bijna niks.\"\n\nPim probeerde het. Hij liep naar het noorden. Hij keek achterom. Hij stond nog op dezelfde plek. \"Dit is het leukste spel,\" zei hij, en hij deed het een uur lang."
+  "previously": "de noordenwind blies de Pochpoten de verkeerde kant op.",
+  "text": "Het ijs dreef naar het zuiden. Mama liep naar het noorden. Het ijs dreef weer naar het zuiden. Mama liep weer naar het noorden. \"We lopen de roltrap naar beneden op,\" zei Lisa.\n\n\"Klopt,\" zei Koen. \"Onze snelheid min die van het ijs. Vandaag: bijna niks.\" \"Maar wel niet achteruit,\" zei Lisa, en ze zette een streep in de sneeuw.\n\nPim probeerde het ook. Hij liep naar het noorden. Hij keek achterom. Hij stond nog op dezelfde plek. \"Dit is het leukste spel,\" zei hij, en hij deed het een uur lang. Hij was de enige die er nog blij van werd."
  },
  {
   "date": "2027-06-27",
@@ -653,10 +662,11 @@
    "of": 12
   },
   "title": "Een tekening van de familie",
-  "text": "In een huis ver weg in het dorp tekende een meisje de beren met kleurpotlood. Mama op een schots. Lisa met een soldatenmutsje. Koen met een schrift. Pim op Lisa's rug, zwaaiend. Een stip met vleugels. En een heel natte beer, helemaal alleen.\n\nOp het ijs klom de echte Pim op de rug van de echte Lisa.\n\n\"Pim,\" zei Lisa, \"waarom?\"\n\n\"Ik voel me vandaag gewoon alsof ik op een tekening sta,\" zei Pim.",
+  "previously": "de familie loopt tegen de stroom in, op weg naar de meeuwen.",
+  "text": "In een huis ver weg in het dorp tekende een meisje de beren met kleurpotlood. Mama op een schots. Lisa met een soldatenmutsje. Koen met een schrift. Pim op Lisa's rug. Een stip met vleugels. En een heel natte beer, helemaal alleen.\n\nOp het ijs klom de echte Pim op de rug van de echte Lisa. \"Pim, waarom?\" \"Ik kan zo verder kijken,\" zei Pim. \"En ik voel me alsof ik op een tekening sta.\"\n\nToen riep hij: \"Meeuwen! Daar!\" Lisa telde ze: een hele wolk. Koen rekende de richting na. \"West. Waar Draaitand zei.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam staat op de tekening. Zelfs in kleurpotlood heeft Sam haast."
    }
   ],
@@ -683,10 +693,11 @@
    "of": 12
   },
   "title": "Let op de wind",
-  "text": "Het ijs brak in steeds kleinere stukken. \"Waar gaan we heen als het helemaal weg is?\" vroeg Pim.\n\n\"Waar de wind het laatste ijs heen duwt,\" zei Koen. \"Daar gaan we aan land.\"\n\n\"Verslag, Professor?\" vroeg Lisa.\n\nKoen stak zijn neus omhoog. \"Westen. Richting Baffineiland.\" Een windvlaag drukte zijn oren plat. \"En behoorlijk hard.\"",
+  "previously": "Pim zag vanaf Lisa's rug de meeuwen.",
+  "text": "Het ijs brak in steeds kleinere stukken. \"Waarom gaan de kleine schotsen alle kanten op en de grote niet?\" vroeg Pim.\n\n\"Natuurkunde,\" zei Koen. \"Een kleine schots ligt bovenop het water. Die blaast de wind weg. Een dikke schots steekt diep in de zee. Die volgt de stroom.\" \"Verslag, Professor?\" vroeg Lisa. Koen stak zijn neus omhoog. \"De Grote Schots gaat langzaam west. Wij gaan sneller. Morgen halen we hem in.\"\n\nEen windvlaag drukte zijn oren plat. \"En behoorlijk hard,\" zei Koen. Lisa schreef op: morgen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Let op de wind, niet op de kaart. Koen tegen de wind: 1–21."
    }
   ]
@@ -707,7 +718,8 @@
    "of": 12
   },
   "title": "De laatste ijsblokjes",
-  "text": "De baai was nu vooral water, met schotsen in stroken en plukken, als de laatste ijsblokjes in een glas.\n\n\"Onze schots wordt kleiner,\" zei Pim.\n\n\"Hij smelt,\" zei Koen. \"IJs smelt sneller als het water eromheen donker is, want donker water slurpt de zon op.\"\n\nLisa ijsbeerde langs de rand. \"Dan blijven we erop zolang hij groot genoeg is om vanaf te jagen.\" Mama knikte. Een voorzichtige moeder blijft nog iets langer.",
+  "previously": "Koen rekende uit dat ze de Grote Schots vandaag inhalen.",
+  "text": "De baai was nu vooral water, met schotsen als de laatste ijsblokjes in een glas. En daar, onder de meeuwen: één grote witte schots. De Grote Schots!\n\nZe sprongen erop, de een na de ander. Plof, plof, plof, plof. \"Iedereen aanwezig,\" zei Lisa. Toen hoorden ze een brom achter een ijsblok.\n\nDaar lag Snorrebaas, met zijn snor en zijn slagtanden. \"MIJN schots,\" bromde hij. \"Iedereen eraf.\"",
   "photos": [
    {
     "src": "/photos/2027-06-29-1-66bcd754b8095456.webp",
@@ -735,6 +747,7 @@
    "of": 12
   },
   "title": "Vier en een natte",
-  "text": "\"Met hoeveel zijn we?\" vroeg Pim, tellend op zijn poten. \"Vier,\" zei Lisa. \"Mama, ik, de Professor, jij.\" \"En Sam?\"\n\n\"Sam is geen familie,\" zei Lisa. \"Sam is een bezoeker.\" \"En de arend?\"\n\n\"De arend is de postbode,\" zei Koen. \"Komt op donderdag.\"\n\nPim telde opnieuw. \"Dus vier, een natte, en een postbode.\" Hij was heel tevreden met zijn som."
+  "previously": "de familie staat op de Grote Schots, en Snorrebaas wil ze eraf hebben.",
+  "text": "Lisa telde de schots af. \"Groot genoeg voor vier beren en één walrus. Ik heb het twee keer gemeten.\" Koen dacht na. \"Walrussen eten schelpen van de bodem. Beren eten zeehonden. We eten elkaar niks af.\"\n\nSnorrebaas fronste. Hij dacht heel lang. \"Mijn kant is de natte kant,\" zei hij ten slotte. \"Prima,\" zei Lisa. Zo was het geregeld, zonder één klap. Bijna een vergadering met notulen.\n\nPim telde op zijn poten. \"Dus we zijn met vier, een natte, en een postbode die op donderdag komt.\" Hij was heel tevreden met zijn som."
  }
 ]

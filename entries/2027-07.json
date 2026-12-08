@@ -15,10 +15,11 @@
    "of": 12
   },
   "title": "De zeearend steekt de baai over",
-  "text": "De familie dreef op de laatste schotsen midden in de baai, ver van elk land.\n\n\"Kijkt hier iemand naar ons?\" vroeg Pim. \"Niemand,\" zei Lisa. \"Te ver.\"\n\nToen vloog er een grote bruine vogel met een witte staart over. Donderdag. De arend was de halve baai overgestoken om te kijken hoe het ging, als een moeder die appt: \"veilig thuis?\"\n\n\"Dezelfde arend?\" vroeg Koen. \"Dezelfde arend,\" zei Lisa. \"Die frons herken ik overal.\"",
+  "previously": "de familie woont op de Grote Schots, Snorrebaas op de natte kant.",
+  "text": "\"Kijkt hier iemand naar ons?\" vroeg Pim. \"Niemand,\" zei Lisa. \"Te ver.\" Toen vloog er een grote bruine vogel met een witte staart over. Donderdag. De arend was de halve baai overgestoken, als een moeder die appt: \"veilig thuis?\"\n\n\"Dezelfde arend?\" vroeg Koen. \"Dezelfde arend,\" zei Lisa. \"Die frons herken ik overal.\"\n\nDe arend draaide een rondje boven de rand van de schots en vloog weer weg. Daar, waar hij had gedraaid, kwam een zeehondenkop boven. Lisa schreef het op. Koen keek naar de wind. \"Morgen,\" zeiden ze tegelijk.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Dezelfde arend? Lisa heeft besloten: ja."
    }
   ],
@@ -49,7 +50,12 @@
    "of": 12
   },
   "title": "Hinderlaag!",
-  "text": "Koen zat op de schots aan de wind te snuffelen en diepe gedachten te denken.\n\nAchter een brok ijs wiebelde iets. Iets kleins. Iets met een plan. \"GRAAAUW!\" Pim sprong tevoorschijn en landde op Koens rug.\n\nKoen schrok niet eens. \"Ik wist dat je daar zat,\" zei hij. \"De wind staat achter je. Ik rook je al eeuwen.\"\n\nPim gleed eraf, stomverbaasd. \"Waarom ging je dan niet weg?\" \"Omdat je het zo mooi had bedacht,\" zei Koen."
+  "previously": "de tweeling heeft een zeehond gezien aan de rand van de Grote Schots.",
+  "text": "Achter een brok ijs wiebelde iets. \"GRAAAUW!\" Pim sprong tevoorschijn en landde op Koens rug. Koen schrok niet eens. \"De wind staat achter je. Ik rook je al eeuwen.\" \"Waarom ging je dan niet weg?\" \"Omdat je het zo mooi had bedacht.\"\n\n\"Dan doen we het zo bij de zeehond,\" zei Lisa. \"Wind van hem naar ons. Mama achter het ijsblok.\" Koen knikte. \"Hij ruikt ons niet. Hij ziet ons niet.\" Mama wachtte. PLONS, KRAK! Hebbes!\n\nFeest op de Grote Schots, midden in de baai! Snorrebaas bromde vanaf de natte kant. De Pochpoten dreven ver weg voorbij. \"Wij hadden al gegeten!\" riepen ze. Niemand geloofde het.",
+  "event": {
+   "kind": "event",
+   "title": "Feest op de Grote Schots, midden in de baai"
+  }
  },
  {
   "date": "2027-07-03",
