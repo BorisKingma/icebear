@@ -369,11 +369,11 @@
    "of": 13,
    "opens": true
   },
-  "title": "Pim probeert Sam te zijn",
-  "text": "Pim keek hoe Sam wegzoefde. Toen zoefde hij ook. \"Ik ben Sam! Zoef! Van mij! Doei!\" Hij rende op een bult sneeuw af. Krak! \"Tadaa!\"\n\n\"Wat heb je gevangen?\" vroeg Lisa. Pim keek. Sneeuw. \"Heel goede sneeuw.\"\n\nLisa haalde hem terug. \"Mag ik morgen weer Sam zijn?\" vroeg Pim. \"Je mag Pim zijn,\" zei Lisa. \"Pim is goed.\"\n\nPim dacht erover na. \"Pim,\" besloot hij, \"gaat ook zoef. Een beetje.\"",
+  "title": "De Pochpoten dagen uit",
+  "text": "Roddelraaf landde op een ijsblok. \"Nieuws! Nieuws! De Pochpoten dagen jullie uit. De grote stilzitwedstrijd, in de Stille Baai, voor Kerst! Wie het langst stilzit bij een gat, krijgt de baai. De hele winter. De hele winter!\"\n\nLisa keek naar Pim. Pim was al aan het zoeven, net als Sam. \"Ik ben Sam! Zoef! Tadaa!\" Hij sprong op een bult sneeuw. Krak.\n\n\"Pim,\" zei Koen, \"dit is een wedstrijd in níét bewegen.\" Pim bleef staan, één poot in de lucht. \"O,\" zei Pim. \"Dat wordt moeilijk.\"\n\nLisa begon een lijst in haar hoofd. Bovenaan: Probleem één, Pim.",
   "event": {
    "kind": "event",
-   "title": "Naja hoort van Sam: die gaat zoef, zegt ze"
+   "title": "Roddelraaf brengt de uitdaging: de grote stilzitwedstrijd"
   }
  },
  {
@@ -391,8 +391,9 @@
    "day": 2,
    "of": 13
   },
-  "title": "De ijsweg (met snacks)",
-  "text": "\"Kijk!\" zei Lisa. Een lange, gladde weg van ijs! Een scheur was vannacht dichtgevroren tot nieuw ijs. Geen bulten. Geen diepe sneeuw.\n\n\"Zeehonden houden van nieuw ijs,\" zei Koen. \"Ze maken er nieuwe ademgaten in. Het is een weg met snackstops.\"\n\nDaar gingen ze, de langste, rechtste wandeling tot nu toe. \"Zijn we er al?\" vroeg Lisa. \"Zijn we er al?\" vroeg Koen.\n\nPim vroeg niks. Pim ging gewoon midden op de weg zitten. \"Ik ben er.\"",
+  "title": "De ijsweg naar de Stille Baai",
+  "previously": "De Pochpoten dagen de familie uit voor een stilzitwedstrijd in de Stille Baai.",
+  "text": "\"Wat is de snelste weg naar de Stille Baai?\" vroeg Lisa. Koen wees naar een lange, gladde streep. \"Een scheur die vannacht is dichtgevroren. Nieuw ijs is plat. Plat loopt snel.\"\n\n\"En zeehonden maken ademgaten in nieuw ijs,\" zei Lisa. \"Een weg met snackstops.\"\n\nDaar gingen ze, de langste wandeling tot nu toe. \"Zijn we er al?\" vroeg Lisa. \"Zijn we er al?\" vroeg Koen.\n\nPim ging midden op de weg zitten. \"Ik ben er. Kijk, ik oefen al.\"",
   "notes": [
    {
     "after": 3,
@@ -425,8 +426,9 @@
    "day": 3,
    "of": 13
   },
-  "title": "Koen probeert de lucht te vangen",
-  "text": "Het noorderlicht kwam tevoorschijn, groen met een roze randje. \"Kunnen we het vangen?\" vroeg Pim.\n\n\"Nee,\" zei Koen. \"Het gloeit ver boven de vliegtuigen, waar piepkleine deeltjes van de zon tegen de lucht botsen.\"\n\n\"Weet je het zeker?\" Koen dacht na. \"Een goede wetenschapper controleert het.\" Hij deed één voorzichtige sprong. Boing. \"Uitkomst: buiten bereik. Zoals voorspeld.\"\n\nPim sprong ook. Boing! Hij landde op Koen. \"Uitkomst,\" zei Koen van onderen, \"Pim.\""
+  "title": "Training onder het noorderlicht",
+  "previously": "Op weg naar de Stille Baai oefent de familie het stilzitten.",
+  "text": "\"Training,\" zei Majoor Lisa. \"Stilzitten tot ik klaar zeg.\" Boven hen kwam het noorderlicht, groen met een roze randje. Pim keek omhoog. \"Kunnen we dat vangen?\"\n\n\"Nee,\" zei Koen, zonder te bewegen. \"Het gloeit ver boven de vliegtuigen, waar piepkleine deeltjes van de zon tegen de lucht botsen.\"\n\n\"Weet je het zeker?\" Pim sprong. Boing! Hij landde op Koen. Koen bewoog niet. \"Uitkomst,\" zei Koen van onderen, \"buiten bereik. En ik zit nog stil.\"\n\nLisa noteerde: Koen geslaagd. Pim in de lucht."
  },
  {
   "date": "2026-12-16",
@@ -443,11 +445,12 @@
    "day": 4,
    "of": 13
   },
-  "title": "Warme chocomelk, op zijn beers",
-  "text": "De koudste dag tot nu toe. De wind glipte in elk kiertje. \"Brrr,\" zei Pim.\n\n\"Grote beren zijn zo goed ingepakt dat ze het te warm krijgen als ze rennen,\" zei Koen. \"Welpen niet. Een klein lijf koelt snel af.\"\n\n\"Wat doen we dan?\" \"Dit,\" zei Mama. Ze ging liggen achter een muur van ijs. Drie welpen kropen tegen haar buik en dronken haar dikke, warme melk.\n\n\"Warme chocomelk,\" zuchtte Pim. Mama lag daar als een kachel met een fanclub.",
+  "title": "Stilzitten in de kou",
+  "previously": "Koen kan al stilzitten, Pim springt nog.",
+  "text": "\"Brrr,\" zei Pim. De koudste dag tot nu toe. \"Hoe zit je stil als je bibbert?\" vroeg Lisa. Koen dacht na. \"Een klein lijf koelt sneller af dan een groot. Dus maken we het lijf groter.\"\n\n\"Hoe dan?\" \"Samen,\" zei Koen. Lisa telde de plekjes achter een muur van ijs. \"Eén Mama. Drie welpen. Past precies.\"\n\nZe kropen tegen Mama's buik en dronken haar dikke, warme melk. Mama lag daar als een kachel met een fanclub. Niemand bibberde. Niemand bewoog. \"Training geslaagd,\" fluisterde Lisa.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–2. Verloren tijdens het melk drinken."
    }
   ],
@@ -471,8 +474,9 @@
    "day": 5,
    "of": 13
   },
-  "title": "De zeearend kijkt het huiswerk na",
-  "text": "Om twaalf uur was de lucht diepblauw. Langzame rondjes boven het ijs: de donderdagarend!\n\nHij keek naar de familie zoals een juf naar huiswerk kijkt. Lisa ging rechtop zitten. Koen stopte met snuffelen. Pim zwaaide.\n\nDe arend zweefde weg. \"Wat hebben we gekregen?\" vroeg Pim. \"Een zeven,\" zei Lisa. \"Misschien een zeveneneenhalf,\" zei Koen.\n\n\"Ik kreeg een tien,\" zei Pim. \"Ik heb gezwaaid.\" Daar kon niemand iets tegenin brengen."
+  "title": "Spionnen en het hoofdkantoor",
+  "previously": "Tegen Mama aan kan de familie stilzitten in de kou.",
+  "text": "De donderdagarend draaide langzame rondjes boven het ijs. Achter een ijsrug piepten drie staartjes omhoog. De Sluipstaartjes! \"Spionnen,\" fluisterde Lisa. \"Voor de Pochpoten.\"\n\nKoen bekeek de staartjes. \"Poolvossen hebben een van de warmste vachten van alle dieren. Kou is niks voor ze. Maar stilzitten? Kijk maar.\" Wiebel, wiebel, deden de staartjes.\n\nLisa ging rechtop zitten. Koen ook. Pim zwaaide naar de arend. De arend keek naar de vossenbende, keek naar de familie, en zweefde weg.\n\n\"Wat hebben we gekregen?\" vroeg Pim. \"Een zeven,\" zei Lisa. \"Zij een vier.\""
  },
  {
   "date": "2026-12-18",
@@ -489,8 +493,9 @@
    "day": 6,
    "of": 13
   },
-  "title": "De zeehond die een nies hoorde",
-  "text": "Mama lag bij een gat. Er zwom een zeehond omhoog. Dichterbij. Dichterbij...\n\n\"Ha... ha...\" Koens neus kreukelde. \"Niet doen,\" fluisterde Lisa. \"HATSJOE!\"\n\nWoesj! De zeehond schoot weg. \"Zeehonden horen onder water ontzettend goed,\" zei Koen, en hij veegde zijn neus af. \"Zelfs een piepklein niesje is een deurbel.\"\n\n\"Dat was niet piepklein,\" zei Lisa. Beneden in het water giechelde de zeehond. Mama stond op. \"Morgen hetzelfde gat,\" zei ze. \"En niemand niest.\"",
+  "title": "Het niesprobleem",
+  "previously": "Spionnen van de Pochpoten kijken mee bij de training.",
+  "text": "Proefronde bij een echt gat. Mama lag stil. Er zwom een zeehond omhoog. Dichterbij. Dichterbij...\n\n\"Ha... ha...\" Koens neus kreukelde. \"Niet doen,\" fluisterde Lisa. \"HATSJOE!\" Woesj! Weg was de zeehond.\n\n\"Zeehonden horen onder water ontzettend goed,\" zei Koen, en hij veegde zijn neus af. \"Zelfs een piepklein niesje is een deurbel.\" Achter de rug giechelden de Sluipstaartjes en renden weg, naar de Pochpoten.\n\nLisa zette op haar lijst: Probleem twee, neuzen. \"Morgen,\" zei Koen, \"los ik dat op.\"",
   "notes": [
    {
     "after": 3,
@@ -514,8 +519,8 @@
    "of": 13
   },
   "title": "De wiebelende helpers",
-  "previously": "Koen niesde en de zeehond ontsnapte.",
-  "text": "Zelfde gat. Zelfde Mama. Zelfde stilte. \"Niemand niest,\" zei Lisa. \"Niemand krabt.\"\n\nPim krabde. Koen keek om zich heen. Lisa controleerde wie er keek. Wiebel, wiebel.\n\nBloep. De zeehond kwam boven, zag drie wiebelende welpen en ging meteen weer naar beneden. Weer weg!\n\n\"Net kinderen in de kerk,\" zuchtte Mama. Pim keek beledigd. \"Ik was heel stil. Vanbinnen.\"",
+  "previously": "Koens nies verjoeg de zeehond, en de spionnen zagen het.",
+  "text": "Zelfde gat. Zelfde stilte. \"Niemand niest,\" zei Lisa. \"Niemand krabt.\" Pim krabde. Wiebel, wiebel. Bloep! De zeehond zag drie wiebelende welpen en dook meteen weer weg.\n\nToen landde Roddelraaf. \"Nieuws! Nieuws! De Pochpoten oefenen ook. Ze zitten al een hele dag stil. Een hele dag!\"\n\nLisa en Koen keken elkaar aan. \"Ik maak een rooster,\" zei Lisa. \"Wie kijkt, wie ligt, wie slaapt.\" \"En ik een uitvinding,\" zei Koen. \"Tegen het niezen.\"\n\nPim keek beledigd. \"Ik was heel stil. Vanbinnen.\"",
   "event": {
    "kind": "event",
    "title": "De zeehond die altijd ontsnapt, ontsnapt twee keer"
@@ -537,11 +542,11 @@
    "of": 13
   },
   "title": "De grote stilzitwedstrijd",
-  "previously": "de zeehond ontsnapte twee keer.",
-  "text": "\"Wedstrijd,\" zei Lisa. \"Wie zit het langst stil?\" Ze had een rooster: wie kijkt, wie ligt, wie slaapt. Koen had zijn uitvinding: neus in de vacht. Geoefend, elke dag.\n\nMama bewoog geen snorhaar. Lisa niet. Koen niet. Pim niet, want Pim viel in slaap. Dat telt.\n\nBloep. Een neus. Niemand niesde. Niemand krabde. Plons! Krak! Mama had hem.\n\n\"Winnaars,\" fluisterde Lisa. \"Rooster plus natuurkunde,\" zei Koen. Pim werd wakker. \"Heb ik gewonnen?\" \"Jij het stilst,\" zei Lisa.",
+  "previously": "Vandaag is de wedstrijd, en de Pochpoten hebben ook geoefend.",
+  "text": "In de Stille Baai lagen twee gaten. Bij het ene: drie Pochpoten. Bij het andere: de familie. \"Start! Start!\" riep Roddelraaf.\n\nLisa had haar rooster. Koen had zijn uitvinding: neus diep in de vacht, dan kriebelt er niks. Geoefend, elke dag. Mama bewoog geen snorhaar. Lisa niet. Koen niet. Pim niet, want Pim viel in slaap. Dat telt.\n\nBij de Pochpoten jeukte een oor. Krab. Een poot sliep in. Stamp! Bloep: een neus in het gat van de familie. Plons! Krak! Mama had hem.\n\n\"Rooster plus natuurkunde,\" fluisterde Koen. \"Gewonnen,\" zei Lisa. Moeder Pochpoot snoof. \"Pim sliep. Slapen is vals! Nog een keer, op de langste nacht!\"",
   "event": {
-   "kind": "update",
-   "title": "Twintig dagen: stilzitten met rooster en natuurkunde"
+   "kind": "event",
+   "title": "Gewonnen met rooster en natuurkunde: de stilzitwedstrijd"
   }
  },
  {
@@ -559,8 +564,9 @@
    "day": 9,
    "of": 13
   },
-  "title": "De zon draait om",
-  "text": "Vandaag is de kortste dag van het jaar. \"Waar is de zon?\" vroeg Pim. \"Ligt nog in bed,\" zei Lisa.\n\n\"Vanaf morgen kruipt hij terug,\" zei Koen. \"Elke dag een beetje meer.\"\n\n\"Volg mij!\" zei Lisa, en ze ging op weg naar het oosten. Waarom het oosten? Niemand wist het. Maar Lisa zei het het eerst, dus gingen ze.\n\nKoen snoof de lucht op. \"Morgen wind.\" Hij rekte zijn poten, als een hardloper voor de start.",
+  "title": "De langste nacht",
+  "previously": "De familie won, maar de Pochpoten willen een herkansing.",
+  "text": "\"Herkansing,\" zei Moeder Pochpoot. \"Wie het langst blijft zitten, wint. Ook als het waait.\" De Pochpoten gingen zitten, trots als drie sneeuwpoppen.\n\n\"Waar is de zon?\" vroeg Pim. \"Ligt nog in bed,\" zei Lisa. \"Vandaag is de kortste dag,\" zei Koen. \"Vanaf morgen kruipt het licht terug. Elke dag een beetje meer.\"\n\nToen snoof Koen de lucht op. Hij keek naar zee en zei niks. Lisa kende die blik. Die stond op haar lijst als: Koen ruikt iets.\n\n\"Morgen,\" zei Koen, \"wordt een interessante dag.\"",
   "photos": [
    {
     "src": "/photos/2026-12-21-1-0861e1c972d64f96.webp",
@@ -584,10 +590,11 @@
    "of": 13
   },
   "title": "Koen voorspelt de storm",
-  "text": "Koen ging zitten, met zijn gezicht naar de open zee. Snuf. Snuf. \"De wind is gedraaid,\" zei hij. \"Het ruikt naar zout water. Er komt storm.\"\n\n\"Verslag, Professor?\" vroeg Lisa. Koen ging liggen. \"Dat is mijn verslag.\"\n\nLisa keek naar de heldere lucht. Ze keek naar Koen. Ze ging ook liggen. Mama ook. Pim ook, op Koen.\n\nUren later kwam de storm. De familie liet zich toedekken door de sneeuw, als een dekbed. Koen had gelijk. Koen lag lekker.",
+  "previously": "Herkansing tegen de Pochpoten, en Koen ruikt iets aan de zee.",
+  "text": "Koen ging zitten, met zijn gezicht naar de open zee. Snuf. Snuf. \"De wind is gedraaid. Het ruikt naar zout water. Er komt storm.\" \"Verslag, Professor?\" vroeg Lisa. Koen ging plat liggen. \"Dit is mijn verslag. Rug naar de wind, en de sneeuw laten komen.\"\n\nLisa wist het nog van de vorige storm: liggen werkte. Ze ging ook liggen. Mama ook. Pim ook, op Koen. De Pochpoten bleven rechtop zitten. \"Wij zitten hier omdat wij dat willen!\"\n\nWoesj! Uren later kwam de storm. De familie liet zich toedekken door de sneeuw, als een dekbed. \"Hoe lang duurt het?\" vroeg Pim onder de sneeuw. \"Lang,\" zei Koen tevreden.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–3. Voorspelling van Koen: ga liggen. Klopt."
    }
   ],
@@ -611,8 +618,9 @@
    "day": 11,
    "of": 13
   },
-  "title": "Pim graaft de verkeerde kant op",
-  "text": "Na de storm stond Mama op en schudde zich uit. Overal sneeuw. Toen wachtte ze. \"Kom maar naar buiten!\"\n\nLisa floepte als eerste naar buiten. \"Weer: helder!\" Toen Koen. \"Bevestigd.\"\n\nGeen Pim. Lisa dook weer naar binnen. Graaf, graaf. Daar was hij, vrolijk dieper aan het graven. \"Waar ga jij heen?\" \"Naar beneden,\" zei Pim. \"Kijken wat daar is.\" \"Nog meer sneeuw,\" zei Lisa. \"Kom maar boven.\"\n\nZe duwde hem eruit als een kurk. Plop!"
+  "title": "Wie zit er nog?",
+  "previously": "De storm is voorbij; wie zit er nog op zijn plek?",
+  "text": "Lisa floepte als eerste uit de sneeuw. \"Weer: helder! Familie: nog op de plek!\" Toen Koen. \"Bevestigd.\" En de Pochpoten? Weg, achter een ijsrug. \"Wij liepen weg omdat wij dat wilden!\" riep Moeder Pochpoot.\n\nMaar waar was Pim? Lisa dook weer naar binnen. Graaf, graaf. Daar was hij, vrolijk dieper aan het graven. \"Waar ga jij heen?\" \"Naar beneden. Kijken wat daar is.\" \"Nog meer sneeuw,\" zei Lisa.\n\nKoen rekende mee. \"Onder ons zit dik ijs, en daaronder de zee. Kom maar boven.\" Samen trok de tweeling hem eruit als een kurk. Plop!"
  },
  {
   "date": "2026-12-24",
@@ -629,11 +637,12 @@
    "day": 12,
    "of": 13
   },
-  "title": "Het kerstrondje van de zeearend",
-  "text": "Kerstavond! De donderdagarend draaide één langzaam rondje boven de familie en ging weer. Als een oom die even binnenwipt, \"gezellig\" zegt en vertrekt voor de afwas.\n\n\"Krijgen we cadeautjes?\" vroeg Pim. \"Beren doen niet aan cadeautjes,\" zei Lisa.\n\nEr kwam geen zeehond bij Mama's gat. Toen rolde Mama op haar rug. \"Cadeautje,\" zei ze. \"Eén warme buik. Groot genoeg voor drie.\"\n\nDrie welpen kropen erop. Pims ogen werden groot. \"Beren doen WEL aan cadeautjes!\"",
+  "title": "Het hoofdkantoor brengt de uitslag",
+  "previously": "De Pochpoten vluchtten voor de storm, de familie bleef zitten.",
+  "text": "Kerstavond! De donderdagarend draaide een langzaam rondje boven de Stille Baai. Het hoofdkantoor kwam de uitslag brengen. Hij keek naar de Pochpoten. Hij keek naar de familie. Toen zweefde hij heel laag over Lisa heen.\n\n\"Dat betekent: gewonnen,\" zei Lisa. \"Statistisch,\" zei Koen, \"kijkt een arend het langst naar de winnaar.\" Moeder Pochpoot zuchtte. \"Goed dan. De baai is van jullie. Tot de lente.\"\n\n\"Krijgen we nu cadeautjes?\" vroeg Pim. Mama rolde op haar rug. \"Eén warme buik. Groot genoeg voor drie.\" Drie welpen kropen erop. \"Beren doen WEL aan cadeautjes!\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Kerstcadeau: één Mama. Inpakpapier: vacht."
    }
   ],
@@ -659,14 +668,19 @@
    "day": 13,
    "of": 13
   },
-  "title": "Wie vangt meer zeehonden?",
-  "text": "Eerste kerstdag. Iedereen zat vol. \"Wie vangt er meer zeehonden?\" vroeg Pim. \"Sam of Mama?\"\n\n\"Sam is snel,\" zei Lisa. \"Hij vangt er een en rent door naar de volgende.\" \"Mama is langzaam,\" zei Koen. \"Ze wacht en wacht.\"\n\n\"Dus Sam wint?\" Mama deed één oog open. \"Vraag het me in de lente nog eens.\"\n\nPim dacht erover na. Snel. Langzaam. Snel. Langzaam. Toen viel hij in slaap op de restjes, en dat is een derde manier.",
+  "title": "Kerstfeest in de Stille Baai",
+  "previously": "De Stille Baai is gewonnen; nu nog een kerstmaal.",
+  "text": "\"Kerstfeest,\" zei Lisa. \"Maar eerst een zeehond.\" Ze kende alle gaten van de baai. \"Gat vier: verse krassen.\" Koen dacht na. \"En het ligt in de luwte. Daar is het stil.\" Ze lagen als stenen, neus in de vacht, precies zoals geoefend. Plons! Krak! Mama had hem.\n\nDie nacht was er feest op het ijs, onder de sterren. De Sluipstaartjes kregen de restjes. De Pochpoten kwamen kijken en kregen ook een hapje. Zoef! Daar kwam Sam, net na het eten. \"Wie vangt er meer?\" vroeg Pim. \"Sam of Mama?\"\n\nMama deed één oog open. \"Vraag het me in de lente nog eens.\" Pim viel in slaap op de restjes. Dat is ook een manier om te winnen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Kerstquiz: één vraag, nog geen antwoord. De lente zal het leren."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Kerstfeest op het ijs: de Stille Baai is van de familie"
+  }
  },
  {
   "date": "2026-12-26",
