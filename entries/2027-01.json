@@ -14,11 +14,12 @@
    "day": 7,
    "of": 12
   },
-  "title": "Gelukkig nieuwjaar vanaf de berenstapel",
-  "text": "Mama ging liggen voor een nieuwjaarsdutje. Grote vergissing.\n\nDrie welpen klommen er tegelijk op. \"Berg!\" Koen gleed expres aan de andere kant naar beneden. \"Ik test de helling.\" Lisa klom weer omhoog als een koningin op haar troon. Pim hield het langst vol. \"Ik heb het nieuwe jaar gewonnen!\"\n\n\"Niemand heeft het de berg gevraagd,\" zuchtte Mama.\n\nEen ijsberenmoeder is een berg, een bed en een speeltuin in één. Deze berg viel weer in slaap.",
+  "title": "Uitzicht vanaf de berenberg",
+  "previously": "Het hoofdkantoor vloog naar het noorden, en de familie volgt.",
+  "text": "Mama ging liggen voor een nieuwjaarsdutje. Grote vergissing. Drie welpen klommen er tegelijk op. \"Berg!\"\n\nLisa klom het hoogst en keek. \"Daar! Een rug die glinstert in het sterrenlicht. De Glinsterrug!\" Koen gleed expres aan de andere kant naar beneden. \"Ik test de helling. Steil. Goed voor glijden.\" Pim hield het langst vol. \"Ik heb het nieuwe jaar gewonnen!\"\n\n\"Niemand heeft het de berg gevraagd,\" zuchtte Mama. Een ijsberenmoeder is een bed, een speeltuin en een uitkijktoren in één. Deze uitkijktoren viel weer in slaap.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind, seizoen twee: 0–3. Meegenomen uit december."
    }
   ]
@@ -38,8 +39,9 @@
    "day": 8,
    "of": 12
   },
-  "title": "Gefeliciteerd, tweeling!",
-  "text": "\"Lisa en Koen zijn één!\" zei Mama. \"Geboren in een sneeuwhol, zo groot als cavia's.\"\n\n\"Nu stampen we over de zee,\" zei Lisa. Stamp, stamp. \"Alsof hij van ons is.\"\n\n\"Ben ik ook jarig?\" vroeg Pim. \"Nee,\" zei Koen. \"Jij bent wat jonger.\" Pim dacht erover na. \"Dan ben ik de oudste. Want ik wacht al het langst op mijn verjaardag.\"\n\nNiemand kon die som volgen. Dus niemand sprak hem tegen. Pim had een heerlijke niet-verjaardag.",
+  "title": "Eén is niet klein",
+  "previously": "De Glinsterrug is in zicht, en de tweeling is bijna jarig.",
+  "text": "\"Lisa en Koen zijn één!\" zei Mama. Bij de Glinsterrug zaten de Pochpoten al. \"Eén?\" bromde Moeder Pochpoot. \"Eén is klein. Alleen grote beren op ons feest.\"\n\n\"Bewijs,\" zei Lisa. \"Wij hebben de stilzitwedstrijd gewonnen. Van jullie.\" Koen knikte. \"En grootte is geen leeftijd. Een slimme beer van één is groter dan hij lijkt.\"\n\nMoeder Pochpoot snoof. \"Kom met Driekoningen maar terug. Mét een zeehond. Dan zien we wel.\"\n\n\"Ben ik ook jarig?\" vroeg Pim. \"Nee,\" zei Koen. \"Dan ben ik de oudste,\" zei Pim. \"Want ik wacht al het langst.\" Niemand kon die som volgen.",
   "event": {
    "kind": "update",
    "title": "Lisa en Koen worden één, Pim een paar weken later"
@@ -61,10 +63,11 @@
    "of": 12
   },
   "title": "Raad eens wie er begon",
-  "text": "Mama stopte om te rusten. Drie welpen begonnen te spelen. Tikkertje! Stoeien! Rollen!\n\n\"Wie is er begonnen?\" vroeg Mama. \"Pim,\" zei Lisa. \"Pim,\" zei Koen. \"Lisa,\" zei Pim. \"Pim,\" zei iedereen.\n\nMama kreeg er genoeg van en liep verder. Recht naar het noorden. Drie welpen renden haar achterna, nog steeds ruziënd.\n\nKoen bleef staan en snoof. De wind rook zwaar. \"Morgen storm,\" zei hij, en zijn oren gingen omhoog. Hier had hij zijn hele leven op gewacht.",
+  "previously": "De Pochpoten willen de familie pas op hun feest met een zeehond.",
+  "text": "\"Zeehonden zoeken,\" zei Lisa. Drie welpen gingen zoeken. Na tien stappen was het tikkertje. Stoeien! Rollen! \"Wie is er begonnen?\" vroeg Mama. \"Pim,\" zei Lisa. \"Pim,\" zei Koen. \"Lisa,\" zei Pim. \"Pim,\" zei iedereen.\n\nToen bleef Koen staan en snoof. De wind rook zwaar. \"Morgen storm.\" Zijn oren gingen omhoog. Hier had hij zijn hele leven op gewacht.\n\nLisa keek naar de Pochpoten, hoog boven op de Glinsterrug, in de wind. \"En zij zitten precies op de verkeerde plek.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Wie begon: Pim. Wie maakte het af: Mama."
    }
   ]
@@ -86,10 +89,10 @@
   },
   "title": "Koen gaat de storm tegemoet",
   "previously": "Koen rook dat er storm aankwam.",
-  "text": "'s Nachts kwam de storm. Woeoeoe! Mama ging liggen met haar rug naar de wind. \"Iedereen erin!\" Lisa en Pim kropen achter haar.\n\nKoen? Neus naar buiten, de storm in. \"Meten.\"\n\n\"Waarom voelt wind zo koud?\" riep Lisa. \"Hij blaast de warme lucht vlak bij je huid weg,\" riep Koen. \"Een dikke vacht houdt die warme lucht vast!\"\n\n\"Dus voor ons is de storm alleen maar...\" \"HARD,\" zei Koen, en hij kroop er ook in.",
+  "text": "'s Nachts kwam de storm. Woeoeoe! Mama ging liggen met haar rug naar de wind. \"Iedereen erin!\" Lisa en Pim kropen achter haar. Boven op de Glinsterrug riep Moeder Pochpoot: \"Wij staan hier omdat wij dat willen!\" Woesj. Ze stonden er niet meer.\n\nKoen? Neus naar buiten, de storm in. \"Meten.\"\n\n\"Waarom voelt wind zo koud?\" riep Lisa. \"Hij blaast de warme lucht vlak bij je huid weg,\" riep Koen. \"Een dikke vacht houdt die warme lucht vast!\" \"Dus voor ons is de storm alleen maar...\" \"HARD,\" zei Koen, en hij kroop er ook in.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–4. Hij was in de minderheid."
    }
   ],
@@ -114,10 +117,11 @@
    "of": 12
   },
   "title": "Vier beren onder een dekbed",
-  "text": "De hele nacht hoopte de sneeuw zich op. 's Ochtends was de familie een gladde witte bult. Als glazuur op een taart.\n\n\"Is het al ochtend?\" vroeg Pim, ergens van binnenuit. \"Geen idee,\" zei Lisa. \"Het is knus,\" zei Koen. \"Sneeuw zit vol opgesloten lucht. Die houdt de warmte binnen.\"\n\n\"Dan blijf ik hier,\" zei Pim. \"Ik ook,\" zei Lisa. Mama zei niks. Mama sliep.\n\nVier beren onder een dekbed van sneeuw. Het knusste plekje van de hele bevroren zee.",
+  "previously": "Storm bij de Glinsterrug, en nog steeds geen zeehond voor het feest.",
+  "text": "De hele nacht hoopte de sneeuw zich op. 's Ochtends was de familie een gladde witte bult. \"Is het al ochtend?\" vroeg Pim van binnenuit. \"Het is knus,\" zei Koen. \"Sneeuw zit vol opgesloten lucht. Die houdt de warmte binnen.\"\n\n\"Dat weten zeehonden ook,\" zei Lisa langzaam. \"Elk zeehondenhol dat we vonden, lag in een dikke sneeuwhoop naast een ijsrug. Ik heb het bijgehouden.\" Koen dacht na. \"En deze storm heeft net hele nieuwe sneeuwhopen gemaakt.\"\n\n\"Morgen,\" zei Lisa, \"zoeken we de dikste.\" Mama zei niks. Mama sliep.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–5. De sneeuw koos de kant van de wind."
    }
   ],
@@ -143,8 +147,13 @@
    "day": 12,
    "of": 12
   },
-  "title": "Gratis glijbanen voor iedereen",
-  "text": "De storm was voorbij. Mama schudde haar dak van sneeuw af. Floep! Overal nieuwe sneeuwhopen, steil en zacht. \"GLIJBANEN!\"\n\nLisa's manier: elke hoop één keer proberen en de score bijhouden. \"Hoop vier wint.\" Koens manier: \"De wind drukt de sneeuw hard aan de windkant. Dus: de hoop aan de windkant.\" Ook hoop vier.\n\nZe kwamen elkaar boven tegen, knikten, en gleden. Zoef!\n\nPim ging met zijn kop vooruit de steilste hoop af en riep \"JOEHOE!\" Dat was geen van beide methodes. Het was wel de snelste."
+  "title": "Feest op de Glinsterrug",
+  "previously": "Na de storm zoekt de tweeling de dikste sneeuwhoop.",
+  "text": "Overal nieuwe sneeuwhopen, steil en zacht. Lisa's manier: elke hoop bekijken en de score bijhouden. \"Hoop vier is de dikste.\" Koens manier: \"De wind legt de sneeuw neer aan de luwe kant van de rug. Dus: hoop vier.\" Ze kwamen elkaar boven op hoop vier tegen. Snuf. Daaronder rook het naar zeehond!\n\nMama sprong. Krak! Plons! Een zeehond voor het feest. Pim gleed met zijn kop vooruit naar beneden. \"JOEHOE!\"\n\nDie nacht vlamde het noorderlicht boven de Glinsterrug, groen en roze. Feest! De Pochpoten kwamen met lege poten naar beneden. \"Jullie zijn... groot genoeg,\" bromde Moeder Pochpoot. \"Schuif maar aan,\" zei Lisa. De Sluipstaartjes kregen de restjes.",
+  "event": {
+   "kind": "event",
+   "title": "Feest op de Glinsterrug: zeehond gevonden in de sneeuwhoop"
+  }
  },
  {
   "date": "2027-01-07",
@@ -163,7 +172,7 @@
    "opens": true
   },
   "title": "Volg die neus",
-  "text": "Al een week geen zeehond. Buiken rommelden. Grrrommel.\n\n\"Welke kant is het eten op?\" vroeg Pim. Mama stak haar neus omhoog. Snuf. Snuf. \"Die kant.\"\n\n\"Een ijsbeer kan een zeehond van heel ver ruiken, zelfs onder de sneeuw,\" zei Koen. \"Onze neus is een kaart, een menukaart en een wekker.\"\n\nDaar marcheerden ze. Lisa voorop. Koen snuffelend. Pim op een drafje met zijn korte pootjes. Boven hen cirkelde de donderdagarend, precies op tijd.",
+  "text": "Het feest was op. Buiken rommelden alweer. Grrrommel.\n\n\"Welke kant is het eten op?\" vroeg Pim. Mama stak haar neus omhoog. Snuf. Snuf. \"Die kant.\"\n\n\"Een ijsbeer kan een zeehond van heel ver ruiken, zelfs onder de sneeuw,\" zei Koen. \"Onze neus is een kaart, een menukaart en een wekker.\"\n\nDaar marcheerden ze. Lisa voorop. Koen snuffelend. Pim op een drafje met zijn korte pootjes. Boven hen cirkelde de donderdagarend, precies op tijd.",
   "notes": [
    {
     "after": 3,
@@ -172,7 +181,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "Tien dagen sinds een zeehond; niemand blijft achter"
+   "title": "Het feest is op; de neus zoekt verder naar het noorden"
   }
  },
  {

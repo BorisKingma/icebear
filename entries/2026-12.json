@@ -710,11 +710,11 @@
    "of": 12,
    "opens": true
   },
-  "title": "School zonder school",
-  "text": "\"Wanneer gaan we naar school?\" vroeg Pim. \"Je zit al op school,\" zei Mama.\n\n\"Waar is het klaslokaal?\" \"Hier.\" \"Waar is de juf?\" \"Ik.\" \"Waar is het huiswerk?\" Mama ging bij een ademgat liggen. \"Kijken. Nadoen. Fout doen. Volgende keer iets langer stil liggen.\"\n\nPim ging liggen. Lisa ging liggen. Koen ging liggen. Stil. Stil. Stil.\n\n\"Welpen blijven meer dan twee jaar bij hun moeder,\" zei Koen. \"Lange school,\" zei Pim. Mama had graag een lerarenkamer gehad.",
+  "title": "Alleen voor grote beren",
+  "text": "Roddelraaf landde naast Pim. \"Nieuws! Nieuws! Met Driekoningen hangt het mooiste noorderlicht van de winter boven de Glinsterrug. De Pochpoten geven daar een feest. Alleen voor grote beren. Alleen voor grote beren!\"\n\n\"Wij worden bijna één,\" zei Lisa. \"Daar vieren wij onze verjaardag.\" Koen knikte. \"Ver weg van de lampen van het dorp is de nacht het donkerst. Dan zie je het licht het best.\"\n\n\"Mag ik ook mee?\" vroeg Pim. \"Welpen blijven meer dan twee jaar bij hun moeder,\" zei Koen. \"Dus jij gaat overal mee.\" Pim straalde.\n\nMama gaapte. Een lange tocht. Lisa begon alvast een lijst.",
   "event": {
    "kind": "update",
-   "title": "Eerste winter op het ijs; op weg naar het westen"
+   "title": "Roddelraaf: feest op de Glinsterrug, alleen voor grote beren"
   }
  },
  {
@@ -733,7 +733,8 @@
    "of": 12
   },
   "title": "Drie tegen Mama",
-  "text": "\"Aanvallen!\" riep Lisa. Drie welpen sprongen op Mama. Eén zachte duw. Plof, plof, plof. \"Mama wint altijd,\" zuchtte Pim.\n\n\"Nog niet,\" zei Lisa. \"Ik heb geteld. Ze duwt altijd naar links.\" Koen knikte. \"En wie laag en breed staat, blijft staan. Natuurkunde.\"\n\nTweede poging. Pim zat op Mama's kop als afleiding. Lisa rechts, laag. Koen links, laag en breed. Mama duwde naar links, en Koen bleef staan! Samen duwen. Floep! Mama rolde op haar rug.\n\n\"Ik geef me over,\" lachte Mama. \"Ik deed de afleiding!\" juichte Pim."
+  "previously": "De familie wil naar het noorderlichtfeest op de Glinsterrug.",
+  "text": "\"Alleen grote beren?\" zei Lisa. \"Dan oefenen we. Aanvallen!\" Drie welpen sprongen op Mama. Eén zachte duw. Plof, plof, plof. \"Mama wint altijd,\" zuchtte Pim.\n\n\"Nog niet,\" zei Lisa. \"Ik heb geteld. Ze duwt altijd naar links.\" Koen knikte. \"En wie laag en breed staat, blijft staan. Natuurkunde.\"\n\nTweede poging. Pim zat op Mama's kop als afleiding. Lisa rechts, laag. Koen links, laag en breed. Mama duwde naar links, en Koen bleef staan! Samen duwen. Floep! Mama rolde op haar rug.\n\n\"Ik geef me over,\" lachte Mama. \"Groot genoeg, alle drie.\" \"Ik deed de afleiding!\" juichte Pim."
  },
  {
   "date": "2026-12-28",
@@ -751,10 +752,11 @@
    "of": 12
   },
   "title": "Eten onder de groene lichtjes",
-  "text": "Plons! Weer een zeehond! De lucht erboven gloeide groen van het noorderlicht.\n\n\"Eten met disco,\" zei Pim.\n\nLisa at netjes. Pim at met zijn hele kop erin. Koen keek tussen de happen door op. \"Vooral blubber,\" zei hij. \"Het vet onder de huid. Dat zit vol energie, net als een reep chocola.\"\n\nTien stappen verderop wachtte het vosje, servetje om, op de tweede ronde. \"Restjes?\" \"Straks,\" zei Lisa. \"Rekruten eerst.\"",
+  "previously": "Groot genoeg, zegt Mama: op naar de Glinsterrug.",
+  "text": "Onderweg vond Lisa een gat. \"Krassen. Vers.\" Koen luisterde. \"Stil hier. Goed.\" Plons! Mama had een zeehond. De lucht erboven gloeide groen. \"Eten met disco,\" zei Pim.\n\nLisa at netjes. Pim at met zijn hele kop erin. Koen keek tussen de happen door op. \"Vooral blubber, het vet onder de huid. Dat zit vol energie, net als een reep chocola.\"\n\nTien stappen verderop wachtten de Sluipstaartjes, servetje om. \"Restjes?\" \"Straks,\" zei Lisa. \"Rekruten eerst.\"",
   "event": {
    "kind": "event",
-   "title": "Een tweede zeehond, negentien dagen na de eerste"
+   "title": "Een zeehond onderweg, onder het noorderlicht"
   }
  },
  {
@@ -772,8 +774,9 @@
    "day": 4,
    "of": 12
   },
-  "title": "Sam komt net na het eten",
-  "text": "Mama lag bij haar zeehond, vol en blij. Toen snoof ze. Overeind! \"Tijd om te gaan.\" Weg waren ze, snel.\n\n\"Waarom?\" vroeg Pim. \"Er komt iemand groters aan,\" zei Lisa. \"Moeders met welpen maken geen ruzie met mannetjes.\"\n\nOver de rug kwam Sam aangezoefd. \"Eten! Van mij!\" Hij kreeg een heerlijk ontbijt van wat er over was.\n\n\"Als hij rustig was gekomen,\" zei Koen, \"was hij misschien uitgenodigd.\" Sam had het te druk met eten om het te horen."
+  "title": "Sam weet de weg (niet)",
+  "previously": "Met volle buiken trekt de familie verder naar de Glinsterrug.",
+  "text": "Mama snoof. \"Tijd om te gaan.\" \"Waarom?\" vroeg Pim. Lisa wist het: \"Er komt iemand groters aan. Moeders met welpen gaan mannetjes uit de weg.\"\n\nOver de rug kwam Sam aangezoefd. \"Eten! Van mij! Gaan jullie naar de Glinsterrug? Ik ben er eerst!\" Zoef, weg was hij, met de restjes.\n\n\"Als Sam even had gewacht,\" zei Koen, \"had ik hem de weg verteld. Hij rent precies de andere kant op.\" Lisa zette op haar lijst: Sam, onderweg naar nergens."
  },
  {
   "date": "2026-12-30",
@@ -790,8 +793,9 @@
    "day": 5,
    "of": 12
   },
-  "title": "Het rapport van de familie",
-  "text": "\"Rapport van het jaar!\" zei Lisa.\n\n\"Mama: mager, geduldig, gouden ster. Koen: drie stormen, drie uitkomsten, neus nog steeds omhoog. Pim: de kleinste, de drukste, denkt dat hij groot is.\" \"Ik BEN groot,\" zei Pim.\n\n\"En Lisa?\" vroeg Koen. Lisa kuchte. \"Uitstekend. Uiteraard.\" \"Sam?\" \"Snel. Gegeten. Had meer kunnen eten.\"\n\n\"En de zeearend?\" vroeg Pim. Iedereen dacht na. \"Nooit gemist,\" zei Mama. \"Veel meningen.\"",
+  "title": "De ster die nooit beweegt",
+  "previously": "Sam rende weg, en de familie loopt door.",
+  "text": "\"Rapport!\" zei Lisa. \"Mama: geduldig, gouden ster. Koen: drie stormen voorspeld, drie keer gelijk. Pim: de jongste, de drukste, denkt dat hij groot is.\" \"Ik BEN groot,\" zei Pim.\n\nToen keek Koen omhoog, naar een ster die nooit beweegt. \"Rapport van mij: dat is de Poolster. Die staat altijd in het noorden. En hij staat achter ons.\" Lisa keek naar haar spoor. \"Dan lopen we al de hele dag naar het zuiden.\"\n\n\"Oeps,\" zei Pim. \"Omkeren!\" zei Majoor Lisa. Ze draaiden om, met de Poolster voor hun neus.",
   "event": {
    "kind": "update",
    "title": "Mager maar aan het werk; zo'n 175 kg, ongeveer"
@@ -813,10 +817,11 @@
    "of": 12
   },
   "title": "Gelukkig nieuwjaar, beren!",
-  "text": "De donderdagarend vloog om twaalf uur over, om het oude jaar uit te zwaaien.\n\n\"Een jaar geleden,\" zei Mama, \"waren jullie twee piepklein. Blind, bijna kaal, zo groot als cavia's.\" \"We waren NIET kaal,\" zei Lisa. \"Een beetje kaal,\" zei Koen.\n\n\"Wat was ik?\" vroeg Pim. \"Ergens anders,\" zei Mama, \"op weg naar ons.\"\n\nVer weg gingen boven een dorp vuurpijlen omhoog. Pang! Sis! \"Gelukkig nieuwjaar!\" riep Pim naar de sterren.",
+  "previously": "Met de Poolster voor de neus gaat het nu echt naar het noorden.",
+  "text": "De donderdagarend vloog over om het oude jaar uit te zwaaien. Eén rondje, en toen recht naar het noorden. \"Het hoofdkantoor wijst de weg,\" zei Lisa. \"Of het heeft honger,\" zei Koen.\n\n\"Een jaar geleden,\" zei Mama, \"waren jullie twee piepklein. Blind, bijna kaal, zo groot als cavia's.\" \"We waren NIET kaal,\" zei Lisa. \"Een beetje kaal,\" zei Koen. \"En ik?\" vroeg Pim. \"Ergens anders,\" zei Mama, \"op weg naar ons.\"\n\nVer weg gingen boven een dorp vuurpijlen omhoog. Pang! Sis! \"Gelukkig nieuwjaar!\" riep Pim naar de sterren.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Stand aan het eind van het jaar: Koen tegen de wind 0–3. Lisa: Majoor."
    }
   ],
