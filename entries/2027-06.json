@@ -15,7 +15,8 @@
    "of": 12
   },
   "title": "Pim ontdekt plassen",
-  "text": "Overal lagen smeltplassen: poelen smeltwater boven op het ijs, felblauw als zwembaden.\n\nMama liep eromheen. Lisa liep eromheen. Koen bleef aan de rand staan. \"In de zomer smelt het ijs van bovenaf,\" zei hij. \"Het water verzamelt zich in de kuilen.\"\n\n\"Hoe diep is het?\" vroeg Pim. \"Ik ben het aan het uitrekenen,\" zei Koen.\n\nPLONS. Pim had het eerder uitgerekend. \"Tot aan mijn kin!\" riep hij blij."
+  "previously": "Pim staat op een vlot dat wegdrijft.",
+  "text": "Lisa telde de ijsruggen die Pims vlot voorbijdreef. \"Eén per honderd tellen. Hij gaat naar die punt.\" Koen rekende. \"De wind duwt het vlot. Bij de punt draait de stroom. Dan botst het tegen ons ijs.\"\n\nZe renden samen naar de punt. Daar stak een gedraaide tand uit het water. Draaitand duwde het vlot het laatste stukje. Bonk. Tegen de rand.\n\nPim had niks gemerkt. Hij had op zijn vlot een smeltplas gevonden, felblauw als een zwembad. PLONS. \"Tot aan mijn kin!\" riep hij blij. Toen sprong hij terug naar de familie. \"Ik heb ontdekt hoe diep het is.\""
  },
  {
   "date": "2027-06-02",
@@ -33,7 +34,8 @@
    "of": 12
   },
   "title": "Zeehonden als worstjes",
-  "text": "Ringelrobben lagen plat in de zon naast hun gaten, als worstjes op de barbecue. Mama sloop. De zeehond keek op. Plons. Weg.\n\nKoen dacht na. \"Ze dutten in korte stukjes,\" fluisterde hij. \"Kop omlaag, slapen. Kop omhoog, kijken.\" Lisa telde mee. \"Slapen: tot twintig. Kijken: tot vijf.\"\n\nDus speelden ze samen. Bij slapen sloop Mama. Bij kijken was ze een standbeeld. Sluipen. Stilstaan. Sluipen. Tweede keer: hap!\n\nDeze keer won Mama, met de tweeling als tellers. Pim ging op de zeehond zitten. \"Ik heb hem gevangen,\" zei hij.",
+  "previously": "Pim is terug van zijn vlot, en iedereen heeft honger.",
+  "text": "Ringelrobben lagen plat in de zon naast hun gaten, als worstjes op de barbecue. Mama sloop. De zeehond keek op. Plons. Weg.\n\nKoen dacht na. \"Ze dutten in korte stukjes,\" fluisterde hij. \"Kop omlaag, slapen. Kop omhoog, kijken.\" Lisa telde mee. \"Slapen: tot twintig. Kijken: tot vijf.\"\n\nDus speelden ze samen. Bij slapen sloop Mama. Bij kijken was ze een standbeeld. Sluipen. Stilstaan. Sluipen. Tweede keer: hap! Deze keer won Mama, met de tweeling als tellers. Pim ging op de zeehond zitten. \"Ik heb hem gevangen,\" zei hij.",
   "photos": [
    {
     "src": "/photos/2027-06-02-1-2028769331e4dc3c.webp",
@@ -61,16 +63,17 @@
    "of": 12
   },
   "title": "Pim strijkt de eer op",
-  "text": "Volle beren waggelen. De familie waggelde weg van hun zeehond, niet ver, niet snel.\n\n\"Wie heeft de zeehond gevangen?\" vroeg Lisa, voor de administratie. \"Ik,\" zei Pim. \"Mama heeft de zeehond gevangen,\" zei Koen.\n\n\"Ik ben erop gaan zitten,\" zei Pim. \"Dat is het belangrijkste deel.\"\n\nDe donderdagarend kwam over, hoog en langzaam, en keek lang naar Pim. Zelfs de arend wist het niet zeker.",
+  "previously": "met de telling van de tweeling heeft Mama een zeehond.",
+  "text": "Volle beren waggelen. \"Wie heeft de zeehond gevangen?\" vroeg Lisa, voor de administratie. \"Ik,\" zei Pim. \"Mama,\" zei Koen. \"Ik ben erop gaan zitten,\" zei Pim. \"Dat is het belangrijkste deel.\"\n\nToen dreef er een vlot voorbij met een walrus erop, snor vol ijspegels. Snorrebaas. \"Mijn vlot,\" bromde hij. \"Mijn baai. Weg wezen.\" Achter hem, op een kleiner vlot, zwaaiden de Pochpoten. Ze dreven de verkeerde kant op.\n\nDe donderdagarend kwam over, hoog en langzaam, en keek lang naar Pim. Zelfs de arend wist het niet zeker.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Donderdagarend: aanwezig, en erg tevreden met zichzelf."
    }
   ],
   "event": {
    "kind": "update",
-   "title": "Twee vangsten sinds 21 mei; Pim loopt overal voor de voeten"
+   "title": "Drie vangsten sinds 21 mei; Pim loopt overal voor de voeten"
   }
  },
  {
@@ -89,7 +92,8 @@
    "of": 12
   },
   "title": "Onderzoek is besmettelijk",
-  "text": "De eerste warme dag. Grote, zachte, natte sneeuwvlokken kwamen naar beneden zweven. Koen ving ze op zijn tong. \"Dat is heel kinderachtig,\" zei Lisa.\n\n\"Het is onderzoek,\" zei Koen. \"Vlak bij het smeltpunt worden vlokken plakkerig en klonteren ze samen. Op warme dagen vallen de grootste sneeuwvlokken.\"\n\nLisa ving er een, om zijn werk te controleren. Toen nog een. En nog een. Pim deed meteen mee.\n\nAl snel stonden er drie welpen op een rij met hun tong uit hun mond, heel wetenschappelijk."
+  "previously": "Snorrebaas en de Pochpoten drijven voorbij, en de baai valt uit elkaar.",
+  "text": "De eerste warme dag. Grote natte sneeuwvlokken zweefden omlaag. Koen ving ze op zijn tong. \"Kinderachtig,\" zei Lisa. \"Onderzoek,\" zei Koen. \"Vlak bij het smeltpunt klonteren vlokken samen. Op warme dagen vallen de grootste. En warme dagen breken ijs.\"\n\nLisa ving er een, om zijn werk te controleren. Toen nog een. Pim deed meteen mee. Al snel stonden er drie welpen op een rij met hun tong uit hun mond, heel wetenschappelijk.\n\nToen zei Lisa: \"Conclusie: morgen vertrekken we. Allemaal. Uit de baai.\""
  },
  {
   "date": "2027-06-05",
@@ -106,8 +110,9 @@
    "day": 9,
    "of": 12
   },
-  "title": "Afgeschud, met bewijs",
-  "text": "De familie liep een heel eind naar het zuidwesten, de grote baai uit. \"Is de enorme beer er nog?\" vroeg Pim.\n\nLisa klom op een ijsrug. Niks. Ze klom opnieuw, op een hogere. Nog steeds niks. \"Wekenlang heb ik zijn sporen geteld. Vandaag: nul.\"\n\nKoen snoof aan het laatste oude spoor. \"Er ligt sneeuw in. En het gaat naar het noorden. Hij is naar huis.\"\n\nZe hadden het grote mannetje uitgelopen, met Lisa's lijst en Koens neus. \"Niemand loopt ons eruit,\" zei Pim trots. Mama glimlachte en liep alweer.",
+  "title": "Weg uit de brekende baai",
+  "previously": "de baai breekt, en Lisa wil weg.",
+  "text": "Lisa klom op een ijsrug en telde de vlotten. Negen. Ze klom opnieuw, op een hogere. \"Gisteren drie. Vandaag negen. Elke dag meer.\" Koen rekende. \"De wind blaast uit het noordoosten. Die duwt het losse ijs naar zee. In het zuidwesten ligt het ijs nog heel.\"\n\n\"Plan,\" zei Lisa. \"Zuidwest. Vandaag. Samen.\" En ze liepen. En liepen. Een hele dag, door de mist, een heel eind de baai uit.\n\n's Avonds lag er wit, hard ijs onder hun poten. Geen gekraak. \"Heel ijs,\" zei Pim trots. \"Ik heb het gevonden.\" Mama glimlachte en liep alweer.",
   "photos": [
    {
     "src": "/photos/2027-06-05-1-bd00dfea66444c8e.webp",
@@ -135,7 +140,8 @@
    "of": 12
   },
   "title": "Een dag met niks erachter",
-  "text": "Geen groot mannetje. Geen storm. Geen haast. Gewoon een familie die in de zon loopt. \"Wat gaan we vandaag doen?\" vroeg Pim. \"Niks,\" zei Mama.\n\nPim had nog nooit niks gedaan. Hij probeerde het. Hij ging liggen. Hij keek naar de lucht. Hij snuffelde aan één plas. Hij ging weer liggen.\n\n\"En?\" vroeg Koen.\n\n\"Het is het leukste wat ik ooit heb gedaan,\" zei Pim. Een familie die goed gegeten heeft en niemand achter zich heeft, kan best een luie dag nemen."
+  "previously": "de familie is de brekende baai uit, op heel ijs.",
+  "text": "Geen vlotten. Geen haast. Gewoon een familie in de motregen. \"Wat gaan we vandaag doen?\" vroeg Pim. \"Niks,\" zei Mama.\n\nPim had nog nooit niks gedaan. Hij ging liggen. Hij keek naar de lucht. Hij snuffelde aan één plas. \"En?\" vroeg Koen. \"Het is het leukste wat ik ooit heb gedaan.\"\n\nRoddelraaf landde. \"Nieuws! De Pochpoten zitten op een vlot in een smeltplas. Ze roepen dat ze het zo wilden.\" Lisa sloeg haar lijstje open. \"Morgen nog één stuk. Dan zijn we er.\""
  },
  {
   "date": "2027-06-07",
@@ -153,7 +159,8 @@
    "of": 12
   },
   "title": "Zwemles",
-  "text": "Mama stapte in een grote smeltplas, diep genoeg om te peddelen. Ze zwom naar de overkant.\n\nKoen ging er meteen in, want de wind maakte rimpels en hij wilde weten hoe. Pim ging er achter Koen in, want Koen.\n\n\"Poten wijd!\" riep Koen. \"IJsberen hebben een beetje zwemvlies tussen hun tenen. Ingebouwde zwemvliezen.\"\n\nLisa liep om de plas heen en wachtte droog aan de overkant. \"Jullie zijn laat,\" zei ze toen ze eruit klommen."
+  "previously": "nog één dag lopen naar het vaste ijs, maar er ligt een grote plas in de weg.",
+  "text": "Een smeltplas zo groot als een meer. Mama stapte erin en zwom naar de overkant. Koen ging er meteen in. \"Poten wijd! IJsberen hebben een beetje zwemvlies tussen hun tenen. Ingebouwde zwemvliezen.\" Pim ging er achter Koen in, want Koen.\n\nLisa liep om de plas heen, telde haar stappen en wachtte droog aan de overkant. \"Tweehonderd stappen. Jullie zijn laat.\"\n\nMidden in de plas dreef een klein vlot. Daarop zaten de Pochpoten. \"Wij zwemmen niet,\" zei Moeder Pochpoot. \"Wij wachten.\" Koen zwom erheen en duwde ze, plons, naar de kant."
  },
  {
   "date": "2027-06-08",
@@ -170,11 +177,12 @@
    "day": 12,
    "of": 12
   },
-  "title": "Regendag binnen",
-  "text": "Er waaide een harde wind binnen, met mist en regen. Regen op het ijs in juni is niet leuk: regen is warmer dan sneeuw, dus het ijs smelt sneller.\n\nDe familie had een plan: een kuil, een hoop, een lang dutje. Pim in het midden, warm als een geroosterde boterham. Lisa en Mama om hem heen als een dekbed.\n\nKoen zat aan de rand, neus in de wind. \"Regendruppels tellen,\" zei hij.\n\n\"Hoeveel?\" vroeg Pim. \"Veel,\" zei Koen. \"Ik rond het af.\"",
+  "title": "Feest in de regen",
+  "previously": "de familie is aan de overkant, en zelfs de Pochpoten zijn droog.",
+  "text": "Harde wind, mist en regen. Regen is warmer dan sneeuw, dus het ijs smelt sneller. Maar hier lag het vaste ijs, dik en heel.\n\nLisa had het ademgat gisteren al genoteerd. Koen rook aan de wind. \"Benedenwinds. Nu.\" Mama wachtte bij het gat. PLONS, KRAK! Feest in de regen!\n\nIedereen at in een kuil, Pim in het midden, warm als een geroosterde boterham. De Pochpoten kregen een hapje, als bedankje voor niks. Snorrebaas dreef heel ver weg voorbij op zijn vlot. \"Mijn regen,\" bromde hij. Niemand sprak hem tegen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Harde wind daarbuiten. Koen tegen de wind: 1–19. Naar boven afgerond."
    }
   ]

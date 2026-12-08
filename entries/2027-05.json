@@ -703,10 +703,10 @@
    "opens": true
   },
   "title": "Koens verband",
-  "text": "Koens poot was bijna beter. Pim wilde toch helpen.\n\nHij bracht zeewier. Hij wikkelde het om Koens poot. Het viel eraf. Hij wikkelde het opnieuw. Het viel er weer af.\n\n\"Pim,\" zei Koen vriendelijk, \"verband moet droog zijn en plakken. Zeewier is glad.\" Pim dacht na. Toen ging hij op de poot zitten. \"Zo. Nu kan het er niet meer af.\"\n\nKoen bewoog een uur lang niet. Het was, zei hij later, de beste behandeling die hij ooit had gehad.",
+  "text": "Koens poot was bijna beter. Pim wilde toch helpen. Hij wikkelde zeewier om de poot. Het viel eraf. Hij wikkelde het opnieuw. Het viel er weer af. \"Verband moet droog zijn en plakken,\" zei Koen vriendelijk. \"Zeewier is glad.\" Pim ging op de poot zitten. \"Zo. Nu kan het er niet meer af.\"\n\nToen landde Roddelraaf. \"Nieuws! De baai breekt! Overal vlotten, en wie op een vlot staat, drijft naar zee!\"\n\nLisa schreef meteen een regel op. \"Regel één: niemand op een vlot.\" Koen bewoog een uur lang niet. Het was, zei hij later, de beste behandeling die hij ooit had gehad.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Verband: medisch onverantwoord. Precies goed."
    }
   ]
@@ -727,7 +727,8 @@
    "of": 12
   },
   "title": "Springkussennacht",
-  "text": "Mama ging liggen voor een lang dutje. De welpen zagen hun kans.\n\nLisa klom erop. Mama haalde haar schouders op. Lisa gleed eraf. Koen klom erop. Mama haalde haar schouders op. Koen gleed eraf. Pim klom erop en hield zich stevig vast. \"Springkussen!\"\n\nWild spelen maakt jonge beren sterk. Het maakt moeders niet uitgerust.\n\nEindelijk rolde Mama om, heel voorzichtig, en alle drie de welpen rolden er giechelend in een hoopje af.",
+  "previously": "Roddelraaf zegt dat de baai in vlotten breekt.",
+  "text": "Mama ging liggen voor een lang dutje. De welpen zagen hun kans. Lisa klom erop. Mama haalde haar schouders op. Lisa gleed eraf. Koen klom erop. Koen gleed eraf. Pim hield zich stevig vast. \"Springkussen!\"\n\nVerderop sprongen de Pochpoten van het ene losse vlot op het andere. \"Wij zijn niet bang voor vlotten!\" riep Moeder Pochpoot. \"Vlotten zijn bang voor ons!\"\n\n\"Regel één,\" zei Lisa streng tegen Pim. \"Regel één,\" zei Pim, en hij sprong nog één keer op Mama. Wild spelen maakt jonge beren sterk. Het maakt moeders niet uitgerust.",
   "event": {
    "kind": "update",
    "title": "Zo'n 580 km in mei; alle vier gezond sinds de 21e"
@@ -749,7 +750,8 @@
    "of": 12
   },
   "title": "De stille hoop",
-  "text": "Na al dat lopen en springen een rustige dag. De familie rustte op een hoopje op het ijs.\n\nPim in het midden. Koens zere poot bovenop. Lisa wakker met één oog. Mama in slaap met allebei.\n\n\"Lisa,\" fluisterde Pim, \"waarom houd jij één oog open?\" \"Dienst,\" fluisterde Lisa. \"Mag ik ook één oog openhouden?\"\n\n\"Ja,\" zei Lisa. Pim probeerde het. Hij viel in slaap met allebei dicht.",
+  "previously": "de Pochpoten springen van vlot naar vlot, en Lisa heeft regel één.",
+  "text": "Een rustige dag. De familie lag op een hoopje. Pim in het midden. Koens zere poot bovenop. Lisa wakker met één oog. Mama in slaap met allebei.\n\n\"Lisa,\" fluisterde Pim, \"waarom houd jij één oog open?\" \"Dienst. Het ijs kraakt meer dan gisteren.\" Koen luisterde ook. \"Kraken is ijs dat buigt. Buigen is bijna breken.\"\n\n\"Mag ik ook één oog openhouden?\" \"Ja,\" zei Lisa. Pim probeerde het. Hij viel in slaap met allebei dicht.",
   "photos": [
    {
     "src": "/photos/2027-05-30-1-0eff3630f98c2746.webp",
@@ -773,10 +775,11 @@
    "of": 12
   },
   "title": "Vlotten in zicht!",
-  "text": "Eind mei begon het ijs bij de kust in schotsen te breken: grote platte vlotten van ijs die drijven en wegdrijven.\n\n\"Gevaar,\" zei Lisa. \"Drijvende grond.\" \"Interessant,\" zei Koen. \"IJs drijft omdat bevroren water lichter is dan vloeibaar water.\"\n\n\"VLOTTEN!\" zei Pim. \"Net een pretpark!\"\n\nMama keek naar hen alle drie en zuchtte de zucht van een moeder die weet hoe juni gaat worden.",
+  "previously": "het ijs kraakt, en Lisa houdt de wacht.",
+  "text": "Bij de rand brak het ijs in schotsen: grote platte vlotten die drijven. \"Gevaar,\" zei Lisa. \"Drijvende grond.\" \"IJs drijft omdat bevroren water lichter is dan vloeibaar water,\" zei Koen.\n\n\"VLOTTEN!\" zei Pim. \"Net een pretpark!\" Hij zette één poot op een vlot, om te voelen. Toen twee. Toen vier.\n\nKrak. Het vlot schoof los. Langzaam, heel langzaam, dreef Pim weg. Hij zwaaide. \"Kijk! Ik vaar!\" Lisa keek. Koen keek. Mama stond op. Morgen meer!",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Mei: Koen tegen de wind 1–18. Koen, dapper op drie poten."
    }
   ]
