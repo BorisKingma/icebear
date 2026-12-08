@@ -71,7 +71,8 @@ test('every post is one small story: 40 to 90 words, short paragraphs, no markdo
   // Tilly introduces herself on day 1, and Maren stays in the story as the scientist.
   assert.match(ENTRIES[0].text, /Tilly (Snowgrass|Sneeuwgras)/);
   const avg = ENTRIES.reduce((s, e) => s + words(e.text), 0) / ENTRIES.length;
-  assert.ok(avg >= 50 && avg <= 85, `${Math.round(avg)} words a day on average`);
+  // §24 lets an album page run to about 150 words, so the year's average may rise a little above §15's 90.
+  assert.ok(avg >= 50 && avg <= 100, `${Math.round(avg)} words a day on average`);
   // Maren's old first-person diary lines do not come back: "I have decided", "my coffee", "my notebook".
   const maren = ENTRIES.filter((e) => /\bI am Maren\b|\bmy (notebook|coffee)\b|\bI have decided\b/.test(e.text)).map((e) => e.date);
   assert.deepEqual(maren, [], 'Tilly tells it, not Maren');

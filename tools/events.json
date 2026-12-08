@@ -810,17 +810,21 @@
    "kind": "event",
    "title": "Achter in de fjord, waar het ijs begint; een rustfeest"
   },
+  "2027-09-03": {
+   "kind": "event",
+   "title": "Roddelraaf: er ligt al ijs bij de Pochpoten (niet waar)"
+  },
   "2027-09-06": {
    "kind": "event",
    "title": "Sam jaagt een uur lang meeuwen van een hoop kelp"
   },
   "2027-09-12": {
    "kind": "event",
-   "title": "60,7 km naar het westen, alsof ze de boot hoorden"
+   "title": "60,7 km naar het westen, achter Sam aan"
   },
   "2027-09-13": {
    "kind": "event",
-   "title": "Sam wacht veertig minuten, en de walrus is van hem"
+   "title": "Sam wacht op Snorrebaas' snurk en komt er stil langs"
   },
   "2027-09-14": {
    "kind": "event",
@@ -838,9 +842,17 @@
    "kind": "update",
    "title": "Pim en Koen klimmen op hun moeder, zeker weten"
   },
+  "2027-09-22": {
+   "kind": "event",
+   "title": "Noorderlicht vanuit de lage kuil, precies volgens plan"
+  },
   "2027-09-24": {
    "kind": "update",
    "title": "Heen en weer langs de kust; de donderdagarend een dag laat"
+  },
+  "2027-09-26": {
+   "kind": "event",
+   "title": "Noorderlichtfeest; Pim geeft Koen een kiezel"
   },
   "2027-09-27": {
    "kind": "update",

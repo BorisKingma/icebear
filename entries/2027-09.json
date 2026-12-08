@@ -73,14 +73,18 @@
    "of": 12,
    "opens": true
   },
-  "title": "Een tuin voor muizen",
-  "text": "De familie liep door een breed bruin dal. Een kronkelende rivier. Lage grijze heuvels. Niks te eten.\n\n\"Waarom zijn alle plantjes zo klein?\" vroeg Pim. \"Dit is toendra,\" zei Koen. \"Land dat te koud is voor bomen. Alles groeit laag en klein.\"\n\n\"Net een tuin voor muizen,\" zei Pim. \"Vooral voor lemmingen,\" zei Koen.\n\nPim ging liggen en keek naar een bloemetje zo groot als zijn klauw. \"Het is een heel mooie tuin,\" zei hij beleefd.",
+  "title": "Roddelraaf weet het zeker",
+  "text": "De familie lag in een breed bruin dal. \"Een tuin voor muizen,\" zei Pim. \"Toendra,\" zei Koen. \"Land dat te koud is voor bomen. Alles groeit laag en klein.\"\n\nToen landde Roddelraaf op een steen. \"Nieuws! Nieuws! Er ligt al ijs bij de kaap van de Pochpoten! Wie het eerst komt, krijgt de beste zeehondengaten! De beste!\"\n\nLisa sloeg haar dossier open. \"Twee september: zee open. Geen ijs.\" \"De zee is nog veel te warm,\" zei Koen. \"Zout water moet heel koud worden voor het bevriest.\" \"Dus het is een smoesje,\" zei Lisa. \"Maar voor wie?\"\n\nVer weg, over de heuvels, stoof een witte stip voorbij. Heel snel.",
   "photos": [
    {
     "src": "/photos/2027-09-03-1-67d094f8bdbba0a5.webp",
     "caption": "Het zomerland van de familie: bruine toendra, een kronkelrivier, en bloemetjes zo groot als een klauw. Een tuin voor lemmingen."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Roddelraaf: er ligt al ijs bij de Pochpoten (niet waar)"
+  }
  },
  {
   "date": "2027-09-04",
@@ -98,7 +102,8 @@
    "of": 12
   },
   "title": "Waar slaapt Pim?",
-  "text": "Beren op het land krabben ondiepe bedden in de grond. Dat van Lisa was netjes en vierkant. Dat van Koen keek naar de wind.\n\nPim begon te graven. Krab, krab. Toen verveelde hij zich halverwege en ging er toch in liggen. \"Klaar.\"\n\n\"Dat is geen bed, dat is een krasje,\" zei Lisa. \"Het is een bed-achtig,\" zei Pim.\n\nDie nacht sliep Pim waar hij neerplofte. Lisa verschoof hem als hij in de weg lag. Twee keer."
+  "previously": "Roddelraaf zegt dat er al ijs ligt bij de kaap van de Pochpoten, en dat klopt niet.",
+  "text": "Beren op het land krabben ondiepe bedden in de grond. Dat van Lisa was netjes en vierkant. Dat van Koen lag precies met de rug naar de wind. \"Zo blaast het er niet in,\" zei hij.\n\nPim begon te graven. Krab, krab. Halverwege verveelde hij zich en ging er toch in liggen. \"Klaar.\" \"Dat is geen bed, dat is een krasje,\" zei Lisa. \"Het is een bed-achtig,\" zei Pim.\n\n\"Wachten tot iets af is,\" zei Lisa, en ze schreef het op. \"Moeilijk. Ook voor kleine beren.\" Ze had geen idee hoe moeilijk het voor grote beren was."
  },
  {
   "date": "2027-09-05",
@@ -116,7 +121,8 @@
    "of": 12
   },
   "title": "Neus onder het dekbed",
-  "text": "Natte sneeuw voor zonsopgang. De familie kroop tegen elkaar aan: Mama met haar neus onder een poot, Lisa en Pim tegen haar aan gedrukt.\n\n\"Waarom verstop je je neus, Mama?\" vroeg Pim.\n\n\"De neus is een van de weinige stukjes zonder dikke vacht,\" zei Koen. \"Dus die wordt het eerst koud.\"\n\nPim stopte zijn neus onder zijn poot. Toen zag hij niks meer. \"Mama? Waar is iedereen?\" \"Op dezelfde plek,\" zei Mama."
+  "previously": "Lisa noteert dat wachten moeilijk is, ook voor kleine beren.",
+  "text": "Natte sneeuw voor zonsopgang. Mama legde haar neus onder een poot. \"Waarom verstop je je neus?\" vroeg Pim.\n\n\"De neus is een van de weinige stukjes zonder dikke vacht,\" zei Koen. \"Dus die wordt het eerst koud.\" Pim stopte zijn neus onder zijn poot. Toen zag hij niks meer. \"Mama? Waar is iedereen?\" \"Op dezelfde plek,\" zei Mama.\n\nKoen tilde zijn neus nog één keer op. \"Er komt iemand aan,\" zei hij. \"Iemand die heel hard rent. En heel lang niet heeft gewacht.\""
  },
  {
   "date": "2027-09-06",
@@ -134,10 +140,11 @@
    "of": 12
   },
   "title": "Sam tegen de meeuwen",
-  "text": "Verderop op het strand vond Sam een hoop zeewier vol meeuwen.\n\nSam rende op ze af. De meeuwen gingen omhoog. Sam stopte. De meeuwen kwamen naar beneden. Sam rende weer. Omhoog. Stop. Omlaag. Rennen. Bijna een uur lang.\n\n\"Wat doet hij?\" vroeg Pim. \"Sporten, denk ik,\" zei Koen.\n\nEindelijk vond Sam een oude vis in het zeewier en keek heel tevreden. De meeuwen hadden zitten wachten tot hij hem met rust zou laten.",
+  "previously": "Koen ruikt iemand die heel hard aan komt rennen.",
+  "text": "Daar was Sam. \"Hoi! Ijs bij de kaap! Ik ga erheen! Nu!\" Maar eerst zag hij een hoop zeewier vol meeuwen. Sam rende. De meeuwen gingen omhoog. Sam stopte. De meeuwen kwamen omlaag. Bijna een uur lang.\n\n\"Rennen kost vet,\" zei Koen. \"En op het land is vet je enige eten.\" Lisa telde de rondjes. \"Zesendertig keer gerend. Nul meeuwen.\"\n\nEindelijk vond Sam een oude vis in het zeewier en keek heel tevreden. Lisa klapte haar dossier dicht. \"Nieuw plan,\" zei ze. \"We leren Sam wachten. Voordat hij al zijn vet aan een gerucht uitgeeft.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam is er. Sam rent. Sam eet een vis. Sam is een werkwoord."
    }
   ],
@@ -162,10 +169,11 @@
    "of": 12
   },
   "title": "De heuvels zetten een muts op",
-  "text": "De familie werd wakker en de heuvels waren wit. Daaronder was de zee donker en open.\n\n\"Sneeuw op de heuvels maar geen ijs op de zee?\" vroeg Lisa.\n\n\"Land koelt veel sneller af dan de oceaan,\" zei Koen. \"Dus de sneeuw komt weken eerder op de heuvels dan het ijs op de zee.\"\n\nToen waaide er storm binnen. Ze lagen in een kuil, sneeuw op hun rug als glazuur. Koen stak één keer zijn neus naar buiten, om te controleren.",
+  "previously": "de tweeling wil Sam leren wachten.",
+  "text": "De familie werd wakker en de heuvels waren wit. De zee daaronder was nog donker en open. \"Zie je wel,\" zei Koen. \"Land koelt veel sneller af dan de oceaan. Sneeuw op de heuvels betekent nog lang geen ijs op zee.\"\n\nToen waaide er storm binnen. \"Les één,\" zei Lisa tegen Sam. \"Een storm wacht je uit.\" \"Hoe lang?\" \"Tot hij op is.\" Sam zuchtte heel diep.\n\nZe lagen in een kuil, sneeuw op hun rug als glazuur. Koen stak één keer zijn neus naar buiten, om te controleren. Sam elf keer.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–25. Eén keer gecontroleerd. Eén keer was genoeg."
    }
   ],
@@ -191,8 +199,9 @@
    "day": 6,
    "of": 12
   },
-  "title": "Eerste sneeuw, eerste glijpartij",
-  "text": "De ochtend na de storm was helder en sprankelend. Verse sneeuw op een steile helling!\n\nPim ging als eerste naar beneden. Joehoe! Koen was het snelst. \"Buiken glijden beter dan poten,\" zei hij. \"Minder wrijving.\"\n\nLisa stond boven. \"Iemand moet controleren of de helling veilig is,\" zei ze. Ze controleerde het. Joehoe!\n\nToen controleerde ze het nog een keer. En nog een keer. En nog een keer. \"Heel veilig,\" zei ze uiteindelijk, onder de sneeuw."
+  "title": "In de rij voor de glijbaan",
+  "previously": "Sam heeft een hele storm uitgewacht, met moeite.",
+  "text": "De ochtend na de storm was helder. Verse sneeuw op een steile helling! \"Les twee,\" zei Lisa. \"Wachten op je beurt.\" Ze maakte een rooster: Pim, Koen, Lisa, Sam.\n\nPim ging. Joehoe! Koen ging op zijn buik. \"Minder wrijving dan op je poten,\" zei hij. Zoef! Lisa ging, om te controleren of het veilig was.\n\nSam stond in de rij en wiebelde. Hij wiebelde nog meer. Toen was hij aan de beurt, en hij gleed het verst van allemaal. \"Wachten,\" zei hij verbaasd, onder de sneeuw. \"En dán heel hard.\""
  },
  {
   "date": "2027-09-09",
@@ -209,8 +218,9 @@
    "day": 7,
    "of": 12
   },
-  "title": "Heen en weer door de gang",
-  "text": "De familie liep de ene kant op langs de kust, en toen weer terug. \"Zijn we verdwaald?\" vroeg Pim. \"We wachten,\" zei Lisa. \"Op het ijs.\"\n\n\"IJsberen kunnen vanaf het land geen zeehonden vangen,\" zei Koen. \"We hebben zee-ijs nodig om op te staan.\"\n\n\"Waarom lopen we dan?\" \"Omdat wachten makkelijker gaat als je loopt,\" zei Lisa.\n\nHoog boven het strand kwam en ging de donderdagarend, precies op tijd. Hij wachtte nergens op."
+  "title": "De Sluipstaartjes hebben het gezien",
+  "previously": "Sam heeft geleerd te wachten op zijn beurt.",
+  "text": "Drie pluimstaarten op een rots. De Sluipstaartjes. \"Wij hebben het ijs gezien,\" fluisterden ze. \"Bij de kaap van de Pochpoten. Met onze eigen staartjes.\"\n\nSam sprong op. Lisa legde een poot op hem. \"Wat aten jullie gisteren?\" vroeg ze. \"Eh. Iets van de Pochpoten,\" zeiden de vosjes. \"Dan hebben jullie ook iets voor de Pochpoten gezegd,\" zei Koen.\n\nHoog boven het strand kwam en ging de donderdagarend, precies op tijd. Hij wachtte nergens op. Sam keek hem heel lang na."
  },
  {
   "date": "2027-09-10",
@@ -228,7 +238,8 @@
    "of": 12
   },
   "title": "Koens minst favoriete dag",
-  "text": "Een stille grijze dag. Helemaal geen wind. Koen zat op een steen en zuchtte. \"Wat is er?\" vroeg Pim.\n\n\"Niks om te bestuderen,\" zei Koen. \"Geen wind, geen golven, geen sneeuw.\"\n\nPim dacht diep na. Toen rende hij zo hard als hij kon rondjes om Koen heen. \"Wind!\"\n\nKoens vacht wapperde, een heel klein beetje. \"Dat is een heel klein windje,\" zei hij glimlachend. \"Maar het telt.\"",
+  "previously": "de Sluipstaartjes vertellen het ijsgerucht na, voor de Pochpoten.",
+  "text": "Een stille grijze dag. Helemaal geen wind. \"Niks om te bestuderen,\" zuchtte Koen. Pim rende zo hard als hij kon rondjes om hem heen. \"Wind!\" Koens vacht wapperde een heel klein beetje. \"Het telt,\" zei Koen.\n\nToen deed Koen een proef. Hij hield een poot in de zee. \"Brrr. Maar niet koud genoeg. Hier vriest nog niks.\" Lisa schreef het op.\n\nSam deed de hele dag niks. Hij zat. Hij keek naar het westen. Hij zat nog harder. \"Hij wacht,\" fluisterde Pim. \"Hij oefent,\" zei Lisa. Maar zijn poten trilden.",
   "photos": [
    {
     "src": "/photos/2027-09-10-1-7bb89c411d3527eb.webp",
@@ -251,8 +262,9 @@
    "day": 9,
    "of": 12
   },
-  "title": "De roltest",
-  "text": "De familie had een luie dag tegen een helling. Lisa had de helling gekozen. Pim testte hem.\n\nHij rolde naar beneden. \"Goede helling.\" Hij klom weer omhoog en rolde nog een keer. \"Heel goede helling.\"\n\n\"Je hoeft hem niet te testen,\" zei Lisa. \"Ik heb hem al gecontroleerd.\" \"Jouw manier is kijken,\" zei Pim. \"Mijn manier is rollen.\"\n\nKoen knikte. \"Allebei geldige methodes,\" zei hij. Pim rolde een derde keer naar beneden, voor de wetenschap."
+  "title": "Sporen naar het westen",
+  "previously": "Sam oefende de hele dag met wachten, maar zijn poten trilden.",
+  "text": "'s Ochtends was Sams plek leeg. Alleen grote sporen, recht naar het westen. \"Naar de kaap van de Pochpoten,\" zei Lisa. Ze bekeek de sporen. \"Ver uit elkaar. Hij rent.\"\n\nKoen rekende. \"Tussen hier en die kaap ligt maar één pad onder de rotsen door. Het smalle strand.\" \"Van Snorrebaas,\" zei Lisa. \"En in de herfst ligt Snorrebaas daar te slapen. Dwars over het pad.\"\n\n\"Sam rent zo tegen een walrus aan,\" zei Pim. Lisa stond op. \"Dan gaan wij er ook heen. Rustig, maar wel nu.\""
  },
  {
   "date": "2027-09-12",
@@ -269,11 +281,12 @@
    "day": 10,
    "of": 12
   },
-  "title": "Alsof ze de boot hoorden",
-  "text": "Ver weg kwam er een boot langs de kust aantuffen. Mama tilde haar kop op en luisterde.\n\nToen stond de hele familie op en liep de langste wandeling van de maand. Helemaal terug de andere kant op!\n\n\"Waarom gaan we weg?\" vroeg Pim. \"Boten maken lawaai,\" zei Lisa. \"Wij houden van stilte.\"\n\n\"Mogen we er verstoppertje mee spelen?\" vroeg Pim. \"Dat doen we al,\" zei Koen.",
+  "title": "Achter Sam aan, de hele dag",
+  "previously": "Sam is naar het westen gerend, recht op het strand van Snorrebaas af.",
+  "text": "De familie liep de langste wandeling van de maand. Lisa voorop, neus in Sams sporen. \"Hier rustte hij. Twee tellen.\" Koen rekende achteraan. \"Wie zo hard rent, is moe voor de avond. Dan halen we hem in.\"\n\nPim liep in Mama's voetstappen, want die waren het grootst. Het sneeuwde nat. Niemand klaagde, behalve Pim, en die maar één keer.\n\nTegen de avond hoorden ze het. Diep. Langzaam. Als een boot met een verkoudheid. \"Snorrebaas,\" zei Koen. \"Hij snurkt.\" En voor de walrus, in het donker, zat een witte beer heel stil.",
   "event": {
    "kind": "event",
-   "title": "60,7 km naar het westen, alsof ze de boot hoorden"
+   "title": "60,7 km naar het westen, achter Sam aan"
   }
  },
  {
@@ -292,16 +305,23 @@
    "of": 12
   },
   "title": "Sam leert wachten",
-  "text": "Op het strand lag een dode walrus. Boven op de walrus zat een grote oude mannetjesbeer te eten.\n\nDaar kwam Sam. De oude Sam was erop af gestormd en weggejaagd.\n\nDeze keer ging Sam zitten. Hij wachtte. En wachtte. En wachtte. \"Is hij ziek?\" fluisterde Pim. \"Hij leert,\" fluisterde Koen.\n\nEindelijk slenterde de grote beer weg, en Sam had lunch. Grotere beren eten altijd eerst. Sam had het gezien.",
+  "previously": "de familie vond Sam vlak voor de slapende Snorrebaas.",
+  "text": "Sam zat voor de enorme walrus, klaar om over hem heen te springen. \"Niet doen,\" fluisterde Lisa. \"Ik heb het genoteerd: hij snurkt drie keer en dan draait hij zich om.\" \"En als hij draait, is het pad vrij,\" zei Koen. \"Vier tellen. Genoeg voor één beer tegelijk.\"\n\nSNORK. SNORK. SNORK. Snorrebaas draaide. Sam bleef zitten. \"Nu?\" \"Nog niet. Eerst Pim.\" Sam wachtte. Hij wachtte de hele rij af, en ging als laatste. Niemand werd wakker.\n\nAchter het strand lag de kaap van de Pochpoten. Open zee. Geen ijs. De Pochpoten zaten er zelf te wachten. Tussen de stenen vond Sam een vergeten vis. \"Wachten,\" zei hij met volle mond, \"smaakt best goed.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam is er. Sam is gaan zitten. Sam heeft geluncht."
+   }
+  ],
+  "photos": [
+   {
+    "src": "/photos/2027-09-13-1-2face0ba77a010bd.webp",
+    "caption": "Sam zit stil voor de snurkende Snorrebaas en wacht op de draai. Achterin telt de familie mee. Niemand werd wakker."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Sam wacht veertig minuten, en de walrus is van hem"
+   "title": "Sam wacht op Snorrebaas' snurk en komt er stil langs"
   }
  },
  {
@@ -324,10 +344,11 @@
    "of": 12
   },
   "title": "Kolonel Lisa wacht",
-  "text": "De familie liep langs de rotsige kust. Mama. Lisa. Pim. En Koen, een stukje erachter, dun en langzaam.\n\nLisa wachtte tot hij er was. Toen liep ze door, en wachtte weer. Lisa had geteld: wachten werkte elke keer. \"Waarom zijn we zo langzaam?\" vroeg Pim.\n\n\"Omdat we in het tempo van de familie gaan,\" zei Lisa. \"Eigenlijk,\" hijgde Koen, \"spaart een beer die langzaam loopt vet.\" \"Dan spaar ik heel veel,\" zei Pim, en hij plofte naast hem neer. Plof.\n\nPim liep de hele dag naast Koen.",
+  "previously": "geen ijs bij de kaap van de Pochpoten; het gerucht was een smoesje.",
+  "text": "Op weg terug naar de fjord liep de familie langs de rotsige kust. Mama. Lisa. Pim. En Koen, een stukje erachter, dun en langzaam. Lisa wachtte tot hij er was. Toen liep ze door, en wachtte weer. \"Eigenlijk,\" hijgde Koen, \"spaart een beer die langzaam loopt vet.\"\n\n\"Dan spaar ik heel veel,\" zei Pim, en hij plofte naast hem neer. Plof. Lisa schreef in haar dossier: wachten werkt. Bij Sam, en bij de familie.\n\n's Avonds vierden ze feest: het wachtfeest. Pim vond drie kraaiheibessen en deelde ze in vieren. Sam bleef de hele avond. Hij rende niet één keer weg. \"Statistisch opmerkelijk,\" zei Koen. \"Dank je,\" zei Sam, en hij bleef nog even.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Nieuwe regel van Kolonel Lisa: de familie loopt in Koens tempo."
    }
   ],
@@ -359,7 +380,7 @@
    "opens": true
   },
   "title": "Laat hem slapen",
-  "text": "De familie lag de hele dag in de zon. \"Koen, gaat het wel?\" vroeg Pim.\n\n\"Dun,\" zei Koen. \"Ik ben lang en ik gebruik veel energie. Maar rusten spaart vet. Elke stap die je niet zet, is vet voor later.\"\n\n\"Dan laat ik jou geen stappen zetten,\" zei Pim, en hij ging op Koens poten liggen.\n\nKoen lachte. \"Dat is het beste medicijn dat ik ooit heb gehad.\"",
+  "text": "Terug bij de fjord lag de familie de hele dag in de zon. \"Koen, gaat het wel?\" vroeg Pim. \"Dun,\" zei Koen. \"Ik ben lang en ik gebruik veel energie. Maar rusten spaart vet.\"\n\n\"Dan laat ik jou geen stappen zetten,\" zei Pim, en hij ging op Koens poten liggen. Koen lachte. \"Het beste medicijn dat ik ooit heb gehad.\"\n\nToen landde Roddelraaf. \"Nieuws! Binnenkort geeft de lucht een voorstelling! Groen en dansend! En de Pochpoten zeggen: de voorste rij is boven op de Hoge Rug. Alleen voor hen!\" Pim keek naar de Hoge Rug. Hij was heel hoog. Koen keek naar zijn eigen poten.",
   "event": {
    "kind": "update",
    "title": "Vetscores van foto's: Koen 1 tot 1,5, zij zo'n 2"
@@ -385,10 +406,11 @@
    "of": 12
   },
   "title": "Pim besluipt de zeearend",
-  "text": "De arend vloog langs de kust en landde op een rotsblok vlak naast de familie. Donderdag, natuurlijk. Hij was nog nooit zo dichtbij geweest.\n\nMama deed één oog open. Koen sliep. Lisa tilde haar kop op. Pim stond op.\n\nBuik laag sloop hij, zoals Mama naar een zeehond sluipt. Eén poot. Stilstaan. Eén poot. Stilstaan. \"Ik heb hem,\" fluisterde hij.\n\nDe arend wachtte. Toen twee langzame vleugelslagen, en weg was hij. Pim ging zitten en keek heel lang naar de lucht.",
+  "previously": "de lucht geeft een voorstelling, en de Pochpoten claimen de voorste rij.",
+  "text": "De arend vloog langs de kust en landde op een rotsblok vlak naast de familie. Donderdag, natuurlijk. Hij was nog nooit zo dichtbij geweest.\n\nPim stond op. Buik laag sloop hij, zoals Mama naar een zeehond sluipt. Eén poot. Stilstaan. Eén poot. \"Ik heb hem,\" fluisterde hij. \"Arenden kunnen bijna achter zich kijken,\" fluisterde Koen. \"Hun ogen zitten aan de zijkant.\" Lisa telde Pims stappen. \"Elf. Persoonlijk record.\"\n\nDe arend wachtte. Toen twee langzame vleugelslagen, en weg was hij. \"Hij zat op de voorste rij,\" zei Pim. \"Van míjn voorstelling.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "De arend, geland. Pim, sluipend. De arend: niet onder de indruk."
    }
   ],
@@ -418,8 +440,9 @@
    "day": 3,
    "of": 12
   },
-  "title": "Dat is niet verdrietig, dat is nadenken",
-  "text": "\"Ben je verdrietig, Pim?\" vroeg Lisa. \"Om de arend?\" Pim zat nog steeds naar de lucht te kijken. \"Nee,\" zei hij. \"Ik denk na.\"\n\n\"Waarover?\" \"Volgende donderdag,\" zei Pim. \"Volgende keer besluip ik hem van achteren.\"\n\n\"Arenden kunnen bijna achter zich kijken,\" zei Koen. \"Hun ogen zitten aan de zijkant.\"\n\n\"Dan van bovenaf,\" zei Pim. Hij was al aan het plannen."
+  "title": "Waar is de voorste rij?",
+  "previously": "Pim besloop de arend; de Pochpoten willen de Hoge Rug voor de voorstelling.",
+  "text": "\"Moeten we de Hoge Rug op?\" vroeg Pim. Lisa sloeg haar dossier open. \"Vorig jaar zag ik het noorderlicht vanaf het strand. En vanaf een heuvel. En liggend in een kuil. Overal even mooi.\"\n\nKoen dacht na. \"Het noorderlicht hangt nog veel hoger dan honderd kilometer. Een rug van een paar honderd meter maakt dan niks uit. De voorste rij is gewoon: waar geen wolk zit.\"\n\n\"En klimmen kost vet,\" zei Lisa. \"Dat hebben we niet over.\" Ze keken elkaar aan. \"Dus we zoeken een plek laag, uit de wind, met lucht zonder wolken,\" zei Koen. \"Zoekplan,\" zei Lisa."
  },
  {
   "date": "2027-09-18",
@@ -437,7 +460,8 @@
    "of": 12
   },
   "title": "De berenstapel",
-  "text": "Lichte sneeuw. De familie maakte een stapel, geen rij.\n\nMama onderop. Lisa aan de rand, één oor omhoog. Koen in het midden, waar het het warmst was. Pim bovenop, omdat hij als laatste kwam.\n\n\"In het midden kruipen helpt een dunne beer warm te blijven,\" zei Koen. \"Dat is natuurkunde.\"\n\n\"Het is bedtijd,\" zei Pim. \"Allebei,\" zei Koen, en hij deed zijn ogen dicht."
+  "previously": "de tweeling zoekt een lage, beschutte plek voor de voorstelling.",
+  "text": "Daar marcheerden de Pochpoten voorbij, de helling op. \"Wij gaan naar de voorste rij,\" riep Moeder Pochpoot. \"Omdat wij dat willen.\"\n\nDe familie bleef beneden en maakte een stapel. Mama onderop. Lisa aan de rand, één oor omhoog. Koen in het midden, waar het het warmst was. Pim bovenop, omdat hij als laatste kwam.\n\n\"In het midden kruipen helpt een dunne beer warm te blijven,\" zei Koen. \"Natuurkunde.\" Boven op de Hoge Rug gleed een wolk over de Pochpoten heen. Lisa schreef het op."
  },
  {
   "date": "2027-09-19",
@@ -455,10 +479,11 @@
    "of": 12
   },
   "title": "Stormdutje",
-  "text": "Er kwam een storm van zee, met sneeuw die opzij vloog. De familie vond vroeg een knusse geul en ging erin liggen.\n\n\"Ga je de wind niet meten, Koen?\" vroeg Pim.\n\n\"Vandaag niet,\" zei Koen. \"Stilliggen spaart vet. Vandaag bestudeer ik de binnenkant van de geul.\" \"Wat heb je gevonden?\"\n\n\"Het is warm,\" zei Koen. \"Heel belangrijke uitkomst.\" Alle vier sliepen ze door de storm heen, Koen ook.",
+  "previously": "de Pochpoten zitten boven op de Hoge Rug, in een wolk.",
+  "text": "Er kwam storm van zee. \"Welke kuil?\" vroeg Lisa. Ze had er vier geteld. Koen snoof. \"Wind uit het zuidoosten. Dus de kuil aan de noordwestkant van de heuvel. Daar komt hij niet.\"\n\nZe kropen erin. \"Ga je de wind niet meten, Koen?\" vroeg Pim. \"Vandaag niet. Vandaag bestudeer ik de binnenkant van de kuil. Uitkomst: warm.\"\n\nBoven op de Hoge Rug hoorden ze het gebulder. Hoeoeoe! \"Daar zit de voorste rij,\" zei Pim. \"Van de storm,\" zei Lisa.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–26. Liggen telt mee."
    }
   ]
@@ -479,7 +504,8 @@
    "of": 12
   },
   "title": "Pim neemt de natte route",
-  "text": "Na de storm een echt dagje uit. Overal beekjes.\n\nLisa was als eerste aan de overkant van elk beekje. Koen sprong over waar het het smalst was. \"Kortste sprong, minste moeite.\"\n\nPim stond IN elk beekje. Plons, plons, plons, schudden. \"Er is ook een droge weg, Pim,\" zei Lisa.\n\n\"Weet ik,\" zei Pim. \"Maar in de natte weg zitten vissen.\" Er zaten geen vissen. Hij keek toch, in elk beekje."
+  "previously": "de familie sliep de storm uit in Koens kuil; de Pochpoten niet.",
+  "text": "Na de storm overal beekjes. Lisa was als eerste aan de overkant. Koen sprong waar het het smalst was. \"Kortste sprong, minste moeite.\"\n\nPim stond IN elk beekje. Plons, plons, schudden. \"Er zitten vissen in,\" zei hij. \"Dat zeiden de Sluipstaartjes.\" Lisa keek om. Drie pluimstaarten giechelden achter een steen.\n\nEr zaten geen vissen. Wel kwamen de Pochpoten de helling af, druipend en mopperend. \"Wij komen naar beneden,\" zei Moeder Pochpoot, \"omdat wij dat willen.\" Pim keek toch, in elk beekje."
  },
  {
   "date": "2027-09-21",
@@ -497,7 +523,8 @@
    "of": 12
   },
   "title": "De Mamaberg beklimmen",
-  "text": "Een rustdag met natte sneeuw. Mama lag stil. Toen: een schokje. Toen een grotere.\n\nPim klom op Mama's rug. Koen klom erop om hem eraf te duwen. Pim hield zich vast als een sticker.\n\n\"Koen!\" zei Lisa. \"Je klimt!\" \"Ik ben goed genoeg om te stoeien,\" zei Koen. \"Dat is een uitstekend teken.\"\n\nMama deed haar ogen niet eens open. Moeders hebben daar een speciaal talent voor.",
+  "previously": "de Pochpoten zijn druipend van de Hoge Rug gekomen.",
+  "text": "Een rustdag met natte sneeuw. Mama lag stil. Pim klom op haar rug. Koen klom erop om hem eraf te duwen. Pim hield zich vast als een sticker.\n\n\"Koen!\" zei Lisa. \"Je klimt!\" \"Ik ben sterk genoeg om te stoeien,\" zei Koen. \"Dat is een uitstekend teken.\" Lisa schreef in haar dossier: Koen, klimt weer. Eerste keer deze maand.\n\nMama deed haar ogen niet eens open. Moeders hebben daar een speciaal talent voor. Die avond trok de lucht helemaal open. Geen wolk. \"Vannacht,\" zei Koen.",
   "event": {
    "kind": "update",
    "title": "Pim en Koen klimmen op hun moeder, zeker weten"
@@ -519,10 +546,11 @@
    "of": 12
   },
   "title": "De lucht geeft een voorstelling",
-  "text": "Toen het donker was, begon de lucht te bewegen. Een lichtgroene boog, toen gordijnen, die openvouwden en dichtvouwden boven het water.\n\n\"Wat IS dat?\" fluisterde Pim.\n\n\"Noorderlicht,\" zei Koen. \"Piepkleine deeltjes die van de zon worden weggeblazen, botsen hoog boven ons tegen de lucht en laten hem gloeien.\"\n\n\"Moet ik ons ertegen beschermen?\" vroeg Pim. \"Het is heel ver weg,\" zei Lisa. Pim hield toch de wacht. Mama sliep er dwars doorheen.",
+  "previously": "Koen is weer sterk genoeg om te stoeien, en de lucht is helder.",
+  "text": "Toen het donker was, begon de lucht te bewegen. Een lichtgroene boog, toen gordijnen, die openvouwden en dichtvouwden boven de fjord. \"Wat IS dat?\" fluisterde Pim.\n\n\"Noorderlicht,\" zei Koen. \"Piepkleine deeltjes van de zon botsen hoog boven ons tegen de lucht en laten hem gloeien.\" \"En wij liggen op de voorste rij,\" zei Lisa. \"Laag, uit de wind, geen wolk. Precies volgens plan.\"\n\nBoven op de Hoge Rug riep iemand: \"Wij zien het ook! Omdat wij dat willen!\" Maar daar hing weer een wolk. Pim hield de wacht. Mama sliep er dwars doorheen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa zou het noorderlicht keuren. Koen zou het uitleggen."
    }
   ],
@@ -531,7 +559,11 @@
     "src": "/photos/2027-09-22-1-5a1467f0a49d420e.webp",
     "caption": "Het eerste noorderlicht van de herfst, groen dansend boven de baai. Koude vingers. Helemaal de moeite waard."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Noorderlicht vanuit de lage kuil, precies volgens plan"
+  }
  },
  {
   "date": "2027-09-23",
@@ -549,10 +581,11 @@
    "of": 12
   },
   "title": "Laten zitten door een arend",
-  "text": "Donderdag. Pim zat op een rots, klaar om de arend van bovenaf te besluipen.\n\nHij wachtte. En wachtte. Geen arend. Alleen meeuwen. \"Misschien is hij het vergeten,\" zei Pim.\n\n\"Veel arenden vliegen in de herfst naar het zuiden,\" zei Koen. \"Misschien maakt hij zich klaar.\"\n\nOndertussen stak er een harde wind op. Koen ging er even in staan. Toen ging hij liggen. Toen ging hij weer staan. Sommig onderzoek kan niet wachten.",
+  "previously": "de familie zag het noorderlicht vanuit hun lage kuil; de Pochpoten zaten in een wolk.",
+  "text": "Donderdag. Pim zat op een rots, klaar om de arend van bovenaf te besluipen. Hij wachtte. Geen arend. Alleen meeuwen.\n\nWel kwam Roddelraaf. \"De Pochpoten zeggen: de voorstelling telde niet! Ze willen er nog een! Op hún rug!\" \"De lucht is van niemand,\" zei Lisa. \"Wolken ook niet,\" zei Koen.\n\nEr stak een harde wind op. Koen ging erin staan. Toen ging hij liggen. Toen weer staan. \"Zo sterk ben ik weer,\" zei hij. Sommig onderzoek kan niet wachten.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–27. Hij ging er expres in staan."
    }
   ]
@@ -573,10 +606,11 @@
    "of": 12
   },
   "title": "Je bent te laat!",
-  "text": "Vrijdagochtend, en daar was de arend, cirkelend boven de familie.\n\n\"Je bent te laat!\" riep Pim. De arend keek op hem neer. Hij zei geen sorry. Dat doet hij nooit.\n\n\"Donderdagarend op een vrijdag,\" zei Lisa, en ze schreef het in haar dossier. \"Alweer.\"\n\n\"Hij had vast een goede reden,\" zei Koen. \"Zoals?\" vroeg Pim. Koen dacht na. \"Arendenzaken,\" zei hij.",
+  "previously": "de Pochpoten willen een tweede voorstelling, en de arend kwam niet.",
+  "text": "Vrijdagochtend, en daar was de arend, cirkelend boven de familie. \"Je bent te laat!\" riep Pim. De arend zei geen sorry. Dat doet hij nooit.\n\n\"Donderdagarend op een vrijdag,\" zei Lisa, en ze schreef het in haar dossier. \"Alweer.\" \"Hij had vast een goede reden,\" zei Koen. \"Zoals?\" Koen dacht na. \"Arendenzaken.\"\n\nPim keek omhoog. \"Misschien zag hij gisteren ook het noorderlicht. En sliep hij uit.\" Koen knikte langzaam. \"Geldige theorie.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Donderdagarend: vrijdag. Geen briefje van zijn ouders."
    }
   ],
@@ -601,7 +635,8 @@
    "of": 12
   },
   "title": "Koen, op windkracht",
-  "text": "Weer een heel lange wandeling. Zonnig, met een koude wind. Koens favoriet.\n\nHij liep de hele weg met zijn neus omhoog en las de bries. \"Koud uit het noorden. De zee is nog te warm om te bevriezen.\"\n\n\"Waarom?\" vroeg Pim. \"Zout water moet kouder worden dan zoet water voordat het ijs wordt,\" zei Koen.\n\nLisa zag dat Koen vandaag voorop liep. Ze zei niks. Ze glimlachte alleen."
+  "previously": "de arend kwam een dag te laat; de lucht wordt weer helder.",
+  "text": "Een lange wandeling, zonnig, met een koude wind. Koens favoriet. Hij liep de hele weg met zijn neus omhoog. \"Koud uit het noorden. Maar de zee is nog te warm om te bevriezen. Zout water moet kouder worden dan zoet water.\"\n\nLisa liet hem voorop lopen. Ze zei niks. Ze schreef alleen: Koen, voorop. Twaalf kilometer.\n\nAchter hen stonden de Pochpoten op de Hoge Rug, al klaar voor vannacht. \"Zullen we ze roepen?\" vroeg Pim. \"Morgen,\" zei Lisa. \"Een feest is beter met gasten.\""
  },
  {
   "date": "2027-09-26",
@@ -618,8 +653,19 @@
    "day": 12,
    "of": 12
   },
-  "title": "Pims kleine rondje",
-  "text": "Een luie dag. Pim stond op. \"Ben zo terug.\"\n\nHij liep weg om iets te bekijken. Een steen. Een veer. De geur van de hele kust in één grote snuffel. Toen liep hij terug.\n\n\"Wat heb je gevonden?\" vroeg Lisa. Pim deed zijn bek open. Er viel een kiezel uit. \"Schat.\"\n\nKoen bestudeerde hem zorgvuldig. \"Graniet. Heel oud. Uitstekende vondst.\" Pim legde hem bij zijn verzameling, naast de veer."
+  "title": "Noorderlichtfeest",
+  "previously": "de lucht wordt helder voor een tweede voorstelling.",
+  "text": "Een luie dag. Pim liep een klein rondje en kwam terug met iets in zijn bek. Er viel een kiezel uit. \"Schat. Voor Koen. Omdat hij weer sterk is.\" Koen bestudeerde hem. \"Graniet. Heel oud. Uitstekende vondst.\"\n\nDie nacht vierden ze feest, het noorderlichtfeest. Geen snacks, wel een kuil vol beren en een lucht vol groen. Lisa riep naar de Hoge Rug: \"Hier is plek! Laag, uit de wind!\"\n\nDe Pochpoten kwamen naar beneden. Niet omdat ze het wilden, zeiden ze. Gewoon, omdat het kon. Ze lagen er de hele nacht. \"Statistisch opmerkelijk,\" zei Koen, en hij legde zijn kiezel naast zijn poot.",
+  "photos": [
+   {
+    "src": "/photos/2027-09-26-1-c2212e1c007e2b4a.webp",
+    "caption": "Noorderlichtfeest in de lage kuil: vier neuzen omhoog, Pims kiezel voor Koen. Op de rug in de verte kijken de Pochpoten mee."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Noorderlichtfeest; Pim geeft Koen een kiezel"
+  }
  },
  {
   "date": "2027-09-27",
