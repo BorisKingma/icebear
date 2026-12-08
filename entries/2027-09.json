@@ -15,7 +15,8 @@
    "of": 12
   },
   "title": "De langste wandeling, zonder snacks",
-  "text": "Mama stond op, snoof de lucht op en liep het land in. Over de heuvels. Door een rivier. Door nog een rivier.\n\n\"Waar gaan we heen?\" vroeg Pim, druipend.\n\n\"Ergens heen,\" zei Mama. \"Is het ver?\" \"Ja.\"\n\nLisa koos voorop de weg. Koen liep achteraan, neus in de lucht. Pim bekeek elke rivier van binnenuit. Ze liepen de hele dag zonder één snack. \"Ik ben nog nooit zo ver geweest,\" zei Pim trots, en hij viel staand in slaap.",
+  "previously": "de Pochpoten wachten bij hun kaap; de familie gaat de fjord in.",
+  "text": "Mama stond op, snoof de lucht op en liep. Over de heuvels. Door een rivier. Door nog een rivier. \"Waar gaan we heen?\" vroeg Pim, druipend. \"Naar waar het ijs begint,\" zei Lisa.\n\nLisa koos voorop de weg, langs de bergen die ze had geteld. Koen liep achteraan, neus in de noordenwind. \"Kouder,\" zei hij bij elke heuvel. \"Nog kouder. Goed zo.\"\n\nZe liepen de hele dag zonder één snack. \"Ik ben nog nooit zo ver geweest,\" zei Pim trots, en hij viel staand in slaap.",
   "event": {
    "kind": "event",
    "title": "50,7 km landinwaarts op één dag: de familie gaat wandelen"
@@ -37,13 +38,18 @@
    "of": 12
   },
   "title": "Gefeliciteerd, blog!",
-  "text": "Een luie dag in het bed. Vier beren, plat als pannenkoeken. Toen: BOEM. Er landde iets op Mama. \"Wie was dat?\" vroeg Mama, ogen dicht.\n\n\"Ik niet,\" zei Koen. \"Ik had de sprong eerst uitgerekend.\"\n\n\"Ik niet,\" zei Lisa. \"Ik had eerst toestemming gevraagd.\" \"Ik!\" zei Pim blij, van bovenaf.\n\nDe donderdagarend vloog over, precies op tijd. Vandaag een jaar geleden begon dit verhaal met twee welpen. Nu zijn het er drie.",
+  "previously": "de familie liep de hele dag de fjord in.",
+  "text": "Achter in de fjord stroomde een rivier in stil water. De noordenwind kwam koud van de bergen. \"Hier,\" zei Lisa. \"Mijn dossier.\" \"Zoet water, koude wind,\" zei Koen. \"Mijn som.\" Hier zou het eerste ijs komen.\n\nToen vierden ze feest. Een luie dag, vier beren plat als pannenkoeken. BOEM. Er landde iets op Mama. \"Wie was dat?\" vroeg Mama, ogen dicht. \"Ik niet,\" zei Koen. \"Ik had de sprong eerst uitgerekend.\" \"Ik!\" zei Pim blij, van bovenaf.\n\nDe donderdagarend vloog over, precies op tijd. Vandaag een jaar geleden begon dit verhaal met twee welpen. Nu zijn het er drie.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Donderdagarend: aanwezig. Een jaar vol donderdagen."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Achter in de fjord, waar het ijs begint; een rustfeest"
+  }
  },
  {
   "date": "2027-09-03",
