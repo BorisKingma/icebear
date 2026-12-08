@@ -519,8 +519,12 @@
    "of": 12,
    "opens": true
   },
-  "title": "In het tempo van de familie",
-  "text": "De familie liep langzaam terug langs de kust, met zo nu en dan een stop. \"Waarom zo langzaam?\" vroeg Pim.\n\n\"Haasten kost veel meer energie,\" zei Koen. \"Een dunne beer spaart vet door langzaam te gaan. Ik heb het tempo uitgerekend.\"\n\n\"En wij lopen in Koens tempo,\" zei Lisa. \"Een familie gaat zo snel als de langzaamste.\"\n\nDonderdag, en geen arend. \"Misschien loopt hij ook langzaam,\" zei Pim."
+  "title": "De grote stoeiwedstrijd",
+  "text": "Op de terugweg van het fjord landde Roddelraaf op een steen. \"Nieuws! De Pochpoten houden een stoeiwedstrijd! Wie wint, krijgt de beste plek aan de kop van het fjord. Als het ijs komt!\"\n\n\"Hun kampioen is de grootste Pochpoot,\" zei Roddelraaf. \"En de jouwe?\" Iedereen keek naar Lisa. Lisa keek naar Koen. \"De Professor,\" zei ze.\n\n\"Ik ben nog dun,\" zei Koen. \"Dun is geen nee,\" zei Lisa. \"Dun is een gegeven. Daar maken we een plan mee.\" Donderdag, en geen arend. \"Misschien loopt hij ook langzaam,\" zei Pim.",
+  "event": {
+   "kind": "event",
+   "title": "Roddelraaf: de Pochpoten houden een stoeiwedstrijd"
+  }
  },
  {
   "date": "2027-10-22",
@@ -538,10 +542,11 @@
    "of": 12
   },
   "title": "Arendentijd",
-  "text": "Een dag te laat kwamen er brede vleugels over de kaap en een witte staart, zwevend langs de kust als iemand die precies weet welke dag het is en het niks kan schelen.\n\n\"Je bent te laat!\" riep Pim.\n\n\"Hij leeft op arendentijd,\" zei Lisa, en ze schreef het in haar dossier. \"Wat is arendentijd?\"\n\n\"Wanneer de arend er zin in heeft,\" zei Koen. Arenden hebben heel scherpe ogen. Hun manieren zijn minder scherp.",
+  "previously": "Koen moet stoeien tegen de grootste Pochpoot.",
+  "text": "Een dag te laat kwamen er brede vleugels over de kaap, en een witte staart. \"Je bent te laat!\" riep Pim. \"Hij leeft op arendentijd,\" zei Lisa, en ze schreef het in haar dossier.\n\nToen begon de training. \"Eerst de gegevens,\" zei Lisa. \"Ik heb het hele jaar met Pim gestoeid. Ik weet welke grepen werken.\" \"Eerst de natuurkunde,\" zei Koen. \"Wie laag staat, valt niet om.\"\n\nDe arend keek van bovenaf toe, als het hoofdkantoor bij een oefening. Hij gaf geen cijfer. Arenden geven nooit een cijfer.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Donderdagarend, vrijdageditie. Geen sorry."
    }
   ]
@@ -561,8 +566,9 @@
    "day": 3,
    "of": 12
   },
-  "title": "Dus hij heeft geluk",
-  "text": "\"Mama,\" zei Pim, \"heb ik geluk?\" Mama keek naar hem. \"Waarom?\"\n\n\"Omdat ik een familie moest vinden. En ik heb de beste gevonden.\"\n\nLisa kuchte. Koen keek naar de lucht. Mama zei niks. Ze trok Pim alleen met één poot dicht tegen zich aan en hield hem daar.\n\n\"Dat is dus ja,\" zei Pim, gesmoord."
+  "title": "Spionnen achter de rug",
+  "previously": "Lisa en Koen beginnen met trainen voor de stoeiwedstrijd.",
+  "text": "Achter elke sneeuwhoop zat een pluimstaart. De Sluipstaartjes! \"Wij kijken alleen even,\" zeiden ze. \"Voor de weddenschap. Iedereen zegt: Pochpoten winnen.\"\n\n\"Dan trainen we ergens anders,\" zei Lisa. Ze liepen de hele dag naar het oosten, achter een hoge rug. Koen rekende onderweg. \"Een grote beer duwt hard. Maar wie hard duwt en niets raakt, valt zelf om.\"\n\nLisa knikte. \"Dat wil ik zien voor ik het geloof.\" \"Dan gaan we het oefenen,\" zei Koen. Achter hen bleven de Sluipstaartjes in de verkeerde sneeuwhoop zitten."
  },
  {
   "date": "2027-10-24",
@@ -580,10 +586,11 @@
    "of": 12
   },
   "title": "Broden in een bakvorm",
-  "text": "Sneeuwstorm! Overal stuivende sneeuw, zodat je je eigen poten bijna niet zag.\n\nMama lag met haar brede rug naar de wind. Drie welpen lagen voor haar als broden in een bakvorm. \"Koen, ga jij niet naar buiten?\" vroeg Pim.\n\n\"Vandaag niet,\" zei Koen. \"Een sneeuwstorm is sneeuw met harde wind. Vandaag mag de wind winnen zonder mij.\"\n\nLisa knikte. \"Verstandig. Heel verstandig.\"",
+  "previously": "de tweeling traint in het geheim achter een rug.",
+  "text": "Sneeuwstorm! Mama lag met haar brede rug naar de wind. Drie welpen lagen voor haar als broden in een bakvorm.\n\n\"Koen, ga jij niet naar buiten?\" vroeg Pim. \"Vandaag niet,\" zei Koen. \"Elke stap tegen de storm kost vet. Dat vet heb ik nodig voor de wedstrijd.\"\n\n\"Verstandig,\" zei Lisa. \"Heel verstandig.\" Ze legde haar kop op Koens rug, om hem warm te houden. Gewoon, als trainer.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sneeuwstorm. Koen tegen de wind: 1–29. Deze sloeg hij over."
    }
   ]
@@ -604,10 +611,11 @@
    "of": 12
   },
   "title": "Sam gaat zitten bij de zee",
-  "text": "Verderop aan de kust liep Sam de prut in. Sop. Hij duwde er met een poot op en zakte tot zijn borst weg. Klauteren. Schudden.\n\nToen deed Sam iets nieuws. Hij ging zitten. Hij keek naar het water. Hij wachtte.\n\n\"Hij wacht!\" fluisterde Pim. \"Prut kan nog geen beer houden,\" zei Koen. \"Dat leert Sam nu.\"\n\n\"Eén natte buik per keer,\" zei Lisa.",
+  "previously": "de storm is voorbij, en de wedstrijd komt dichterbij.",
+  "text": "Verderop aan de kust kwam Sam aanrennen. \"Een wedstrijd? Ik doe mee! Eerste!\" Hij rende de kortste weg, recht door de prut aan de rand van de zee. Sop. Tot zijn borst erin.\n\nKlauteren. Schudden. Toen deed Sam iets nieuws. Hij ging zitten. Hij keek naar het water. Hij wachtte.\n\n\"Hij wacht!\" fluisterde Pim. \"Prut kan nog geen beer houden,\" zei Koen. \"Dat leert Sam nu.\" Lisa noteerde het. \"Sam, ingeschreven. Sam, zittend. Twee nieuwtjes op één dag.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam, zittend. Schrijf de tijd op, voor als niemand het gelooft."
    }
   ],
@@ -631,11 +639,12 @@
    "day": 6,
    "of": 12
   },
-  "title": "Geen vraagtekens voor Lisa",
-  "text": "\"Inspectie,\" zei Lisa. \"Mama: dun, maar sterk. Professor?\"\n\n\"Dun,\" zei Koen. \"Maar ik loop gelijkmatig. Mama geeft ons nog melk. Dat helpt.\"\n\n\"Pim?\" \"Rond!\" zei Pim, nog drinkend. \"Ik?\" zei Lisa. Ze bekeek zichzelf. \"Bijna zo groot als Mama. Uitstekend.\"\n\nIedereen kreeg een vraagteken in Lisa's aantekeningen, behalve Lisa. Lisa doet niet aan vraagtekens.",
+  "title": "Keuring voor de wedstrijd",
+  "previously": "Sam wil ook meedoen, maar zit eerst even.",
+  "text": "\"Keuring,\" zei Lisa. \"Mama: dun, maar sterk. Pim: rond. Ik: bijna zo groot als Mama. Professor?\" \"Dun,\" zei Koen. \"Maar ik loop gelijkmatig, en Mama geeft ons nog melk.\"\n\n\"De grootste Pochpoot is twee keer zo zwaar als jij,\" zei Lisa. \"Dat staat in mijn lijst.\" Koen haalde zijn schouders op. \"Dan moet ik niet zwaarder worden. Dan moet ik slimmer worden.\"\n\nLisa zette een vraagteken achter Koens naam. Toen streepte ze het door. Lisa doet niet aan vraagtekens.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–30. De wind staat voor; Koen speelt door."
    }
   ],
@@ -660,7 +669,8 @@
    "of": 12
   },
   "title": "De professor stoeit!",
-  "text": "Pim sprong op Koen. Koen rolde hem om. Pim sprong weer. Koen rolde hem weer om.\n\n\"Koen stoeit!\" riep Pim, dolblij. Lisa keek heel tevreden toe. \"Een beer die te zwak is om te spelen, speelt niet.\"\n\n\"Precies,\" zei Koen, een beetje buiten adem. \"Dit is bewijs.\"\n\n\"Dan doen we meer bewijs,\" zei Pim, en hij sprong weer op hem."
+  "previously": "Koen is lichter dan zijn tegenstander, en wil slimmer zijn.",
+  "text": "Oefenronde. Pim sprong op Koen. Koen zakte laag, draaide een halve slag, en Pim vloog over hem heen. Plof, in de sneeuw. \"Nog een keer!\" riep Pim.\n\nPim sprong weer. Weer laag, weer draaien, weer plof. Lisa telde. \"Koen vijf, Pim nul. En Pim is blij.\"\n\n\"Een beer die te zwak is om te spelen, speelt niet,\" zei Lisa tevreden. \"Dit is bewijs.\" \"Precies,\" zei Koen, een beetje buiten adem. \"Dan doen we meer bewijs,\" zei Pim, en hij sprong weer."
  },
  {
   "date": "2027-10-28",
@@ -682,10 +692,11 @@
    "of": 12
   },
   "title": "Twee sporen, vier reizigers",
-  "text": "De familie liep door verse sneeuw. Achter hen: maar twee sporen.\n\nMaar twee? Kijk beter. In Mama's grote voetstappen een tweede voet: Koen, die in Mama's sporen stapt. In Lisa's sporen een piepkleine voet: Pim.\n\n\"Volg de leider!\" zei Pim. \"Minder sneeuw om doorheen te duwen,\" zei Koen. \"Slim lopen.\"\n\nBoven de kaap vloog precies op tijd de donderdagarend langs en keek naar beneden. Twee sporen, vier beren. Hij heeft vast geteld.",
+  "previously": "Koens truc werkt, in elk geval tegen Pim.",
+  "text": "Donderdag. De familie liep de hele dag naar het strand van de wedstrijd. Achter hen: maar twee sporen.\n\nMaar twee? Kijk beter. In Mama's grote voetstappen een tweede voet: Koen, die in Mama's sporen stapt. In Lisa's sporen een piepkleine voet: Pim. \"Minder sneeuw om door te duwen,\" zei Koen. \"Vet sparen voor morgen.\"\n\nBoven de kaap vloog precies op tijd de donderdagarend langs. Twee sporen, vier beren. Hij heeft vast geteld.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen in haar sporen, Pim in die van Lisa. Twee sporen, vier reizigers."
    }
   ],
@@ -715,11 +726,12 @@
    "day": 9,
    "of": 12
   },
-  "title": "De rangorde",
-  "text": "\"Wie is de baas?\" vroeg Pim. \"Mama,\" zei Lisa. \"Dan ik.\" \"Dan ik?\" vroeg Pim.\n\n\"Dan de Professor.\" \"Dan ik?\"\n\n\"Dan jij,\" zei Lisa. \"Baas over wie?\" Lisa dacht na. \"Over jezelf.\"\n\nPim ging kaarsrecht staan. \"Ja, Kolonel!\" Hij was de hele middag de baas over zichzelf, en dat ging heel goed.",
+  "title": "De scheidsrechter",
+  "previously": "de familie is aangekomen bij het strand van de wedstrijd.",
+  "text": "Op het strand lag Snorrebaas, groot en bruin. \"Ik ben de scheidsrechter,\" bromde hij. \"Regels: niet bijten, niet huilen, en niemand gaat op mij zitten.\"\n\nDe Pochpoten stonden al in een rij. Hun kampioen was zo groot als een kleine ijsberg. \"Wie is hier de baas?\" vroeg Pim. \"Snorrebaas,\" zei Lisa. \"Dan de wedstrijd. Dan Mama. Dan wij.\" \"Dan ik?\" \"Dan jij. Over jezelf.\"\n\nPim ging kaarsrecht staan. \"Ja, Kolonel!\" Koen rekte zich uit. Morgen was het zover.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Rangorde: bevestigd. Pim, baas over Pim."
    }
   ]
@@ -739,8 +751,9 @@
    "day": 10,
    "of": 12
   },
-  "title": "Het vosje dat het nooit leert",
-  "text": "Er draafde een vosje naar het bed van de familie, in een frisse witte winterjas, snuffelend naar restjes.\n\nLisa stond op en gaf hem een blik. \"Er is hier niks,\" zei Lisa. \"We hebben in weken niet gegeten.\"\n\nHet vosje ging toch zitten. \"In de herfst krijgen vossen een dikke witte jas,\" zei Koen. \"Klaar om beren het ijs op te volgen.\"\n\n\"Dus hij wacht ook,\" zei Pim. \"Iedereen wacht,\" zei Lisa. Het vosje glimlachte. Vossen zijn goed in glimlachen."
+  "title": "Ronde een: plof",
+  "previously": "Snorrebaas is de scheidsrechter, en vandaag stoeit Koen.",
+  "text": "\"Ronde een!\" bromde Snorrebaas. De grootste Pochpoot stormde op Koen af. Koen zakte laag. Maar de Pochpoot was te snel. Plof! Koen lag op zijn rug in de sneeuw. \"Pochpoten één!\" juichte de rij.\n\nKoen stond op en schudde zijn vacht. Lisa was al naast hem. \"Ik heb gekeken,\" fluisterde ze. \"Hij duwt altijd eerst met links. Drie keer gezien.\"\n\nKoen dacht na. \"Dan weet ik waar zijn duw heen gaat. Dan sta ik daar gewoon niet.\" \"Ronde twee is morgen,\" zei Lisa. \"Slaap.\""
  },
  {
   "date": "2027-10-31",
@@ -757,17 +770,18 @@
    "day": 11,
    "of": 12
   },
-  "title": "Snoep of ik grom",
-  "text": "Laat in de nacht keek de familie uit over een zee die nog steeds niet bevroren was.\n\n\"Ergens is het vanavond verkleedfeest,\" zei Koen. \"Kinderen verkleden zich als monsters.\"\n\n\"Wat voor monsters?\" \"Spoken. Heksen. Soms beren.\" Pim ging op zijn achterpoten staan, zo hoog als hij kon. \"GRRR!\"\n\nLisa schrok, een heel klein beetje. \"Heel eng, Pim.\" \"Ik ben een beer die verkleed is als beer,\" zei Pim trots.",
+  "title": "Ronde twee: niemand thuis",
+  "previously": "Koen verloor ronde een, maar Lisa zag een patroon.",
+  "text": "\"Ronde twee!\" De grootste Pochpoot stormde, en duwde met links. Precies zoals Lisa zei. Koen deed één stap opzij. De Pochpoot duwde in de lucht, gleed door, en ploegde met zijn neus in een sneeuwhoop. Floep.\n\n\"Ronde drie!\" Koen bleef laag. De Pochpoot duwde en duwde, maar een lage beer valt niet om. Toen ging de grote beer zitten. \"Hij is te slim,\" hijgde hij. \"En te laag.\"\n\n\"De Professor wint!\" riep Pim. Lisa schreef: data van mij, natuurkunde van hem. Samen: gewonnen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Oktober: een Kolonel, een professor, een rekruut. Allemaal aanwezig."
    }
   ],
   "event": {
-   "kind": "update",
-   "title": "98 dagen aan land, alle vier op 12 km van Clyde River"
+   "kind": "event",
+   "title": "Koen wint de stoeiwedstrijd met Lisa's gegevens"
   }
  }
 ]
