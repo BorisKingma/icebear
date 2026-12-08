@@ -196,6 +196,12 @@
     "prompt": "The wooden front door of a small field station in Upernavik buried by a deep wind-sculpted snowdrift up to the handle after a storm, blue polar-night twilight, a shovel stuck in the snow, sastrugi patterns, an outside lamp lit."
    }
   ],
+  "2027-01-06": [
+   {
+    "caption": "Feest op de Glinsterrug, onder het noorderlicht. Vier volle buiken, één blije Mama. Pim slaapt al.",
+    "prompt": "Polar night, green aurora over a glittering pressure ridge, the family lying content together at its foot after a meal, the meal out of frame."
+   }
+  ],
   "2027-01-09": [
    {
     "caption": "Ver weg dampt de zee als een kom soep, roze geschilderd. Is dit de rook waar de vossen het over hadden?",
@@ -244,6 +250,18 @@
    {
     "caption": "Ver weg op het ijs een hondenspan. Pim hoorde het huilen al lang voordat iemand het kon zien.",
     "prompt": "A Greenlandic dog sledge pulled by a fan of sled dogs crossing flat sea ice between snowy islands near Upernavik in early February, a hunter in fur seen from behind on the sledge, low pink sun barely above the horizon, long shadows, icebergs frozen in."
+   }
+  ],
+  "2027-02-11": [
+   {
+    "caption": "Roddelraaf bij het wak, met een geheim te koop. De familie loopt gewoon door. Die weet het al.",
+    "prompt": "A raven perched on the ice edge of a narrow open lead with steam over the water, the bear family walking along the lead behind, low pink February sun."
+   }
+  ],
+  "2027-02-17": [
+   {
+    "caption": "Mist. Achter de tweeling trippelt het kleinste Sluipstaartje mee, deze keer heel dichtbij. Mama gaat voorop.",
+    "prompt": "Thick fog on the sea ice, a small white Arctic fox following close behind the two yearling twins, the mother a soft silhouette ahead."
    }
   ],
   "2027-02-19": [
@@ -302,6 +320,12 @@
     "prompt": "Rows of jagged pressure ridges of broken blue-white sea ice blocks on the fast ice west of Upernavik in March, bright sun and deep blue shadows, wind-sculpted snow, a distant iceberg, vast and empty."
    }
   ],
+  "2027-03-20": [
+   {
+    "caption": "Plat licht bij de Kreukelmuur. De familie weet waar het buffet is. De Pochpoten kijken heel beduusd.",
+    "prompt": "Flat white overcast light among pressure ridges, the family at a snow drift, three big rival bears sitting bewildered behind, two Arctic foxes at a distance; no prey visible."
+   }
+  ],
   "2027-03-21": [
    {
     "caption": "De helikopter, vastgezet en klaar voor de halsbandcontrole. De raaf heeft hem al geïnspecteerd.",
@@ -316,6 +340,12 @@
    {
     "caption": "Lisa en Koen dutten naast Mama, gemeten en met oormerken. Pim ligt opgerold tegen haar andere kant.",
     "prompt": "Two sedated yearling polar bears (no collars, small yellow ear tags) lying asleep side by side on the snow on sea ice, one bigger than the other, a gloved hand at the edge of the frame, bright March sunlight, blue shadows."
+   }
+  ],
+  "2027-03-27": [
+   {
+    "caption": "Op heterdaad: het kleinste Sluipstaartje snuffelt aan Mama's halsband. Lisa en Koen zien alles. Pim slaapt.",
+    "prompt": "Bright March sun, the mother asleep in a sheltered hollow between ice ridges, collar visible, a small white Arctic fox sniffing at her collar, the twins watching, the small cub asleep on its back."
    }
   ],
   "2027-03-28": [
@@ -363,6 +393,12 @@
     "prompt": "View through a frosted window of a small field station in Upernavik during a snowstorm: blowing snow, the outline of a red house barely visible, on the windowsill inside a mug of coffee and a field notebook, warm interior light against the white-grey storm outside."
    }
   ],
+  "2027-04-10": [
+   {
+    "caption": "Snorrebaas, de walrus van de wind. Snorren, slagtanden, humeur. Daarachter rent Sam heel hard de andere kant op.",
+    "prompt": "A big walrus with long tusks on the edge of a floe by open water, head up and snorting; far behind a young male polar bear running away; fresh snow drifts after a storm."
+   }
+  ],
   "2027-04-12": [
    {
     "caption": "Vanaf de hondenslee: Mama, Lisa en Koen bij een zeehondenhol. Pim staat vlak achter Lisa, net buiten beeld. Typisch.",
@@ -382,6 +418,12 @@
       "y": 0.62
      }
     ]
+   }
+  ],
+  "2027-04-13": [
+   {
+    "caption": "De zonen van de Pochpoten stampen op een sneeuwhoop. Boem. De zeehond is allang weg. Pim, vooraan, weet het beter.",
+    "prompt": "Two huge rival young male polar bears stomping on a snow drift in bright April sun on flat sea ice; the collared mother, the twin yearlings and the small adopted cub watching from a low ridge, the cub in front with his chest out. No blood."
    }
   ],
   "2027-04-14": [
@@ -406,6 +448,18 @@
    {
     "caption": "De ijskaart in het dorp: de eerste scheuren open water langs de kust. De lente heeft haast. Net als Sam.",
     "prompt": "A laptop on a wooden desk showing a colour-coded sea-ice concentration chart of Baffin Bay (blues, greens, reds for ice concentration, no readable text, no logos), a coffee mug and a pencil-annotated paper notebook beside it, a window with bright snowy daylight."
+   }
+  ],
+  "2027-04-29": [
+   {
+    "caption": "Tussen twee snurken door: de tweeling voorop, Pim met zijn neus in Lisa's vacht. Snorrebaas merkt er niks van.",
+    "prompt": "A huge walrus asleep on a narrow bridge of sea ice between dark open leads, breath steaming; the polar bear family tiptoeing past in single file, the small cub nose in the fur of the yearling ahead. Clear sky. No blood."
+   }
+  ],
+  "2027-05-03": [
+   {
+    "caption": "Feest in de Melvillebaai. Iedereen vol, de zon bijna niet onder. De Pochpoten wachten beleefd. Voor één keer.",
+    "prompt": "Golden low sun of an early May evening over Melville Bay sea ice; the family lying content beside a broken snow drift after a meal, the meal out of frame; three rival bears sitting politely behind; two Arctic foxes waiting, one in a half-changed coat. No blood."
    }
   ],
   "2027-05-07": [
@@ -738,42 +792,6 @@
    {
     "caption": "Bij Clyde River, net als een jaar geleden: één groot spoor, twee middelgrote, en dat kleine van Pim dat erin en eruit huppelt. Alle vier!",
     "prompt": "Photorealistic documentary phone photograph on new sea ice off Baffin Island, 2027-11-30, in dim blue polar-night twilight. Landscape 3:2, 1536 x 1024. No bears and no people. Show exactly three lines of fresh polar bear tracks in thin windblown snow, side by side heading away into the distance along a floe edge: one set of large prints and two sets of smaller prints. Dark open water and faint frost smoke behind the floe edge. Low-light phone-camera look, grainy, slightly imperfect natural exposure but with all three track lines readable. True subdued blue Arctic twilight, documentary field photograph, uncomposed evidence of passage, no cinematic styling. House style: Photorealistic documentary field photograph, as taken by a polar bear ecologist with a mirror-less camera and a telephoto or wide lens; natural colour, true Arctic light for the date and latitude, no text, no logos, no watermark, no frame, no human faces. Exactly three track lines only, one large and two smaller. No bears, no people, no other animals, no text, logos, watermark, frame, footprints from humans, excessive clarity or artificial light."
-   }
-  ],
-  "2027-01-06": [
-   {
-    "caption": "Feest op de Glinsterrug, onder het noorderlicht. Vier volle buiken, één blije Mama. Pim slaapt al.",
-    "prompt": "Polar night, green aurora over a glittering pressure ridge, the family lying content together at its foot after a meal, the meal out of frame."
-   }
-  ],
-  "2027-02-11": [
-   {
-    "caption": "Roddelraaf bij het wak, met een geheim te koop. De familie loopt gewoon door. Die weet het al.",
-    "prompt": "A raven perched on the ice edge of a narrow open lead with steam over the water, the bear family walking along the lead behind, low pink February sun."
-   }
-  ],
-  "2027-02-17": [
-   {
-    "caption": "Mist. Achter de tweeling trippelt het kleinste Sluipstaartje mee, deze keer heel dichtbij. Mama gaat voorop.",
-    "prompt": "Thick fog on the sea ice, a small white Arctic fox following close behind the two yearling twins, the mother a soft silhouette ahead."
-   }
-  ],
-  "2027-03-20": [
-   {
-    "caption": "Plat licht bij de Kreukelmuur. De familie weet waar het buffet is. De Pochpoten kijken heel beduusd.",
-    "prompt": "Flat white overcast light among pressure ridges, the family at a snow drift, three big rival bears sitting bewildered behind, two Arctic foxes at a distance; no prey visible."
-   }
-  ],
-  "2027-03-27": [
-   {
-    "caption": "Op heterdaad: het kleinste Sluipstaartje snuffelt aan Mama's halsband. Lisa en Koen zien alles. Pim slaapt.",
-    "prompt": "Bright March sun, the mother asleep in a sheltered hollow between ice ridges, collar visible, a small white Arctic fox sniffing at her collar, the twins watching, the small cub asleep on its back."
-   }
-  ],
-  "2027-04-10": [
-   {
-    "caption": "Snorrebaas, de walrus van de wind. Snorren, slagtanden, humeur. Daarachter rent Sam heel hard de andere kant op.",
-    "prompt": "A big walrus with long tusks on the edge of a floe by open water, head up and snorting; far behind a young male polar bear running away; fresh snow drifts after a storm."
    }
   ]
  }
