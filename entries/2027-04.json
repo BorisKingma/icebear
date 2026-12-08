@@ -319,14 +319,14 @@
    "opens": true
   },
   "title": "Koen scoort een punt!",
-  "text": "Er kwam een reep oud zeehondenvel langs flapperen in de wind. Lisa rende erachteraan. Pim rende achter Lisa aan.\n\nKoen rende niet. Hij keek welke kant het op rolde. Hij rende vooruit naar een kuil in de sneeuw. En hij wachtte.\n\nDe wind rolde het vel precies onder zijn poten. Hij hield het vast tot de wind het opgaf.\n\n\"Verslag, Professor?\" vroeg Lisa. Koen zat op zijn prijs. \"Wind: voorspelbaar. Uitkomst: één punt voor mij.\"",
+  "text": "Roddelraaf landde op een ijsrug. \"Nieuws! Nieuws! De Pochpoten zeggen: een jaarling vangt nooit zelf een zeehond. Nooit! Wie het eerst zijn eigen zeehond vangt, krijgt de Sneeuwholenvlakte. Krijgt de vlakte!\"\n\nLisa ging rechtop staan. \"Dan vang ik er een.\" Er flapperde een reep oud zeehondenvel langs. Lisa en Pim renden erachteraan. Koen niet. Hij keek welke kant het op rolde, rende vooruit naar een kuil en wachtte. De wind rolde het vel precies onder zijn poten.\n\n\"Verslag, Professor?\" vroeg Lisa. \"Wind: voorspelbaar. Uitkomst: één punt voor mij. En een zeehond kun je ook voorspellen.\" Lisa knikte. \"Morgen: op naar de vlakte.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa's rekruut: in dienst sinds oktober. Eet tijdens dienst."
    },
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–15. Zijn eerste punt. Met getuigen."
    }
   ],
@@ -372,7 +372,14 @@
    "of": 10
   },
   "title": "Kleine beer, grote praatjes",
-  "text": "Pim liep over het ijs alsof het van hem was. Borst vooruit. Oren te groot. Voor helemaal niks bang.\n\n\"Waarom loop je zo?\" vroeg Koen. \"Omdat ik de grootste ben,\" zei Pim. \"Jij bent de jongste,\" zei Lisa. \"De jongste EN de grootste,\" zei Pim.\n\nKoen dacht erover na om hem te verbeteren. Toen deed hij het niet.\n\nPim is bijna een half jaar bij de familie. Hij denkt nog steeds dat hij de baas is. Niemand heeft het hart gehad om het hem te vertellen.",
+  "previously": "Roddelraaf zegt dat wie het eerst zijn eigen zeehond vangt, de Sneeuwholenvlakte krijgt.",
+  "text": "Ze liepen naar het noorden. Pim liep voorop alsof het ijs van hem was. Borst vooruit. Oren te groot. \"Ik vang hem wel,\" zei hij. \"Ik ben de grootste.\" \"Jij bent de jongste,\" zei Lisa. \"De jongste EN de grootste,\" zei Pim.\n\nLisa telde onderweg hoe vaak Mama snuffelde voor ze sprong. Koen dacht na over waarom. Pim dacht na over lunch.\n\nToen kwamen ze over een ijsrug. Daar stonden de twee grote zonen van Moeder Pochpoot. \"Wij vangen hem eerst,\" zeiden ze. \"Omdat wij dat willen.\" Ze stampten weg. Boem. Boem. Boem.",
+  "notes": [
+   {
+    "after": 2,
+    "text": "Pim, bijna een half jaar bij de familie. Nog steeds de baas, zegt hij."
+   }
+  ],
   "event": {
    "kind": "update",
    "title": "Bijna een half jaar in de familie: Pim, klein en dapper"
@@ -398,7 +405,8 @@
    "of": 10
   },
   "title": "Pim tegen de sneeuwgors",
-  "text": "Er landde een sneeuwgors op de ijsrug. Een piepklein vogeltje dat elk voorjaar helemaal naar het noorden vliegt.\n\nPim ging plat liggen. Oren naar voren. Billen omhoog. Hij sloop, precies als Mama bij een zeehondengat. Langzaam. Heel serieus.\n\nDe gors wachtte tot hij er bijna was. Toen hupte hij één stapje naar links.\n\nPim sprong op de plek waar hij had gezeten. Hij ging rechtop zitten. \"Dat was de bedoeling,\" zei hij. \"Natuurlijk,\" zei Lisa. De gors zong.",
+  "previously": "de zonen van de Pochpoten willen ook als eerste hun eigen zeehond vangen.",
+  "text": "Er landde een sneeuwgors op het ijs, een piepklein vogeltje dat elk voorjaar helemaal naar het noorden vliegt. Pim ging plat liggen. Billen omhoog. Hij sloop, precies als Mama bij een zeehondengat. Sprong! De gors hupte één stapje opzij.\n\n\"Dat was de bedoeling,\" zei Pim. \"Natuurlijk,\" zei Lisa. Maar ze schreef iets op. \"Pim sloop goed. Pim sprong te vroeg.\" Koen knikte. \"Te vroeg springen is het probleem van iedereen. Ook van de Pochpoten.\"\n\nAchter een ijsblok giechelden drie puntige snuiten. De Sluipstaartjes. Ze hadden alles gezien, en ze gingen het overal vertellen.",
   "photos": [
    {
     "src": "/photos/2027-04-14-1-5e2c8c34d5f7a291.webp",
@@ -426,10 +434,11 @@
    "of": 10
   },
   "title": "Waar is de zeearend?",
-  "text": "Donderdag. Lisa keek omhoog. Geen arend. Koen keek omhoog. Geen arend.\n\nPim keek omhoog, en nog verder omhoog, tot hij achterover viel. \"Misschien is hij op mijn feestje.\"\n\n\"Welk feestje?\" vroeg Koen. \"Mijn half-jaar-bij-jullie-feestje,\" zei Pim. \"Dat heb ik besloten.\" Lisa knikte. \"Goedgekeurd.\"\n\nDus hielden ze een feestje. Eén keer stoeien, één keer glijden, één dutje. De arend kwam niet. Pim zei dat hij zich bewaarde voor de taart.",
+  "previously": "Lisa oefent op de weg naar de vlakte, en de Sluipstaartjes kijken mee.",
+  "text": "Donderdag. Lisa keek omhoog. Geen arend. Koen keek omhoog. Geen arend. \"Wie inspecteert er dan?\" vroeg Lisa. \"Ik,\" zei Pim, en hij keek zo hoog dat hij achterover viel.\n\nDus hielden ze een oefening zonder hoofdkantoor. Lisa wees een sneeuwhoop aan. \"Snuffelen. Eén, twee, drie. Springen.\" Ze sprong. Plof. Alleen sneeuw.\n\n\"Je telde goed,\" zei Koen. \"Maar je stond aan de verkeerde kant. De wind blaast de geur weg van het hol. Ruik dus tegen de wind in.\" Lisa schreef het op. \"Morgen opnieuw.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Arend: afwezig zonder verlof."
    }
   ]
@@ -450,10 +459,11 @@
    "of": 10
   },
   "title": "Pim, voedselinspecteur",
-  "text": "Weer een zeehond! Pim controleerde elk stukje als een kleine voedselinspecteur: snuffelen, porren, goedkeuren.\n\n\"Goedgekeurd,\" zei hij. Koen at het op. \"Goedgekeurd.\" Koen at dat ook op.\n\n\"Jij eet alles op wat ik goedkeur,\" zei Pim. \"Zo werken inspecties,\" zei Koen.\n\n\"Groeiende welpen hebben bergen vet nodig,\" voegde Koen eraan toe. \"Een jonge beer kan in een jaar bijna twee keer zo zwaar worden.\" Dat keurde Pim ook goed.",
+  "previously": "Koen ontdekte dat je een hol tegen de wind in moet ruiken.",
+  "text": "De Sneeuwholenvlakte! Overal bulten. Mama liep tegen de wind in, rook, en sprong. Krak! Haar vierde zeehond van april. Lisa telde hoe ze het deed: tegen de wind, drie keer snuffelen, met twee voorpoten tegelijk door het dak.\n\nPim keurde elk stukje. \"Goedgekeurd.\" Koen at het op. \"Goedgekeurd.\" Koen at dat ook op. \"Groeiende jongen hebben bergen vet nodig,\" zei Koen. \"Een jonge beer kan in een jaar bijna twee keer zo zwaar worden.\"\n\nAan de overkant van de vlakte stampten de zonen van de Pochpoten op een bult. BOEM. Er kwam niks uit. \"Die zeehond is gevlucht,\" zei Koen. \"Ze stampen te hard.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Arend: een dag te laat. Geen briefje van thuis."
    }
   ],
@@ -478,7 +488,8 @@
    "of": 10
   },
   "title": "Het verrassingsfeest dat niemand snapte",
-  "text": "Ver weg in het dorp tekende een meisje een feestplaat. Mama, Lisa voorop, Koen die de wind meet, en Pim met een sneeuwgors net buiten bereik.\n\nOp het ijs niesde Pim. \"Iemand geeft een feestje voor mij,\" zei hij. \"Zo werkt niezen niet,\" zei Koen. Alweer.\n\nLisa gaf Pim een klap op zijn rug. \"Gefeliciteerd met je halve jaar, rekruut.\" Pim straalde de rest van de dag.",
+  "previously": "de familie is op de Sneeuwholenvlakte, en de Pochpoten stampen alle zeehonden weg.",
+  "text": "Mist. Niemand kon iets zien, ook de Pochpoten niet. Ver weg in het dorp tekende een meisje een plaat van de familie: Mama, Lisa voorop, Koen die de wind meet, en Pim met een gors net buiten bereik.\n\nOp het ijs niesde Pim. \"Iemand geeft een feestje voor mij,\" zei hij. \"Zo werkt niezen niet,\" zei Koen. Lisa gaf hem een klap op zijn rug. \"Gefeliciteerd met je halve jaar, rekruut.\"\n\nToen ging de tweeling aan het werk. In de mist maakte Lisa een kaart in haar hoofd: elke bult waar de Pochpoten al gestampt hadden. \"Daar zijn de zeehonden weg.\" Koen rekende. \"Dan zitten ze in de stille bulten. Aan de rand.\"",
   "notes": [
    {
     "after": 2,
@@ -506,7 +517,8 @@
    "of": 10
   },
   "title": "Pim bepaalt het tempo",
-  "text": "Vandaag bepaalde Pim het tempo. Stukje lopen. Stoppen. Dutje. Stukje lopen. Stoppen. Eten. Dutje.\n\n\"We zijn heel langzaam,\" zei Lisa. \"Groeien kost heel veel slaap,\" zei Koen. \"Vraag maar aan een puber.\"\n\nMama wachtte elke keer. Ze vond het niet erg. Haar voeten waren ook moe.\n\nBij de laatste stop viel Pim midden in een zin in slaap. \"En toen heb ik...\" Snurk. Lisa wachtte op het eind van het verhaal. Dat kwam nooit."
+  "previously": "Lisa's kaart en Koens som zeggen dat de zeehonden in de stille bulten aan de rand zitten.",
+  "text": "Naar de rand! Maar vandaag bepaalde Pim het tempo. Stukje lopen. Stoppen. Dutje. Stukje lopen. Eten. Dutje. \"We zijn heel langzaam,\" zei Lisa. \"Groeien kost heel veel slaap,\" zei Koen. \"Vraag maar aan een puber.\"\n\nHalverwege kwam Roddelraaf langs. \"De Pochpoten zijn er bijna! Bijna!\" Lisa keek naar Pim, die midden in een zin in slaap viel. \"En toen heb ik...\" Snurk.\n\n\"Langzaam is ook goed,\" zei Koen. \"Wie langzaam loopt, stampt niet. Dan blijven de zeehonden zitten.\" Lisa schreef het op. Met een uitroepteken."
  },
  {
   "date": "2027-04-19",
@@ -528,10 +540,11 @@
    "of": 10
   },
   "title": "Lisa's eerste zeehond, helemaal zelf",
-  "text": "Lisa snuffelde aan een sneeuwhoop. Snuf. Snuf. Snuf. \"Daar,\" zei ze. Lisa had geteld: drie keer snuffelen, dan graven. Bij Mama werkte dat altijd.\n\n\"Zeehondenjongen verstoppen zich in sneeuwholen op het ijs,\" zei Koen. \"Er lekt warme lucht uit, en een neus vindt die.\" Zelfde antwoord, andere weg.\n\nKop erin. Kop eruit. Krak! Lisa kwam boven met haar allereerste zeehondenjong, helemaal zelf!\n\nMama besnuffelde haar heel lang. \"Is dat een bevordering?\" vroeg Lisa. \"Een medaille,\" zei Koen. \"Voor een bevordering is papierwerk nodig.\"",
+  "previously": "langzaam en stil bereikt de familie de rand van de Sneeuwholenvlakte.",
+  "text": "Lisa liep tegen de wind in langs een sneeuwhoop. Snuf. Snuf. Snuf. Ze had het geteld: zo deed Mama het altijd. \"Daar,\" zei ze. Koen dacht mee. \"Zeehondenjongen verstoppen zich in sneeuwholen op het ijs. Er lekt warme lucht uit, en een neus vindt die.\" Zelfde antwoord, andere weg.\n\nDe eerste sprong: plof, alleen sneeuw. Lisa hield vol. Tweede poging, met twee voorpoten tegelijk, net als Mama. KRAK! Kop erin. Kop eruit. Lisa kwam boven met haar allereerste zeehondenjong, helemaal zelf!\n\nAan de overkant stonden de zonen van de Pochpoten met open mond. Mama besnuffelde Lisa heel lang. \"Is dat een bevordering?\" vroeg Lisa. \"Een medaille,\" zei Koen. \"Voor een bevordering is papierwerk nodig.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa onderscheiden: de Gouden Zeehond. Haar eerste eigen zeehond."
    }
   ],
@@ -562,10 +575,11 @@
    "of": 10
   },
   "title": "Dagorder van Lisa: zit me achterna!",
-  "text": "\"Dagorder,\" zei Lisa. \"Iedereen: zit me achterna!\"\n\nZe joegen haar om een ijsrug. En nog een keer. Plof! Pim viel, stond op en rende door. Koen nam een binnendoorweg. \"Meetkunde,\" zei Koen.\n\n\"Dat is valsspelen,\" zei Lisa. \"Dat is wiskunde,\" zei Koen.\n\nMama lag in de zon te kijken, als bij een vergadering die ook een dutje had kunnen zijn. Niemand ving Lisa, maar iedereen was doodmoe, en dat was het echte plan.",
+  "previously": "Lisa ving als eerste haar eigen zeehond, en de vlakte is van de familie.",
+  "text": "Moeder Pochpoot kwam aanstampen. \"Dat telde niet! Wij willen een herkansing.\" Lisa schudde haar kop. \"Dagorder. Wie mij kan vangen, krijgt een herkansing. Iedereen: zit me achterna!\"\n\nZe renden om een ijsrug. En nog een keer. Plof! Pim viel, stond op en rende door. Een zoon van de Pochpoten gleed uit. Boem. Koen nam een binnendoorweg. \"Meetkunde,\" zei hij. \"Dat is valsspelen,\" zei Lisa. \"Dat is wiskunde,\" zei Koen.\n\nMama lag in de zon te kijken, als bij een vergadering die ook een dutje had kunnen zijn. Niemand ving Lisa. De Pochpoten liepen hijgend weg. \"Wij gaan omdat wij dat willen.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Dagorder van Luitenant-kolonel Lisa: iedereen, zit me achterna."
    }
   ],
@@ -590,7 +604,8 @@
    "of": 10
   },
   "title": "Zeehonden die zingen onder het ijs",
-  "text": "Koen drukte zijn oor tegen een scheur. \"Luister!\"\n\nKraak. Gekreun. Toen een lange, zwierige triller, als een ruimteschip dat landt. \"Woe-oe-OEOE!\"\n\n\"Een spook!\" zei Pim. \"Een baardrob,\" zei Koen. \"Jongensrobben zingen in de lente om indruk te maken op de meisjes.\"\n\nPim drukte zijn oor ook tegen het ijs. Toen zong hij terug: \"Woeoe!\" De zeehond stopte. \"Hij is verliefd op me,\" zei Pim. Koen dacht van niet.",
+  "previously": "de Pochpoten zijn hijgend vertrokken, de Sneeuwholenvlakte is van de familie.",
+  "text": "Koen drukte zijn oor tegen een scheur. \"Luister!\" Een lange, zwierige triller, als een ruimteschip dat landt. \"Woe-oe-OEOE!\" \"Een spook!\" zei Pim. \"Een baardrob,\" zei Koen. \"Jongensrobben zingen in de lente om indruk te maken op de meisjes.\"\n\nLisa wees de stilste bult op haar kaart aan. Mama sprong. Krak! Haar vijfde zeehond van april. Feest op de vlakte! Lisa kreeg het eerste stukje, als Gouden Zeehond. De Sluipstaartjes kregen de restjes, en Roddelraaf vertelde het twee keer door.\n\nPim zong naar het ijs. \"Woeoe!\" De baardrob stopte. \"Hij is verliefd op me,\" zei Pim. Toen zag Koen een stipje dat heel hard hun kant op galoppeerde. \"Dat,\" zei Lisa, \"is Sam.\"",
   "event": {
    "kind": "update",
    "title": "Vijfde vangst van april; Sam galoppeert hun kant op"
