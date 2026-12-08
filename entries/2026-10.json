@@ -19,10 +19,11 @@
    "of": 12
   },
   "title": "De dag zonder wind",
-  "text": "Geen zuchtje wind. De zee was zo plat als een bord.\n\nKoen zat toch met zijn neus omhoog. \"Wat doe je?\" vroeg Lisa. \"Meten.\" \"Wat meet je?\" \"Niks. Heel precies.\"\n\n\"Om te weten wat wind doet,\" zei Koen, \"heb ik een dag zonder wind nodig, om te vergelijken. Wetenschappers noemen dat een controle.\" \"Klinkt saai,\" zei Lisa. \"Is het ook,\" zei Koen blij.\n\nOp de rots zat de donderdagarend. Controles maakten geen indruk op hem.",
+  "previously": "Lisa heeft een trainingsrooster voor de race.",
+  "text": "Geen zuchtje wind. De zee was zo plat als een bord. Koen zat toch met zijn neus omhoog. \"Wat doe je?\" vroeg Lisa. \"Meten.\" \"Wat meet je?\" \"Niks. Heel precies.\"\n\n\"Ik wil weten wat wind met glijden doet,\" zei Koen. \"Dan heb ik eerst een dag zonder wind nodig, om te vergelijken. Wetenschappers noemen dat een controle.\" \"Klinkt saai,\" zei Lisa. \"Is het ook,\" zei Koen blij.\n\nOp de rots zat de donderdagarend. Controles maakten geen indruk op hem.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–7. Controledag. Erg gecontroleerd."
    }
   ]
@@ -47,7 +48,8 @@
    "of": 12
   },
   "title": "Korporaal Lisa en de scheve groet",
-  "text": "Lisa sleepte een lange sliert kelp, glibberig zeewier, het strand op. Hijs. Flats. \"Bewijs! Voorraad gehaald, rotsen bewaakt, Koen nooit kwijtgeraakt.\" Haar papierwerk groeide: twee formulieren nu.\n\n\"Korporaal Lisa,\" zei Koen plechtig. \"Groet maar.\" Lisa groette. Koen hield zijn kop schuin. \"Hoek: scheef. Nog een keer.\" Lisa groette weer. \"Recht als een vlaggenstok. Goedgekeurd.\"\n\nMama nam beleefd één hap kelp. Beren eten soms zeewier, maar er zit bijna niets in. \"Heerlijk, schat,\" zei Mama. Snurk.",
+  "previously": "Koen hield een controledag zonder wind.",
+  "text": "Lisa sleepte een lange sliert kelp, glibberig zeewier, het strand op. Hijs. Flats. \"Bewijs! Rooster gevolgd, rotsen bewaakt, Koen nooit kwijtgeraakt.\" Haar papierwerk groeide: twee formulieren nu.\n\n\"Korporaal Lisa,\" zei Koen plechtig. \"Groet maar.\" Lisa groette. Koen hield zijn kop schuin. \"Hoek: scheef. Nog een keer.\" Lisa groette weer. \"Recht als een vlaggenstok. Goedgekeurd.\"\n\nMama nam beleefd één hap kelp. Beren eten soms zeewier, maar er zit bijna niets in. \"Heerlijk, schat,\" zei Mama. Snurk. \"Een korporaal voert de race aan,\" zei Lisa tegen niemand in het bijzonder.",
   "notes": [
    {
     "after": 2,
@@ -79,8 +81,9 @@
    "day": 7,
    "of": 12
   },
-  "title": "Berijpte beren",
-  "text": "Drie witte beren rolden een besneeuwde helling af. Rollen, rollen, rollen. Klimmen. Rollen, rollen, rollen.\n\n\"Waarom smelt de sneeuw niet op ons?\" vroeg Lisa, berijpt van neus tot staart.\n\n\"Omdat onze vacht zo dik is,\" zei Koen, \"blijft de warmte binnen. Er lekt niks naar buiten om de sneeuw te smelten.\"\n\nLisa keek naar de sneeuw op haar buik. \"Dus een besneeuwde beer is een warme beer?\" \"Precies.\" \"Dan ben ik hier de warmste beer.\" Ze rolde nog een keer, voor de zekerheid.",
+  "title": "Rollen is ook trainen",
+  "previously": "Korporaal Lisa traint voor de glijbaanrace.",
+  "text": "Lisa en Koen rolden een besneeuwde helling af. Rollen, rollen. Klimmen. Rollen, rollen. \"Waarom smelt de sneeuw niet op ons?\" vroeg Lisa, berijpt van neus tot staart. \"Onze vacht is zo dik,\" zei Koen, \"dat de warmte binnen blijft.\"\n\nAchter een rots fluisterde het. De Sluipstaartjes! \"Wat oefenen jullie?\" \"Niks,\" zei Lisa. \"Hoe snel is niks?\" vroegen ze. \"Heel snel,\" zei Koen.\n\nDe Sluipstaartjes renden weg, naar de Grote Heuvel. \"Die gaan het verklappen,\" zei Lisa. \"Laat maar,\" zei Koen. \"Rollen is geen glijden.\"",
   "event": {
    "kind": "event",
    "title": "Tagak gaat naar huis; vanaf nu te voet vanuit het dorp"
@@ -106,10 +109,11 @@
    "of": 12
   },
   "title": "Hoe sta je in een storm?",
-  "text": "Een flinke storm! \"Proef acht,\" zei Koen. \"Hoe moet een beer hierin staan?\"\n\nRechtop: woesj, plat. Gehurkt: wiebel, wiebel. Liggend: niks! \"Vlak bij de grond is de wind langzamer,\" zei Koen, \"omdat de grond aan de lucht trekt.\"\n\nHij keek trots om zich heen. Mama en Lisa lagen allang plat achter een rotsblok.\n\n\"Wisten jullie dat?\" \"Wij wisten het,\" zei Lisa. \"Nu snap jij het ook,\" zei Mama.",
+  "previously": "de Sluipstaartjes bespieden de training.",
+  "text": "Een flinke storm! \"Proef acht,\" zei Koen. \"Hoe moet een beer hierin staan?\" Rechtop: woesj, plat. Gehurkt: wiebel, wiebel. Liggend: niks! \"Vlak bij de grond is de wind langzamer, omdat de grond aan de lucht trekt.\"\n\nHij keek trots om zich heen. Mama en Lisa lagen allang plat achter een rotsblok. \"Wisten jullie dat?\" \"Wij wisten het,\" zei Lisa. \"Nu snap jij het ook,\" zei Mama.\n\nEn de storm bracht iets mee: sneeuw. Heel veel sneeuw, op de Grote Heuvel. \"Overmorgen,\" zei Lisa, \"is het racedag.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–8. Conclusie: ga liggen. Mama: zei ik toch."
    }
   ]
@@ -133,8 +137,9 @@
    "day": 9,
    "of": 12
   },
-  "title": "Het ijs komt uit het noorden",
-  "text": "Koen stond aan de kust, neus naar het noorden. Snuf. Snuf.\n\n\"Wat ruik je?\" vroeg Lisa. \"Kou,\" zei Koen. \"In de herfst groeit het zee-ijs vanuit het noorden. De zon zakt lager, de lucht wordt kouder en het bevriezen kruipt naar het zuiden.\"\n\n\"Hoe snel?\" \"Langzaam. Als een bus die je net aan het eind van de straat ziet.\"\n\nLisa ging naast hem staan, neus naar het noorden, heel serieus. Snuf. \"Ik ruik het ook,\" zei ze. \"Het ruikt naar zeehond.\"",
+  "title": "De scheidsrechter snurkt",
+  "previously": "de storm heeft de Grote Heuvel wit gemaakt.",
+  "text": "Onder aan de heuvel lag Snorrebaas, de walrus. \"Ik ben de scheidsrechter,\" bromde hij. \"Niemand vroeg het. Ik doe het toch.\" Snurk.\n\nDe Pochpoten stonden te pochen. \"Wij glijden op onze billen. Wij zijn de zwaarsten. Zwaar is snel!\"\n\n\"Klopt dat?\" fluisterde Lisa. Koen dacht na. \"Een beetje. Maar glad is sneller dan zwaar. En wie plat op zijn buik ligt, zakt niet weg.\" Lisa telde de Pochpoten. Vijf. \"Dan doen we het samen,\" zei ze. \"Jouw buik, mijn lijn.\"",
   "event": {
    "kind": "update",
    "title": "De eerste ijskaart: ver in het noorden vriest het"
@@ -159,11 +164,18 @@
    "day": 10,
    "of": 12
   },
-  "title": "De glijbaan is open!",
-  "text": "Sneeuw op de helling! \"Wat is de snelste weg naar beneden?\" vroeg Lisa.\n\nLisa's manier: ze gleed, raakte een steen en probeerde het opnieuw vanaf een betere plek. En nog eens. Bij de vierde keer wist ze de snelste lijn.\n\nKoens manier: hij bestudeerde eerst de helling. \"Steilst. Gladst. Geen stenen. Dus: daar.\" Eén keer glijden, helemaal naar beneden. Zoef!\n\nZe kwamen tegelijk beneden aan. \"Gelijk,\" zei Lisa. \"Twee methodes,\" zei Koen. Mama liep naar beneden. Op haar poten. Als een grote mens.",
+  "title": "De grote glijbaanrace",
+  "previously": "de Pochpoten zeggen: zwaar is snel.",
+  "text": "Racedag! Boven op de Grote Heuvel: de Pochpoten en de tweeling. \"Klaar? Af!\" bromde Snorrebaas, en hij sliep alweer.\n\nLisa nam de lijn die ze vier keer had geoefend. Maar halverwege lagen stenen die er gisteren niet lagen! Achter een rots giechelden de Sluipstaartjes. Lisa stuurde eromheen, links, rechts. Koen lag op zijn buik. \"Steilst, gladst, geen stenen. Dus: daar.\" Zoef!\n\nDe grootste Pochpoot stond nog bovenaan te twijfelen. \"Eerste ronde voor de tweeling!\" riep Lisa beneden. \"Morgen de finale,\" gromden de Pochpoten.",
+  "photos": [
+   {
+    "src": "/photos/2026-10-06-1-8565d45637d195b4.webp",
+    "caption": "De grote glijbaanrace: Koen op zijn buik, Lisa op de snelste lijn, en een Pochpoot die er nog over nadenkt."
+   }
+  ],
   "event": {
-   "kind": "update",
-   "title": "Alle drie gezond, ze leven op vet; het glijden begint"
+   "kind": "event",
+   "title": "De grote glijbaanrace: eerste ronde voor de tweeling"
   }
  },
  {
@@ -186,14 +198,15 @@
    "of": 12
   },
   "title": "Sams bed met zeezicht",
-  "text": "Zoef! Sam kwam eraan. \"Beste plek? Van mij!\" Hij koos een plekje vlak bij het water. \"Zeezicht!\"\n\nHij groef het snelste bed ooit. Stenen vlogen in het rond. Klaar! Hij klom erin. \"Perfect!\"\n\n\"Sam,\" zei Koen, \"het water komt twee keer per dag omhoog—\" \"Doei!\" zei Sam, ogen dicht.\n\nToen kwam de vloed. Klots. Sam klom uit een bed vol zeewater en schudde zich als een natte hond. Toen groef hij een nieuw bed, hoger op. Snel, natuurlijk.",
+  "previously": "de tweeling won de eerste ronde; de finale komt eraan.",
+  "text": "Zoef! Sam kwam eraan. \"Een finale? Ik doe mee! Eerst slapen. Beste plek? Van mij!\" Hij groef het snelste bed ooit, vlak bij het water. \"Zeezicht!\"\n\n\"Sam,\" zei Koen, \"het water komt twee keer per dag omhoog—\" \"Doei!\" zei Sam, ogen dicht. Toen kwam de vloed. Klots. Sam klom uit een bed vol zeewater en groef snel een nieuw bed, hoger op.\n\nKoen liet intussen een veertje los. Het waaide de zee op. \"Wind uit het land,\" zei hij. \"Morgen in onze rug.\" Lisa onthield het. \"Dan wachten we bovenaan op een vlaag.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam: twee bedden gegraven, in één geslapen. Gemiddelde: uitstekend."
    },
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–9. Het veertje is de zee op."
    }
   ],
@@ -217,17 +230,18 @@
    "day": 12,
    "of": 12
   },
-  "title": "Heel kleine voetstapjes",
-  "text": "Lisa bleef staan. Snuf. \"Voetstappen.\" Kleintjes. Nog kleiner dan die van haar.\n\n\"Van wie?\" vroeg Koen. Ze volgden de afdrukken langs de kust. Geen grote moederafdrukken ernaast. Niet één.\n\n\"Welpen blijven ongeveer tweeënhalf jaar bij hun moeder,\" zei Koen zacht. \"Waar is de moeder van deze dan?\"\n\nBoven op de rotsen keek de donderdagarend hoe ze zochten. Mama stak haar neus in de wind. \"Morgen,\" zei ze, \"zien we het.\"",
+  "title": "De finale op de Grote Heuvel",
+  "previously": "Koen weet het: in de finale staat de wind in hun rug.",
+  "text": "Finale! Sam rende als eerste weg. Zoef! Eerste beneden, maar aan de verkeerde kant van de heuvel. De Pochpoten duwden zich af. Lisa en Koen wachtten. \"Nog niet,\" zei Lisa. \"Nog niet... NU!\" Woesj! Een vlaag duwde ze in de rug. Koen op zijn buik, Lisa op haar lijn, zij aan zij. Als eersten over de streep!\n\n\"De Grote Heuvel is van de tweeling!\" bromde Snorrebaas, half wakker. Boven de baai cirkelde de donderdagarend. Mama gaf allebei een lik over hun kop.\n\nHet werd een feest: glijden tot het donker werd, met kelp als taart. Op weg naar huis bleef Lisa staan. In de sneeuw lagen piepkleine voetstapjes. Helemaal alleen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Kleine sporen, één spoor. Iedereen heel stil vanavond."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Kunuk vindt sporen van een klein welpje, helemaal alleen"
+   "title": "Finale: de Grote Heuvel is van de tweeling"
   }
  },
  {
@@ -251,11 +265,11 @@
    "opens": true
   },
   "title": "Een nieuwe op het strand",
-  "previously": "de familie vond kleine voetstapjes, helemaal alleen.",
-  "text": "Daar was het! Een klein wit welpje, aan de rand van de sneeuw. Heel stil. Heel nieuwsgierig.\n\nLisa ging op haar achterpoten staan om beter te kijken. Het welpje ging ook staan. Wiebel.\n\n\"Hallo,\" zei Lisa. Het welpje zei niks. Het staarde alleen maar, als een kind op de eerste schooldag.\n\n\"Is het verdwaald?\" fluisterde Koen. Mama keek heel, heel lang. \"Misschien,\" zei ze.",
+  "previously": "na de finale vond Lisa piepkleine voetstapjes, helemaal alleen.",
+  "text": "Lisa volgde de voetstapjes langs de kust. Geen grote moederafdrukken ernaast. Niet één. En daar, niet ver van de snurkende Snorrebaas: een klein wit welpje. Heel stil. Heel nieuwsgierig.\n\n\"Hallo,\" zei Lisa. Het welpje zei niks. Het staarde, als een kind op de eerste schooldag. \"Welpen blijven ongeveer tweeënhalf jaar bij hun moeder,\" fluisterde Koen. \"Deze is veel te klein om alleen te zijn.\"\n\nSnorrebaas deed één oog open. \"Hij ligt hier sinds gisteren. Hij snurkt niet eens. Neem hem mee.\" Mama keek heel, heel lang. \"Misschien,\" zei ze.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Beren op het strand: drie, plus één."
    }
   ],
@@ -290,7 +304,8 @@
    "of": 11
   },
   "title": "De na-aper",
-  "text": "De familie liep de hele nacht. 's Ochtends, boven aan het strand: het welpje. Het was ze gevolgd!\n\nLisa knabbelde kelp. Het welpje knabbelde kelp. Koen ging liggen. Het welpje ging liggen. \"Het doet ons na,\" zei Lisa. \"Het leert,\" zei Koen.\n\nHet kwam te dichtbij, en Mama blies. \"Niet zo snel, kleintje.\"\n\nHet welpje ging zitten. Het liep niet weg. Het wachtte, heel netjes. \"Beleefd,\" zei Lisa. \"Ik hou van beleefd.\""
+  "previously": "een klein welpje is helemaal alleen op het strand.",
+  "text": "De familie liep de hele nacht. 's Ochtends, boven aan het strand: het welpje. Het was ze gevolgd! Lisa knabbelde kelp. Het welpje knabbelde kelp. Koen ging liggen. Het welpje ging liggen. \"Het doet ons na,\" zei Lisa. \"Het leert,\" zei Koen.\n\nHet kwam te dichtbij, en Mama blies. \"Niet zo snel, kleintje.\" Het welpje ging zitten en wachtte, heel netjes.\n\n\"Mama moet ja zeggen,\" fluisterde Lisa. \"Daar is een plan voor nodig.\" Koen knikte. \"Jij bewijst dat hij braaf is. Ik bewijs dat hij het volhoudt.\""
  },
  {
   "date": "2026-10-11",
@@ -312,10 +327,11 @@
    "of": 11
   },
   "title": "Korporaal Lisa keurt de nieuwe",
-  "text": "\"Dit is mijn taak,\" zei Lisa. Niemand had het haar gevraagd. Dat hoeft ook nooit.\n\nZe marcheerde over het strand als een juf door de gang. Het welpje ging plat liggen, kin op de stenen, en maakte zich piepklein.\n\nSnuf. Snuf. Lisa liep er één keer omheen. \"Oren: twee. Poten: vier. Manieren: goed.\"\n\nZe marcheerde terug naar Mama. \"Keuring geslaagd.\" Toen viel ze meteen in slaap. Keuren is vermoeiend.",
+  "previously": "de tweeling wil Mama overhalen om het welpje te houden.",
+  "text": "\"Stap één van het plan,\" zei Lisa. \"Keuring.\" Ze marcheerde over het strand als een juf door de gang. Het welpje ging plat liggen, kin op de stenen, en maakte zich piepklein. Koen schreef alles in zijn hoofd mee.\n\nSnuf. Snuf. Lisa liep er één keer omheen. \"Oren: twee. Poten: vier. Manieren: goed.\" Op een rots krijste Roddelraaf: \"Dat welpje? Dat hoort bij de Pochpoten! Of bij niemand! Of bij de maan!\"\n\n\"Roddels zijn geen bewijs,\" zei Lisa. Ze marcheerde terug naar Mama. \"Keuring geslaagd.\" Toen viel ze meteen in slaap. Keuren is vermoeiend.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Verslag van Korporaal Lisa: één klein beertje gekeurd. Voldoende."
    }
   ]
@@ -340,10 +356,11 @@
    "of": 11
   },
   "title": "Een heel klein bedje ernaast",
-  "text": "De familie groef bedjes op een helling, ruggen naar de wind. Ernaast groef het welpje een bedje net als dat van hen. Alleen kleiner.\n\nMama keek opzij. Ze blies niet. \"Groot nieuws,\" fluisterde Koen.\n\nToen ging Koen een windvlaag meten. Hij leunde erin om de duw te voelen. Woesj! De vlaag blies een berg sneeuw in Lisa's bed. Boven op Lisa.\n\n\"KOEN!\" Het welpje sprong op, dolblij. De beste voorstelling van het dorp.",
+  "previously": "Lisa keurde het welpje: voldoende.",
+  "text": "De familie groef bedjes op een helling, ruggen naar de wind. Ernaast groef het welpje een bedje net als dat van hen. Alleen kleiner. Mama keek opzij. Ze blies niet. \"Groot nieuws,\" fluisterde Koen.\n\nToen ging Koen een windvlaag meten. Hij leunde erin om de duw te voelen. Woesj! De vlaag blies een berg sneeuw in Lisa's bed. Boven op Lisa.\n\n\"KOEN!\" Het welpje sprong op, dolblij. De beste voorstelling van het strand. En Mama's mondhoek ging omhoog. \"Stap twee,\" fluisterde Koen. \"Ze lacht.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–10."
    }
   ]
@@ -368,7 +385,8 @@
    "of": 11
   },
   "title": "We lopen niet samen, echt niet",
-  "text": "Koen sleepte een sliert kelp over het strand. Zwiep, zwiep.\n\nHet welpje liep naast hem. Een stukje ervandaan. Kauwend op zijn eigen stukje. Stap voor stap. \"Loop je achter me aan?\" vroeg Koen. Het welpje keek naar de lucht. Fluit.\n\n\"We lopen niet samen,\" zei Koen tegen Lisa. \"Natuurlijk niet,\" zei Lisa.\n\nToen liep Mama voorbij en snoof de lucht aan de kant van het welpje. En liep terug. En snoof nog eens. Moeders beslissen langzaam."
+  "previously": "Mama blaast niet meer naar het welpje.",
+  "text": "Koen sleepte een sliert kelp over het strand. Zwiep, zwiep. Het welpje liep naast hem. Een stukje ervandaan. \"Loop je achter me aan?\" vroeg Koen. Het welpje keek naar de lucht. Fluit.\n\nAchter hen slopen de Sluipstaartjes. \"Zo'n klein beertje,\" fluisterden ze. \"Dat deelt vast zijn kelp.\" Lisa draaide zich om en keek ze aan. Alleen maar keek. Ze dropen af.\n\nToen liep Mama voorbij en snoof de lucht aan de kant van het welpje. En liep terug. En snoof nog eens. Moeders beslissen langzaam. \"Bijna,\" zei Koen."
  },
  {
   "date": "2026-10-14",
@@ -390,7 +408,8 @@
    "of": 11
   },
   "title": "Mama kijkt achterom",
-  "text": "De zee dampte als een reuzenwaterkoker. \"Zeerook,\" zei Koen. \"De lucht is veel kouder dan het water. Het ijs komt eraan.\"\n\nDe familie liep ver. Het welpje draafde erachteraan. Puf, puf, korte pootjes.\n\nToen bleef Mama staan en keek achterom. Ze wachtte. Ze liep verder. Langzamer.\n\nLisa ging tussen ze in zitten als een wachter bij een poort en probeerde streng te kijken. \"Bijblijven, kleintje,\" zei ze. Het klonk liever dan ze bedoelde."
+  "previously": "Mama snuffelt aan het welpje, en beslist langzaam.",
+  "text": "De zee dampte als een reuzenwaterkoker. \"Zeerook,\" zei Koen. \"De lucht is veel kouder dan het water.\" Mama ging op weg naar de kaap. Een lange tocht. \"Stap drie,\" zei Lisa. \"Houdt hij het vol?\"\n\nHet welpje draafde erachteraan. Puf, puf, korte pootjes. Lisa liep expres als laatste, en Koen koos steeds het pad met de minste sneeuw. \"Platte stenen kosten minder kracht,\" zei hij.\n\nToen bleef Mama staan en keek achterom. Ze wachtte. Ze liep verder. Langzamer. \"Bijblijven, kleintje,\" zei Lisa. Het klonk liever dan ze bedoelde."
  },
  {
   "date": "2026-10-15",
@@ -413,7 +432,7 @@
   },
   "title": "Lisa krijgt een rekruut",
   "previously": "Mama ging langzamer lopen voor het welpje.",
-  "text": "Mama ging op pad langs het strand. Koen erachter. Lisa als derde. En vlak achter Lisa, neus bijna op haar hielen: het welpje.\n\nMama keek achterom. Ze zag hem. \"Nou,\" zei ze. \"Kom dan maar.\" En liep verder. Vier beren op een rij!\n\nLisa blies zich op als een ballon. \"Ik heb een rekruut!\" Boven op de rots keek de donderdagarend toe en keurde het goed. Waarschijnlijk.",
+  "text": "Mama ging op pad langs het strand. Koen erachter. Lisa als derde. En vlak achter Lisa, neus bijna op haar hielen: het welpje. Mama keek achterom. Ze zag hem. Ze zag ook de tweeling, die heel hard deed alsof ze nergens van wist.\n\n\"Nou,\" zei ze. \"Kom dan maar.\" En liep verder. Vier beren op een rij!\n\nLisa blies zich op als een ballon. \"Ik heb een rekruut!\" \"Plan geslaagd,\" fluisterde Koen. Boven op de rots keek de donderdagarend toe en keurde het goed. Waarschijnlijk.",
   "notes": [
    {
     "after": 2,
@@ -451,6 +470,7 @@
    "of": 11
   },
   "title": "Een kleine naam voor een kleine beer",
+  "previously": "Mama zei: kom dan maar.",
   "text": "\"Hoe heet jij?\" vroeg Lisa. Het nieuwe welpje knipperde. Hij was van dit jaar, net als de tweeling, maar jonger en een stuk kleiner.\n\n\"Hij moet een kleine naam,\" zei Koen. \"Iets waar hij in kan groeien.\"\n\nLisa dacht diep na, met haar tong uit haar mond. \"Pim.\" De oortjes van het welpje gingen omhoog. \"Pim!\" piepte hij.\n\n\"Pim groeit vast snel,\" zei Koen. \"Berenmelk is dik en romig, bijna zo vet als boter.\" Pim hoorde het woord melk en ging kaarsrecht zitten.",
   "notes": [
    {
@@ -483,7 +503,8 @@
    "of": 11
   },
   "title": "Lisa gaat op haar rekruut zitten",
-  "text": "Mama lag op haar zij. Melktijd! Lisa kwam. Koen kwam. En toen Pim, langzaam, met zijn ogen op Mama's gezicht. Mama legde haar kop neer. Pim dronk met de anderen mee. Welkom in de familie!\n\nLisa had een nieuwe taak. Vóór Pim lopen. Stoppen als hij stopt. Hem halen als hij afdwaalt. En als hij te veel is? Op hem gaan zitten.\n\n\"Oef,\" zei Pim. \"Rooster,\" zei Lisa.\n\nVóór de lunch zat ze al twee keer op hem. Grote zussen overal begrijpen dat."
+  "previously": "het nieuwe welpje heet Pim.",
+  "text": "Mama lag op haar zij. Melktijd! Lisa kwam. Koen kwam. En toen Pim, langzaam, met zijn ogen op Mama's gezicht. Mama legde haar kop neer. Pim dronk met de anderen mee. Welkom in de familie!\n\nLisa had een nieuwe taak. Vóór Pim lopen. Stoppen als hij stopt. Hem halen als hij afdwaalt. En als hij te veel is? Op hem gaan zitten.\n\n\"Oef,\" zei Pim. \"Rooster,\" zei Lisa. \"Logisch,\" zei Koen.\n\nVóór de lunch zat ze al twee keer op hem. Grote zussen overal begrijpen dat."
  },
  {
   "date": "2026-10-18",
@@ -505,10 +526,11 @@
    "of": 11
   },
   "title": "Pim verslaat een boomstam",
-  "text": "Pim zag een stuk drijfhout. \"GEVAAR!\" fluisterde hij.\n\nHij sloop erheen. Stijve pootjes. Klein gebrom. De boomstam deed niks. Hij prikte erin. Sprong terug. Prikte nog eens. Toen: sprong! Hij rolde hem om en ging erop zitten.\n\n\"Alles veilig, iedereen! Jullie mogen nu slapen!\"\n\n\"Dat hout is hierheen gedreven uit Siberië,\" zei Koen. \"Dwars over de Noordelijke IJszee. Dat duurde jaren.\" Pim klopte erop. \"En nu is het van mij.\"",
+  "previously": "Lisa past op Pim, volgens rooster.",
+  "text": "Pim zag een stuk drijfhout. \"GEVAAR!\" fluisterde hij. Hij sloop erheen. Stijve pootjes. Klein gebrom. Hij prikte erin. Sprong terug. Toen: sprong! Hij rolde hem om en ging erop zitten. \"Alles veilig, iedereen! Jullie mogen nu slapen!\"\n\n\"Dat hout is hierheen gedreven uit Siberië,\" zei Koen. \"Dwars over de Noordelijke IJszee. Dat duurde jaren.\" Pim klopte erop. \"En nu is het van mij.\"\n\nLisa zette het in haar verslag. \"Rekruut Pim: één boomstam verslagen. Dapper.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Drijfhout: nul. Pim: één. Koen, maak aantekeningen."
    }
   ]
@@ -533,10 +555,11 @@
    "of": 11
   },
   "title": "Koen verslaat eindelijk de wind",
-  "text": "Sneeuw stoof over het strand. Koen rende er niet achteraan. Koen keek.\n\nEr waaide een veertje voorbij. Toen twee. Toen drie. Allemaal door dezelfde geul. \"Wind neemt de makkelijkste weg,\" zei Koen, \"net als water.\"\n\nDus ging hij in de geul zitten. Bek open. Wachten.\n\nHet vierde veertje woei er recht in. Pfff! Koen zat daar met een veer uit zijn gezicht. \"GEWONNEN!\" Pim probeerde de veer op te eten.",
+  "previously": "Pim heeft de familie beschermd tegen een boomstam.",
+  "text": "Sneeuw stoof over het strand. Koen rende er niet achteraan. Koen keek. Er waaide een veertje voorbij. Toen twee. Toen drie. Allemaal door dezelfde geul. \"Wind neemt de makkelijkste weg,\" zei Koen, \"net als water.\" Dus ging hij in de geul zitten. Bek open. Wachten.\n\nHet vierde veertje woei er recht in. Pfff! \"GEWONNEN!\" Pim probeerde de veer op te eten.\n\n\"Een nieuwe beer en een eerste winst,\" zei Lisa. \"Dat is twee keer feest.\" Mama ging op haar zij liggen. Drie welpen dronken melk tot ze rond waren, en Pim kreeg de veer als welkomstcadeau.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–10. Zijn eerste winst. Wetenschap, geen geluk."
    }
   ],
@@ -579,7 +602,8 @@
    "opens": true
   },
   "title": "Pim jaagt op een sneeuwhoen",
-  "text": "Achter een rots zat een ronde witte vogel. Een sneeuwhoen!\n\nPim ging plat liggen, precies zoals Mama als ze op een zeehond jaagt. Buik omlaag. Eén poot. Stop. Nog een poot. Stop. \"Ik ben een grote beer,\" fluisterde hij. \"Ik ben een machtige jager.\"\n\nToen wiebelde hij met zijn billen en stormde erop af! \"GRAUW!\" De sneeuwhoen vloog niet eens weg. Ze wandelde om de rots heen op haar pluizige verensneeuwschoenen en at verder.\n\nPim marcheerde naar huis, kop omhoog. \"Ze was heel bang voor me.\"",
+  "previously": "Pim hoort nu helemaal bij de familie.",
+  "text": "Achter een rots zat een ronde witte vogel. Een sneeuwhoen! Pim ging plat liggen, precies zoals Mama. Buik omlaag. Eén poot. Stop. \"Ik ben een machtige jager,\" fluisterde hij. Toen stormde hij erop af! \"GRAUW!\" De sneeuwhoen wandelde gewoon om de rots heen, op haar pluizige verensneeuwschoenen.\n\nPim keek haar na. En toen zag hij iets, ver weg op zee: groot, blauw en stralend. \"Wat is DAT?\" \"Een ijsberg,\" zei Koen. \"Van heel ver.\"\n\nLisa zag Pims ogen. \"Daar gaan we niet heen,\" zei ze. Pim zei niks. Pim keek.",
   "photos": [
    {
     "src": "/photos/2026-10-20-1-ccf835b69910336c.webp",
@@ -588,7 +612,7 @@
   ],
   "event": {
    "kind": "update",
-   "title": "Pim besluipt een sneeuwhoen alsof het een zeehond is"
+   "title": "Pim besluipt een sneeuwhoen en ziet een ijsberg"
   }
  },
  {
@@ -611,10 +635,11 @@
    "of": 12
   },
   "title": "Sam gaat netjes zitten",
-  "text": "Zoef! Sam kwam om de kaap, recht op de familie af. Pim marcheerde naar voren. \"Halt! Wie daar?\"\n\n\"Sam stopt altijd voor eten,\" zei Lisa. \"Drie keer gezien.\" Koen rekende. \"En hij rent met de wind mee. Dus hij ruikt alleen wat vóór hem ligt.\"\n\nLisa legde haar kelp midden op Sams pad. Koen duwde Pim achter een rots, uit de wind. Sam remde. Snuf. \"Kelp! Van mij!\" Hij ging netjes zitten om te eten.\n\n\"Plan geslaagd,\" zei Lisa. \"Hij stopte voor MIJ,\" zei Pim. Niemand sprak hem tegen.",
+  "previously": "Pim heeft een ijsberg gezien, heel ver weg.",
+  "text": "Zoef! Sam kwam om de kaap, recht op de familie af. Pim marcheerde naar voren. \"Halt! Wie daar?\" \"Sam rent hem omver,\" zei Lisa. \"Tenzij we een plan hebben.\"\n\n\"Sam stopt altijd voor eten. Drie keer gezien.\" Koen rekende. \"En hij rent met de wind mee. Dus hij ruikt alleen wat vóór hem ligt.\" Samen legden ze kelp midden op Sams pad, en Koen duwde Pim achter een rots, uit de wind. Sam remde. Snuf. \"Kelp! Van mij!\" Hij ging netjes zitten om te eten.\n\n\"Ben jij bij de ijsberg geweest?\" vroeg Pim. \"Natuurlijk! Als eerste! Hij is enorm!\" \"Plan geslaagd,\" zei Lisa. \"Hij stopte voor MIJ,\" zei Pim.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam: één keer gaan zitten. Geregeld door de tweeling."
    }
   ],
@@ -643,10 +668,11 @@
    "of": 12
   },
   "title": "De zeearend heeft een fan",
-  "text": "De donderdagarend zat op zijn richel. Pim zag hem en staarde. En staarde. \"Wauw.\"\n\n\"Dat is een zeearend,\" zei Lisa. \"Hij komt elke donderdag.\" \"Mag ik hem ontmoeten?\"\n\nPim ging op weg naar de rotswand. Onderaan keek hij omhoog. Omhoog. Omhoog. Al die rots. Hij dacht even na.\n\nLisa haalde hem op. \"Misschien volgende donderdag,\" zei Pim. De arend zei niks. Arenden zeggen nooit wat.",
+  "previously": "Sam is al bij de ijsberg geweest, als eerste natuurlijk.",
+  "text": "De donderdagarend zat op zijn richel, een dag te laat. Pim staarde. \"Wauw. Ziet hij de ijsberg ook?\" \"Hij vliegt zo hoog,\" zei Koen, \"dat hij alles ziet.\"\n\n\"Dan vraag ik hem de weg,\" zei Pim. Hij ging op weg naar de rotswand. Onderaan keek hij omhoog. Omhoog. Omhoog. Al die rots. Lisa haalde hem op. \"Misschien volgende donderdag,\" zei Pim.\n\nDe arend keek naar de zee. Naar de ijsberg. Toen naar Pim. Hij zei niks. Arenden zeggen nooit wat.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pim en de arend: eerste ontmoeting. Fanclub: één lid."
    }
   ],
@@ -675,10 +701,11 @@
    "of": 12
   },
   "title": "Hoe maak je een bed?",
-  "text": "Stuifsneeuw. Bedtijd! Pim groef een bed. \"Fout.\" Hij groef er nog een. \"Te klein.\" Toen klom hij in dat van Lisa. Met Lisa erin.\n\n\"Eruit,\" zei Lisa. \"Kijk.\" Schraap, schraap, schraap, op een nieuwe plek, net als Mama. \"Nu maak jij het af.\"\n\nPim maakte het af. Hij ging liggen. Hij paste! \"Ik heb een bed gemaakt!\" \"Zeker,\" zei Lisa.\n\nVier witte bulten op een rij, steeds witter. Sneeuw bovenop houdt een beer warm, als een dekbed.",
+  "previously": "Pim wil steeds naar de ijsberg kijken.",
+  "text": "Stuifsneeuw. Bedtijd! Pim groef een bed. \"Fout.\" Hij groef er nog een. \"Te klein.\" Toen klom hij in dat van Lisa. Met Lisa erin.\n\n\"Eruit,\" zei Lisa. \"Kijk.\" Schraap, schraap, schraap, op een nieuwe plek, net als Mama. \"Nu maak jij het af.\" Pim maakte het af. Hij ging liggen. Hij paste! \"Ik heb een bed gemaakt!\" \"Zeker,\" zei Lisa.\n\nVier witte bulten op een rij, steeds witter. \"Sneeuw bovenop houdt een beer warm,\" zei Koen, \"als een dekbed.\" Pim droomde van ijsbergen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–11. Een vlaag vulde zijn bed toen hij weg was."
    }
   ]
@@ -703,7 +730,8 @@
    "of": 12
   },
   "title": "Sergeant Lisa en de kelpmedaille",
-  "text": "Een rond rotsblok, zo hoog als Mama: een podium! Lisa klom erop. \"Bewijs,\" zei Lisa. \"Rekruut opgevangen: Pim. Rekruut kwijtgeraakt: nooit. Papierwerk: een hele stapel.\"\n\n\"Bevorderd tot Sergeant!\" riep Koen. Pim kwam aangewaggeld met een sliert kelp en hing hem om Lisa's nek. \"Een medaille!\" zei Pim trots. Pets. Nat en koud.\n\nHet water parelde zo van Lisa's vacht af. Ijsberenvacht is een beetje vettig, net een regenjas. Lisa droeg haar medaille de hele middag.",
+  "previously": "Pim kan nu zelf een bed maken.",
+  "text": "Een rond rotsblok, zo hoog als Mama: een podium! Lisa klom erop. \"Bewijs,\" zei Lisa. \"Rekruut opgevangen: Pim. Rekruut kwijtgeraakt: nooit. Papierwerk: een hele stapel.\"\n\n\"Bevorderd tot Sergeant!\" riep Koen. Pim kwam aangewaggeld met een sliert kelp en hing hem om Lisa's nek. \"Een medaille!\" zei Pim trots. Pets. Nat en koud.\n\nHet water parelde zo van Lisa's vacht af. IJsberenvacht is een beetje vettig, net een regenjas. Lisa droeg haar medaille de hele middag.",
   "notes": [
    {
     "after": 2,
@@ -736,7 +764,8 @@
    "of": 12
   },
   "title": "Nog één heuveltje",
-  "text": "Pim klom op een heuveltje. Aan de andere kant: een heel nieuw dal! \"Allemaal van mij!\" En weg was hij.\n\nLisa bekeek zijn sporen. \"Hij stopt bij elke steen. Dus nog dichtbij.\" Koen snoof. \"De wind waait naar het dal. Die draagt ons roepen naar hem toe.\"\n\n\"PIM!\" riepen ze samen. Niks. Koen schoof op, precies in de wind. \"Nog een keer.\" \"PIM!\"\n\nBeneden ging een kopje omhoog. Pim rende zo hard terug dat hij het laatste stuk rolde. \"Tadaa! Ik vond jullie!\" Lisa knipoogde naar Koen."
+  "previously": "Sergeant Lisa heeft een kelpmedaille.",
+  "text": "Pim klom op een heuveltje om de ijsberg beter te zien. Aan de andere kant: een heel nieuw dal! \"Allemaal van mij!\" En weg was hij.\n\nLisa bekeek zijn sporen. \"Hij stopt bij elke steen. Dus nog dichtbij.\" Koen snoof. \"De wind waait naar het dal. Die draagt ons roepen naar hem toe.\"\n\n\"PIM!\" riepen ze samen. Niks. Koen schoof op, precies in de wind. \"Nog een keer.\" \"PIM!\"\n\nBeneden ging een kopje omhoog. Pim rende zo hard terug dat hij het laatste stuk rolde. \"Tadaa! Ik vond jullie!\" Lisa knipoogde naar Koen."
  },
  {
   "date": "2026-10-26",
@@ -758,14 +787,15 @@
    "of": 12
   },
   "title": "Pim wijst de weg, zo'n beetje",
-  "text": "\"Volg mij!\" zei Pim. \"Ik ben nu de leider!\" Hij draafde voorop, kop omhoog. Iedereen volgde. Een tijdje.\n\nToen sloeg Pim een geul in. Mama liep rechtdoor. Lisa liep rechtdoor. Koen liep rechtdoor.\n\nPim kwam bij de rotswand aan het eind. \"Hier zijn we!\" Hij draaide zich om. Niemand.\n\nHij rende helemaal terug en glipte achter Lisa. \"Mooie binnendoorweg,\" zei Koen. \"Dank je,\" zei Pim.",
+  "previously": "Pim liep weg over een heuveltje, en kwam terug.",
+  "text": "\"Volg mij!\" zei Pim. \"Ik ben nu de leider! Ik weet de weg naar de ijsberg!\" Hij draafde voorop, kop omhoog. Iedereen volgde. Een tijdje.\n\nToen sloeg Pim een geul in. Mama liep rechtdoor. Lisa liep rechtdoor. Koen liep rechtdoor.\n\nPim kwam bij de rotswand aan het eind. \"Hier zijn we!\" Hij draaide zich om. Niemand. Hij rende helemaal terug en glipte achter Lisa. \"Mooie binnendoorweg,\" zei Koen. \"Dank je,\" zei Pim.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pims route: dapper, origineel, fout."
    },
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–12."
    }
   ]
@@ -790,16 +820,17 @@
    "of": 12
   },
   "title": "Pim gaat wandelen",
-  "text": "Na een dutje stond Pim op. Snuf. \"Ik moet ergens heel belangrijk heen.\"\n\nHij ging op pad langs de kust. Niet snel. Lopend als een grote beer. Om de kaap. Weg.\n\nLisa ging deze keer niet achter hem aan. Ze ging op een bultje zitten, met haar gezicht zijn kant op. \"Hij komt wel terug,\" zei ze. \"Natuurlijk,\" zei Koen, en hij ging toch naast haar zitten.\n\nHet werd donker. Nog steeds geen Pim. Waar was hij heen?",
+  "previously": "Pims binnendoorweg liep dood tegen een rotswand.",
+  "text": "Na een dutje stond Pim op. Snuf. Hij keek naar de zee, naar de ijsberg. \"Ik moet ergens heel belangrijk heen.\" Hij ging op pad langs de kust. Niet snel. Lopend als een grote beer. Om de kaap. Weg.\n\nLisa ging deze keer niet meteen achter hem aan. Ze ging op een bultje zitten, met haar gezicht zijn kant op. \"Hij komt wel terug,\" zei ze. \"Natuurlijk,\" zei Koen, en hij ging toch naast haar zitten. \"Het is stil zonder hem,\" zei Lisa na een tijd. \"Wie zijn wij eigenlijk, zonder Pim?\" Koen dacht lang na. \"Te stil.\"\n\nHet werd donker. Nog steeds geen Pim. Op een rots kraste Roddelraaf: \"Naar de ijsberg! Of naar de maan!\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pim: één wandeling, richting belangrijk. Lisa: op wacht."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "Pims eerste tocht: alleen langs de kust"
+   "title": "Pims eerste tocht: alleen naar de ijsberg"
   }
  },
  {
@@ -823,13 +854,17 @@
   },
   "title": "Pim ontmoet een ijsberg",
   "previously": "Pim ging in zijn eentje langs de kust.",
-  "text": "Ver op het strand zat Pim. Hij staarde omhoog naar een ijsberg zo groot als een kerk. Blauw en wit en stralend.\n\n\"Hallo,\" zei Pim. De ijsberg zei niks. Hij liep er helemaal omheen. Snuf, snuf. Hij ging aan de andere kant zitten. \"Ook hallo van deze kant.\"\n\nIJsbergen zijn van gletsjerijs: sneeuw die honderden jaren is samengeperst. Daarom gloeien ze blauw. Pim voelde zich helemaal niet verdwaald. Hij voelde zich een ontdekkingsreiziger.",
+  "text": "Ver op het strand zat Pim. Vlak voor de kust lag de ijsberg vast, zo groot als een kerk. Blauw en wit en stralend. \"Hallo,\" zei Pim. De ijsberg zei niks. Pim liep langs het water helemaal om hem heen. Snuf, snuf. \"Ook hallo van deze kant.\"\n\nIn het water kwam een lange gedraaide tand boven. Draaitand, de narwal. \"Die berg komt van een gletsjer,\" zei hij. \"Sneeuw van honderden jaren, samengeperst. Daarom gloeit hij blauw.\" \"Ik ben ook van ver gekomen,\" zei Pim trots. \"Helemaal om de kaap.\"\n\nPim voelde zich helemaal niet verdwaald. Hij voelde zich een ontdekkingsreiziger.",
   "photos": [
    {
     "src": "/photos/2026-10-28-1-4c413e2f2c5d8557.webp",
     "caption": "Pim naast een ijsberg zo groot als een kerk. Heel klein. Heel tevreden met zichzelf."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Pim bij de ijsberg, en Draaitand de narwal"
+  }
  },
  {
   "date": "2026-10-29",
@@ -852,10 +887,10 @@
   },
   "title": "Lisa en Koen vinden Pim",
   "previously": "Pim was op bezoek bij een ijsberg.",
-  "text": "Lisa had een lijst. \"Pim gaat nooit de zee in.\" Koen had een theorie. \"Bij eb is het strand breed. Dan loopt hij langs het water naar huis.\"\n\nDus liepen ze het water af. Eerste bocht: niks. Tweede bocht: niks. \"Nog eentje,\" zei Koen. Lisa knikte.\n\nAchter de derde bocht trok een kleine beer iets groots door het zand. \"PIM!\" Een oud rendiergewei. \"Rendieren gooien ze elk jaar af, en dit is van mij!\"\n\nBoven op de rots telde de donderdagarend. Weer vier.",
+  "text": "Lisa had een lijst. \"Pim gaat nooit de zee in. Pim stopt bij elke steen.\" Koen had een theorie. \"Bij eb is het strand breed. Dan loopt hij langs het water naar huis.\" De Sluipstaartjes hadden overal door zijn spoor getrapt. \"Maakt niet uit,\" zei Lisa. \"Wij volgen het water.\"\n\nDus liepen ze samen het water af. Eerste bocht: niks. Tweede bocht: niks. \"Nog eentje,\" zei Koen. Lisa knikte.\n\nAchter de derde bocht trok een kleine beer iets groots door het zand. \"PIM!\" Een oud rendiergewei. \"Rendieren gooien ze elk jaar af, en dit is van mij! En ik heb de ijsberg gezien!\" Boven op de rots telde de donderdagarend. Weer vier.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pims expeditie: één ijsberg, één gewei. Gevonden in drie bochten."
    }
   ],
@@ -884,7 +919,8 @@
    "of": 12
   },
   "title": "Iedereen draagt het gewei",
-  "text": "Het gewei ging mee op de familiewandeling. Pim droeg het. Toen Koen. Toen Pim. Toen Lisa, kop omhoog, als een vlag in een optocht. \"Links, rechts, links, rechts!\"\n\nToen ze gingen liggen, lag het gewei in het midden. Als een beker.\n\nKoen en Pim kauwden elk op een uiteinde. \"Jouw kant smaakt lekkerder,\" zei Pim. \"Zelfde gewei,\" zei Koen. \"Zelfde smaak.\" Pim ruilde toch. \"Die van jou is lekkerder,\" zei hij.",
+  "previously": "Pim kwam terug van de ijsberg, met een gewei.",
+  "text": "Het gewei ging mee op de familiewandeling. Pim droeg het. Toen Koen. Toen Pim. Toen Lisa, kop omhoog, als een vlag in een optocht. \"Links, rechts, links, rechts!\" Zonder Pim was het stil geweest. Met Pim was het weer lekker druk.\n\nToen ze gingen liggen, lag het gewei in het midden. Als een beker.\n\nKoen en Pim kauwden elk op een uiteinde. \"Jouw kant smaakt lekkerder,\" zei Pim. \"Zelfde gewei,\" zei Koen. \"Zelfde smaak.\" Pim ruilde toch. \"Die van jou is lekkerder,\" zei hij.",
   "notes": [
    {
     "after": 2,
@@ -912,14 +948,15 @@
    "of": 12
   },
   "title": "De snurkende berg",
-  "text": "Diepe verse sneeuw. Mama ging liggen en viel in slaap: een grote witte heuvel. \"Berg!\" riep Lisa.\n\nLisa klom naar de top. Koen duwde van de andere kant. Pim probeerde Mama's achterpoot op te klimmen. Glijden. Klimmen. Glijden. \"Help!\" Lisa boog voorover en trok hem omhoog.\n\nEen vlaag blies sneeuw van Mama's oor in Koens gezicht. Pff. Hij veegde zijn neus af. \"Genoteerd.\"\n\nMama snurkte overal doorheen. Een snurkende berg is de allerbeste speeltuin.",
+  "previously": "de familie is weer compleet, met een gewei erbij.",
+  "text": "Diepe verse sneeuw. Mama ging liggen en viel in slaap: een grote witte heuvel. \"Berg!\" riep Lisa. \"Thuiskomen vieren we bovenop!\"\n\nLisa klom naar de top. Koen duwde van de andere kant. Pim probeerde Mama's achterpoot op te klimmen. Glijden. Klimmen. Glijden. \"Help!\" Lisa boog voorover en trok hem omhoog. Een vlaag blies sneeuw van Mama's oor in Koens gezicht. Pff. \"Genoteerd.\"\n\nBovenop vertelde Pim over de ijsberg. Twee keer. Drie keer. Mama snurkte overal doorheen. Een snurkende berg is de allerbeste speeltuin, en dit was het beste feest van oktober.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–13."
    },
    {
-    "after": 3,
+    "after": 2,
     "text": "Oktober: één rekruut, één gewei, één veertje. Koen: één winst."
    }
   ],

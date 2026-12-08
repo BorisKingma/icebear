@@ -20,10 +20,11 @@
    "opens": true
   },
   "title": "Twee tunnels, één verrassing",
-  "text": "Lisa groef een tunnel in een sneeuwhoop. Kop erin, billen eruit. Graaf, graaf, graaf. Koen groef er een vanaf de andere kant. Graaf, graaf, graaf.\n\nIn het midden kwamen ze elkaar tegen. Neus aan neus. \"O!\" \"O!\" Allebei schoten ze heel snel achteruit, als iemand die op het verkeerde moment de badkamerdeur opendoet.\n\nPim had geen tunnel. Pim had zijn gewei. Hij begroef het. Hij groef het op. Hij begroef het weer. \"Een schat moet je controleren,\" zei hij.\n\nSneeuw zit vol opgesloten lucht. Daarom blijft een sneeuwhol zo knus.",
+  "previously": "Pim kwam thuis met een gewei, en dat werd gevierd.",
+  "text": "Lisa groef een tunnel in een sneeuwhoop. Koen groef er een vanaf de andere kant. Graaf, graaf, graaf. In het midden: neus aan neus. \"O!\" \"O!\" Allebei schoten ze achteruit, als iemand die op het verkeerde moment de badkamerdeur opendoet.\n\nPim had geen tunnel. Pim had zijn gewei. Hij begroef het. Hij groef het op. Hij begroef het weer. \"Een schat moet je controleren,\" zei hij.\n\nOp een rots zat Roddelraaf. Hij keek naar het gewei met één oog. Toen met het andere. \"Mooi gewei,\" zei hij. \"Heel mooi gewei.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–13. Geen wind vandaag. Hij keek teleurgesteld."
    }
   ]
@@ -47,11 +48,12 @@
    "day": 2,
    "of": 10
   },
-  "title": "De zee neemt een warm bad",
-  "text": "De hele baai dampte! \"Staat de zee in brand?\" hijgde Pim.\n\n\"Nee,\" zei Koen. \"Het water is warmer dan de ijskoude lucht, dus het dampt. Net als een warm bad in een koude badkamer.\"\n\n\"Wie wint er?\" vroeg Lisa. \"De kou,\" zei Koen. \"Langzaam.\"\n\nMama keek een uur naar de damp zonder te bewegen. Lisa deed haar precies na. Zelfde frons, zelfde blik. \"Waar kijken we naar?\" fluisterde Pim. \"IJs,\" zei Lisa. \"Is het er al?\" \"Nog niet.\" Pim zuchtte. \"Dat zeggen grote mensen vaak.\"",
+  "title": "Het gewei is weg!",
+  "previously": "Roddelraaf vond Pims gewei heel mooi.",
+  "text": "De hele baai dampte als een warm bad in een koude badkamer. Maar Pim keek niet naar de baai. Pim keek naar een leeg gat in de sneeuw. \"Mijn gewei! WEG!\"\n\nLisa bekeek het gat. \"Vogelpootjes, drie tenen naar voren. En een sleepspoor.\" Koen dacht na. \"Een gewei is zwaar. Wie het meenam, kon er niet mee vliegen. Hij moest slepen.\"\n\nRoddelraaf landde op een rots. \"Ik? Ik heb niks gezien! Nou ja, alles. Maar niks.\" \"Dan volgen we het sleepspoor,\" zei Lisa. Pim zette zijn grootste speurneus op.",
   "event": {
-   "kind": "update",
-   "title": "De baai begint te dampen; de familie wacht op de kaap"
+   "kind": "event",
+   "title": "Pims gewei gestolen: een sleepspoor en een veer"
   }
  },
  {
@@ -74,10 +76,11 @@
    "of": 10
   },
   "title": "Sams soppige bed",
-  "text": "Zoef! Sam groef het snelste bed ooit, vlak bij het water. Hij ging liggen. Hij stond weer op. \"Waarom is het nat?\"\n\n\"Water loopt naar beneden,\" zei Koen. \"Jouw bed is het laagste punt.\"\n\nLisa's manier: drie proefgaatjes. Nat, nat, droog. Koens manier: de hoogste bult zoeken. Ze kwamen op dezelfde plek uit en groeven samen. Schraap, schraap. Een droog bed, groot genoeg voor vier.\n\n\"Mag ik ook?\" vroeg Sam, druipend. \"Aan de rand,\" zei Lisa. Sam paste er net in. \"Ik hou eigenlijk van droog,\" zei hij.",
+  "previously": "Pims gewei is gestolen; er loopt een sleepspoor.",
+  "text": "Het sleepspoor liep langs het water. Daar groef Sam het snelste bed ooit. Zoef! Hij ging liggen. Hij stond weer op. \"Waarom is het nat?\" \"Water loopt naar beneden,\" zei Koen. \"Jouw bed is het laagste punt.\"\n\nLisa's manier: drie proefgaatjes. Nat, nat, droog. Koens manier: de hoogste bult zoeken. Ze kwamen op dezelfde plek uit en groeven samen. Schraap, schraap. Een droog bed, groot genoeg voor vier. In het droge gaatje lag een zwarte veer. \"Van de raaf,\" zei Lisa. \"Het spoor klopt.\"\n\n\"Mag ik ook?\" vroeg Sam, druipend. \"Aan de rand,\" zei Lisa. Sam paste er net in. \"Ik hou eigenlijk van droog,\" zei hij.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam: als eerste in het natste bed. Als laatste in het droogste."
    }
   ],
@@ -106,7 +109,8 @@
    "of": 10
   },
   "title": "Lisa proeft de pap",
-  "text": "De baai was soep geworden. Dikke, olieachtige, klotsende soep. \"Vetijs,\" zei Koen. \"Miljoenen piepkleine ijskristalletjes.\"\n\n\"Kunnen we erop lopen?\" vroeg Lisa. \"Test het,\" zei Koen.\n\nLisa zette één poot erin. Bloeb. Hij zonk weg als een lepel in de pap. Poot eruit. Schudden, schudden. Ze staarde ernaar als een kok naar een mislukte taart.\n\nToen marcheerde ze terug naar Mama. \"Verslag: niet klaar.\" Mama hield haar ogen dicht. \"Dank je, schat.\" Lisa was erg tevreden over haar verslag."
+  "previously": "naast het sleepspoor lag een zwarte veer.",
+  "text": "Aan de waterkant zaten de Sluipstaartjes. \"Het gewei? Dat is over de baai gesleept. Over het ijs!\" De baai was soep geworden. Dikke, klotsende soep. \"Vetijs,\" zei Koen. \"Miljoenen piepkleine ijskristalletjes. Test het maar.\"\n\nLisa zette één poot erin. Bloeb. Hij zonk weg als een lepel in de pap. \"Hier sleept niemand iets overheen,\" zei ze. De Sluipstaartjes keken naar hun poten. \"We zeiden maar wat,\" mompelden ze.\n\nLisa marcheerde terug naar Mama. \"Verslag: ijs niet klaar. Sluipstaartjes niet eerlijk.\" Mama hield haar ogen dicht. \"Dank je, schat.\""
  },
  {
   "date": "2026-11-05",
@@ -128,7 +132,8 @@
    "of": 10
   },
   "title": "Luitenant Lisa en het hoofdkantoor",
-  "text": "Donderdag. Lisa stond al vroeg klaar op de rug. \"Bewijs voor Luitenant: kust bewaakt, Pim thuisgebracht, gewei ingeschreven. Papierwerk: in drievoud.\"\n\nDaar kwam de donderdagarend. Hij landde op een rots en keek. Lang. \"Het hoofdkantoor keurt,\" fluisterde Koen. \"Arenden zien veel scherper dan beren. Hij ziet elk foutje.\"\n\nLisa groette. De arend knipperde één keer. \"Eén keer knipperen betekent ja,\" zei Koen. \"Denk ik.\" \"Luitenant Lisa!\" juichte Pim. Woesj, weg was de arend. Vast tevreden.",
+  "previously": "de Sluipstaartjes logen over het gewei.",
+  "text": "Donderdag. Lisa stond al vroeg klaar op de rug. \"Bewijs voor Luitenant: kust bewaakt, Pim thuisgebracht, gewei-onderzoek geopend. Papierwerk: in drievoud.\"\n\nDaar kwam de donderdagarend. Hij landde op een rots en keek. Lang. \"Het hoofdkantoor keurt,\" fluisterde Koen. \"Arenden zien veel scherper dan beren. Hij ziet elk foutje.\" Lisa groette. De arend knipperde één keer. \"Eén keer knipperen betekent ja,\" zei Koen. \"Denk ik.\" \"Luitenant Lisa!\" juichte Pim.\n\nWoesj, weg was de arend. Hij cirkelde één keer boven het strand van de Pochpoten. \"Een tip van het hoofdkantoor,\" zei Lisa.",
   "notes": [
    {
     "after": 2,
@@ -161,10 +166,11 @@
    "of": 10
   },
   "title": "De achterdeur van de lemming",
-  "text": "Pim hoorde iets. Piep. Onder de sneeuw! \"Een monster,\" fluisterde hij. \"Een heel klein monster.\"\n\n\"Een lemming,\" zei Koen. \"Die wonen de hele winter in tunnels onder de sneeuw.\"\n\nPim groef. Graaf, graaf, graaf, tot op het mos. \"Ik ben dichtbij!\" Graaf, graaf. \"Ik ben ZO dichtbij!\"\n\nAchter hem stak een harig kopje uit een tweede gat. De lemming keek naar Pims billen. Toen ging hij weer naar binnen. \"Achterdeur,\" zei Lisa. \"Elk huis heeft er een.\"",
+  "previously": "de arend cirkelde boven het strand van de Pochpoten.",
+  "text": "Op weg naar de Pochpoten hoorde Pim iets. Piep. Onder de sneeuw! \"Een monster,\" fluisterde hij. \"Een heel klein monster.\" \"Een lemming,\" zei Koen. \"Die wonen de hele winter in tunnels onder de sneeuw.\"\n\nPim groef. Graaf, graaf, tot op het mos. \"Ik ben ZO dichtbij!\" Achter hem stak een harig kopje uit een tweede gat. De lemming keek naar Pims billen en ging weer naar binnen.\n\n\"Achterdeur,\" zei Lisa. \"Elk huis heeft er een.\" Koen keek naar de kaap. \"Dan nemen wij ook de achterdeur. Over de rotsen. Dan zien de Pochpoten ons niet aankomen.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Lemming: één. Pim: bijna. Pims mening: heel erg bijna."
    }
   ]
@@ -189,7 +195,8 @@
    "of": 10
   },
   "title": "De auto die toetert",
-  "text": "De familie zwierf in het donker naar het dorp. Lichten! TOET!\n\n\"Wat is dat?\" vroeg Pim. \"De berenwacht,\" zei Koen. \"Licht en lawaai om beren te vertellen: niet deze kant op. Ze doen ons nooit pijn.\"\n\nMama stopte. Lisa stopte. Koen stopte. Pim liep tegen Koen aan. Bonk.\n\nNog een TOET. Mama draaide zich om zonder haast, als een buurvrouw die suiker komt lenen en bedenkt dat ze geen suiker gebruikt. \"Gek dorp,\" zei Pim, en hij draafde achter haar aan.",
+  "previously": "de familie neemt de achterdeur, over de rotsen.",
+  "text": "De weg over de rotsen liep vlak langs het dorp. Lichten! TOET! \"Wat is dat?\" vroeg Pim. \"De berenwacht,\" zei Koen. \"Licht en lawaai om beren te vertellen: niet deze kant op. Ze doen ons nooit pijn.\"\n\nMama stopte. Lisa stopte. Koen stopte. Pim liep tegen Koen aan. Bonk.\n\nNog een TOET. Mama draaide zich om zonder haast, als een buurvrouw die suiker komt lenen en bedenkt dat ze geen suiker gebruikt. \"Dan de achterdeur van de achterdeur,\" zei Lisa, en ze wees een pad hoger op de helling. \"Gek dorp,\" zei Pim.",
   "event": {
    "kind": "event",
    "title": "De berenwacht stuurt de familie weg van het dorp"
@@ -215,7 +222,12 @@
    "of": 10
   },
   "title": "Koningin van de sneeuwhoop",
-  "text": "Een reusachtige sneeuwhoop, hoger dan Mama. Lisa klom naar de top. \"Ik ben de koningin van deze hoop!\"\n\nKoen rende naar boven. Duw! Lisa duwde terug. Naar beneden gleed hij. \"Nog een keer!\" Zelfde uitslag. Zelfde gegiechel.\n\nPim sloop aan de andere kant naar boven. Heel zachtjes. \"Ik ben onzichtbaar,\" fluisterde hij. Lisa ging op hem zitten. \"Oef.\"\n\nMama lag beneden als een scheidsrechter die haar fluitje expres kwijt was. Koning van de heuvel is echte training: evenwicht, kracht, en op je kleine broertje zitten."
+  "previously": "de berenwacht stuurde de familie om het dorp heen.",
+  "text": "Boven het strand van de Pochpoten lag een reusachtige sneeuwhoop. Lisa klom naar de top. \"Ik ben de koningin van deze hoop!\" Koen rende naar boven. Duw! Lisa duwde terug. \"Nog een keer!\" Pim sloop aan de andere kant omhoog. \"Ik ben onzichtbaar.\" Lisa ging op hem zitten. \"Oef.\"\n\nToen zag Lisa het, vanaf de top. Beneden stonden de Pochpoten in een kring. In het midden: Pims gewei! En ernaast, heel tevreden: Roddelraaf. \"Hij heeft het geruild,\" fluisterde Koen. \"Voor roddels.\"\n\n\"Morgen halen we het terug,\" zei Lisa. \"Met een plan.\"",
+  "event": {
+   "kind": "event",
+   "title": "Pims gewei gevonden, bij de Pochpoten"
+  }
  },
  {
   "date": "2026-11-09",
@@ -237,13 +249,24 @@
    "of": 10
   },
   "title": "De raaf en het gewei",
-  "text": "Een raaf landde naast Pims gewei. Hij bekeek het met één oog. Toen met het andere. Als een winkelier.\n\n\"Dat is VAN MIJ,\" zei Pim. De raaf hupte dichterbij. Hup. Pim gromde zijn kleine grommetje. Grrr. De raaf hupte terug. Hup.\n\nPim keek één seconde weg. Eentje maar. De raaf griste het gewei. Flap, flap! Te zwaar. Plof. Hij liet het vallen.\n\n\"Ha!\" zei Pim, en hij ging erop zitten. Raven horen bij de slimste vogels van de wereld. Maar niet bij de sterkste.",
+  "previously": "de Pochpoten hebben Pims gewei, geruild met Roddelraaf.",
+  "text": "Lisa had het vaak gezien. \"De raaf grijpt altijd als je even wegkijkt.\" Koen had gerekend. \"En een gewei is te zwaar voor een raaf. Hij kan het optillen, maar niet ver.\"\n\nDus liep Pim naar de kring van de Pochpoten en keek expres de andere kant op. Roddelraaf kon het niet laten. Hij griste het gewei. Flap, flap! Te zwaar. Plof. Precies voor Pims poten. \"Ha!\" zei Pim, en hij ging erop zitten.\n\n\"Gevonden is gevonden,\" gromden de Pochpoten. \"Gestolen is gestolen,\" zei Lisa. Raven horen bij de slimste vogels van de wereld. Maar niet bij de sterkste.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Raaf: één poging. Pim: één gewei verdedigd. Erop gezeten."
    }
-  ]
+  ],
+  "photos": [
+   {
+    "src": "/photos/2026-11-09-1-7ca3d50b62d4e11f.webp",
+    "caption": "Flap, flap, plof. Het gewei is te zwaar voor een raaf. Pim staat er al naast. Hij gaat erop zitten."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "De tweeling haalt Pims gewei terug van de raaf"
+  }
  },
  {
   "date": "2026-11-10",
@@ -260,8 +283,9 @@
    "day": 10,
    "of": 10
   },
-  "title": "Controledag",
-  "text": "Mama zette iedereen op een rij. \"Controle!\"\n\n\"Lisa?\" \"Sterk! Baas over een rekruut! Ik wil een fluitje!\" \"Koen?\" \"Net zo lang als Lisa! Test nog steeds de wind!\" \"Pim?\" \"Een kop kleiner! Baas over... iets!\"\n\n\"En jij, Mama?\" vroeg Lisa. Mama keek naar haar benige heupen. \"Ik leef op mijn vet en maak melk voor drie.\" \"Superheld,\" zei Koen. \"Zonder cape.\"\n\nToen zag Pim kleine pootafdrukjes die in de berensporen liepen. \"Wie is dat?\" Er loopt iemand nieuw achter de familie aan.",
+  "title": "Gewei terug, tijd voor feest",
+  "previously": "Pim zit weer op zijn eigen gewei.",
+  "text": "Mama zette iedereen op een rij. \"Controle! Lisa?\" \"Sterk! Gewei teruggehaald! Ik wil een fluitje!\" \"Koen?\" \"Net zo lang als Lisa! Plan berekend!\" \"Pim?\" \"Een kop kleiner! Baas over een gewei!\"\n\n\"En jij, Mama?\" vroeg Lisa. Mama keek naar haar benige heupen. \"Ik leef op mijn vet en maak melk voor drie.\" \"Superheld,\" zei Koen. \"Zonder cape.\"\n\nToen werd het feest. Geen eten, wel alles: het gewei in het midden, een glijpartij, en Pim die het hele verhaal drie keer vertelde. Maar die avond zag Pim kleine pootafdrukjes in de berensporen. \"Wie is dat?\"",
   "event": {
    "kind": "update",
    "title": "Tien weken op het strand: mager, gezond en wachten"
@@ -288,7 +312,8 @@
    "opens": true
   },
   "title": "Lisa vindt de verloren schat",
-  "text": "\"Mijn gewei!\" jammerde Pim. Verse sneeuw had het verstopt. Ramp!\n\nHij groef onder Koen. Koen schoof op. Hij groef onder Lisa. Lisa schoof op. Hij groef naast Mama's kop. Mama gaf hem de blik.\n\nLisa stond op. Ze liep naar één plekje. Snuf. Graaf. Daar kwam het gewei. \"Hoe dan?\" hijgde Pim. \"Mijn neus,\" zei Lisa. \"Berenneuzen vinden dingen diep onder de sneeuw.\"\n\nZe zei niet eens \"zie je wel\". Bazen hoeven dat niet. Pim knuffelde het gewei. Toen begroef hij het weer.",
+  "previously": "na het feest liepen er kleine pootjes in de berensporen.",
+  "text": "\"Mijn gewei!\" jammerde Pim. Verse sneeuw had het verstopt. Ramp! Hij groef onder Koen. Koen schoof op. Hij groef onder Lisa. Lisa schoof op. Hij groef naast Mama's kop. Mama gaf hem de blik.\n\nLisa liep naar één plekje. Snuf. Graaf. Daar kwam het gewei. \"Hoe dan?\" hijgde Pim. \"Ik wist waar je het begroef,\" zei Lisa. \"En berenneuzen vinden dingen diep onder de sneeuw.\"\n\nOp een rots kraste Roddelraaf: \"Groot nieuws! De Sluipstaartjes hebben een plan! Ze volgen jullie de hele winter het ijs op, voor elk restje!\" Koen keek naar de kleine pootafdrukjes. \"Dat verklaart die sporen.\"",
   "event": {
    "kind": "event",
    "title": "Lisa graaft Pims kwijte gewei voor hem op"
@@ -313,11 +338,12 @@
    "day": 2,
    "of": 7
   },
-  "title": "Het beleefde vosje",
-  "text": "Tien stappen achter Pim draafde iets kleins en wits met een pluizige staart. Een poolvos!\n\nAls de beren stopten, ging de vos zitten. Pim draaide zich om. De vos keek naar de lucht en floot. \"Loop jij achter ons aan?\" \"Ik? Nee hoor. Ik wandel gewoon. Dezelfde kant op.\"\n\n\"Vossen volgen beren voor de restjes,\" zei Koen. \"Er zijn geen restjes,\" zei Lisa. De vos glimlachte. \"Nog niet.\"\n\nVer boven de baai flapte een grote donkere vogel. Donderdag. De zeearend, stipt volgens zijn agenda.",
+  "title": "Het beleefde Sluipstaartje",
+  "previously": "de Sluipstaartjes willen de familie de hele winter volgen.",
+  "text": "Tien stappen achter Pim draafde iets kleins en wits met een pluizige staart. Het kleinste Sluipstaartje! Als de beren stopten, ging het zitten. Pim draaide zich om. Het Sluipstaartje keek naar de lucht en floot. \"Loop jij achter ons aan?\" \"Ik? Nee hoor. Ik wandel gewoon. Dezelfde kant op.\"\n\n\"Ze lopen achter beren aan voor de restjes,\" zei Koen. \"Er zijn geen restjes,\" zei Lisa. Het Sluipstaartje glimlachte. \"Nog niet.\"\n\nVer boven de baai flapte een grote donkere vogel. Donderdag. De zeearend, stipt volgens zijn agenda.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Vos: tien stappen achter Pim. Pim: hier wantrouwig over."
    }
   ],
@@ -329,7 +355,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Een poolvos gaat achter de familie aan lopen"
+   "title": "Het kleinste Sluipstaartje loopt achter Pim aan"
   }
  },
  {
@@ -351,11 +377,12 @@
    "day": 3,
    "of": 7
   },
-  "title": "Lisa kijkt de vos weg",
-  "text": "De vos sloop dichterbij. Acht stappen. Zes stappen. Lisa had er genoeg van.\n\nZe liep terug en ging voor hem staan. Kop laag. Staren. De blik van een grote zus die het laatste koekje bewaakt. \"Tien stappen,\" zei ze. \"Dat is de regel.\"\n\nDe vos keek naar de lucht. Naar zijn poten. Naar alles behalve Lisa. Toen deinsde hij terug. Een, twee, drie... tien.\n\nPim probeerde de blik ook. De vos staarde terug. Pim knipperde als eerste. \"Staren is moeilijk,\" zei hij.",
+  "title": "Lisa kijkt het Sluipstaartje weg",
+  "previously": "het kleinste Sluipstaartje loopt tien stappen achter Pim.",
+  "text": "Het Sluipstaartje sloop dichterbij. Acht stappen. Zes stappen. Lisa had er genoeg van. Ze liep terug en ging voor hem staan. Kop laag. Staren. De blik van een grote zus die het laatste koekje bewaakt. \"Tien stappen,\" zei ze. \"Dat is de regel.\"\n\nHet keek naar de lucht. Naar zijn poten. Naar alles behalve Lisa. Toen deinsde het terug. Een, twee, drie... tien. Pim probeerde de blik ook. Pim knipperde als eerste. \"Staren is moeilijk,\" zei hij.\n\nKoen mat intussen de stuifsneeuw. Woesj, alles in zijn gezicht. \"De regel geldt niet voor sneeuw,\" zei hij.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–15. De sneeuw won. Die wint altijd."
    }
   ]
@@ -380,7 +407,8 @@
    "of": 7
   },
   "title": "Sam neemt de wiebelige binnendoorweg",
-  "text": "De baai lag vol pannenkoekijs. Zoef! Sam rende eroverheen. Plons, glij, plons! Kletsnat aan de overkant. \"Eerste!\"\n\n\"Wij willen droog,\" zei Lisa. Lisa's manier: elke pannenkoek aantikken en onthouden welke niet wiebelt. Koens manier: \"Waar borden aan elkaar vastvriezen, zijn de randen wit en dik. Volg het wit.\"\n\nDe eerste keer liepen ze vast. Terug, opnieuw. \"Lijst en randen samen,\" zei Koen. Nu wezen ze dezelfde weg. Tik, tik, tik, overkant!\n\nMama kwam droog achter haar tweeling aan. \"Was dat een binnendoorweg?\" vroeg Sam. \"Een betere,\" zei Pim.",
+  "previously": "Lisa heeft een regel: tien stappen afstand.",
+  "text": "De baai lag vol pannenkoekijs. Zoef! Sam rende eroverheen. Plons, glij, plons! Kletsnat aan de overkant. \"Eerste!\" Op de wal wachtten de Sluipstaartjes. Natte beren laten dingen vallen.\n\n\"Wij willen droog,\" zei Lisa. Lisa's manier: elke pannenkoek aantikken en onthouden welke niet wiebelt. Koens manier: \"Waar borden aan elkaar vastvriezen, zijn de randen wit en dik. Volg het wit.\"\n\nDe eerste keer liepen ze vast. Terug, opnieuw. \"Lijst en randen samen,\" zei Koen. Nu wezen ze dezelfde weg. Tik, tik, tik, overkant!\n\nMama kwam droog achter haar tweeling aan. \"Was dat een binnendoorweg?\" vroeg Sam. \"Een betere,\" zei Pim.",
   "notes": [
    {
     "after": 3,
@@ -412,7 +440,8 @@
    "of": 7
   },
   "title": "Mama het klimrek",
-  "text": "Mama lag op haar zij in de sneeuw. \"Vijf minuten rust,\" zei ze.\n\nOp haar rug: Lisa. Op haar buik: Koen, poten in de lucht. Op haar kop: Pim. \"Hup, paardje!\"\n\nZe liet ze hun gang gaan. Een heel uur lang.\n\nToen rolde ze om. Floep! Alle drie gleden ze de sneeuw in, bleven liggen waar ze landden en vielen in slaap. Mama glimlachte. \"Vijf minuten rust.\" Het vosje rolde zich vlakbij op, met zijn pluizige staart over zijn neus, als een sjaal."
+  "previously": "de tweeling vond een droge weg over het pannenkoekijs.",
+  "text": "Mama lag op haar zij in de sneeuw. \"Vijf minuten rust,\" zei ze. Op haar rug: Lisa. Op haar buik: Koen, poten in de lucht. Op haar kop: Pim. \"Hup, paardje!\"\n\nZe liet ze hun gang gaan. Een heel uur lang. Toen rolde ze om. Floep! Alle drie gleden ze de sneeuw in, bleven liggen waar ze landden en vielen in slaap. \"Vijf minuten rust,\" zei Mama.\n\nHet kleinste Sluipstaartje rolde zich op, precies tien stappen verderop, met zijn pluizige staart over zijn neus, als een sjaal. \"Hij houdt zich aan de regel,\" fluisterde Lisa. \"Interessant,\" mompelde Koen in zijn slaap."
  },
  {
   "date": "2026-11-16",
@@ -434,10 +463,11 @@
    "of": 7
   },
   "title": "Koen krijgt een nieuwe hoed",
-  "text": "De wind schoof ronde ijsborden het strand op. Krak, knars, krak, als een reus die chips eet.\n\n\"Waarom zijn ze rond?\" vroeg Pim. Koen bestudeerde er een. \"Golven laten ze tegen elkaar botsen tot de hoekjes eraf zijn. Net als snoepjes die in een pot rammelen.\"\n\nHij boog dichterbij. Woesj! Een vlaag kieperde een bord precies op zijn kop. Als een hoed.\n\n\"Verslag, Professor?\" vroeg Lisa. Koen, onder de hoed: \"Rond.\"",
+  "previously": "het kleinste Sluipstaartje slaapt nu op tien stappen afstand.",
+  "text": "De wind schoof ronde ijsborden het strand op. Krak, knars, krak, als een reus die chips eet. \"Waarom zijn ze rond?\" vroeg Pim. Koen bestudeerde er een. \"Golven laten ze tegen elkaar botsen tot de hoekjes eraf zijn. Net als snoepjes die in een pot rammelen.\"\n\nHij boog dichterbij. Woesj! Een vlaag kieperde een bord precies op zijn kop. Als een hoed. \"Verslag, Professor?\" vroeg Lisa. Koen, onder de hoed: \"Rond.\"\n\nToen kwamen de Sluipstaartjes, alle drie, met hun staart netjes om hun poten. \"Als jullie het ijs op gaan,\" vroegen ze, \"mogen wij dan mee? Op tien stappen?\" Lisa en Koen keken elkaar aan. \"Morgen ons antwoord,\" zei Lisa.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 1–16. Pannenkoekijs: rond. Koen: ook rond."
    }
   ]
@@ -461,8 +491,19 @@
    "day": 7,
    "of": 7
   },
-  "title": "Poot, leunen, terug",
-  "text": "Voorbij de pannenkoeken lag nieuw ijs: dun, donkergrijs, glad als glas. \"Mogen we?\" vroeg Pim.\n\nLisa's manier: Mama precies nadoen. Poot. Leunen. Terug. En de krakjes tellen. Kraak, kraak. \"Twee. Te veel.\"\n\nKoens manier: \"Donker ijs is dun ijs. Dun ijs buigt. Test alleen de lichte stukken.\" Hij stopte op precies hetzelfde plekje als Lisa.\n\nPim testte een pannenkoek die al op het strand lag. Stamp! Hij hield. \"Gelukt!\" Hij keek rond of er geklapt werd."
+  "title": "Poot, leunen, terug, en een feest",
+  "previously": "de Sluipstaartjes willen mee het ijs op, op tien stappen.",
+  "text": "Voorbij de pannenkoeken lag nieuw ijs: dun en donkergrijs. \"Mogen we?\" vroeg Pim. Lisa's manier: poot, leunen, terug, en de krakjes tellen. Kraak, kraak. \"Twee. Te veel.\" Koens manier: \"Donker ijs is dun ijs. Dun ijs buigt. We wachten tot het wit is.\" Ze stopten op precies hetzelfde plekje.\n\n\"Ons antwoord,\" zei Lisa tegen de Sluipstaartjes. \"Als het ijs wit is, gaan wij voorop. Jullie op tien stappen. En niemand pikt.\" De Sluipstaartjes knikten alle drie. Op hun zandstrand riepen de Pochpoten: \"Wij gaan als eerste het ijs op!\" \"Wij zien wel,\" zei Koen.\n\nDie avond was het feest op de kust. Pim vond een oude bevroren vis op de vloedlijn en gaf hem aan de Sluipstaartjes. Mama lag in de sneeuw, drie welpen tegen haar aan, en drie Sluipstaartjes netjes op een rij.",
+  "photos": [
+   {
+    "src": "/photos/2026-11-17-1-fd66990e0ab1bcd5.webp",
+    "caption": "Bijna-ijsfeest op de kust: vier beren en drie kleine Sluipstaartjes, op tien stappen, zoals afgesproken."
+   }
+  ],
+  "event": {
+   "kind": "event",
+   "title": "De Sluipstaartjes mogen mee, op tien stappen"
+  }
  },
  {
   "date": "2026-11-18",

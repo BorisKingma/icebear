@@ -30,6 +30,10 @@
    "kind": "update",
    "title": "Leven op vet: een magere moeder, twee drukke welpen"
   },
+  "2026-09-13": {
+   "kind": "event",
+   "title": "Een raadsel: een spoor met haast over het hele strand"
+  },
   "2026-09-16": {
    "kind": "event",
    "title": "Sam voor het eerst: overal de eerste, en een zeehond"
@@ -52,15 +56,15 @@
   },
   "2026-09-25": {
    "kind": "event",
-   "title": "De eerste glijbaan van sneeuw: veertien keer"
+   "title": "Over de kaap op de buik: de geheime baai gevonden"
   },
   "2026-09-26": {
    "kind": "event",
-   "title": "Sam als eerste bij een dode narwal, en weer weg"
+   "title": "Sam het eerst bij een oude narwal; feest in de baai"
   },
   "2026-09-27": {
    "kind": "event",
-   "title": "Lisa wordt Soldaat; Sam is net te laat",
+   "title": "Lisa wordt Soldaat; de Pochpoten dagen uit",
    "rank": "Soldaat"
   },
   "2026-09-29": {
@@ -85,8 +89,8 @@
    "title": "De eerste ijskaart: ver in het noorden vriest het"
   },
   "2026-10-06": {
-   "kind": "update",
-   "title": "Alle drie gezond, ze leven op vet; het glijden begint"
+   "kind": "event",
+   "title": "De grote glijbaanrace: eerste ronde voor de tweeling"
   },
   "2026-10-07": {
    "kind": "event",
@@ -94,7 +98,7 @@
   },
   "2026-10-08": {
    "kind": "event",
-   "title": "Kunuk vindt sporen van een klein welpje, helemaal alleen"
+   "title": "Finale: de Grote Heuvel is van de tweeling"
   },
   "2026-10-09": {
    "kind": "event",
@@ -114,7 +118,7 @@
   },
   "2026-10-20": {
    "kind": "update",
-   "title": "Pim besluipt een sneeuwhoen alsof het een zeehond is"
+   "title": "Pim besluipt een sneeuwhoen en ziet een ijsberg"
   },
   "2026-10-21": {
    "kind": "event",
@@ -131,7 +135,11 @@
   },
   "2026-10-27": {
    "kind": "event",
-   "title": "Pims eerste tocht: alleen langs de kust"
+   "title": "Pims eerste tocht: alleen naar de ijsberg"
+  },
+  "2026-10-28": {
+   "kind": "event",
+   "title": "Pim bij de ijsberg, en Draaitand de narwal"
   },
   "2026-10-29": {
    "kind": "event",
@@ -142,8 +150,8 @@
    "title": "Eerste diepe sneeuw: drie welpen klimmen op Mama"
   },
   "2026-11-02": {
-   "kind": "update",
-   "title": "De baai begint te dampen; de familie wacht op de kaap"
+   "kind": "event",
+   "title": "Pims gewei gestolen: een sleepspoor en een veer"
   },
   "2026-11-03": {
    "kind": "event",
@@ -158,6 +166,14 @@
    "kind": "event",
    "title": "De berenwacht stuurt de familie weg van het dorp"
   },
+  "2026-11-08": {
+   "kind": "event",
+   "title": "Pims gewei gevonden, bij de Pochpoten"
+  },
+  "2026-11-09": {
+   "kind": "event",
+   "title": "De tweeling haalt Pims gewei terug van de raaf"
+  },
   "2026-11-10": {
    "kind": "update",
    "title": "Tien weken op het strand: mager, gezond en wachten"
@@ -168,11 +184,15 @@
   },
   "2026-11-12": {
    "kind": "event",
-   "title": "Een poolvos gaat achter de familie aan lopen"
+   "title": "Het kleinste Sluipstaartje loopt achter Pim aan"
   },
   "2026-11-14": {
    "kind": "event",
    "title": "Sam steekt de baai over, druipnat; de tweeling droog"
+  },
+  "2026-11-17": {
+   "kind": "event",
+   "title": "De Sluipstaartjes mogen mee, op tien stappen"
   },
   "2026-11-18": {
    "kind": "event",
