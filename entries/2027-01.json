@@ -465,8 +465,12 @@
    "of": 13,
    "opens": true
   },
-  "title": "Het lange luie dutje",
-  "text": "De familie maakte een fijne wandeling. Toen deden ze een lang, lui dutje. Een heel lang dutje.\n\n\"Ben je wakker?\" fluisterde Pim. \"Nee,\" zei Lisa. \"Ben jij wakker?\" vroeg Pim aan Koen. \"Wetenschappelijk gezien niet.\"\n\n\"Is Mama wakker?\" Mama snurkte. Zzzz.\n\nPim ging op Mama's buik liggen. Die ging op en neer. Op en neer. \"Net een bootje,\" zei Pim. Toen sliep Pim ook. Vier snurkende beren."
+  "title": "Wie ziet de zon het eerst?",
+  "text": "De familie deed een lang, lui dutje. \"Ben je wakker?\" fluisterde Pim. \"Nee,\" zei Lisa. \"Wetenschappelijk gezien niet,\" zei Koen.\n\nToen landde Roddelraaf op Mama's buik. \"Nieuws! Nieuws! De zon komt terug! De Pochpoten zeggen: wie hem het eerst ziet, is de baas van de lente. Ze zitten al op de Hoge IJsberg. De Hoge IJsberg!\"\n\nPim was meteen wakker. \"Ik wil de zon gedag zeggen. Als eerste!\" Lisa ging rechtop zitten. \"Waar komt hij op?\" Koen dacht na. \"Rond het middaguur, in het zuiden. Daar wordt de lucht elke dag een beetje lichter.\"\n\nMama snurkte door. Zzzz.",
+  "event": {
+   "kind": "update",
+   "title": "Roddelraaf: wie de zon het eerst ziet, is de baas"
+  }
  },
  {
   "date": "2027-01-20",
@@ -484,7 +488,8 @@
    "of": 13
   },
   "title": "Mama's broodtrommel raakt vol",
-  "text": "\"Mama, waarom eet je eerst het vet?\" vroeg Lisa.\n\n\"Blubber wordt mijn eigen vet,\" zei Mama. \"Mijn broodtrommel. Vorige zomer heb ik er maanden op geleefd.\"\n\n\"Dus jij bent een broodtrommel,\" zei Pim. \"En een bed,\" zei Lisa. \"En een berg,\" zei Koen. \"En een kachel,\" zei Pim.\n\nMama keek naar hen alle drie. \"En moe,\" zei ze. Drie welpen kropen dicht tegen haar aan. \"En lief,\" zei Pim. Mama zei niks. Ze glimlachte alleen."
+  "previously": "De Pochpoten wachten op de Hoge IJsberg om de zon als eerste te zien.",
+  "text": "\"Mama, waarom eet je eerst het vet?\" vroeg Lisa. \"Blubber wordt mijn eigen vet,\" zei Mama. \"Mijn broodtrommel. Vorige zomer heb ik er maanden op geleefd.\"\n\n\"Dus jij bent een broodtrommel,\" zei Pim. \"En een bed,\" zei Lisa. \"En een berg,\" zei Koen. \"En een kachel,\" zei Pim.\n\nMama keek naar hen alle drie. \"En moe. Maar genoeg in de trommel voor een tocht naar het zuiden.\" Lisa maakte meteen een rooster. Koen keek naar het zuiden. Pim kroop tegen Mama aan. \"En lief,\" zei hij."
  },
  {
   "date": "2027-01-21",
@@ -502,10 +507,11 @@
    "of": 13
   },
   "title": "Wachten op de zeearend",
-  "text": "Donderdag. Pim zat met zijn neus omhoog. \"Waar is de zeearend?\"\n\nHij keek links. Hij keek rechts. Geen arend. \"Misschien is hij ziek,\" zei Pim bezorgd. \"Misschien heeft hij het druk,\" zei Lisa. \"Misschien is hij te laat,\" zei Koen.\n\nPim wachtte de hele middag. Nog steeds geen arend.\n\n\"Hij komt wel,\" zei Mama. Pim ging liggen, neus naar de lucht, voor het geval dat. \"Ik houd een plekje voor hem vrij,\" zei hij.",
+  "previously": "De familie trekt naar het zuiden, naar de zon.",
+  "text": "Donderdag. Pim zat met zijn neus omhoog. \"Waar is de zeearend?\" Hij keek links. Hij keek rechts. Geen arend.\n\n\"Misschien is hij ziek,\" zei Pim bezorgd. \"Misschien heeft hij het druk,\" zei Lisa. \"Misschien is hij te laat,\" zei Koen. Lisa schreef ondertussen op hoe ver het oranje licht in het zuiden kwam. \"Gisteren tot die ijsrug. Vandaag een stukje verder.\"\n\nPim wachtte de hele middag. \"Ik houd een plekje voor hem vrij,\" zei hij, neus naar de lucht.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Arend: afwezig. Pim: de hele dag op de uitkijk."
    }
   ],
@@ -531,10 +537,10 @@
   },
   "title": "Pim gaat het einde van de wereld bekijken",
   "previously": "Pim wachtte de hele dag op de zeearend.",
-  "text": "Pim dwaalde in zijn eentje weg in de mist. \"Ik ga het einde van de wereld zoeken.\"\n\nMama draaide rondjes op één klein plekje. Wachten. Lisa ijsbeerde. Koen luisterde.\n\nToen: boem, boem, boem! Pim kwam terugrennen. \"Er is geen einde! Het gaat gewoon door! En kijk!\" Er zweefde een grote bruine vogel over. De arend! Een dag te laat. Vrijdag. Geen sorry.\n\n\"Precies Pim,\" zei Lisa.",
+  "text": "Pim dwaalde in zijn eentje weg in de mist. \"Ik ga het einde van de wereld zoeken.\" Lisa ijsbeerde. Koen luisterde.\n\nToen: boem, boem, boem! Pim kwam terugrennen. \"Er is geen einde! Het gaat gewoon door! En ik zag een ijsberg zo hoog als de lucht, met drie beren erop!\" Er zweefde een grote bruine vogel over. De arend! Een dag te laat. Vrijdag. Geen sorry.\n\n\"De Hoge IJsberg,\" zei Koen. \"Pim heeft hem gevonden.\" \"Precies Pim,\" zei Lisa.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Arend: vrijdag. Geen sorry. Geen briefje. Net als Pim."
    }
   ],
@@ -559,7 +565,8 @@
    "of": 13
   },
   "title": "Mama's melkbar is open",
-  "text": "Twee weken zonder zeehond. Iedereen had honger. \"Ik heb ZO'N honger,\" zei Pim. \"Ik kan een hele ijsberg op.\"\n\n\"De melkbar is open,\" zei Mama, en ze ging liggen.\n\n\"IJsberenmelk is superromig,\" zei Koen. \"Romiger dan slagroom.\" \"Minder praten,\" zei Lisa. \"Meer drinken.\"\n\nSlurp, slurp, slurp. Pim was de luidste. Toen stond Mama op en liep verder. Zij weet waar het eten woont. Waarschijnlijk.",
+  "previously": "Pim vond de Hoge IJsberg, met de Pochpoten erop.",
+  "text": "Al dagen geen zeehond. \"Ik heb ZO'N honger,\" zei Pim. \"Ik kan een hele ijsberg op.\" \"Niet die van de Pochpoten,\" zei Lisa.\n\n\"De melkbar is open,\" zei Mama, en ze ging liggen. \"IJsberenmelk is superromig,\" zei Koen. \"Romiger dan slagroom.\" \"Minder praten,\" zei Lisa. \"Meer drinken.\"\n\nSlurp, slurp, slurp. Pim was de luidste. Toen stond Mama op en liep verder, recht op de Hoge IJsberg af.",
   "event": {
    "kind": "update",
    "title": "Een week zonder zeehond; volhouden"
@@ -581,7 +588,8 @@
    "of": 13
   },
   "title": "Kaneelbroodjes",
-  "text": "Bedtijd op het ijs. Mama rolde zich op, neus onder haar poot. Lisa rolde zich op. Koen rolde zich op.\n\n\"Waarom rollen we ons op?\" vroeg Pim. \"Een ronde beer verliest minder warmte,\" zei Koen. \"Minder buitenkant, meer binnenkant.\"\n\nPim rolde zich op, staartje ingestopt, neus onder zijn poot. \"Zo?\" \"Als een kaneelbroodje,\" zei Lisa.\n\nVier kaneelbroodjes op het ijs. Tien stappen verderop rolde het vosje zich ook op, staart over zijn neus. Vijf.",
+  "previously": "Op weg naar de Hoge IJsberg.",
+  "text": "Bedtijd op het ijs. Mama rolde zich op, neus onder haar poot. Lisa rolde zich op. Koen rolde zich op.\n\n\"Waarom rollen we ons op?\" vroeg Pim. \"Een ronde beer verliest minder warmte,\" zei Koen. \"Minder buitenkant, meer binnenkant.\"\n\nPim rolde zich op, neus onder zijn poot. \"Zo?\" \"Als een kaneelbroodje,\" zei Lisa. Vier kaneelbroodjes op het ijs. Tien stappen verderop rolden de Sluipstaartjes zich ook op, staart over hun neus. \"Zeven,\" telde Lisa, en toen sliep ze.",
   "photos": [
    {
     "src": "/photos/2027-01-24-1-c00796e9cf3b2aad.webp",
@@ -605,7 +613,8 @@
    "of": 13
   },
   "title": "Zijn we er bijna?",
-  "text": "Geen zuchtje wind. Koen snoof. Niks. Hij zuchtte. \"Saai weer.\"\n\nLisa liep voorop. Een heel eind. Pim liep vlak achter haar.\n\n\"Verkeerde kant,\" zei Pim. \"Het is de goede kant.\" \"Verkeerde kant.\" \"Goede kant.\" \"Zijn we er bijna?\" \"Nee.\" \"Dan is het de verkeerde kant.\"\n\nLisa stopte. Ze draaide zich om. Ze keek naar Pim. Pim keek naar de lucht en floot. Als een klein broertje op de achterbank."
+  "previously": "De Hoge IJsberg komt dichterbij.",
+  "text": "Lisa liep voorop. Pim liep vlak achter haar. \"Verkeerde kant,\" zei Pim. \"Goede kant.\" \"Verkeerde kant.\" \"Zijn we er bijna?\" \"Nee.\" \"Dan is het de verkeerde kant.\"\n\n\"Het oranje licht komt elke dag op dezelfde plek,\" zei Koen. \"Het zuiden. De berg ligt in het zuiden. Dus: goede kant.\"\n\nLisa stopte, draaide zich om en keek naar Pim. Pim keek naar de lucht en floot. Als een klein broertje op de achterbank."
  },
  {
   "date": "2027-01-26",
@@ -623,16 +632,17 @@
    "of": 13
   },
   "title": "Aan tafel, de Majoor eerst",
-  "text": "Krak! Eindelijk een zeehond! \"Majoors eerst,\" zei Lisa, en ze drong voor. \"Eigenlijk,\" zei Koen, \"zet de wind mij eerst. Die blaast de geur recht mijn neus in. Mmm, gegevens.\"\n\nPim wurmde zich onder Mama's kin. Prop.\n\nEn op beleefde afstand: het vosje. Een beetje dichterbij dan vorige keer. \"Poolvossen volgen ijsberen in de winter,\" zei Koen, \"voor de kliekjes.\"\n\n\"Net een heel geduldige hond die niet van ons is,\" zei Lisa. Het vosje kwispelde. Een klein beetje.",
+  "previously": "De familie is bijna bij de Hoge IJsberg.",
+  "text": "Krak! Eindelijk een zeehond, bij een scheur aan de voet van de Hoge IJsberg! \"Majoors eerst,\" zei Lisa, en ze drong voor. \"Eigenlijk,\" zei Koen, \"zet de wind mij eerst. Die blaast de geur recht mijn neus in. Mmm, gegevens.\"\n\nPim wurmde zich onder Mama's kin. Prop. En op beleefde afstand: de Sluipstaartjes. \"Poolvossen volgen ijsberen in de winter,\" zei Koen, \"voor de kliekjes.\"\n\nHoog boven hen, op de top van de berg, zaten drie grote beren. \"Wij zitten hier omdat wij dat willen!\" riep Moeder Pochpoot. \"Wij zien de zon het eerst!\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Majoor Lisa als eerste aan tafel. Rang heeft voorrechten."
    }
   ],
   "event": {
    "kind": "event",
-   "title": "De tweede zeehond van januari, Lisa als eerste aan tafel"
+   "title": "Zeehond aan de voet van de Hoge IJsberg; Lisa eerst"
   }
  },
  {
@@ -651,7 +661,8 @@
    "of": 13
   },
   "title": "Sam probeert dezelfde truc",
-  "text": "Zoef! Weer Sam, midden in de nacht. \"Restjes? Nu?\" Mama ging staan. \"HMPF.\" Terug ging hij.\n\nZoef! \"Nu?\" \"HMPF.\"\n\nDeze keer bleef Mama gewoon liggen. Dus ging Sam in de kou zitten kijken hoe de familie at.\n\nPim keek recht terug naar Sam. Hij kauwde heel, heel langzaam. Smak. Smak. Smak. \"Pim,\" zei Lisa. \"Dat is niet aardig.\" Pim kauwde iets sneller. Een heel klein beetje.",
+  "previously": "Bij de Hoge IJsberg eet de familie, en de Pochpoten zitten erbovenop.",
+  "text": "Zoef! Weer Sam, midden in de nacht. \"Restjes? Nu?\" Mama ging staan. \"HMPF.\" Terug ging hij. Zoef! \"Nu?\" \"HMPF.\"\n\nDeze keer bleef Mama gewoon liggen. Dus ging Sam in de kou zitten kijken hoe de familie at. \"Als hij blijft zitten,\" zei Koen, \"krijgt hij morgen meer dan als hij rent. Reken maar.\"\n\nPim keek recht terug naar Sam. Hij kauwde heel, heel langzaam. Smak. Smak. \"Pim,\" zei Lisa. \"Dat is niet aardig.\" Pim kauwde iets sneller. Een heel klein beetje.",
   "photos": [
    {
     "src": "/photos/2027-01-27-1-a9aa00c839f1270a.webp",
@@ -680,7 +691,7 @@
   },
   "title": "Sam krijgt eindelijk zijn eten",
   "previously": "Sam zat de hele nacht te wachten.",
-  "text": "'s Ochtends slenterde de familie weg. Vol en blij. \"Jouw beurt, Sam,\" zei Mama.\n\nHij was er in een seconde. Zoef! En deze keer kreeg hij een echte maaltijd, niet alleen botten. Hij hoefde er alleen maar één nacht voor stil te zitten. \"Hè,\" zei Sam met volle mond. \"Wachten werkt.\"\n\nHoog boven hen vloog de donderdagarend voorbij. Op tijd, en daar tevreden over.",
+  "text": "'s Ochtends slenterde de familie weg. Vol en blij. \"Jouw beurt, Sam,\" zei Mama. Zoef! Deze keer kreeg Sam een echte maaltijd, niet alleen botten. \"Hè,\" zei Sam met volle mond. \"Wachten werkt.\" Koen knikte. Zijn som klopte.\n\nHoog boven hen vloog de donderdagarend voorbij. Op tijd, en daar tevreden over. Hij draaide een rondje om de top van de Hoge IJsberg en keek de Pochpoten streng aan.\n\n\"Het hoofdkantoor vindt dat zij te lang vergaderen,\" zei Lisa.",
   "event": {
    "kind": "update",
    "title": "Gegeten en uitgerust; Sam krijgt de rest"
@@ -702,7 +713,8 @@
    "of": 13
   },
   "title": "Koens weerbericht",
-  "text": "Koen ging met zijn gezicht naar de wind zitten. Snuf. Snuf. Zijn oren gingen naar achteren. \"Morgen storm.\"\n\n\"Hoe weet je dat?\" vroeg Pim. \"De lucht wordt zwaar. De wolken jagen. En kijk: het vosje is achter een ijsrug gaan zitten.\" \"Weet de vos het ook?\" \"Dieren zijn het beste weerbericht.\"\n\nLisa keek naar Koen. \"Revanche?\" Koen knikte. \"Revanche.\" Hij ging vroeg liggen. Morgen een grote dag."
+  "previously": "De Pochpoten bezetten de top van de Hoge IJsberg.",
+  "text": "Koen ging met zijn gezicht naar de wind zitten. Snuf. Snuf. \"Morgen storm.\" \"Hoe weet je dat?\" vroeg Pim. \"De lucht wordt zwaar. De wolken jagen. En kijk: de Sluipstaartjes zitten al achter een ijsrug.\"\n\nLisa keek omhoog naar de berg. \"En de Pochpoten zitten bovenop, in de wind.\" Koen knikte. \"Revanche voor mij. En voor hen een hele koude nacht.\"\n\nLisa schreef het plan op: storm uitzitten, dan de berg op. Koen ging vroeg liggen. Morgen een grote dag."
  },
  {
   "date": "2027-01-30",
@@ -721,7 +733,7 @@
   },
   "title": "De revanche",
   "previously": "Koen voorspelde storm en plande een revanche.",
-  "text": "De storm kwam. Sneeuw vloog opzij. Woeoeoe!\n\nKoen ging op zijn achterpoten staan. \"Hallo, wind! Ik ben het!\" Woesj! Hij leunde erin. De wind leunde harder. Hij ging zitten. \"Gegevens verzameld.\"\n\nLisa keek vanaf de familiehoop. \"Stand?\" \"Wind zes, Koen nul.\" \"Kom je erin?\" \"Ik kom erin.\" Hij kroop naast Pim. \"Volgend jaar,\" fluisterde hij, \"ben ik groter.\"",
+  "text": "De storm kwam. Sneeuw vloog opzij. Woeoeoe! Koen ging op zijn achterpoten staan. \"Hallo, wind! Ik ben het!\" Woesj! Hij leunde erin. De wind leunde harder. Hij ging zitten. \"Gegevens verzameld.\"\n\nBoven op de Hoge IJsberg hield het geen Pochpoot uit. Een voor een gleden ze naar beneden. Roetsj, roetsj, roetsj.\n\n\"Stand?\" vroeg Lisa vanaf de familiehoop. \"Wind zes, Koen nul. Maar de storm heeft een helling van sneeuw tegen de berg geblazen,\" zei Koen. \"Een trap. Voor morgen.\"",
   "notes": [
    {
     "after": 2,
@@ -745,7 +757,8 @@
    "of": 13
   },
   "title": "Hallo zon! Welkom terug!",
-  "text": "De lucht werd oranje. Toen goud. Toen gluurde er tussen twee ijsbergen een piepklein rood randje zon tevoorschijn. Zo groot als een nagel.\n\n\"DE ZON!\" riep Pim. \"Hij is terug! Hij is TERUG!\"\n\nLisa ging kaarsrecht staan en salueerde. Koen maakte een som. \"Weken onder de horizon. En nu, daar.\" Mama hief haar gezicht ernaar op en deed haar ogen dicht.\n\n\"Ik heb hem laten terugkomen,\" zei Pim. \"Ik zwaaide hem gedag, en hij miste me.\" Niemand sprak hem tegen. Misschien was het ook zo.",
+  "previously": "De storm blies een trap van sneeuw tegen de Hoge IJsberg.",
+  "text": "Lisa kende de plek waar het licht elke dag het verst kwam. Koen wist waarom ze naar boven moesten: \"Hoe hoger je staat, hoe verder je over de rand van de wereld kijkt.\" Samen klommen ze de sneeuwtrap op, Pim erachteraan. De lucht werd oranje. Toen goud. Toen gluurde er een piepklein rood randje zon tevoorschijn.\n\n\"DE ZON!\" riep Pim. \"Hij is terug!\" Beneden riepen de Pochpoten: \"Wij zien niks!\" Lisa salueerde. \"Eerst gezien: de tweeling. En Pim.\"\n\nDie avond was er feest op het ijs: Mama ving een zeehond bij de scheur onder de berg. De Pochpoten kregen ook een hapje. \"Ik heb hem laten terugkomen,\" zei Pim. Niemand sprak hem tegen.",
   "photos": [
    {
     "src": "/photos/2027-01-31-1-ba93e8f84cd44929.webp",
@@ -754,7 +767,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "De zon is terug boven Upernavik; voor hen nog nacht"
+   "title": "Zon terug! De tweeling ziet hem het eerst; feest"
   }
  }
 ]
