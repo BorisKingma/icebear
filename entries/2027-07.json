@@ -734,10 +734,10 @@
    "opens": true
   },
   "title": "Welkom op zomerkamp",
-  "text": "De familie liep achter de kliffen het land in. Nu begon het lange wachten. \"Wat eten we vanmiddag?\" vroeg Pim.\n\n\"Niks,\" zei Koen. \"Op het land is er bijna niks te eten voor een ijsbeer. Mama leeft op haar vet tot de zee weer bevriest.\"\n\n\"Hoe lang?\" \"Maanden.\"\n\nPims buik rommelde. Toen zag hij rotsen, mos, plassen, bloemen. Een wereld die niet wiebelde! \"Oké,\" zei hij. \"Maar ik ga alles ontdekken.\"",
+  "text": "De familie liep van het strand de kliffen op. Snorrebaas snurkte op de natte kant, precies zoals afgesproken. \"Wat eten we vanmiddag?\" vroeg Pim. \"Niks,\" zei Koen. \"Op het land is er bijna niks voor een ijsbeer. Mama leeft op haar vet tot de zee weer bevriest.\" \"Hoe lang?\" \"Maanden.\"\n\nRoddelraaf streek neer op een steen. \"Nieuws! Nieuws! De Pochpoten zoeken het beste zomerkamp van de kust. Het Koele Dal, met sneeuw tot de herfst. Wie er het eerst is, ligt de hele zomer koel.\"\n\n\"Dan zoeken wij het eerst,\" zei Lisa. Koen knikte. Pims buik rommelde. \"Oké,\" zei hij. \"Maar onderweg ga ik alles ontdekken.\"",
   "event": {
    "kind": "event",
-   "title": "Het vasten op land begint, ongeveer een kilo per dag"
+   "title": "Het vasten op land begint; wie vindt het Koele Dal?"
   }
  },
  {
@@ -756,10 +756,11 @@
    "of": 12
   },
   "title": "Rusten is ook werk",
-  "text": "Op het land rustte de familie. En rustte. En rustte. \"Waarom gaan we alweer liggen?\" vroeg Pim.\n\n\"Energie sparen,\" zei Koen. \"Als je niet beweegt, gebruik je je vet niet op.\"\n\nPim lag een hele minuut stil. \"Ik heb heel veel gespaard,\" zei hij, en hij ging een geul ontdekken.\n\nHet was donderdag, en de arend zat op de klif, ook energie te sparen.",
+  "previously": "de Pochpoten zoeken het Koele Dal, en de familie wil er eerst zijn.",
+  "text": "\"Rennen!\" riep Pim. \"Lopen,\" zei Koen. \"Rennen kost vet, en ons vet moet de hele zomer mee. Langzaam lopen en vaak rusten.\" Lisa schreef een lijst: een goed kamp heeft sneeuw, schaduw, wind en water.\n\nDus liep de familie een stukje. En rustte. En liep. En rustte. Pim lag een hele minuut stil. \"Ik heb heel veel gespaard,\" zei hij, en hij ging een geul ontdekken.\n\nHet was donderdag, en de arend zat op de klif, ook energie te sparen.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pims energie gespaard vandaag: één minuut."
    }
   ]
@@ -780,7 +781,8 @@
    "of": 12
   },
   "title": "Pim klopt aan bij een lemming",
-  "text": "Pim vond een gaatje in het mos. \"Hallo?\" zei hij. Niemand antwoordde.\n\n\"Daar woont een lemming,\" zei Koen. \"Kleine ronde harige knaagdiertjes.\"\n\nPim liep twee keer om het gat heen. \"Hallo? Ik wil alleen maar hoi zeggen!\" Er kwam niemand naar buiten. Lemmingen zijn niet gek.\n\nVerderop op het strand schudde een jonge beer zich zo hard droog dat hij wazig werd. Geel oormerk. Sam, natuurlijk als eerste aan land.",
+  "previously": "de familie loopt langzaam, op zoek naar het Koele Dal.",
+  "text": "Pim vond een gaatje in het mos. \"Hallo? Is dit het Koele Dal?\" Niemand antwoordde. \"Daar woont een lemming,\" zei Koen. \"Een klein rond harig knaagdiertje.\" \"Lemmingholen: geen kamp,\" schreef Lisa. \"Te klein.\"\n\nVerderop op het strand schudde een jonge beer zich zo hard droog dat hij wazig werd. Geel oormerk. Sam! \"Koele Dal? Ken ik niet. Ik vind het wel!\" riep hij, en hij rende de verkeerde heuvel op.\n\nLisa keek hem na. \"Hij weet niet waar het is.\" \"Wij ook niet,\" zei Koen. \"Maar wij weten wat we zoeken.\"",
   "photos": [
    {
     "src": "/photos/2027-07-30-1-978769ba0567dfc8.webp",
@@ -808,10 +810,11 @@
    "of": 12
   },
   "title": "Wat een zomer tot nu toe",
-  "text": "De familie zat op een heuvel en keek terug over het water.\n\n\"Dat zijn we allemaal overgestoken,\" zei Lisa. \"Sneeuwholen, een grote beer, een zere poot, heel veel schotsen, een lange zwempartij.\" \"En nu land,\" zei Koen.\n\n\"En nu land,\" zei Pim, plat op zijn rug in het mos. \"Ik vind land leuk. Het blijft liggen waar je het neerlegt.\"\n\nDe wind waaide over de heuvel en drukte Koens oren plat. Hij glimlachte alleen maar.",
+  "previously": "Sam rende de verkeerde heuvel op; de tweeling zoekt met een lijst.",
+  "text": "De familie klom op een hoge heuvel. Achter hen lag de zee die ze waren overgestoken. Voor hen lagen twee dalen. Het ene glansde in de zon. In het andere, aan de schaduwkant, lag nog een witte veeg sneeuw.\n\n\"Sneeuw blijft het langst liggen waar de zon niet komt,\" zei Koen. \"Aan de noordkant.\" Lisa vinkte haar lijst af. \"Sneeuw: ja. Schaduw: ja. Dat is het.\"\n\nDe wind waaide over de heuvel en drukte Koens oren plat. Hij glimlachte alleen maar. \"Wind ook: ja,\" zei Lisa.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Wind op de heuvels. Koen tegen de wind: 1–23."
    }
   ]

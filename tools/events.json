@@ -732,7 +732,7 @@
   },
   "2027-07-28": {
    "kind": "event",
-   "title": "Het vasten op land begint, ongeveer een kilo per dag"
+   "title": "Het vasten op land begint; wie vindt het Koele Dal?"
   },
   "2027-07-30": {
    "kind": "event",
@@ -754,6 +754,14 @@
    "kind": "event",
    "title": "Sam op het strand van de familie; zij lopen over de heuvel"
   },
+  "2027-08-08": {
+   "kind": "event",
+   "title": "Zomerkamp in het Koele Dal; een kampfeest zonder hapjes"
+  },
+  "2027-08-09": {
+   "kind": "event",
+   "title": "De Sluipstaartjes vertellen Pim over het Verenstrand"
+  },
   "2027-08-12": {
    "kind": "event",
    "title": "Alle vier ingegraven in een sneeuwveld boven een strand"
@@ -773,6 +781,10 @@
   "2027-08-20": {
    "kind": "event",
    "title": "Vier sporen bij de kelp: Pim is terug"
+  },
+  "2027-08-21": {
+   "kind": "event",
+   "title": "Welkom-thuisfeest voor Pim, met een veer en bessen"
   },
   "2027-08-22": {
    "kind": "update",
