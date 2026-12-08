@@ -258,7 +258,7 @@
    "opens": true
   },
   "title": "Nog niet dik genoeg",
-  "text": "De familie stond aan de kust. Voor hen lag nieuw ijs, grijs en dun. Lisa zette er één poot op. Kraak. Ze haalde hem er weer af.\n\n\"Niet dik genoeg,\" zei Koen. \"Het ijs moet dik genoeg zijn om een zware beer te houden. Nog een paar koude nachten.\"\n\n\"Hoeveel is een paar?\" vroeg Pim. \"Meer dan één,\" zei Lisa.\n\nOm twaalf uur, omdat het donderdag was, cirkelde de arend twee keer boven de familie. Hij had geen ijs nodig. Opschepper.",
+  "text": "De familie stond aan de kust. Voor hen lag nieuw ijs, grijs en dun. Mama was mager. Zij moest eten, en eten zit onder het ijs. \"Wanneer houdt het ons?\" vroeg Lisa. Ze zette er één poot op. Kraak. Ze haalde hem er weer af.\n\n\"Niet dik genoeg,\" zei Koen. \"Het ijs moet een zware beer houden. Nog een paar koude nachten.\" \"Hoeveel is een paar?\" vroeg Pim. \"Dat ga ik meten,\" zei Lisa. \"Elke ochtend één tik.\"\n\nOmdat het donderdag was, cirkelde de arend twee keer boven de familie. Hij had geen ijs nodig. Opschepper.",
   "photos": [
    {
     "src": "/photos/2027-11-11-1-107b61802969f1dd.webp",
@@ -282,7 +282,8 @@
    "of": 9
   },
   "title": "Twee sporen, vier beren",
-  "text": "De familie liep de hele nacht heen en weer tussen het strand en de kliffen, als wachten op een bus die te laat is.\n\n's Ochtends lagen hun sporen in de sneeuw: maar twee. Een grote en een middelgrote.\n\n\"We zijn twee beren kwijt!\" zei Pim. \"Nee,\" zei Koen. \"Ik stapte in Mama's voetstappen. Jij stapte in die van Lisa.\"\n\nPim keek. Toen deed hij het nog een keer, voor de zekerheid. \"We zijn heel goed in verstoppen,\" zei hij.",
+  "previously": "het nieuwe ijs is nog te dun, en Lisa tikt het elke ochtend.",
+  "text": "De familie liep de hele nacht heen en weer tussen het strand en de kliffen, als wachten op een bus die te laat is. 's Ochtends lagen hun sporen in de sneeuw: maar twee.\n\n\"We zijn twee beren kwijt!\" zei Pim. \"Nee,\" zei Koen. \"Ik stapte in Mama's voetstappen. Jij stapte in die van Lisa.\"\n\nAchter een rots zaten de Sluipstaartjes, en ze telden de sporen. \"Twee beren?\" \"Vier beren!\" \"Twee!\" Ze kregen ruzie. Lisa tikte op het ijs. Krak. \"Nog niet,\" zei ze, en schreef het op.",
   "event": {
    "kind": "event",
    "title": "Twee sporen voor vier beren op het strand"
@@ -304,10 +305,11 @@
    "of": 9
   },
   "title": "Sam is iedereen voor op het ijs",
-  "text": "Op het dunne nieuwe ijs liep al een beer, laag, met zijn poten wijd. Geel oormerk. Sam!\n\n\"Hij is de eerste!\" zei Pim. \"Alweer!\" Sam stak een poot in een scheur en kwam boven met een kleine zeehond. \"Hebbes!\"\n\nHij rende weg om hem op te eten. Even later kwam er bij dezelfde scheur een grote dikke zeehond boven, keek rond, en ging weer naar beneden.\n\n\"Als hij had gewacht,\" zei Koen. \"Hij wacht nooit,\" zei Lisa.",
+  "previously": "Lisa tikt het ijs, en het zegt nog krak.",
+  "text": "Op het dunne nieuwe ijs liep al een beer, laag, met zijn poten wijd. Geel oormerk. Sam! \"Hij is de eerste!\" zei Pim. \"Alweer!\" Sam stak een poot in een scheur en kwam boven met een kleine zeehond. \"Hebbes!\" Hij rende weg.\n\nEven later kwam er bij dezelfde scheur een grote dikke zeehond boven, keek rond, en ging weer naar beneden.\n\nKoen had niet naar de zeehond gekeken, maar naar Sams poten. \"Wijd en laag. Zo verdeelt hij zijn gewicht. Dan houdt dun ijs je langer.\" Lisa knikte. \"Genoteerd. Sams manier van lopen, niet Sams manier van wachten.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam is op het ijs. Sam heeft een zeehond. Sam is een werkwoord."
    }
   ],
@@ -332,7 +334,8 @@
    "of": 9
   },
   "title": "Grote zachte sneeuwvlokken",
-  "text": "De eerste sneeuw die blijft liggen: grote zachte vlokken die recht naar beneden vallen. Ze landden op vier witte ruggen als suiker op bolletjes.\n\n\"Geen wind,\" zei Koen verdrietig. \"Ik heb mijn weer graag zijwaarts.\" \"Vang ze toch,\" zei Pim.\n\nDus ving Koen ze op zijn tong, voor de administratie. Lisa telde ze. Pim at ze op.\n\n\"Tellen sneeuwvlokken mee tegen de wind?\" vroeg Pim. \"Nee,\" zei Koen. \"Andere afdeling.\"",
+  "previously": "Sam ging als eerste het ijs op, met zijn poten wijd.",
+  "text": "Grote zachte vlokken vielen recht naar beneden, als suiker op vier witte bolletjes. Koen ving ze op zijn tong, voor de administratie. Lisa telde ze. Pim at ze op.\n\nToen landde Roddelraaf. \"Nieuws! Het ijs houdt! De Pochpoten gaan morgen!\" Lisa tikte. Krak. \"Het houdt niet,\" zei ze. \"Het is nog grijs,\" zei Koen. \"Grijs ijs is dun, want je ziet het donkere water erdoor.\"\n\n\"Moeten we het ze zeggen?\" vroeg Pim. \"Ja,\" zei Lisa. \"Morgen, voor ze gaan.\"",
   "event": {
    "kind": "update",
    "title": "Dun: vetscore 2, misschien zo'n 100 kg"
@@ -353,8 +356,13 @@
    "day": 5,
    "of": 9
   },
-  "title": "Lisa inspecteert het front",
-  "text": "\"Inspectie,\" zei Lisa, en ze marcheerde naar de kust.\n\nDe anderen volgden. De Kolonel keek naar het nieuwe ijs. Het was grijs en donker.\n\n\"Niet klaar,\" zei ze. \"Nieuw zee-ijs is grijs,\" zei Koen. \"Het wordt wit als het dikker wordt.\"\n\n\"Net als een boterham in de broodrooster,\" zei Pim. \"Maar dan andersom.\" Ze marcheerden het strand weer op. Het front was niet klaar. Maar het werd wel witter."
+  "title": "Een koud bad voor een Pochpoot",
+  "previously": "Roddelraaf zegt dat het ijs houdt, maar Lisa's tik zegt van niet.",
+  "text": "De Pochpoten stonden al aan de rand. \"Wij gaan als eersten!\" \"Niet op het grijze stuk,\" riep Koen. Te laat. De grootste Pochpoot stapte vol op het grijs. KRAK. PLONS!\n\nHij spartelde, proestend. Lisa wees. \"Daar! Dat witte stuk, daar ligt het dikker. Laag en wijd, zoals Sam.\" De Pochpoot spreidde zijn poten, kroop op het witte ijs en kwam druipend aan wal.\n\n\"Bedankt,\" mompelde hij. Koen knikte vriendelijk. \"IJsberen zijn goede zwemmers. Maar in november is een bad wel erg fris.\"",
+  "event": {
+   "kind": "event",
+   "title": "Een Pochpoot zakt door het grijze ijs; Lisa wijst het witte"
+  }
  },
  {
   "date": "2027-11-16",
@@ -371,8 +379,13 @@
    "day": 6,
    "of": 9
   },
-  "title": "Stoeien terwijl we wachten",
-  "text": "Wachten bij het strand, vlak bij het nieuwe ijs. Wachten. Wachten.\n\nPim sprong op Koen. Koen sprong op Pim. Ze rolden tegen Mama's zij.\n\n\"Regels?\" vroeg Lisa. \"Geen regels,\" zei Pim. \"Wie wint er dan?\" \"Ik,\" zei Pim.\n\nVoor zover iemand kon zien waren er geen regels, en Pim won. Koen vond het niet erg. Hij was druk bezig uit te zoeken hoe Pim altijd bovenop landde."
+  "title": "Krak wordt tok",
+  "previously": "de Pochpoten weten nu wat de tweeling weet: grijs ijs is dun.",
+  "text": "Wachten bij het strand. Pim sprong op Koen. Koen sprong op Pim. \"Regels?\" vroeg Lisa. \"Geen regels,\" zei Pim. \"Wie wint er dan?\" \"Ik.\"\n\nDie avond tikte Lisa weer. Niet krak. Tok. Een dof, dik geluid. Ze tikte nog een keer, op een ander stuk. Tok. \"Tok is nieuw,\" zei ze. \"Zes dagen krak, en nu tok.\"\n\nKoen keek naar het ijs. Het was wit geworden. \"Dik ijs klinkt dof. Dun ijs trilt. Jouw oor en mijn ogen zeggen hetzelfde.\" Ze keken allebei naar Mama. Mama stond op.",
+  "event": {
+   "kind": "event",
+   "title": "Lisa's tik op het ijs zegt tok in plaats van krak"
+  }
  },
  {
   "date": "2027-11-17",
@@ -390,10 +403,11 @@
    "of": 9
   },
   "title": "Hallo ijs, daar zijn we weer!",
-  "text": "Mama liep het ijs op en stopte niet. Ze ging.\n\n\"Is het klaar?\" vroeg Pim. \"Het houdt ons,\" zei Koen. \"Dus ja.\"\n\nDaar gingen ze, de hele nacht, ver het nieuwe ijs op. Roze zeerook steeg op boven het open water. Koen in Mama's sporen. Lisa een stap voorop. Pim huppelend erachteraan.\n\n\"Hallo ijs, daar zijn we weer!\" riep Pim. \"We hebben je gemist!\"",
+  "previously": "Lisa hoorde tok, en het ijs is wit.",
+  "text": "Mama liep het ijs op en stopte niet. \"Is het klaar?\" vroeg Pim. \"Het houdt ons,\" zei Koen. \"Dus ja.\" Lisa tikte nog één keer, voor de zekerheid. Tok.\n\nDaar gingen ze, de hele nacht, ver het nieuwe ijs op. Roze zeerook steeg op boven het open water. Koen in Mama's sporen. Lisa een stap voorop. Pim huppelend erachteraan. Ver achter hen kwamen de Pochpoten, precies in hun sporen.\n\n\"Hallo ijs, daar zijn we weer!\" riep Pim. \"We hebben je gemist!\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa een stap voorop op het nieuwe ijs. Kolonels gaan voorop."
    }
   ],
@@ -424,7 +438,8 @@
    "of": 9
   },
   "title": "Heel stil, best stil, niet stil",
-  "text": "Mama wachtte naast een ademgat tot er een zeehond boven kwam om te ademen. Heel stil.\n\nDe welpen lagen vlakbij, kin op de sneeuw, en probeerden net zo stil te zijn als zij.\n\nLisa: best stil. Koen: stil, behalve zijn neus. Pim: \"Is het nu? Is het nu? Is het nu?\" \"Ssst,\" zei iedereen.\n\nDe donderdagarend kwam laag over het ijs, ging op een rug zitten en keek. Hij was heel stil. Pim was onder de indruk."
+  "previously": "de familie is na maanden aan land terug op het ijs.",
+  "text": "Lisa vond het gat: een bultje sneeuw met rijp aan de rand. \"Rijp betekent adem. Hier ademt iemand.\" Koen voelde de wind. \"Dan gaat Mama aan deze kant liggen. Dan waait onze geur weg van het gat.\"\n\nMama ging liggen waar Koen wees. Heel stil. De welpen lagen vlakbij, kin op de sneeuw. Lisa: best stil. Koen: stil, behalve zijn neus. Pim: \"Is het nu? Is het nu?\" \"Ssst,\" zei iedereen.\n\nDe donderdagarend kwam laag over het ijs, ging op een rug zitten en keek. Hij was heel stil. Pim was onder de indruk."
  },
  {
   "date": "2027-11-19",
@@ -446,15 +461,15 @@
    "of": 9
   },
   "title": "Eindelijk een zeehond!",
-  "previously": "Mama wachtte bij een ademgat op het nieuwe ijs.",
-  "text": "PLONS! KRAK! Mama had een zeehond. De eerste in maanden!\n\nLisa hield de wacht. \"Troepen, eten.\"\n\nKoen at, tussen de happen door met zijn neus in de wind. \"Noordoost, zwak,\" zei hij kauwend. \"Goed etensweer.\"\n\nPim vocht met een reep zeehondenvel, grommend. \"Ik heb hem! Hij heeft mij! Ik heb hem!\" Hij won.",
+  "previously": "Lisa vond het ademgat, Koen koos de kant van de wind.",
+  "text": "PLONS! KRAK! Mama had een zeehond. De eerste in maanden! Bij precies het gat van Lisa, aan precies de kant van Koen.\n\nHet werd feest op het ijs. Lisa hield de wacht. \"Troepen, eten.\" Koen at, tussen de happen door met zijn neus in de wind. \"Noordoost, zwak,\" zei hij kauwend. \"Goed etensweer.\"\n\nPim vocht met een reep zeehondenvel, grommend. \"Ik heb hem! Hij heeft mij!\" Hij won. Aan de rand wachtten de Sluipstaartjes beleefd op de restjes. Bijna beleefd.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen aan tafel: één hap, één weerbericht. Herhalen."
    },
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa houdt de wacht terwijl de troepen eten. Kolonelsplicht."
    }
   ],
@@ -473,7 +488,7 @@
   ],
   "event": {
    "kind": "event",
-   "title": "Haar eerste zeehond sinds juli; alle vier bij de vangst"
+   "title": "Haar eerste zeehond sinds juli, bij Lisa's gat"
   }
  },
  {
