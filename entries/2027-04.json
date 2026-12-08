@@ -16,10 +16,10 @@
    "opens": true
   },
   "title": "Eén april op het ijs",
-  "text": "\"Vandaag is het één april,\" zei Koen. \"Dan haal je grappen uit.\"\n\nPim verstopte zich achter een brok ijs. \"Mama! Er komt een enorme enge beer aan!\" Mama draaide zich niet eens om. \"Hallo, Pim.\"\n\nLisa probeerde het daarna. \"Mama! Een zeehond, daar!\" Mama keek. Sneeuw. Lisa grijnsde.\n\nToen dook de donderdagarend laag over ze heen, precies op tijd. Pim gilde. Lisa gilde. Koen dook weg. Mama knipperde niet eens. Wie was er nu beetgenomen?",
+  "text": "Roddelraaf landde met een plof. \"Er zit iets op de wind! Iets reusachtigs! Met snorren! Met snorren!\" \"Eén april,\" zei Pim. \"Je kunt me niet beetnemen.\"\n\nKoen hield zijn neus omhoog. \"Geen grap. Er zit echt iets op de noordenwind. Zout. Vis. Groot.\" Lisa sloeg een nieuwe bladzijde om. \"Onderzoek geopend: wat zit er op de wind?\"\n\nToen dook de donderdagarend laag over ze heen, precies op tijd. Pim gilde. Lisa gilde. Koen dook weg. Mama knipperde niet eens. Wie was er nu beetgenomen?",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Arend: aanwezig. Stipt. Beste grap van de dag."
    }
   ],
@@ -28,7 +28,11 @@
     "src": "/photos/2027-04-01-1-041631d4b002957f.webp",
     "caption": "Het dorp, ver weg. Daarbuiten, op al dat witte ijs, halen vier beren aprilgrappen uit. De zeearend wint."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Roddelraaf: er zit iets met snorren op de wind"
+  }
  },
  {
   "date": "2027-04-02",
@@ -46,10 +50,11 @@
    "of": 11
   },
   "title": "Middernachtsnack, pluizige versie",
-  "text": "'s Nachts stond Mama heel stil. Toen KRAK! Een zeehondenjong.\n\n\"Babyzeehonden hebben een pluizige witte vacht,\" zei Koen. \"Net een onesie.\" \"Lekkere onesie,\" zei Pim, neus erin.\n\nLisa was er het eerst. Pim als tweede, met zijn neus er nog dieper in. Koen kwam als laatste, want hij bestudeerde hoe sneeuwvlokken vallen. \"Iemand moet het doen.\"\n\nTegen de ochtend was iedereen vol en slaperig. Zelfs de sneeuwvlokken waren gestopt.",
+  "previously": "er zit iets groots op de noordenwind, en Lisa heeft een onderzoek geopend.",
+  "text": "'s Nachts stond Mama heel stil. Toen KRAK! Een zeehondenjong. \"Babyzeehonden hebben een pluizige witte vacht,\" zei Koen. \"Net een onesie.\" \"Lekkere onesie,\" zei Pim, neus erin.\n\nNa het eten snoof Koen weer aan de wind. \"Het ruikt niet naar zeehond. Het ruikt naar schelpen. En naar oude sokken.\"\n\nLisa schreef het op. \"Gegeven één: schelpen. Gegeven twee: sokken. Conclusie: nog geen.\" Tegen de ochtend was iedereen vol en slaperig.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de sneeuwvlokken: niet geteld. Het zijn er te veel."
    }
   ],
@@ -74,7 +79,8 @@
    "of": 11
   },
   "title": "Je bent wat je eet",
-  "text": "\"Waar is blubber van gemaakt?\" vroeg Pim, likkend aan zijn poot.\n\n\"Van eten,\" zei Koen. \"Alles wat je eet laat kleine aanwijzingen achter in je vet. Wetenschappers kunnen die lezen, als een dagboek.\"\n\nPim dacht diep na. \"Dus mijn vet zegt 'zeehond, zeehond, zeehond, zeehond'?\" \"Vooral,\" zei Koen. \"En één stukje van Lisa's oor.\"\n\n\"Dat was per ongeluk!\" zei Pim. \"Genoteerd,\" zei Lisa, wrijvend over haar oor."
+  "previously": "het ding op de wind ruikt naar schelpen en oude sokken.",
+  "text": "\"Waar is blubber van gemaakt?\" vroeg Pim, likkend aan zijn poot. \"Van eten,\" zei Koen. \"Alles wat je eet laat aanwijzingen achter in je vet. Wetenschappers kunnen die lezen, als een dagboek.\"\n\n\"Dus wat op de wind zit, eet schelpen,\" zei Lisa. \"Precies,\" zei Koen. \"Een beer eet geen schelpen. Dus het is geen beer.\"\n\n\"Mijn vet zegt 'zeehond, zeehond, zeehond',\" zei Pim. \"En één stukje van Lisa's oor.\" \"Dat was per ongeluk!\" \"Genoteerd,\" zei Lisa, wrijvend over haar oor."
  },
  {
   "date": "2027-04-04",
@@ -92,7 +98,8 @@
    "of": 11
   },
   "title": "Lisa kan niet wachten (op niks)",
-  "text": "\"Op een rij,\" zei Lisa. \"We gaan nu.\" Mama sliep nog. Koen dacht nog na. Pim at nog.\n\n\"NU,\" zei Lisa, en ze marcheerde in haar eentje weg. Tien stappen. Twintig stappen. Ze bleef staan en keek achterom. Niemand.\n\nZe marcheerde terug. \"We gaan als iedereen klaar is,\" zei ze. \"Dat was altijd al het plan.\"\n\nIn de lente lopen beren vaak 's nachts. Hier in april is de nacht toch nauwelijks donker. Dus daar gingen ze, alle vier, eindelijk."
+  "previously": "het ding op de wind eet schelpen, dus het is geen beer.",
+  "text": "\"Op een rij,\" zei Lisa. \"We gaan kijken. Nu.\" Mama sliep nog. Koen dacht nog na. Pim at nog.\n\n\"NU,\" zei Lisa, en ze marcheerde in haar eentje weg. Tien stappen. Twintig stappen. Ze keek achterom. Niemand.\n\nZe marcheerde terug. \"We gaan als iedereen klaar is,\" zei ze. \"Dat was altijd al het plan.\" Koen knikte. \"Een onderzoek van één beer is een wandeling.\" En toen gingen ze, alle vier, eindelijk, de wind in."
  },
  {
   "date": "2027-04-05",
@@ -110,7 +117,8 @@
    "of": 11
   },
   "title": "Pim gaat wandelen (alleen)",
-  "text": "Pim zag een lange rug van opgestapeld ijs. \"Ik ga de wereld bekijken,\" zei hij. \"Ben zo terug.\"\n\nDe rug op. Over de top. Hij groef een gat, zomaar. Toen ging hij zitten en keek naar het uitzicht. Het was een heel groot uitzicht.\n\nZijn buik rommelde. \"Hm. De wereld is leuk. Maar de lunch is daar.\"\n\nHij galoppeerde terug. \"Ik heb ALLES gezien,\" vertelde hij Lisa. \"Mooi,\" zei Lisa. \"Je bent precies op tijd voor het eten.\"",
+  "previously": "de hele familie loopt de wind in, op zoek naar het ding met snorren.",
+  "text": "Pim zag een lange rug van opgestapeld ijs. \"Ik ga de wereld bekijken,\" zei hij. \"Ben zo terug.\" De rug op. Over de top. Hij groef een gat, zomaar.\n\nVer weg, aan de rand van het ijs, lag iets bruins. Een berg. Een berg met twee lange witte tanden. \"Hm,\" zei Pim. \"Lunch eerst.\"\n\nHij galoppeerde terug. \"Ik heb een berg met tanden gezien!\" Lisa schreef het op. \"Gegeven drie: tanden.\" Koen keek heel nadenkend. \"Schelpen. Sokken. Tanden. Ik heb een theorie.\"",
   "photos": [
    {
     "src": "/photos/2027-04-05-1-b409b65d5d9fed8e.webp",
@@ -138,7 +146,8 @@
    "of": 11
   },
   "title": "Mama, het klimrek",
-  "text": "Rustdag. Mama ging liggen. Mama was het meubilair.\n\nLisa klom tegen haar zij op. Koen klom op haar rug. Pim zat op haar neus. \"Mama, lig je lekker?\" Mama zuchtte. Een volle moeder pikt bijna alles.\n\n\"Waarom rusten wij nooit?\" vroeg Pim. \"Omdat jullie klimmen,\" zei Koen. \"Klimmen IS rusten,\" zei Pim.\n\nMama sprak hem niet tegen. Ze had het druk met berg zijn."
+  "previously": "Pim zag een bruine berg met tanden, en Koen heeft een theorie.",
+  "text": "Rustdag. Mama ging liggen. Mama was het meubilair. Lisa klom tegen haar zij op, Koen op haar rug, Pim op haar neus.\n\nToen marcheerden de Pochpoten voorbij, neuzen in de lucht. \"Er zit een feestmaal op de wind,\" zei Moeder Pochpoot. \"Een héél groot feestmaal. En het is van ons.\"\n\n\"Het is geen feestmaal,\" zei Koen. \"Ik denk dat het een walrus is.\" \"Wij lopen hier omdat wij dat willen,\" zei Moeder Pochpoot, en ze liepen door naar het noorden. Mama zuchtte. Ze had het druk met berg zijn."
  },
  {
   "date": "2027-04-07",
@@ -156,16 +165,17 @@
    "of": 11
   },
   "title": "Wie krijgt de krokante stukjes?",
-  "text": "Mama ving weer een zeehond. Het zeehondenbuffet was open!\n\n\"Mama eet eerst de blubber,\" legde Koen uit. \"Dik vet, beste brandstof. Het vlees laat ze vaak liggen.\"\n\n\"Dus het vlees is voor ons!\" zei Pim. \"Voor wie het snelst is,\" zei Lisa, en zij was het snelst.\n\nKoen at wat Lisa liet vallen, na het te hebben geïnspecteerd. En Pim kreeg de stukjes die Lisa voor hem had bewaard, stilletjes, toen niemand keek. Zo zijn grote zussen.",
+  "previously": "de Pochpoten marcheren naar het noorden, naar wat volgens Koen een walrus is.",
+  "text": "Mama ving weer een zeehond. \"Mama eet eerst de blubber,\" legde Koen uit. \"Dik vet, beste brandstof.\" \"Dus het vlees is voor ons!\" zei Pim. \"Voor wie het snelst is,\" zei Lisa, en zij was het snelst.\n\nPim kreeg de stukjes die Lisa voor hem had bewaard, stilletjes. Zo zijn grote zussen.\n\nDe Sluipstaartjes kwamen voor de restjes. \"Wij weten wat er op de wind zit,\" fluisterden ze. \"Hij heet Snorrebaas. Hij is heel humeurig.\" Lisa schreef de naam op en onderstreepte hem twee keer.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Lisa: Luitenant-kolonel. Koen: hoofdwetenschapper. Pim: hoofdeter."
    }
   ],
   "event": {
    "kind": "update",
-   "title": "Twee weken na de vangst: sindsdien drie zeehonden"
+   "title": "Weer een vangst; Lisa bewaart stukjes voor Pim"
   }
  },
  {
@@ -184,10 +194,11 @@
    "of": 11
   },
   "title": "Sam graaft, en graaft, en graaft",
-  "text": "Sam groef in een sneeuwhoop als een kleine bulldozer. Niks. Een tweede hoop. Niks. Een derde: oude sneeuw.\n\n\"Eerst snuffelen,\" riep Koen. \"Dan één keer graven.\" \"Geen tijd!\" zei Sam, en hij groef een vierde gat.\n\nEn in het vierde gat: een zeehondenjong! \"Ha!\" riep Sam, en hij rende weg om een vijfde te graven.\n\nDe donderdagarend vloog over en keek naar al die gaten als een juf die huiswerk nakijkt.",
+  "previously": "het ding op de wind heet Snorrebaas, en hij is heel humeurig.",
+  "text": "Sam groef in een sneeuwhoop als een kleine bulldozer. Niks. Een tweede. Niks. In het vierde gat: een zeehondenjong! \"Ha!\"\n\n\"Weet jij wat Snorrebaas is?\" vroeg Lisa. \"Nee,\" zei Sam. \"Ik ga kijken!\" En weg was hij, naar het noorden, voor Koen zijn zin kon afmaken.\n\nDe donderdagarend vloog over en keek naar al die gaten als een juf die huiswerk nakijkt.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Sam: vier gaten, één zeehond. Heel fit, onze Sam."
    }
   ],
@@ -212,10 +223,11 @@
    "of": 11
   },
   "title": "Dekbeddag",
-  "text": "Er rolde een storm binnen. Lisa kroop achter Mama. Pim kroop boven op Lisa, al in slaap.\n\nKoen stak zijn neus omhoog voor één snelle meting. \"Sterk, koud, uit het noorden.\" Toen kroop hij er ook in. \"De gegevens kunnen wachten.\"\n\n\"IJsberen hebben zelfs harige voeten,\" fluisterde hij. \"Ingebouwde sloffen.\" \"Ssst,\" zei Lisa. \"De sloffen slapen.\"\n\nVier beren, één hoop, één storm. Snurk.",
+  "previously": "Sam rende naar het noorden om Snorrebaas te zien.",
+  "text": "Er rolde een storm binnen. Lisa kroop achter Mama. Pim kroop boven op Lisa, al in slaap.\n\nKoen stak zijn neus omhoog voor één snelle meting. \"Sterk, koud, uit het noorden. En nu ruik ik twéé dingen. Schelpen. En nog iets.\" Toen kroop hij er ook in. \"De gegevens kunnen wachten.\"\n\n\"IJsberen hebben zelfs harige voeten,\" fluisterde hij. \"Ingebouwde sloffen.\" \"Ssst,\" zei Lisa. \"De sloffen slapen.\" Vier beren, één hoop, één storm. Snurk.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–15. Gegevens verzameld. Terugtrekken bevolen."
    }
   ],
@@ -242,10 +254,11 @@
    "of": 11
   },
   "title": "Sleeën zonder slee",
-  "text": "De storm liet overal gloednieuwe sneeuwhopen achter, steil en zacht. Pim keek ernaar. Zijn ogen werden groot.\n\nHij klom op de eerste. JOEHOE! De andere kant af. Hij klom op de volgende. JOEHOE! En de volgende.\n\n\"Lisa's manier,\" zei Lisa. \"Tel de hopen. Zeven.\" \"Koens manier,\" zei Koen. \"Steil plus zacht is snel.\"\n\nPim telde niet en rekende niet. Hij ging gewoon JOEHOE, de hele weg, en was er het eerst.",
+  "previously": "na de storm ruikt Koen twee dingen op de wind.",
+  "text": "De storm liet steile, zachte sneeuwhopen achter. Pim klom erop. JOEHOE! De andere kant af. \"Steil plus zacht is snel,\" zei Koen.\n\nToen kwam Sam terug, heel hard rennend. \"Een walrus! Zo groot als een ijsberg! Met snorren! Hij blies me weg!\" Achter hem kwamen de Pochpoten, ook heel hard rennend. \"Wij rennen omdat wij dat willen!\"\n\n\"Snorrebaas,\" zei Lisa. \"Theorie bevestigd,\" zei Koen. \"Maar het tweede ding was geen walrus.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Pim, na de storm: glijden. Koen klokt hem."
    }
   ]
@@ -266,13 +279,18 @@
    "of": 11
   },
   "title": "Wat zit er op de wind?",
-  "text": "Mama bleef staan en snoof.\n\nLisa keek naar haar lijstje. \"Als Mama zo stilstaat, is het iets groots. Vier keer gezien, vier keer iets groots.\" Koen dacht na. \"Een berenneus ruikt dingen van heel ver weg. Alsof je pizza ruikt aan de andere kant van de stad. De wind komt uit het noorden, dus daar zit het.\"\n\n\"Dus wij gaan naar het zuiden,\" zeiden ze tegelijk. Mama keek naar de tweeling, en draaide om.\n\n\"Wat is pizza?\" vroeg Pim. Niemand wist het.",
+  "previously": "het eerste ding op de wind was Snorrebaas, het tweede is nog een raadsel.",
+  "text": "Mama bleef staan en snoof. Lisa keek naar haar lijstje. \"Als Mama zo stilstaat, is het iets groots. Vier keer gezien, vier keer iets groots.\" Koen dacht na. \"Onder de walrus ruik ik een groot mannetje. Een berenneus ruikt van heel ver. De wind komt uit het noorden, dus daar zit hij.\"\n\n\"Dus wij gaan naar het zuiden,\" zeiden ze tegelijk. Mama keek naar de tweeling, en draaide om. De Pochpoten volgden, voor één keer zonder te pochen.\n\nOnderweg rook Lisa een sneeuwhol, en Mama sprong. Plof! Feest op het ijs. Ver in het noorden snurkte Snorrebaas, precies op de maat.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Wat een halsband niet vertelt: bijna alles."
    }
-  ]
+  ],
+  "event": {
+   "kind": "event",
+   "title": "Snorrebaas en een groot mannetje op de wind; feest"
+  }
  },
  {
   "date": "2027-04-12",

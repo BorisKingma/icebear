@@ -501,6 +501,10 @@
    "kind": "update",
    "title": "Feest bij de Blauwe Rug, alle vier samen"
   },
+  "2027-04-01": {
+   "kind": "event",
+   "title": "Roddelraaf: er zit iets met snorren op de wind"
+  },
   "2027-04-02": {
    "kind": "event",
    "title": "Een vangst in de nacht, waarschijnlijk een zeehondenjong"
@@ -511,11 +515,15 @@
   },
   "2027-04-07": {
    "kind": "update",
-   "title": "Twee weken na de vangst: sindsdien drie zeehonden"
+   "title": "Weer een vangst; Lisa bewaart stukjes voor Pim"
   },
   "2027-04-08": {
    "kind": "event",
    "title": "Sam graaft vier sneeuwhopen af en vangt één jong"
+  },
+  "2027-04-11": {
+   "kind": "event",
+   "title": "Snorrebaas en een groot mannetje op de wind; feest"
   },
   "2027-04-12": {
    "kind": "event",
