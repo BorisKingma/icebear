@@ -40,6 +40,6 @@
   { "from": "2027-10-21", "title": "De professor stoeit", "told": true },
   { "from": "2027-11-02", "title": "Er komt ijs!", "told": true },
   { "from": "2027-11-11", "title": "Hallo ijs, daar zijn we weer!", "told": true },
-  { "from": "2027-11-20", "title": "Een jaar eindigt met een Generaal" }
+  { "from": "2027-11-20", "title": "Een jaar eindigt met een Generaal", "told": true }
  ]
 }
