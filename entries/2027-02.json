@@ -15,8 +15,12 @@
    "of": 11,
    "opens": true
   },
-  "title": "Een zon als een platgezeten abrikoos",
-  "text": "Vandaag kwam de zon terug. Nou ja, een stukje. Hij gluurde over de rand van de wereld, plat en oranje, als een abrikoos waar iemand op heeft gezeten.\n\n\"Waarom is hij plat?\" vroeg Pim. \"Koude lucht vlak bij de grond buigt het licht,\" zei Koen. \"Daardoor lijkt de zon plat.\"\n\nLisa staarde er strak naar. \"Ik zag hem het eerst.\" \"We zagen hem allemaal tegelijk,\" zei Koen. \"Dan zag ik hem het hardst.\"\n\nDe zon schoof zijwaarts weg, als een verlegen gast. Pim zwaaide hem gedag."
+  "title": "De broodjesservice van Roddelraaf",
+  "text": "Vandaag kwam de zon voor iedereen boven, ook voor beren zonder ijsberg. Plat en oranje, als een abrikoos waar iemand op heeft gezeten. \"Waarom is hij plat?\" vroeg Pim. \"Koude lucht vlak bij de grond buigt het licht,\" zei Koen. \"Daardoor lijkt de zon plat.\"\n\nToen landde Roddelraaf. \"Nieuw! Nieuw! De Broodjesservice van Roddelraaf! Ik weet waar het eten is. Eén hapje blubber, en ik vertel het. Eén hapje!\"\n\n\"Wij hebben geen blubber,\" zei Lisa. \"Dan niet. Dan niet!\" Roddelraaf flapte weg. Lisa keek hem na. \"Dan zoeken we het zelf,\" zei ze. Koen knikte. \"Met bewijs.\"",
+  "event": {
+   "kind": "update",
+   "title": "Roddelraaf opent zijn broodjesservice"
+  }
  },
  {
   "date": "2027-02-02",
@@ -34,7 +38,8 @@
    "of": 11
   },
   "title": "De grootste rolband van de wereld",
-  "text": "Mama ging liggen voor een dutje. Toen ze wakker werd, was het ijs verschoven. Met iedereen erop.\n\n\"We zijn gestolen!\" zei Pim. \"Niet gestolen,\" zei Koen. \"Wind en zee duwen de hele ijsvlakte vooruit. Het is een rolband zo groot als een land.\"\n\nLisa controleerde de sterren, en daarna de ijsruggen. \"Klopt. In onze slaap naar het zuiden gedreven. Genoteerd.\"\n\nPim ging op zijn rug liggen. \"Dan reis ik vanaf nu zo.\" Het was de luiste reis uit de geschiedenis van de beren."
+  "previously": "Roddelraaf verkoopt geheimen voor blubber; de tweeling zoekt het eten zelf.",
+  "text": "Mama ging liggen voor een dutje. Toen ze wakker werd, was het ijs verschoven. Met iedereen erop. \"We zijn gestolen!\" zei Pim. \"Niet gestolen,\" zei Koen. \"Wind en zee duwen de hele ijsvlakte vooruit. Een rolband zo groot als een land.\"\n\nLisa controleerde de sterren en de ijsruggen. \"Klopt. In onze slaap naar het zuiden gedreven. Genoteerd.\"\n\nRoddelraaf vloog over. \"De Pochpoten hebben betaald! Zij weten het al! Zij weten het al!\" Pim ging op zijn rug liggen. \"Ik reis vanaf nu zo.\" De luiste reis uit de geschiedenis van de beren."
  },
  {
   "date": "2027-02-03",
@@ -52,7 +57,8 @@
    "of": 11
   },
   "title": "Een nies bij het zeehondengat",
-  "text": "Mama stond boven het ademgat van een zeehond. Stil. Zo stil. Drie welpen stonden achter haar, stiller dan ooit.\n\nEr kriebelde iets in Koens neus. Hij hield het in. Hij hield het nog langer in. \"Ha... ha... TSJOE!\"\n\nBeneden in het water hoorde de zeehond een trompet. Zeehonden horen onder water heel goed. Plop, weg.\n\n\"Het was een heel klein niesje,\" zei Koen. \"Wetenschappelijk klein.\" Mama keek hem alleen maar aan. Het eten moest wachten.",
+  "previously": "De Pochpoten kochten het geheim van Roddelraaf.",
+  "text": "Mama stond boven een ademgat. Stil. Zo stil. Er kriebelde iets in Koens neus. Hij hield het in. Langer. \"Ha... ha... TSJOE!\" Beneden hoorde de zeehond een trompet. Plop, weg.\n\n\"Zeehonden horen onder water heel goed,\" zuchtte Koen. \"Het was een wetenschappelijk klein niesje.\" Op een ijsblok lachte Roddelraaf. \"Had je maar mijn service genomen! Mijn service!\"\n\n\"Nee,\" zei Lisa. \"We oefenen gewoon nog een keer.\" Koen stopte zijn neus diep in zijn vacht. Het eten moest nog even wachten.",
   "event": {
    "kind": "update",
    "title": "Een zeehond ontsnapt bij een ademgat"
@@ -73,12 +79,13 @@
    "day": 4,
    "of": 11
   },
-  "title": "Mama, het springkussen",
-  "text": "Mama ging liggen voor een lange, lange rust. Grote vergissing, alweer.\n\nLisa klom aan de ene kant omhoog. Koen aan de andere kant. Pim zat bovenop als een hoedje. \"Ik ben de langste beer van het poolgebied!\"\n\n\"Grote beren slapen veel om energie te sparen,\" legde Koen uit, staand op haar oor. \"Waarom slaapt ze dan niet?\" vroeg Pim.\n\nMama deed één oog open. Ver weg draaide de donderdagarend één rondje en keurde de opvoeding. Toen vloog hij door.",
+  "title": "Mama, de uitkijktoren",
+  "previously": "Een nies kostte een zeehond, en Roddelraaf lachte.",
+  "text": "Mama ging liggen voor een lange rust. Grote vergissing, alweer. Lisa klom aan de ene kant omhoog, Koen aan de andere kant. Pim zat bovenop als een hoedje. \"Ik ben de langste beer van het poolgebied!\"\n\nLisa keek ver weg. \"Drie grote stippen. Ze lopen naar het westen.\" Koen knikte. \"De Pochpoten. Met hun gekochte geheim.\"\n\nMama deed één oog open. Ver weg draaide de donderdagarend een rondje en keurde de opvoeding. Toen vloog hij ook naar het westen.",
   "notes": [
    {
-    "after": 3,
-    "text": "Moederbeer: ook klimrek, ook matras."
+    "after": 2,
+    "text": "Moederbeer: ook klimrek, ook matras, ook uitkijktoren."
    }
   ],
   "event": {
@@ -102,7 +109,8 @@
    "of": 11
   },
   "title": "Honden op de wind",
-  "text": "Het was een heel stille, heel koude dag. Toen gingen Pims oren omhoog. \"Wolven?\"\n\nVer, ver weg huilde een sledehond. Toen heel veel honden. Ergens stak een hondenspan het ijs over.\n\n\"Waarom horen we ze van zo ver?\" vroeg Lisa. \"Koude lucht vlak bij het ijs buigt het geluid terug naar beneden,\" zei Koen. \"Daarom draagt het op stille nachten zo ver.\"\n\nPim huilde terug, heel zachtjes. Ergens ver weg antwoordde één hond. Pim was de rest van de dag door het dolle heen.",
+  "previously": "De Pochpoten trekken naar het westen.",
+  "text": "Het was een heel stille, heel koude dag. Toen gingen Pims oren omhoog. Ver, ver weg huilde een sledehond. Toen heel veel honden. En daartussen: bonk, bonk, bonk.\n\n\"Waarom horen we ze van zo ver?\" vroeg Lisa. \"Koude lucht vlak bij het ijs buigt het geluid terug naar beneden,\" zei Koen. \"Op stille nachten draagt het heel ver.\"\n\n\"Het gebonk komt uit het westen,\" zei Lisa. \"Dat zijn de Pochpoten.\" Pim huilde terug, heel zachtjes. Ergens antwoordde één hond. Pim was de rest van de dag door het dolle heen.",
   "photos": [
    {
     "src": "/photos/2027-02-05-1-1718b043237a7f2c.webp",
@@ -126,10 +134,11 @@
    "of": 11
   },
   "title": "Wie is de baas?",
-  "text": "\"Op een rij!\" zei Lisa. \"Ik voorop. Pim achter mij. Koen achteraan.\"\n\n\"Waarom sta ik achteraan?\" vroeg Koen. \"Weerdienst,\" zei Lisa. Koen dacht erover na. \"Dat is eigenlijk het beste baantje.\" Hij snoof heel serieus aan de wind.\n\nMama liep langs ze allemaal en ging voorop lopen. Niemand zei iets.\n\nLisa sloot achter haar aan. \"Zoals gepland,\" zei ze.",
+  "previously": "Het gebonk van de Pochpoten komt uit het westen.",
+  "text": "\"Op een rij!\" zei Lisa. \"Plan: naar het westen. Ik voorop. Pim achter mij. Koen achteraan.\" \"Waarom sta ik achteraan?\" vroeg Koen. \"Weerdienst,\" zei Lisa. Koen dacht na. \"Dat is eigenlijk het beste baantje.\" Hij snoof serieus aan de wind.\n\nMama liep langs ze allemaal en ging voorop lopen. Niemand zei iets. Lisa sloot achter haar aan. \"Zoals gepland,\" zei ze.\n\nAchteraan snoof Koen nog eens. \"Weerdienst meldt: morgen storm.\"",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Rangorde: Mama, Lisa, Pim, Koen, wind."
    }
   ]
@@ -150,10 +159,11 @@
    "of": 11
   },
   "title": "Koen vraagt om een revanche",
-  "text": "Er kwam een storm over het ijs geraasd. Mama ging liggen met haar rug ernaar. \"Iedereen erin.\"\n\nKoen ging rechtop in de wind staan. \"Kleine oren en een kort staartje,\" riep hij. \"Er steekt minder beer uit, dus er waait minder warmte weg!\"\n\n\"Waarom steek jij dan uit?\" riep Lisa.\n\nKoen dacht na. De storm dacht ook na, en duwde hem omver. Hij kroop naast Mama. \"De gegevens zijn duidelijk,\" zei hij, van onder haar kin.",
+  "previously": "Op weg naar het westen voorspelt Koen storm.",
+  "text": "Er kwam een storm over het ijs geraasd. Mama ging liggen met haar rug ernaar. \"Iedereen erin.\" Koen ging rechtop in de wind staan. \"Kleine oren en een kort staartje!\" riep hij. \"Er steekt minder beer uit, dus er waait minder warmte weg!\"\n\n\"Waarom steek jij dan uit?\" riep Lisa.\n\nKoen dacht na. De storm dacht ook na, en duwde hem omver. Plof. Hij kroop naast Mama. \"De gegevens zijn duidelijk,\" zei hij, van onder haar kin.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–7. Revanche, op verzoek."
    }
   ]
@@ -174,10 +184,11 @@
    "of": 11
   },
   "title": "Het sneeuwigste dekbed van het poolgebied",
-  "text": "De storm waaide de hele dag. De sneeuw hoopte zich op de familie op als een groot wit dekbed.\n\n\"Is het al ochtend?\" vroeg Pim, ergens binnenin. \"Nog steeds storm,\" zei Lisa. \"Sneeuw zit vol opgesloten lucht,\" zei Koen. \"Daarom is het zo knus.\"\n\nBij het ochtendgloren stak één beertje zijn kop naar buiten om de wind te controleren. Woesj! Er kwam een poot naar buiten die hem bij zijn nekvel terugtrok.\n\nRaad eens wie er naar buiten stak. Raad eens van wie die poot was.",
+  "previously": "Storm, en Koen verloor weer van de wind.",
+  "text": "De storm waaide de hele dag. De sneeuw hoopte zich op de familie op als een groot wit dekbed. \"Is het al ochtend?\" vroeg Pim. \"Nog steeds storm,\" zei Lisa. \"Sneeuw zit vol opgesloten lucht,\" zei Koen. \"Daarom is het zo knus.\"\n\nBij het ochtendgloren stak één beertje zijn kop naar buiten om de wind te controleren. Woesj! Er kwam een poot naar buiten die hem bij zijn nekvel terugtrok.\n\nRaad eens wie er naar buiten stak. Raad eens van wie die poot was.",
   "notes": [
    {
-    "after": 3,
+    "after": 2,
     "text": "Koen tegen de wind: 0–8. Gecontroleerd door Mama's poot."
    }
   ],
@@ -202,7 +213,8 @@
    "of": 11
   },
   "title": "Vier broden uit de oven",
-  "text": "De storm hield op. De sneeuw brak open. Daar kwamen vier beren uit, als broden uit de oven.\n\nZe schudden zich uit, zoals natte honden doen. Schud, schud, schud! Overal sneeuw.\n\n\"Nog een keer!\" zei Pim, en hij rolde er meteen weer in. Koen niesde een uur lang sneeuw. \"Mijn neus heeft een monster genomen,\" zei hij.\n\nLisa marcheerde al. \"Twee dagen stilliggen. Nu RENNEN we.\" En dat deden ze, helemaal tot de volgende sneeuwhoop."
+  "previously": "Twee dagen storm onder een dekbed van sneeuw.",
+  "text": "De storm hield op. Daar kwamen vier beren uit de sneeuw, als broden uit de oven. Schud, schud, schud! \"Laatste kans!\" riep Roddelraaf. \"Broodjesservice! Eén hapje!\"\n\n\"Nee, dank je,\" zei Lisa. \"Wij weten al wat. De Pochpoten gingen naar het westen.\" Koen snoof aan de wind. \"En een storm duwt ijsplaten uit elkaar. Daar komt een lange scheur van open water. Zeehonden ademen daar.\"\n\n\"Een scheur in het westen,\" zei Lisa. \"Nu RENNEN we.\" Roddelraaf keek beledigd. Zo werkt een broodjesservice niet."
  },
  {
   "date": "2027-02-10",
@@ -219,8 +231,9 @@
    "day": 10,
    "of": 11
   },
-  "title": "De broodjesservice van de raaf",
-  "text": "Mama had een oude zeehond gevonden, grotendeels opgegeten door iemand anders. Toch: een hapje is een hapje.\n\nEr landde een raaf naast ze. Hij hupte dichterbij. En nog dichterbij. \"Ksst,\" zei Lisa, met haar beste generaalsstem.\n\nDe raaf ging niet weg. Hij griste een stuk blubber, het lievelingsvet van de beer, en flapte weg.\n\n\"Onbeleefd,\" zei Lisa. \"Slim,\" zei Koen. \"Hij zei niet eens alsjeblieft,\" zei Pim. De raaf kwam toch terug voor een tweede portie."
+  "title": "De broodjesdief",
+  "previously": "De tweeling denkt dat er in het westen een lange scheur ligt.",
+  "text": "Onderweg vond Mama een oude zeehond, grotendeels opgegeten. \"Pochpoten-restjes,\" zei Lisa. \"Bewijs: we zitten op hun spoor.\" Toch: een hapje is een hapje.\n\nEr landde een raaf naast ze. Roddelraaf natuurlijk. Hij hupte dichterbij. En nog dichterbij. \"Ksst,\" zei Lisa, met haar beste majoorsstem. Hij griste een stuk blubber en flapte weg.\n\n\"Onbeleefd,\" zei Lisa. \"Slim,\" zei Koen. \"Raven lossen puzzels op en plannen vooruit. Hij laat zich gewoon zelf betalen.\" \"Hij zei niet eens alsjeblieft,\" zei Pim."
  },
  {
   "date": "2027-02-11",
@@ -237,11 +250,12 @@
    "day": 11,
    "of": 11
   },
-  "title": "De binnendoorweg langs de snoepautomaten",
-  "text": "Mama liep de hele dag naar het westen. Het westen! Terug waar ze vandaan kwamen. \"Verkeerde kant!\" zei Lisa. \"Volgens mijn kaart.\"\n\n\"Niet verkeerd,\" zei Koen. \"Kijk: een lange scheur. Daar komen zeehonden boven om te ademen. Het is alsof je langs een rij snoepautomaten loopt.\"\n\nKoen stapte in Mama's voetstappen om energie te sparen. Pim stapte in die van Koen. Lisa had geen voetstappen nodig. Zij maakte haar eigen.\n\nLaat op de dag kwam de donderdagarend, laag over het ijs, om de snoepautomaten ook te controleren.",
+  "title": "Feest langs de snoepautomaten",
+  "previously": "Op het spoor van de Pochpoten, naar de scheur in het westen.",
+  "text": "Daar lag hij: een lange scheur van open water, precies waar Koen het had uitgerekend. Aan het begin zaten de Pochpoten. \"Hier zei de raaf het,\" bromde Moeder Pochpoot. \"Maar er komt niks.\" Bonk, bonk, deden ze, van verveling.\n\n\"Zeehonden ademen langs de hele scheur,\" zei Koen. \"Een rij snoepautomaten.\" Lisa telde de kopjes die bovenkwamen. \"Aan het stille eind: zes. Hier: nul.\" Ze liepen samen naar het stille eind. Plons! Krak! Mama had er een.\n\nDie avond was het feest op het ijs. De Pochpoten kregen ook een hapje, de Sluipstaartjes de restjes. Roddelraaf kreeg een stukje gratis. \"Gratis!\" krijste hij. \"Voor één keer!\" zei Lisa. Hoog erboven draaide de donderdagarend een tevreden rondje.",
   "event": {
    "kind": "event",
-   "title": "49 km naar het westen langs een wak, de verkeerde kant op"
+   "title": "Feest langs de scheur; Roddelraaf krijgt een gratis hapje"
   }
  },
  {
@@ -304,7 +318,7 @@
   "text": "'s Nachts sprong Mama. Krak! Eindelijk een zeehond. Fijne Valentijnsdag, familie.\n\nDe welpen drongen dicht tegen elkaar en wachtten op hun beurt. \"Lisa eerst,\" zei Lisa. \"Volgens de natuurkunde zit daar het grootste gat,\" zei Koen, en hij glipte ertussen. Pim dook er gewoon in.\n\nDaarna waren er vier heel vieze snoetjes. Dus rolde iedereen door de sneeuw. Een schone vacht houdt een beer warmer.\n\n\"Heb ik alles?\" vroeg Pim. Hij had niet alles.",
   "event": {
    "kind": "event",
-   "title": "Eindelijk een zeehond: vijf metingen binnen 400 m"
+   "title": "Weer een zeehond: vijf metingen binnen 400 m"
   }
  },
  {
