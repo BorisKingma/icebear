@@ -275,7 +275,7 @@
    "opens": true
   },
   "title": "Pims lievelingskussen",
-  "text": "Na een lange mars, een lange rust. Iedereen had een taak.\n\nMama's taak: pijnlijke voeten. Koens taak: slapen voor hij lag. Lisa's taak: het ijs in de gaten houden, heel alert.\n\nPims taak: het zachtste kussen van het poolgebied vinden. Hij probeerde de sneeuw. Te koud. Hij probeerde Koen. Te snurkerig. Hij probeerde Lisa. Perfect.\n\n\"Ik heb dienst,\" zei Lisa. \"Mmm,\" zei Pim, al in slaap. Lisa bleef dienst houden, heel stil, heel lang.",
+  "text": "Na het feest, een lange rust. Pim zocht het zachtste kussen van het poolgebied. De sneeuw: te koud. Koen: te snurkerig. Lisa: perfect. \"Ik heb dienst,\" zei Lisa. \"Mmm,\" zei Pim, al in slaap.\n\nRoddelraaf landde vlakbij. \"Nieuws! Nieuws! Het kleinste Sluipstaartje zegt dat hij niet bang is voor beren. Helemaal niet bang!\"\n\nLisa keek op. Om de ijsrug gluurde een klein wit snoetje. Het kwam een stapje dichterbij. \"Koen,\" fluisterde Lisa. \"Wakker worden. Dat vosje is te dapper.\" Koen deed één oog open. \"Te dapper is een probleem,\" zei hij. \"Voor het vosje.\"",
   "event": {
    "kind": "update",
    "title": "Rust na de lange mars, met pijnlijke voeten"
@@ -296,8 +296,9 @@
    "day": 2,
    "of": 7
   },
-  "title": "Pim houdt het twee minuten vol",
-  "text": "Wachten bij een zeehondengat is een groot deel van ijsbeer zijn. Mama kan uren wachten zonder één oor te bewegen.\n\nLisa wachtte en telde. Koen wachtte en rekende. Pim wachtte twee hele minuten.\n\n\"Is het nu?\" Nee. \"Is het nu?\" Nee. \"En nu?\" Mama gaf hem De Blik.\n\nDus gingen de welpen maar stoeien. Stoeien is hoe jonge beren oefenen. Vandaag: veel oefening, één Blik."
+  "title": "Drie stappen dichterbij",
+  "previously": "Het kleinste vosje van de Sluipstaartjes is niet meer bang voor beren.",
+  "text": "Mama wachtte bij een zeehondengat. Lisa wachtte en telde. Koen wachtte en rekende. Pim wachtte twee hele minuten. \"Is het nu?\" Nee. \"En nu?\" Mama gaf hem De Blik.\n\nAchter hen telde Lisa iets anders. \"Het vosje. Gisteren daar. Vandaag drie stappen dichterbij.\" Koen rekende mee. \"Nog een paar dagen, en hij zit op Mama's neus.\"\n\n\"Dat vindt Mama niet leuk,\" zei Lisa. \"Nee,\" zei Koen. \"Daar moeten we iets op verzinnen.\""
  },
  {
   "date": "2027-02-14",
@@ -315,7 +316,8 @@
    "of": 7
   },
   "title": "Rode snoetjes",
-  "text": "'s Nachts sprong Mama. Krak! Eindelijk een zeehond. Fijne Valentijnsdag, familie.\n\nDe welpen drongen dicht tegen elkaar en wachtten op hun beurt. \"Lisa eerst,\" zei Lisa. \"Volgens de natuurkunde zit daar het grootste gat,\" zei Koen, en hij glipte ertussen. Pim dook er gewoon in.\n\nDaarna waren er vier heel vieze snoetjes. Dus rolde iedereen door de sneeuw. Een schone vacht houdt een beer warmer.\n\n\"Heb ik alles?\" vroeg Pim. Hij had niet alles.",
+  "previously": "Het vosje komt elke dag drie stappen dichterbij.",
+  "text": "'s Nachts sprong Mama. Krak! Een zeehond. Fijne Valentijnsdag, familie. \"Lisa eerst,\" zei Lisa. \"Volgens de natuurkunde zit daar het grootste gat,\" zei Koen, en hij glipte ertussen. Pim dook er gewoon in.\n\nToen: zoef! Een wit flitsje. Het kleinste vosje griste een hap vlak onder Pims neus weg. \"HÉ!\" Weg was hij.\n\nDaarna rolde iedereen door de sneeuw om schoon te worden. Een schone vacht houdt een beer warmer. \"Heb ik alles?\" vroeg Pim. Hij had niet alles. Het vosje had de rest.",
   "event": {
    "kind": "event",
    "title": "Weer een zeehond: vijf metingen binnen 400 m"
@@ -337,6 +339,7 @@
    "of": 7
   },
   "title": "Het vosje wordt iets te dapper",
+  "previously": "Het vosje stal een hap onder Pims neus vandaan.",
   "text": "De familie rustte bij hun zeehond. Toen gluurde er een wit snoetje om een ijsrug. Het vosje!\n\n\"Elke dag drie stappen dichterbij,\" zei Lisa. \"Ik heb het geteld.\" Koen snoof. \"Hij komt tegen de wind in. Dan ruikt hij ons, en wij hem niet. Theorie: als we groot staan, rekent hij opnieuw.\"\n\nPim stond als eerste groot. Hij nieste. Hatsjoe! Het vosje deed nog een stap.\n\nTweede keer, samen: drie welpen tegelijk op hun achterpoten. Het vosje herinnerde zich opeens een afspraak ergens anders.",
   "notes": [
    {
@@ -364,8 +367,9 @@
    "day": 5,
    "of": 7
   },
-  "title": "Lisa's lege-buikverslag",
-  "text": "\"Verslag,\" zei Lisa. \"Dagen sinds zeehond: drie. Buiken: rommelen. Humeur: prima.\"\n\n\"We kunnen heel lang zonder eten,\" zei Koen. \"Ons vet is opgeslagen voedsel. Net een lunchpakketje dat we overal mee naartoe nemen.\"\n\nPim keek naar zijn buik. \"Mijn lunchpakketje is heel klein.\" \"Jij bent de jongste,\" zei Lisa. \"Jouw lunch groeit nog.\"\n\nDe zon bleef vandaag iets langer op. Pim vond de beste helling en gleed naar beneden, lunchpakketje en al."
+  "title": "Het vosje kiest de verkeerde beren",
+  "previously": "De welpen stonden groot, en het vosje rende weg.",
+  "text": "\"Verslag,\" zei Lisa. \"Dagen sinds zeehond: weinig. Buiken: prima. Vosje: weg.\" Toen zag ze het. Ver weg liep een wit stipje achter drie grote beren aan.\n\n\"De Pochpoten,\" zei Koen. \"Die delen niet. Die stampen.\" Pim keek bezorgd. \"Weet het vosje dat?\" \"Nee,\" zei Lisa. \"Hij is niet bang meer. Dat is het hele probleem.\"\n\n\"Ons vet is een lunchpakketje,\" zei Koen. \"We kunnen heel lang lopen zonder eten.\" Lisa knikte. \"Dan gaan we morgen kijken.\""
  },
  {
   "date": "2027-02-17",
@@ -383,7 +387,12 @@
    "of": 7
   },
   "title": "Lisa verkent in de mist",
-  "text": "Dikke mist rolde over het ijs. De wereld kromp tot zo groot als één snuffel.\n\nLisa marcheerde de mist in en verdween. Toen floepte ze terug. \"Iedereen er nog? Mooi.\" Ze verdween weer. Floepte terug. \"Nog steeds? Mooi.\"\n\n\"Mist is piepkleine waterdruppeltjes die in de koude lucht zweven,\" zei Koen. \"Het verstopt dingen, maar geen geuren.\"\n\nPim hield de hele weg Lisa's staartje vast. Zo hoefde niemand hem twee keer te tellen."
+  "previously": "Het te dappere vosje loopt achter de Pochpoten aan.",
+  "text": "Dikke mist rolde over het ijs. Toen klonk er een piepje. Een bang piepje. \"Het vosje,\" zei Lisa. \"Verdwaald.\"\n\n\"Mist is piepkleine waterdruppeltjes die in de lucht zweven,\" zei Koen. \"Het verstopt dingen, maar geen geuren.\" Hij snoof. \"Die kant.\" Lisa telde haar stappen, zodat ze de weg terug wist. Pim hield haar staartje vast.\n\nDaar zat het vosje, klein en rillend, vlak bij het gebonk van de Pochpoten. Koen ging zitten. Lisa ging zitten. Heel rustig liepen ze terug, het vosje op veilige afstand erachter. Precies zoveel stappen terug als Lisa had geteld.",
+  "event": {
+   "kind": "event",
+   "title": "De tweeling haalt het verdwaalde vosje uit de mist"
+  }
  },
  {
   "date": "2027-02-18",
@@ -400,11 +409,12 @@
    "day": 7,
    "of": 7
   },
-  "title": "Koudste dag, coolste arend",
-  "text": "Het was de koudste dag van de maand. Zelfs de sneeuw piepte.\n\n\"Waarom bevriezen we niet?\" vroeg Pim. \"Onze haren zijn doorzichtig en hol,\" zei Koen. \"En onze huid eronder is zwart. Zwart slurpt warmte op.\"\n\nPim keek naar zijn vacht. \"Dus ik ben stiekem een zwarte beer?\" \"Technisch gezien,\" zei Koen.\n\nDie middag zat de donderdagarend op een ijsberg, stil als een standbeeld, alsof hij er al die tijd al zat. Opschepper.",
+  "title": "Koudste dag, coolste feest",
+  "previously": "De tweeling bracht het verdwaalde vosje terug uit de mist.",
+  "text": "Het was de koudste dag van de maand. Zelfs de sneeuw piepte. Toen sprong Mama. Plons! Krak! Een zeehond, en meteen feest op het ijs.\n\nHet vosje kwam. Het stopte. Precies op veilige afstand. \"Dat heb ik uitgemeten,\" zei Lisa trots. \"En ik uitgelegd,\" zei Koen. De Sluipstaartjes kregen de restjes. Zelfs de Pochpoten kregen een hapje.\n\n\"Waarom bevriezen we niet?\" vroeg Pim. \"Onze haren zijn doorzichtig en hol,\" zei Koen. \"En onze huid eronder is zwart. Zwart slurpt warmte op.\" Op een ijsberg zat de donderdagarend, stil als een standbeeld. Opschepper.",
   "event": {
-   "kind": "update",
-   "title": "Koudste dag, -36 °C; vier dagen sinds de zeehond"
+   "kind": "event",
+   "title": "Koudste dag, -36 °C: feest, en het vosje weet zijn plek"
   }
  },
  {
